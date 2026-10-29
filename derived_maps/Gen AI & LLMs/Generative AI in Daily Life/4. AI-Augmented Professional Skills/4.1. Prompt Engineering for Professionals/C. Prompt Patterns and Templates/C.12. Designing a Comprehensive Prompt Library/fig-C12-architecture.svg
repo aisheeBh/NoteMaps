@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>The four layers of a prompt library: discovery, entries, tests and governance</title>
+  <desc>Four stacked bands. Discovery covers classification and search. Entries covers pattern cards and templates. Tests covers entry test sets and the regression set. Governance covers owners, tiers, cadence and retirement. Each band has a label box and a description of what it contains.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="50" font-size="22" font-weight="bold" fill="#111111">Four layers of a prompt library</text>
+  <text x="40" y="80" font-size="15" fill="#111111">Each layer can be designed and changed on its own, but none works without the others.</text>
+
+  <rect x="60" y="110" width="200" height="80" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <text x="76" y="145" font-size="18" font-weight="bold" fill="#111111">Discovery</text>
+  <text x="76" y="170" font-size="14" fill="#111111">Finding the right entry</text>
+  <rect x="280" y="110" width="620" height="80" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <text x="296" y="142" font-size="15" fill="#111111">Classification by task, output, domain and risk tier</text>
+  <text x="296" y="168" font-size="15" fill="#111111">Search by problem, controlled tags and one naming convention</text>
+
+  <rect x="60" y="200" width="200" height="80" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="76" y="235" font-size="18" font-weight="bold" fill="#111111">Entries</text>
+  <text x="76" y="260" font-size="14" fill="#111111">What the user applies</text>
+  <rect x="280" y="200" width="620" height="80" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <text x="296" y="232" font-size="15" fill="#111111">Pattern cards and templates, each with a version</text>
+  <text x="296" y="258" font-size="15" fill="#111111">Relationships to other entries, with labelled synthetic examples</text>
+
+  <rect x="60" y="290" width="200" height="80" fill="#FFFFFF" stroke="#333333" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="76" y="325" font-size="18" font-weight="bold" fill="#111111">Tests</text>
+  <text x="76" y="350" font-size="14" fill="#111111">Evidence the entry works</text>
+  <rect x="280" y="290" width="620" height="80" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <text x="296" y="322" font-size="15" fill="#111111">Entry test sets: ordinary, edge, conflicting and hostile inputs</text>
+  <text x="296" y="348" font-size="15" fill="#111111">Regression set re-run when a dependency changes, with a model record</text>
+
+  <rect x="60" y="380" width="200" height="80" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="76" y="415" font-size="18" font-weight="bold" fill="#FFFFFF">Governance</text>
+  <text x="76" y="440" font-size="14" fill="#FFFFFF">Who answers for it</text>
+  <rect x="280" y="380" width="620" height="80" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <text x="296" y="412" font-size="15" fill="#111111">Named owners, tiers of review and a review cadence</text>
+  <text x="296" y="438" font-size="15" fill="#111111">Intake, change, feedback and retirement rules</text>
+
+  <line x1="40" y1="150" x2="40" y2="420" stroke="#555555" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <text x="40" y="492" font-size="14" fill="#111111">Schematic of the layers; the order is a reading order, not a dependency order.</text>
+</svg>

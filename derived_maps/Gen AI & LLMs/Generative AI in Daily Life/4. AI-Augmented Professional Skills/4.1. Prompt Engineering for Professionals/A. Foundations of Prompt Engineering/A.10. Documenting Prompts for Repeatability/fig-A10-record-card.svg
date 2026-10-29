@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>A condensed prompt record for a leaflet summary prompt</title>
+  <desc>A card layout with a header and labelled fields for purpose, conditions, data class, test results, known limits and change log. Content is illustrative.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <rect x="40" y="30" width="880" height="480" fill="#FFFFFF" stroke="#222222" stroke-width="2.5"/>
+  <rect x="40" y="30" width="880" height="64" fill="#1F3B5C" stroke="#000000" stroke-width="2.5"/>
+  <text x="70" y="70" text-anchor="start" font-size="22" font-weight="bold" fill="#FFFFFF">Leaflet summary prompt</text>
+  <text x="890" y="70" text-anchor="end" font-size="18" fill="#FFFFFF">Version 3</text>
+  <rect x="60" y="112" width="400" height="110" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <text x="76" y="140" text-anchor="start" font-size="16" font-weight="bold" fill="#111111">Purpose</text>
+  <text x="76" y="166" text-anchor="start" font-size="15" fill="#111111">Draft for pharmacist review only.</text>
+  <text x="76" y="190" text-anchor="start" font-size="15" fill="#111111">Not for direct patient communication.</text>
+  <rect x="480" y="112" width="420" height="110" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="496" y="140" text-anchor="start" font-size="16" font-weight="bold" fill="#111111">Conditions</text>
+  <text x="496" y="166" text-anchor="start" font-size="15" fill="#111111">Approved tool, named model version</text>
+  <text x="496" y="190" text-anchor="start" font-size="15" fill="#111111">Default settings; tested on a dated run</text>
+  <rect x="60" y="236" width="400" height="110" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="76" y="264" text-anchor="start" font-size="16" font-weight="bold" fill="#111111">Data class</text>
+  <text x="76" y="290" text-anchor="start" font-size="15" fill="#111111">Public leaflet text only</text>
+  <text x="76" y="314" text-anchor="start" font-size="15" fill="#111111">No patient details in the prompt</text>
+  <rect x="480" y="236" width="420" height="110" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="496" y="264" text-anchor="start" font-size="16" font-weight="bold" fill="#111111">Test results</text>
+  <text x="496" y="290" text-anchor="start" font-size="15" fill="#111111">Thirty leaflets, two unusual layouts</text>
+  <text x="496" y="314" text-anchor="start" font-size="15" fill="#111111">Two dosage paraphrases recorded</text>
+  <rect x="60" y="360" width="400" height="120" fill="#F6CACA" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="76" y="388" text-anchor="start" font-size="16" font-weight="bold" fill="#111111">Known limits</text>
+  <text x="76" y="414" text-anchor="start" font-size="15" fill="#111111">Dosage wording must be checked</text>
+  <text x="76" y="438" text-anchor="start" font-size="15" fill="#111111">against the leaflet in every case</text>
+  <rect x="480" y="360" width="420" height="120" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="496" y="388" text-anchor="start" font-size="16" font-weight="bold" fill="#111111">Change log</text>
+  <text x="496" y="414" text-anchor="start" font-size="15" fill="#111111">v2: added not-stated rule after</text>
+  <text x="496" y="438" text-anchor="start" font-size="15" fill="#111111">an invented side-effect line</text>
+  <text x="480" y="500" text-anchor="middle" font-size="13" fill="#111111">Illustrative record; the full record holds all ten sections.</text>
+</svg>

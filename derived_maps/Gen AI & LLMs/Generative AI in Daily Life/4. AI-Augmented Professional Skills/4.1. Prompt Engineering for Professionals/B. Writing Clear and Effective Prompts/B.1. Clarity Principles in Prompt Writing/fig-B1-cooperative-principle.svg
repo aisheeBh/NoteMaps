@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The cooperative principle and four maxims</title>
+  <desc>Four maxims of quantity, quality, relation and manner arranged around a central cooperative principle, with a short paraphrase of each.</desc>
+
+  <text x="480" y="50" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">The cooperative principle and four maxims</text>
+
+  <!-- Connectors -->
+  <line x1="480" y1="174" x2="480" y2="213" stroke="#333333" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="254" y1="270" x2="288" y2="270" stroke="#333333" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="706" y1="270" x2="672" y2="270" stroke="#333333" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="480" y1="366" x2="480" y2="327" stroke="#333333" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Maxim boxes -->
+  <rect x="330" y="86" width="300" height="88" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480" y="118" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Quantity</text>
+  <text x="480" y="142" text-anchor="middle" font-size="15" fill="#111111">Say as much as the exchange needs,</text>
+  <text x="480" y="162" text-anchor="middle" font-size="15" fill="#111111">and no more.</text>
+
+  <rect x="24" y="215" width="230" height="110" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="139" y="247" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Quality</text>
+  <text x="139" y="273" text-anchor="middle" font-size="15" fill="#111111">Say only what you have</text>
+  <text x="139" y="293" text-anchor="middle" font-size="15" fill="#111111">reason to believe is true.</text>
+
+  <rect x="706" y="215" width="230" height="110" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="821" y="247" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Relation</text>
+  <text x="821" y="273" text-anchor="middle" font-size="15" fill="#111111">Be relevant to the purpose</text>
+  <text x="821" y="293" text-anchor="middle" font-size="15" fill="#111111">of the exchange.</text>
+
+  <rect x="330" y="366" width="300" height="88" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480" y="396" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Manner</text>
+  <text x="480" y="422" text-anchor="middle" font-size="15" fill="#111111">Be clear, brief and orderly;</text>
+  <text x="480" y="442" text-anchor="middle" font-size="15" fill="#111111">avoid obscurity and ambiguity.</text>
+
+  <!-- Central principle -->
+  <rect x="290" y="215" width="380" height="110" rx="10" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="252" text-anchor="middle" font-size="18" font-weight="bold" fill="#FFFFFF">Cooperative principle</text>
+  <text x="480" y="280" text-anchor="middle" font-size="15" fill="#FFFFFF">Make each contribution what the</text>
+  <text x="480" y="300" text-anchor="middle" font-size="15" fill="#FFFFFF">exchange currently requires.</text>
+
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#111111">Simplified paraphrase of Grice (1975). The maxims describe expectations of cooperative talk.</text>
+</svg>

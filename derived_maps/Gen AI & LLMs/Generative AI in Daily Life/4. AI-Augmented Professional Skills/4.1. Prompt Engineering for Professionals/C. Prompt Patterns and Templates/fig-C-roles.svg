@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>The roles around a reusable prompt: author, domain expert, reviewer, owner and user</title>
+  <desc>A central box labelled reusable prompt is linked to five role boxes. Three roles sit on the left: author, domain expert and reviewer. Two sit on the right: owner and user. Each link is labelled with what the role does for the prompt.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="50" font-size="22" font-weight="bold" fill="#111111">Roles around a reusable prompt</text>
+  <text x="40" y="80" font-size="15" fill="#111111">Each role answers for a different part of the prompt's life.</text>
+
+  <rect x="60" y="120" width="240" height="84" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <text x="76" y="150" font-size="16" font-weight="bold" fill="#111111">Author</text>
+  <text x="76" y="174" font-size="14" fill="#111111">Writes the pattern or template</text>
+  <text x="76" y="192" font-size="14" fill="#111111">and records its first tests</text>
+
+  <rect x="60" y="250" width="240" height="84" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <text x="76" y="280" font-size="16" font-weight="bold" fill="#111111">Domain expert</text>
+  <text x="76" y="304" font-size="14" fill="#111111">Sets criteria and forbidden claims</text>
+  <text x="76" y="322" font-size="14" fill="#111111">for the field</text>
+
+  <rect x="60" y="380" width="240" height="84" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <text x="76" y="410" font-size="16" font-weight="bold" fill="#111111">Reviewer</text>
+  <text x="76" y="434" font-size="14" fill="#111111">Checks outputs at the review tier</text>
+  <text x="76" y="452" font-size="14" fill="#111111">the consequence requires</text>
+
+  <rect x="660" y="120" width="240" height="84" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="676" y="150" font-size="16" font-weight="bold" fill="#111111">Owner</text>
+  <text x="676" y="174" font-size="14" fill="#111111">Answers for outputs, approves</text>
+  <text x="676" y="192" font-size="14" fill="#111111">changes and decides retirement</text>
+
+  <rect x="660" y="250" width="240" height="84" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <text x="676" y="280" font-size="16" font-weight="bold" fill="#111111">User</text>
+  <text x="676" y="304" font-size="14" fill="#111111">Fills within scope and reports</text>
+  <text x="676" y="322" font-size="14" fill="#111111">failures with the inputs used</text>
+
+  <rect x="380" y="236" width="200" height="88" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="272" font-size="18" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Reusable</text>
+  <text x="480" y="298" font-size="18" font-weight="bold" text-anchor="middle" fill="#FFFFFF">prompt</text>
+
+  <line x1="300" y1="162" x2="380" y2="256" stroke="#222222" stroke-width="2"/>
+  <line x1="300" y1="292" x2="380" y2="284" stroke="#222222" stroke-width="2"/>
+  <line x1="300" y1="422" x2="380" y2="312" stroke="#222222" stroke-width="2"/>
+  <line x1="660" y1="162" x2="580" y2="256" stroke="#222222" stroke-width="2"/>
+  <line x1="660" y1="292" x2="580" y2="284" stroke="#222222" stroke-width="2"/>
+
+  <text x="318" y="206" font-size="14" font-weight="bold" fill="#111111">writes</text>
+  <text x="318" y="276" font-size="14" font-weight="bold" fill="#111111">criteria</text>
+  <text x="318" y="382" font-size="14" font-weight="bold" fill="#111111">checks outputs</text>
+  <text x="588" y="134" font-size="14" font-weight="bold" fill="#111111">approves</text>
+
+  <text x="40" y="516" font-size="14" fill="#111111">Roles can be held by one person in a small team, but the record should keep them distinct.</text>
+</svg>

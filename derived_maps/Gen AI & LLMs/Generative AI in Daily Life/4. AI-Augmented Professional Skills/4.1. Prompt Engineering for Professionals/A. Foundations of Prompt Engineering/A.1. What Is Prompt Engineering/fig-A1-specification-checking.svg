@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Reliability depends on specification and checking</title>
+  <desc>A two-by-two schematic. The horizontal axis is whether the request is specified, the vertical axis is whether the output is checked against a standard. Each quadrant names the typical result.</desc>
+  <defs>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#FFE6A8"/><circle cx="5" cy="5" r="1.6" fill="#7A5200"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">Reliability depends on specification and checking</text>
+  <rect x="200" y="100" width="340" height="170" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="3"/>
+  <rect x="540" y="100" width="340" height="170" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="200" y="270" width="340" height="170" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="540" y="270" width="340" height="170" fill="url(#dots)" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <rect x="575" y="296" width="270" height="100" fill="#FFFFFF" stroke="#7A5200" stroke-width="1"/>
+  <text x="370" y="145" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Specified and checked</text>
+  <text x="370" y="175" text-anchor="middle" font-size="15" fill="#111111">Repeatable, checkable work</text>
+  <text x="370" y="200" text-anchor="middle" font-size="15" fill="#111111">that others can review</text>
+  <text x="710" y="145" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Casual, but checked</text>
+  <text x="710" y="175" text-anchor="middle" font-size="15" fill="#111111">Rework after each failure,</text>
+  <text x="710" y="200" text-anchor="middle" font-size="15" fill="#111111">with little record of why</text>
+  <text x="370" y="315" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Specified, not checked</text>
+  <text x="370" y="345" text-anchor="middle" font-size="15" fill="#111111">Better guesses that</text>
+  <text x="370" y="370" text-anchor="middle" font-size="15" fill="#111111">may still be wrong</text>
+  <text x="710" y="315" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Casual and unchecked</text>
+  <text x="710" y="345" text-anchor="middle" font-size="15" fill="#111111">Fluent output taken on trust</text>
+  <text x="710" y="370" text-anchor="middle" font-size="15" fill="#111111">and used without review</text>
+  <text x="120" y="190" text-anchor="middle" font-size="16" fill="#111111" transform="rotate(-90 120 190)">Checked</text>
+  <text x="120" y="360" text-anchor="middle" font-size="16" fill="#111111" transform="rotate(-90 120 360)">Not checked</text>
+  <text x="370" y="508" text-anchor="middle" font-size="16" fill="#111111">Specified</text>
+  <text x="710" y="508" text-anchor="middle" font-size="16" fill="#111111">Casual</text>
+  <text x="480" y="530" text-anchor="middle" font-size="13" fill="#111111">Schematic; not measured from a dataset.</text>
+</svg>

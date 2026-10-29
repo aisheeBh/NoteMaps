@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Spread of scores across five runs for four test inputs</title>
+  <desc>Dot plot with one row per test input. Each row shows five run scores as dots and a line from the lowest to the highest score, on a scale from 0 to 100.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">Spread of scores across five runs of one prompt</text>
+  <line x1="785" y1="170" x2="819" y2="170" stroke="#555555" stroke-width="3"/>
+  <line x1="594" y1="250" x2="751" y2="250" stroke="#555555" stroke-width="3"/>
+  <line x1="839" y1="330" x2="853" y2="330" stroke="#555555" stroke-width="3"/>
+  <line x1="472" y1="410" x2="744" y2="410" stroke="#555555" stroke-width="3"/>
+  <line x1="200" y1="130" x2="200" y2="450" stroke="#333333" stroke-width="2"/>
+  <line x1="200" y1="450" x2="880" y2="450" stroke="#333333" stroke-width="2"/>
+  <text x="180" y="176" text-anchor="end" font-size="18" fill="#111111">Input A</text>
+  <text x="180" y="256" text-anchor="end" font-size="18" fill="#111111">Input B</text>
+  <text x="180" y="336" text-anchor="end" font-size="18" fill="#111111">Input C</text>
+  <text x="180" y="416" text-anchor="end" font-size="18" fill="#111111">Input D</text>
+  <circle cx="798" cy="170" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="812" cy="170" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="785" cy="170" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="819" cy="170" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="805" cy="170" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="622" cy="250" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="710" cy="250" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="594" cy="250" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="751" cy="250" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="669" cy="250" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="846" cy="330" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="839" cy="330" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="853" cy="330" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="472" cy="410" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="683" cy="410" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="554" cy="410" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="744" cy="410" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="520" cy="410" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="200" y="478" text-anchor="middle" font-size="16" fill="#111111">0</text>
+  <text x="540" y="478" text-anchor="middle" font-size="16" fill="#111111">50</text>
+  <text x="880" y="478" text-anchor="middle" font-size="16" fill="#111111">100</text>
+  <text x="540" y="506" text-anchor="middle" font-size="16" fill="#111111">Score on the test standard</text>
+  <text x="480" y="526" text-anchor="middle" font-size="13" fill="#111111">Illustrative figures; five runs per input, not measured from a model.</text>
+</svg>

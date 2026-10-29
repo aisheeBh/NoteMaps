@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>One instruction with three defensible readings</title>
+  <desc>One ambiguous instruction branches into three readings, each leading to a different output.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="46" text-anchor="middle" font-size="22" fill="#111111">One instruction, three defensible readings</text>
+  <rect x="180" y="80" width="600" height="70" rx="8" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="122" text-anchor="middle" font-size="18" fill="#FFFFFF">"Flag the overdue invoices and send them to the team."</text>
+  <line x1="480" y1="150" x2="180" y2="198" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="480" y1="150" x2="480" y2="198" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="480" y1="150" x2="780" y2="198" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="40" y="200" width="280" height="120" rx="8" fill="#FFFFFF" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="180" y="230" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Reading 1</text>
+  <text x="180" y="258" text-anchor="middle" font-size="16" fill="#111111">Overdue after the due date</text>
+  <text x="180" y="284" text-anchor="middle" font-size="16" fill="#111111">Team means finance</text>
+  <rect x="340" y="200" width="280" height="120" rx="8" fill="#F2F2F2" stroke="#333333" stroke-width="2" stroke-dasharray="10 6"/>
+  <text x="480" y="230" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Reading 2</text>
+  <text x="480" y="258" text-anchor="middle" font-size="16" fill="#111111">Overdue after the invoice date</text>
+  <text x="480" y="284" text-anchor="middle" font-size="16" fill="#111111">Team means the sales desk</text>
+  <rect x="640" y="200" width="280" height="120" rx="8" fill="#E6E6E6" stroke="#666666" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <text x="780" y="230" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Reading 3</text>
+  <text x="780" y="258" text-anchor="middle" font-size="16" fill="#111111">Overdue means 60 days late</text>
+  <text x="780" y="284" text-anchor="middle" font-size="16" fill="#111111">Team means collections</text>
+  <line x1="180" y1="320" x2="180" y2="378" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="480" y1="320" x2="480" y2="378" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="780" y1="320" x2="780" y2="378" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="40" y="380" width="280" height="80" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="180" y="412" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Output 1</text>
+  <text x="180" y="438" text-anchor="middle" font-size="16" fill="#111111">A list sent to finance</text>
+  <rect x="340" y="380" width="280" height="80" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480" y="412" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Output 2</text>
+  <text x="480" y="438" text-anchor="middle" font-size="16" fill="#111111">A list sent to sales</text>
+  <rect x="640" y="380" width="280" height="80" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="780" y="412" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Output 3</text>
+  <text x="780" y="438" text-anchor="middle" font-size="16" fill="#111111">A list sent to collections</text>
+  <text x="480" y="504" text-anchor="middle" font-size="14" fill="#111111">Schematic; the readings are illustrative. Each output is correct for its own reading.</text>
+</svg>

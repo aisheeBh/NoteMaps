@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Diminishing benefit of each revision round, compared with a constant cost, shown schematically</title>
+  <desc>A schematic chart. The benefit of each revision round falls steeply after the first round and then flattens. A dashed horizontal line shows a constant cost per round. The two lines cross at a stop point, after which another round is unlikely to repay its cost. The chart is not based on measured data.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="50" font-size="22" font-weight="bold" fill="#111111">Benefit of each revision round, against a constant cost</text>
+  <text x="40" y="80" font-size="15" fill="#111111">Schematic shape only; the position of the stop point varies by task.</text>
+
+  <line x1="140" y1="440" x2="860" y2="440" stroke="#111111" stroke-width="2"/>
+  <line x1="140" y1="100" x2="140" y2="440" stroke="#111111" stroke-width="2"/>
+
+  <text x="140" y="458" font-size="14" text-anchor="middle" fill="#111111">0</text>
+  <text x="284" y="458" font-size="14" text-anchor="middle" fill="#111111">1</text>
+  <text x="428" y="458" font-size="14" text-anchor="middle" fill="#111111">2</text>
+  <text x="572" y="458" font-size="14" text-anchor="middle" fill="#111111">3</text>
+  <text x="716" y="458" font-size="14" text-anchor="middle" fill="#111111">4</text>
+  <text x="860" y="458" font-size="14" text-anchor="middle" fill="#111111">5</text>
+  <text x="500" y="490" font-size="16" text-anchor="middle" fill="#111111">Revision rounds</text>
+  <text transform="translate(62,270) rotate(-90)" font-size="16" text-anchor="middle" fill="#111111">Value of the round (schematic units)</text>
+
+  <line x1="140" y1="338" x2="860" y2="338" stroke="#111111" stroke-width="3" stroke-dasharray="10 6"/>
+  <polyline points="284,134 428,270 572,345 716,384 860,406" fill="none" stroke="#111111" stroke-width="3"/>
+  <circle cx="284" cy="134" r="5" fill="#111111"/>
+  <circle cx="428" cy="270" r="5" fill="#111111"/>
+  <circle cx="572" cy="345" r="5" fill="#111111"/>
+  <circle cx="716" cy="384" r="5" fill="#111111"/>
+  <circle cx="860" cy="406" r="5" fill="#111111"/>
+
+  <circle cx="558" cy="338" r="8" fill="#FFFFFF" stroke="#111111" stroke-width="2.5"/>
+  <line x1="566" y1="330" x2="600" y2="300" stroke="#111111" stroke-width="1.5"/>
+  <text x="604" y="296" font-size="15" fill="#111111">Stop point (schematic)</text>
+
+  <text x="320" y="120" font-size="16" font-weight="bold" fill="#111111">Benefit of each round</text>
+  <text x="700" y="324" font-size="16" font-weight="bold" fill="#111111">Cost of each round</text>
+
+  <text x="40" y="516" font-size="14" fill="#111111">Schematic; not based on measured data. Shows diminishing returns, not a fixed number of rounds.</text>
+</svg>

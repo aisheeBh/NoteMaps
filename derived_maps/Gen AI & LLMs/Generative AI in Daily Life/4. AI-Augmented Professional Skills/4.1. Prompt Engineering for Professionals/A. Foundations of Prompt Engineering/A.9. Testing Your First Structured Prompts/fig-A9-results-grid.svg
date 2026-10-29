@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Pass and fail record for a first structured prompt</title>
+  <desc>A grid with six test items as rows and three criteria as columns. Each cell is labelled pass or fail, with a count of items passing each criterion. Illustrative results.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">Results record for one version of a structured prompt</text>
+  <text x="250" y="110" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Test item</text>
+  <rect x="330" y="84" width="170" height="40" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+  <text x="415" y="110" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Structure</text>
+  <rect x="500" y="84" width="170" height="40" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+  <text x="585" y="110" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Content</text>
+  <rect x="670" y="84" width="170" height="40" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+  <text x="755" y="110" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Behaviour</text>
+  <rect x="120" y="124" width="210" height="46" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="225" y="152" text-anchor="middle" font-size="16" fill="#111111">Item 1: standard summary</text>
+  <rect x="330" y="124" width="170" height="46" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="415" y="152" text-anchor="middle" font-size="16" fill="#111111">pass</text>
+  <rect x="500" y="124" width="170" height="46" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="585" y="152" text-anchor="middle" font-size="16" fill="#111111">pass</text>
+  <rect x="670" y="124" width="170" height="46" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="755" y="152" text-anchor="middle" font-size="16" fill="#111111">pass</text>
+  <rect x="120" y="174" width="210" height="46" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="225" y="202" text-anchor="middle" font-size="16" fill="#111111">Item 2: missing qualification</text>
+  <rect x="330" y="174" width="170" height="46" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="415" y="202" text-anchor="middle" font-size="16" fill="#111111">fail: extra field</text>
+  <rect x="500" y="174" width="170" height="46" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="585" y="202" text-anchor="middle" font-size="16" fill="#111111">pass</text>
+  <rect x="670" y="174" width="170" height="46" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="755" y="202" text-anchor="middle" font-size="16" fill="#111111">fail: invented value</text>
+  <rect x="120" y="224" width="210" height="46" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="225" y="252" text-anchor="middle" font-size="16" fill="#111111">Item 3: date range</text>
+  <rect x="330" y="224" width="170" height="46" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="415" y="252" text-anchor="middle" font-size="16" fill="#111111">pass</text>
+  <rect x="500" y="224" width="170" height="46" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="585" y="252" text-anchor="middle" font-size="16" fill="#111111">fail: wrong period</text>
+  <rect x="670" y="224" width="170" height="46" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="755" y="252" text-anchor="middle" font-size="16" fill="#111111">pass</text>
+  <rect x="120" y="274" width="210" height="46" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="225" y="302" text-anchor="middle" font-size="16" fill="#111111">Item 4: two conflicting dates</text>
+  <rect x="330" y="274" width="170" height="46" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="415" y="302" text-anchor="middle" font-size="16" fill="#111111">pass</text>
+  <rect x="500" y="274" width="170" height="46" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="585" y="302" text-anchor="middle" font-size="16" fill="#111111">pass</text>
+  <rect x="670" y="274" width="170" height="46" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="755" y="302" text-anchor="middle" font-size="16" fill="#111111">pass</text>
+  <rect x="120" y="324" width="210" height="46" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="225" y="352" text-anchor="middle" font-size="16" fill="#111111">Item 5: blank section</text>
+  <rect x="330" y="324" width="170" height="46" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="415" y="352" text-anchor="middle" font-size="16" fill="#111111">pass</text>
+  <rect x="500" y="324" width="170" height="46" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="585" y="352" text-anchor="middle" font-size="16" fill="#111111">pass</text>
+  <rect x="670" y="324" width="170" height="46" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="755" y="352" text-anchor="middle" font-size="16" fill="#111111">pass</text>
+  <rect x="120" y="374" width="210" height="46" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="225" y="402" text-anchor="middle" font-size="16" fill="#111111">Item 6: unusual wording</text>
+  <rect x="330" y="374" width="170" height="46" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="415" y="402" text-anchor="middle" font-size="16" fill="#111111">pass</text>
+  <rect x="500" y="374" width="170" height="46" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="585" y="402" text-anchor="middle" font-size="16" fill="#111111">pass</text>
+  <rect x="670" y="374" width="170" height="46" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="755" y="402" text-anchor="middle" font-size="16" fill="#111111">fail: value not stated</text>
+  <text x="120" y="458" text-anchor="start" font-size="16" font-weight="bold" fill="#111111">Items passing</text>
+  <text x="415" y="458" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">5 of 6</text>
+  <text x="585" y="458" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">5 of 6</text>
+  <text x="755" y="458" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">4 of 6</text>
+  <text x="480" y="512" text-anchor="middle" font-size="13" fill="#111111">Illustrative results for one version of a prompt; not produced by a specific model.</text>
+</svg>

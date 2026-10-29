@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Which features hold for each input in an illustrative set</title>
+  <desc>A grid of six varied inputs against four required features of an output. Each cell states whether the feature holds or fails for that input.</desc>
+  <defs>
+    <pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#F6CACA"/><path d="M0 5H10" stroke="#8B0000" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <text x="48" y="58" font-size="22" fill="#111111">Which features hold for each input in an illustrative set</text>
+
+  <!-- Column headers -->
+  <text x="48" y="118" font-size="14" font-weight="bold" fill="#111111">Input</text>
+  <text x="318" y="106" font-size="14" font-weight="bold" fill="#111111">Cites</text>
+  <text x="318" y="124" font-size="14" font-weight="bold" fill="#111111">a passage</text>
+  <text x="468" y="106" font-size="14" font-weight="bold" fill="#111111">Correct</text>
+  <text x="468" y="124" font-size="14" font-weight="bold" fill="#111111">count</text>
+  <text x="618" y="106" font-size="14" font-weight="bold" fill="#111111">No invented</text>
+  <text x="618" y="124" font-size="14" font-weight="bold" fill="#111111">items</text>
+  <text x="768" y="106" font-size="14" font-weight="bold" fill="#111111">Same</text>
+  <text x="768" y="124" font-size="14" font-weight="bold" fill="#111111">language</text>
+
+  <!-- Row 1: typical -->
+  <text x="48" y="157" font-size="14" fill="#111111">Typical complaint</text>
+  <rect x="310" y="130" width="144" height="44" rx="3" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="382" y="157" font-size="14" text-anchor="middle" fill="#111111">holds</text>
+  <rect x="460" y="130" width="144" height="44" rx="3" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="532" y="157" font-size="14" text-anchor="middle" fill="#111111">holds</text>
+  <rect x="610" y="130" width="144" height="44" rx="3" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="682" y="157" font-size="14" text-anchor="middle" fill="#111111">holds</text>
+  <rect x="760" y="130" width="144" height="44" rx="3" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="832" y="157" font-size="14" text-anchor="middle" fill="#111111">holds</text>
+
+  <!-- Row 2: very short -->
+  <text x="48" y="207" font-size="14" fill="#111111">Very short message</text>
+  <rect x="310" y="180" width="144" height="44" rx="3" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="382" y="207" font-size="14" text-anchor="middle" fill="#111111">holds</text>
+  <rect x="460" y="180" width="144" height="44" rx="3" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="532" y="207" font-size="14" text-anchor="middle" fill="#111111">holds</text>
+  <rect x="610" y="180" width="144" height="44" rx="3" fill="#F6CACA" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="682" y="207" font-size="14" font-weight="bold" text-anchor="middle" fill="#111111">fails</text>
+  <rect x="760" y="180" width="144" height="44" rx="3" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="832" y="207" font-size="14" text-anchor="middle" fill="#111111">holds</text>
+
+  <!-- Row 3: very long thread -->
+  <text x="48" y="257" font-size="14" fill="#111111">Very long thread</text>
+  <rect x="310" y="230" width="144" height="44" rx="3" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="382" y="257" font-size="14" text-anchor="middle" fill="#111111">holds</text>
+  <rect x="460" y="230" width="144" height="44" rx="3" fill="#F6CACA" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="532" y="257" font-size="14" font-weight="bold" text-anchor="middle" fill="#111111">fails</text>
+  <rect x="610" y="230" width="144" height="44" rx="3" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="682" y="257" font-size="14" text-anchor="middle" fill="#111111">holds</text>
+  <rect x="760" y="230" width="144" height="44" rx="3" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="832" y="257" font-size="14" text-anchor="middle" fill="#111111">holds</text>
+
+  <!-- Row 4: missing date -->
+  <text x="48" y="307" font-size="14" fill="#111111">Missing date</text>
+  <rect x="310" y="280" width="144" height="44" rx="3" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="382" y="307" font-size="14" text-anchor="middle" fill="#111111">holds</text>
+  <rect x="460" y="280" width="144" height="44" rx="3" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="532" y="307" font-size="14" text-anchor="middle" fill="#111111">holds</text>
+  <rect x="610" y="280" width="144" height="44" rx="3" fill="#F6CACA" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="682" y="307" font-size="14" font-weight="bold" text-anchor="middle" fill="#111111">fails</text>
+  <rect x="760" y="280" width="144" height="44" rx="3" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="832" y="307" font-size="14" text-anchor="middle" fill="#111111">holds</text>
+
+  <!-- Row 5: contradictory -->
+  <text x="48" y="357" font-size="14" fill="#111111">Contradictory message</text>
+  <rect x="310" y="330" width="144" height="44" rx="3" fill="#F6CACA" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="382" y="357" font-size="14" font-weight="bold" text-anchor="middle" fill="#111111">fails</text>
+  <rect x="460" y="330" width="144" height="44" rx="3" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="532" y="357" font-size="14" text-anchor="middle" fill="#111111">holds</text>
+  <rect x="610" y="330" width="144" height="44" rx="3" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="682" y="357" font-size="14" text-anchor="middle" fill="#111111">holds</text>
+  <rect x="760" y="330" width="144" height="44" rx="3" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="832" y="357" font-size="14" text-anchor="middle" fill="#111111">holds</text>
+
+  <!-- Row 6: other language -->
+  <text x="48" y="407" font-size="14" fill="#111111">Message in Portuguese</text>
+  <rect x="310" y="380" width="144" height="44" rx="3" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="382" y="407" font-size="14" text-anchor="middle" fill="#111111">holds</text>
+  <rect x="460" y="380" width="144" height="44" rx="3" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="532" y="407" font-size="14" text-anchor="middle" fill="#111111">holds</text>
+  <rect x="610" y="380" width="144" height="44" rx="3" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="682" y="407" font-size="14" text-anchor="middle" fill="#111111">holds</text>
+  <rect x="760" y="380" width="144" height="44" rx="3" fill="#F6CACA" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="832" y="407" font-size="14" font-weight="bold" text-anchor="middle" fill="#111111">fails</text>
+
+  <text x="48" y="490" font-size="14" fill="#111111">Illustrative pattern for an invented prompt, not data.</text>
+</svg>

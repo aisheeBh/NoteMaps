@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Bounding the input before the prompt is written</title>
+  <desc>A full source document is narrowed to one selected span, which becomes the bounded input sent with the prompt. The output is then checked against the same bounds.</desc>
+
+  <text x="480" y="50" text-anchor="middle" font-size="22" fill="#111111">Bounding the input before the prompt is written</text>
+
+  <rect x="60" y="165" width="840" height="60" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <text x="72" y="202" font-size="16" fill="#111111">Full source document</text>
+
+  <rect x="360" y="150" width="240" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="3"/>
+  <text x="480" y="186" text-anchor="middle" font-size="16" fill="#111111">Selected span</text>
+  <text x="480" y="210" text-anchor="middle" font-size="16" fill="#111111">one part, one date range</text>
+
+  <line x1="360" y1="240" x2="360" y2="300" stroke="#333333" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <line x1="600" y1="240" x2="600" y2="300" stroke="#333333" stroke-width="1.5" stroke-dasharray="2 4"/>
+
+  <rect x="300" y="305" width="360" height="70" fill="#FFFFFF" stroke="#222222" stroke-width="2"/>
+  <text x="480" y="335" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Bounded input sent with the prompt</text>
+  <text x="480" y="360" text-anchor="middle" font-size="14" fill="#111111">only the span the question needs</text>
+
+  <line x1="480" y1="375" x2="480" y2="405" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="300" y="410" width="360" height="60" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2.5"/>
+  <text x="480" y="436" text-anchor="middle" font-size="16" fill="#111111">Output checked against the same bounds</text>
+  <text x="480" y="459" text-anchor="middle" font-size="14" fill="#111111">length, scope and date range</text>
+
+  <text x="60" y="310" font-size="16" font-weight="bold" fill="#111111">Set before drafting</text>
+  <text x="60" y="336" font-size="16" fill="#111111">the date range</text>
+  <text x="60" y="360" font-size="16" fill="#111111">the named parts</text>
+  <text x="60" y="384" font-size="16" fill="#111111">the maximum input size</text>
+
+  <text x="690" y="310" font-size="16" font-weight="bold" fill="#111111">Stated to the model</text>
+  <text x="690" y="336" font-size="16" fill="#111111">what has been left out</text>
+  <text x="690" y="360" font-size="16" fill="#111111">so the answer does not</text>
+  <text x="690" y="384" font-size="16" fill="#111111">claim to cover it</text>
+
+  <text x="60" y="515" font-size="14" fill="#111111">Schematic; the shaded span illustrates a choice, not a measured excerpt.</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Spectrum from vague verbs to checkable operations</title>
+  <desc>Vague verbs at the top leave the operation undefined. Checkable verbs below name an operation whose output a reader can inspect. The arrow runs from vague to checkable.</desc>
+
+  <text x="480" y="50" text-anchor="middle" font-size="22" fill="#111111">From vague verbs to checkable operations</text>
+
+  <text x="60" y="98" font-size="16" fill="#111111">Vague: the model must decide what the task is</text>
+  <rect x="60" y="110" width="150" height="44" fill="#FFFFFF" stroke="#333333" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="135" y="137" text-anchor="middle" font-size="16" fill="#111111">look at</text>
+  <rect x="240" y="110" width="150" height="44" fill="#FFFFFF" stroke="#333333" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="315" y="137" text-anchor="middle" font-size="16" fill="#111111">think about</text>
+  <rect x="420" y="110" width="150" height="44" fill="#FFFFFF" stroke="#333333" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="495" y="137" text-anchor="middle" font-size="16" fill="#111111">consider</text>
+  <rect x="600" y="110" width="150" height="44" fill="#FFFFFF" stroke="#333333" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="675" y="137" text-anchor="middle" font-size="16" fill="#111111">make better</text>
+
+  <line x1="60" y1="250" x2="900" y2="250" stroke="#333333" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="480" y="236" text-anchor="middle" font-size="16" fill="#111111">Each step to the right names a more specific operation</text>
+
+  <text x="60" y="300" font-size="16" fill="#111111">Checkable: a reader can inspect whether the output did it</text>
+  <rect x="60" y="320" width="120" height="44" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="120" y="347" text-anchor="middle" font-size="16" fill="#111111">extract</text>
+  <rect x="200" y="320" width="120" height="44" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="260" y="347" text-anchor="middle" font-size="16" fill="#111111">list</text>
+  <rect x="340" y="320" width="120" height="44" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="400" y="347" text-anchor="middle" font-size="16" fill="#111111">classify</text>
+  <rect x="480" y="320" width="120" height="44" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="540" y="347" text-anchor="middle" font-size="16" fill="#111111">rank</text>
+  <rect x="620" y="320" width="120" height="44" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="680" y="347" text-anchor="middle" font-size="16" fill="#111111">compare</text>
+  <rect x="760" y="320" width="120" height="44" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="820" y="347" text-anchor="middle" font-size="16" fill="#111111">flag</text>
+
+  <text x="60" y="415" font-size="16" fill="#111111">A verb is checkable when a reader can say whether the output has performed that operation.</text>
+  <text x="60" y="445" font-size="16" fill="#111111">The object and the output format complete the instruction.</text>
+  <text x="60" y="490" font-size="14" fill="#111111">Schematic; verbs are grouped for illustration only.</text>
+</svg>
