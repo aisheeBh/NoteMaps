@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Reliability of using information by position and amount of material</title>
+  <desc>Two schematic curves. The solid curve shows reliability of use across positions in a long input, higher at the start and end. The dashed curve shows the same positions in a longer input, lower throughout. Schematic; not plotted from a single dataset.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="46" text-anchor="middle" font-size="24" fill="#111111">Position and amount of material</text>
+  <text x="480" y="74" text-anchor="middle" font-size="16" fill="#111111">Schematic; not plotted from a single dataset</text>
+
+  <line x1="130" y1="440" x2="860" y2="440" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="130" y1="440" x2="130" y2="120" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="495" y="492" text-anchor="middle" font-size="16" fill="#111111">Position of the relevant information in the input</text>
+  <text transform="translate(78 280) rotate(-90)" text-anchor="middle" font-size="16" fill="#111111">Reliability of use</text>
+
+  <text x="160" y="466" text-anchor="middle" font-size="14" fill="#111111">Start</text>
+  <text x="495" y="466" text-anchor="middle" font-size="14" fill="#111111">Middle</text>
+  <text x="830" y="466" text-anchor="middle" font-size="14" fill="#111111">End</text>
+
+  <!-- shorter input: solid, higher -->
+  <path d="M160 170 C 290 170, 370 330, 495 340 C 620 330, 700 170, 830 170" fill="none" stroke="#1F3B5C" stroke-width="4"/>
+  <!-- longer input: dashed, lower -->
+  <path d="M160 260 C 290 260, 370 390, 495 400 C 620 390, 700 260, 830 260" fill="none" stroke="#8B0000" stroke-width="4" stroke-dasharray="10 6"/>
+
+  <rect x="560" y="132" width="290" height="28" fill="#FFFFFF"/>
+  <text x="572" y="152" font-size="15" fill="#111111">Shorter input (solid)</text>
+  <text x="640" y="380" font-size="15" fill="#111111">Longer input (dashed)</text>
+  <text x="330" y="132" font-size="15" fill="#111111">Middle positions are the least reliable</text>
+</svg>

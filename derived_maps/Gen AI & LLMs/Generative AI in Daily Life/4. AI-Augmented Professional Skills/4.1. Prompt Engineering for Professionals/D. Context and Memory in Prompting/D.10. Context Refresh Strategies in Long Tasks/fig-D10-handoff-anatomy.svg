@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Parts of a handoff statement and the source of each</title>
+  <desc>A handoff statement shown as seven labelled fields: goal, agreed definitions, decisions, rejected options, current state, open items and sources. Each field is paired with the kind of record it should be drawn from. Schematic layout.</desc>
+  <defs>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#FFE6A8"/><circle cx="5" cy="5" r="1.6" fill="#7A5200"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="46" text-anchor="middle" font-size="24" fill="#111111">Anatomy of a handoff statement</text>
+  <text x="480" y="74" text-anchor="middle" font-size="16" fill="#111111">Each field drawn from a named kind of record</text>
+
+  <rect x="40" y="100" width="520" height="400" fill="#FAFAFA" stroke="#555555" stroke-width="2"/>
+  <text x="60" y="128" font-size="17" fill="#111111">Handoff statement (verified)</text>
+
+  <g font-size="15" fill="#111111">
+    <rect x="60" y="142" width="480" height="40" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+    <text x="74" y="167">1. Goal and finished result</text>
+    <rect x="60" y="190" width="480" height="40" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+    <text x="74" y="215">2. Agreed definitions and units</text>
+    <rect x="60" y="238" width="480" height="40" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+    <text x="74" y="263">3. Decisions, with owner and date</text>
+    <rect x="60" y="286" width="480" height="40" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+    <text x="74" y="311" fill="#111111">4. Rejected options, with reasons</text>
+    <rect x="60" y="334" width="480" height="40" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+    <text x="74" y="359">5. Current state and versions</text>
+    <rect x="60" y="382" width="480" height="40" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+    <text x="74" y="407">6. Open items, with owners</text>
+    <rect x="60" y="430" width="480" height="40" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+    <text x="74" y="455">7. Sources, with dates and versions</text>
+  </g>
+
+  <text x="600" y="128" font-size="17" fill="#111111">Drawn from</text>
+  <g font-size="15" fill="#111111">
+    <line x1="545" y1="162" x2="600" y2="162" stroke="#222222" stroke-width="1.5"/>
+    <text x="612" y="167">The original brief</text>
+    <line x1="545" y1="210" x2="600" y2="210" stroke="#222222" stroke-width="1.5"/>
+    <text x="612" y="215">The agreed glossary</text>
+    <line x1="545" y1="258" x2="600" y2="258" stroke="#222222" stroke-width="1.5"/>
+    <text x="612" y="263">The decision log</text>
+    <line x1="545" y1="306" x2="600" y2="306" stroke="#222222" stroke-width="1.5"/>
+    <text x="612" y="311">The decision log, rejected column</text>
+    <line x1="545" y1="354" x2="600" y2="354" stroke="#222222" stroke-width="1.5"/>
+    <text x="612" y="359">Latest approved outputs</text>
+    <line x1="545" y1="402" x2="600" y2="402" stroke="#222222" stroke-width="1.5"/>
+    <text x="612" y="407">The open-items register</text>
+    <line x1="545" y1="450" x2="600" y2="450" stroke="#222222" stroke-width="1.5"/>
+    <text x="612" y="455">Source documents and extracts</text>
+  </g>
+
+  <text x="40" y="520" font-size="14" fill="#111111">Fields are drawn from records, not from the conversation. Each field needs an owner who confirms it.</text>
+</svg>

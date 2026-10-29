@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<title>Cost of a misroute by direction of error</title>
+<desc>A two-by-two grid: the cost of sending an item down the wrong branch depends on whether the item was urgent and whether it was routed to the routine path.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="340" y="95" font-size="18" font-weight="bold" text-anchor="middle" fill="#111111">Routed to routine path</text>
+<text x="680" y="95" font-size="18" font-weight="bold" text-anchor="middle" fill="#111111">Routed to urgent path</text>
+<text x="40" y="205" font-size="18" font-weight="bold" text-anchor="start" fill="#111111">Actually urgent</text>
+<text x="40" y="405" font-size="18" font-weight="bold" text-anchor="start" fill="#111111">Actually routine</text>
+<rect x="190" y="115" width="300" height="180" rx="8" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="340.0" y="188.7" font-size="17" text-anchor="middle" fill="#111111">Urgent item waits in the queue</text>
+<text x="340.0" y="210.7" font-size="17" text-anchor="middle" fill="#111111">Highest cost: harm can occur</text>
+<text x="340.0" y="232.7" font-size="17" text-anchor="middle" fill="#111111">before anyone reads it</text>
+<rect x="530" y="115" width="300" height="180" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="680.0" y="188.7" font-size="17" text-anchor="middle" fill="#111111">Urgent item handled quickly</text>
+<text x="680.0" y="210.7" font-size="17" text-anchor="middle" fill="#111111">Correct route; the one that</text>
+<text x="680.0" y="232.7" font-size="17" text-anchor="middle" fill="#111111">must be protected by checks</text>
+<rect x="190" y="315" width="300" height="180" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="340.0" y="388.7" font-size="17" text-anchor="middle" fill="#111111">Routine item treated as routine</text>
+<text x="340.0" y="410.7" font-size="17" text-anchor="middle" fill="#111111">Correct route; usual handling</text>
+<text x="340.0" y="432.7" font-size="17" text-anchor="middle" fill="#111111">time and cost</text>
+<rect x="530" y="315" width="300" height="180" rx="8" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="680.0" y="388.7" font-size="17" text-anchor="middle" fill="#111111">Routine item goes to the urgent path</text>
+<text x="680.0" y="410.7" font-size="17" text-anchor="middle" fill="#111111">Lower cost: a person spends time</text>
+<text x="680.0" y="432.7" font-size="17" text-anchor="middle" fill="#111111">on a simple case</text>
+<text x="40" y="515" font-size="14" fill="#333333">Schematic of the cost logic; the relative costs depend on the organisation.</text>
+</svg>

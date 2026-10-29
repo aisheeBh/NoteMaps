@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<title>Independent stages run in parallel and join in code</title>
+<desc>Three independent checks run at the same time on the same record; a join in code combines their results, and a single failure stops the record.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<rect x="60" y="215" width="200" height="100" rx="8" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+<text x="160.0" y="259.8" font-size="16" text-anchor="middle" fill="#FFFFFF">Extracted record</text>
+<text x="160.0" y="280.8" font-size="16" text-anchor="middle" fill="#FFFFFF">one per item</text>
+<line x1="260" y1="265" x2="360" y2="130" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="260" y1="265" x2="360" y2="265" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="260" y1="265" x2="360" y2="400" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="360" y="90" width="280" height="80" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="500.0" y="124.8" font-size="16" text-anchor="middle" fill="#111111">Check A: totals</text>
+<text x="500.0" y="145.8" font-size="16" text-anchor="middle" fill="#111111">independent call</text>
+<rect x="360" y="225" width="280" height="80" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="500.0" y="259.8" font-size="16" text-anchor="middle" fill="#111111">Check B: names</text>
+<text x="500.0" y="280.8" font-size="16" text-anchor="middle" fill="#111111">independent call</text>
+<rect x="360" y="360" width="280" height="80" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="500.0" y="394.8" font-size="16" text-anchor="middle" fill="#111111">Check C: quotations</text>
+<text x="500.0" y="415.8" font-size="16" text-anchor="middle" fill="#111111">code, no call</text>
+<line x1="640" y1="130" x2="720" y2="265" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="640" y1="265" x2="720" y2="265" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="640" y1="400" x2="720" y2="265" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="720" y="215" width="200" height="100" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="820.0" y="260.0" font-size="15" text-anchor="middle" fill="#111111">Join in code</text>
+<text x="820.0" y="280.0" font-size="15" text-anchor="middle" fill="#111111">any failure stops the item</text>
+<text x="60" y="488" font-size="16" font-weight="normal" text-anchor="start" fill="#111111">Parallel calls shorten time; they do not reduce the number of calls.</text>
+<text x="40" y="515" font-size="14" fill="#333333">Schematic; the three checks are illustrative.</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<title>Checking a quotation against its source</title>
+<desc>The quoted string is searched for in the source after whitespace and quote-mark normalisation; a match passes, and a near miss is flagged for review.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<rect x="60" y="100" width="380" height="150" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="250.0" y="148.8" font-size="16" text-anchor="middle" fill="#111111">Source document</text>
+<text x="250.0" y="169.8" font-size="16" text-anchor="middle" fill="#111111">...the Supplier shall give notice of</text>
+<text x="250.0" y="190.8" font-size="16" text-anchor="middle" fill="#111111">termination of not less than</text>
+<text x="250.0" y="211.8" font-size="16" text-anchor="middle" fill="#111111">ninety days in writing...</text>
+<rect x="520" y="100" width="380" height="150" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="710.0" y="148.8" font-size="16" text-anchor="middle" fill="#111111">Model output: quotation</text>
+<text x="710.0" y="169.8" font-size="16" text-anchor="middle" fill="#111111">"notice of termination of</text>
+<text x="710.0" y="190.8" font-size="16" text-anchor="middle" fill="#111111">not less than sixty days"</text>
+<text x="710.0" y="211.8" font-size="16" text-anchor="middle" fill="#111111">field: notice_period</text>
+<line x1="440" y1="175" x2="520" y2="175" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="160" y="300" width="640" height="70" rx="8" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="480.0" y="340.3" font-size="16" text-anchor="middle" fill="#111111">Search: normalise spaces and quotes, then substring match</text>
+<rect x="160" y="400" width="300" height="80" rx="8" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="310.0" y="434.8" font-size="16" text-anchor="middle" fill="#111111">Not found: the quotation is</text>
+<text x="310.0" y="455.8" font-size="16" text-anchor="middle" fill="#111111">altered or invented; block</text>
+<rect x="500" y="400" width="300" height="80" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="650.0" y="434.8" font-size="16" text-anchor="middle" fill="#111111">Found: the value is then</text>
+<text x="650.0" y="455.8" font-size="16" text-anchor="middle" fill="#111111">checked against the field rules</text>
+<line x1="340" y1="370" x2="310" y2="400" stroke="#222222" stroke-width="2" stroke-dasharray="10 6" marker-end="url(#arrow)"/>
+<line x1="580" y1="370" x2="650" y2="400" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="60" y="515" font-size="14" font-weight="normal" text-anchor="start" fill="#111111"></text>
+<text x="40" y="515" font-size="14" fill="#333333">Schematic; the contract wording is invented for illustration.</text>
+</svg>

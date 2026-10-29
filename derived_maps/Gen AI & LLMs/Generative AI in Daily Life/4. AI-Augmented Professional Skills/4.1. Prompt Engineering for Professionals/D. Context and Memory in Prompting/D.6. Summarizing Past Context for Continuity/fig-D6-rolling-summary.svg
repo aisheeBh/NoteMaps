@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Rolling summary across work sessions</title>
+  <desc>Four work sessions in sequence. Each session produces a revised summary that combines the previous summary with new material, and the new material is then retired from the working window. Facts that must survive each revision are listed under the sequence. Schematic.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="46" text-anchor="middle" font-size="24" fill="#111111">A rolling summary across sessions</text>
+  <text x="480" y="74" text-anchor="middle" font-size="16" fill="#111111">Schematic; each revision can lose detail</text>
+
+  <!-- session boxes -->
+  <rect x="40" y="120" width="190" height="90" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="135" y="150" text-anchor="middle" font-size="16" fill="#111111">Session 1</text>
+  <text x="135" y="176" text-anchor="middle" font-size="14" fill="#111111">new material</text>
+
+  <rect x="260" y="120" width="190" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="355" y="150" text-anchor="middle" font-size="16" fill="#111111">Summary 2</text>
+  <text x="355" y="176" text-anchor="middle" font-size="14" fill="#111111">session 1 plus session 2</text>
+
+  <rect x="480" y="120" width="190" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="575" y="150" text-anchor="middle" font-size="16" fill="#111111">Summary 3</text>
+  <text x="575" y="176" text-anchor="middle" font-size="14" fill="#111111">summary 2 plus session 3</text>
+
+  <rect x="700" y="120" width="220" height="90" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="810" y="150" text-anchor="middle" font-size="16" fill="#111111">Summary 4</text>
+  <text x="810" y="176" text-anchor="middle" font-size="14" fill="#111111">summary 3 plus session 4</text>
+
+  <line x1="230" y1="165" x2="256" y2="165" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="450" y1="165" x2="476" y2="165" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="670" y1="165" x2="696" y2="165" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- survival checks -->
+  <text x="40" y="262" font-size="17" fill="#111111">Facts that must survive every revision</text>
+  <rect x="40" y="280" width="880" height="200" fill="#FAFAFA" stroke="#555555" stroke-width="1.5"/>
+  <text x="60" y="312" font-size="16" fill="#111111">Decisions, with their source and date</text>
+  <text x="60" y="346" font-size="16" fill="#111111">Qualifications: the conditions under which a fact holds</text>
+  <text x="60" y="380" font-size="16" fill="#111111">Open questions, and what would settle them</text>
+  <text x="60" y="414" font-size="16" fill="#111111">Provenance: where each fact came from and how firmly it was established</text>
+  <text x="60" y="448" font-size="16" fill="#111111">Corrections, with the earlier fact marked as superseded</text>
+
+  <text x="40" y="516" font-size="13" fill="#111111">Schematic; each revision risks losing qualifications, which is where drift usually begins.</text>
+</svg>

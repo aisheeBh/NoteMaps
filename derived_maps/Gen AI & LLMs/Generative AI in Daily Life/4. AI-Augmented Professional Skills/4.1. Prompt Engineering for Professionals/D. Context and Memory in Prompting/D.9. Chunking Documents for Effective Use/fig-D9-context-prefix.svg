@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>A chunk with and without a situating prefix</title>
+  <desc>Two versions of one chunk about a reporting threshold. Without a prefix, the chunk does not say which firm category or document it belongs to. With a short prefix naming the document, section and category, the chunk can answer the question. Schematic; the prefix shown is illustrative.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+    <pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#F6CACA"/><path d="M0 5H10" stroke="#8B0000" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="46" text-anchor="middle" font-size="24" fill="#111111">A chunk with and without its situation</text>
+  <text x="480" y="74" text-anchor="middle" font-size="16" fill="#111111">Schematic; the prefix is illustrative</text>
+
+  <!-- without prefix -->
+  <text x="60" y="118" font-size="18" fill="#111111">Without a situating prefix</text>
+  <rect x="60" y="134" width="840" height="120" fill="url(#lines)" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3"/>
+  <rect x="80" y="150" width="800" height="88" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="96" y="182" font-size="15" fill="#111111">"The threshold is 500 units, except for firms</text>
+  <text x="96" y="208" font-size="15" fill="#111111">that have operated for under one year."</text>
+  <text x="60" y="276" font-size="15" fill="#111111">Question: what threshold applies to a new category A firm?</text>
+  <text x="60" y="300" font-size="15" fill="#8B0000">The chunk does not say which category or document it describes.</text>
+
+  <!-- with prefix -->
+  <text x="60" y="346" font-size="18" fill="#111111">With a situating prefix</text>
+  <rect x="60" y="362" width="840" height="120" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <rect x="80" y="378" width="800" height="88" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="96" y="404" font-size="15" fill="#111111">Prefix: Reporting guidance, version 3, section 4.2;</text>
+  <text x="96" y="428" font-size="15" fill="#111111">applies to category A firms. The threshold is 500 units,</text>
+  <text x="96" y="452" font-size="15" fill="#111111">except for firms that have operated for under one year.</text>
+  <text x="60" y="504" font-size="15" fill="#111111">The same chunk now names its category, section and version, so it can be matched and cited.</text>
+  <line x1="480" y1="312" x2="480" y2="346" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+</svg>

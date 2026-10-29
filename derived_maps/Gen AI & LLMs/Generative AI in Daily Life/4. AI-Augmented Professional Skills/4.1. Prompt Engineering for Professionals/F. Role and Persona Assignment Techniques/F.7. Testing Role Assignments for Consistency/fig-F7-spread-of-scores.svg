@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Spread of criterion scores across repeated runs for three role variants</title>
+  <desc>Schematic strip plot. Each dot is one run of the same test set scored on one criterion from 0 to 10. Three columns: no role, a generic title, and a specific role line. Each column shows a dashed range bar and a thick median line. A dotted horizontal line marks an illustrative required standard of 7. The specific role line has the highest median and the narrowest range; the generic title has a low tail. Schematic; scores are illustrative and not plotted from a single dataset.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+
+  <text x="480" y="40" font-size="24" fill="#111111" text-anchor="middle" font-weight="bold">Spread of criterion scores across repeated runs</text>
+  <text x="480" y="66" font-size="16" fill="#111111" text-anchor="middle">Each dot is one run. The dashed bar is the range and the thick line is the median.</text>
+
+  <!-- axes -->
+  <line x1="130" y1="120" x2="130" y2="440" stroke="#222222" stroke-width="2"/>
+  <line x1="130" y1="440" x2="770" y2="440" stroke="#222222" stroke-width="2"/>
+  <text x="118" y="125" font-size="14" fill="#111111" text-anchor="end">10</text>
+  <text x="118" y="189" font-size="14" fill="#111111" text-anchor="end">8</text>
+  <text x="118" y="253" font-size="14" fill="#111111" text-anchor="end">6</text>
+  <text x="118" y="317" font-size="14" fill="#111111" text-anchor="end">4</text>
+  <text x="118" y="381" font-size="14" fill="#111111" text-anchor="end">2</text>
+  <text x="118" y="445" font-size="14" fill="#111111" text-anchor="end">0</text>
+  <text x="84" y="280" font-size="16" fill="#111111" text-anchor="middle" transform="rotate(-90 84 280)">Criterion score (illustrative)</text>
+
+  <!-- required standard -->
+  <line x1="130" y1="216" x2="770" y2="216" stroke="#8B0000" stroke-width="2" stroke-dasharray="2 4"/>
+  <text x="782" y="212" font-size="14" fill="#111111">Required standard</text>
+  <text x="782" y="230" font-size="14" fill="#111111">(illustrative 7)</text>
+
+  <!-- column 1: no role -->
+  <line x1="260" y1="184" x2="260" y2="328" stroke="#222222" stroke-width="2" stroke-dasharray="10 6"/>
+  <line x1="236" y1="272" x2="284" y2="272" stroke="#111111" stroke-width="4"/>
+  <circle cx="230" cy="296" r="6" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+  <circle cx="275" cy="280" r="6" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+  <circle cx="245" cy="264" r="6" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+  <circle cx="290" cy="248" r="6" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+  <circle cx="260" cy="312" r="6" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+  <circle cx="230" cy="200" r="6" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+  <circle cx="275" cy="232" r="6" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+  <circle cx="245" cy="328" r="6" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+  <circle cx="290" cy="280" r="6" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+  <circle cx="260" cy="184" r="6" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+  <circle cx="275" cy="296" r="6" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+  <circle cx="230" cy="248" r="6" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+
+  <!-- column 2: generic title -->
+  <line x1="480" y1="184" x2="480" y2="360" stroke="#222222" stroke-width="2" stroke-dasharray="10 6"/>
+  <line x1="456" y1="240" x2="504" y2="240" stroke="#111111" stroke-width="4"/>
+  <circle cx="465" cy="264" r="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <circle cx="480" cy="232" r="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <circle cx="510" cy="216" r="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <circle cx="450" cy="280" r="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <circle cx="495" cy="248" r="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <circle cx="465" cy="200" r="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <circle cx="480" cy="312" r="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <circle cx="510" cy="232" r="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <circle cx="450" cy="184" r="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <circle cx="495" cy="264" r="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <circle cx="480" cy="216" r="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <circle cx="465" cy="360" r="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+
+  <!-- column 3: specific role line -->
+  <line x1="700" y1="152" x2="700" y2="216" stroke="#222222" stroke-width="2" stroke-dasharray="10 6"/>
+  <line x1="676" y1="200" x2="724" y2="200" stroke="#111111" stroke-width="4"/>
+  <circle cx="685" cy="200" r="6" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="715" cy="184" r="6" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="700" cy="184" r="6" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="670" cy="216" r="6" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="730" cy="200" r="6" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="700" cy="168" r="6" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="715" cy="216" r="6" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="685" cy="184" r="6" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="670" cy="200" r="6" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="700" cy="152" r="6" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="715" cy="200" r="6" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="730" cy="184" r="6" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+
+  <!-- column labels -->
+  <text x="260" y="472" font-size="16" fill="#111111" text-anchor="middle" font-weight="bold">No role</text>
+  <text x="260" y="492" font-size="14" fill="#111111" text-anchor="middle">twelve runs shown</text>
+  <text x="480" y="472" font-size="16" fill="#111111" text-anchor="middle" font-weight="bold">Generic title</text>
+  <text x="480" y="492" font-size="14" fill="#111111" text-anchor="middle">twelve runs shown</text>
+  <text x="700" y="472" font-size="16" fill="#111111" text-anchor="middle" font-weight="bold">Specific role line</text>
+  <text x="700" y="492" font-size="14" fill="#111111" text-anchor="middle">twelve runs shown</text>
+
+  <text x="480" y="522" font-size="14" fill="#111111" text-anchor="middle">Schematic; scores are illustrative and not plotted from a single dataset.</text>
+</svg>

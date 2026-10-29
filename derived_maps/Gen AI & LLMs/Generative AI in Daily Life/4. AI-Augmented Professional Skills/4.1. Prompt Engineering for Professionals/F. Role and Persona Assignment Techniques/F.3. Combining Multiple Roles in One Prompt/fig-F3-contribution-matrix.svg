@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Which role's contribution shows in which part of the reply (illustrative)</title>
+  <desc>Illustrative matrix. Rows are three roles: drafter, reviewer and editor. Columns are four parts of the reply: eligibility, caveats, deadlines and sentences. Each cell shows whether the role's contribution is clear, partial or absent in that part, with short labels. Cell content is illustrative; the matrix is a checking tool, not measured data.</desc>
+  <defs>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#BCD5EE"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1F3B5C" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+
+  <text x="480" y="40" font-size="24" fill="#111111" text-anchor="middle" font-weight="bold">Which role's contribution shows in which part</text>
+  <text x="480" y="66" font-size="16" fill="#111111" text-anchor="middle">Illustrative: each role should show in the part of the reply it owns</text>
+
+  <!-- column headers -->
+  <g font-size="16" fill="#111111" text-anchor="middle" font-weight="bold">
+    <text x="340" y="128">Eligibility</text>
+    <text x="500" y="128">Caveats</text>
+    <text x="660" y="128">Deadlines</text>
+    <text x="820" y="128">Sentences</text>
+  </g>
+
+  <!-- row labels -->
+  <g font-size="16" fill="#111111" text-anchor="end">
+    <text x="240" y="182">Drafter</text>
+    <text x="240" y="278">Reviewer</text>
+    <text x="240" y="374">Editor</text>
+  </g>
+
+  <!-- Drafter row: cells at y=144 -->
+  <rect x="264" y="144" width="152" height="76" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2.5"/>
+  <text x="340" y="178" font-size="14" fill="#111111" text-anchor="middle">States the</text>
+  <text x="340" y="196" font-size="14" fill="#111111" text-anchor="middle">change</text>
+
+  <rect x="424" y="144" width="152" height="76" fill="#FFFFFF" stroke="#333333" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <text x="500" y="178" font-size="14" fill="#111111" text-anchor="middle">No caveats</text>
+  <text x="500" y="196" font-size="14" fill="#111111" text-anchor="middle">added</text>
+
+  <rect x="584" y="144" width="152" height="76" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2.5"/>
+  <text x="660" y="178" font-size="14" fill="#111111" text-anchor="middle">Gives the</text>
+  <text x="660" y="196" font-size="14" fill="#111111" text-anchor="middle">dates</text>
+
+  <rect x="744" y="144" width="152" height="76" fill="url(#hatch)" stroke="#1F3B5C" stroke-width="2" stroke-dasharray="8 4"/>
+  <rect x="756" y="162" width="128" height="42" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <text x="820" y="178" font-size="14" fill="#111111" text-anchor="middle">Formal</text>
+  <text x="820" y="196" font-size="14" fill="#111111" text-anchor="middle">sentences</text>
+
+  <!-- Reviewer row: cells at y=240 -->
+  <rect x="264" y="240" width="152" height="76" fill="url(#hatch)" stroke="#1F3B5C" stroke-width="2" stroke-dasharray="8 4"/>
+  <rect x="276" y="258" width="128" height="42" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <text x="340" y="274" font-size="14" fill="#111111" text-anchor="middle">Checks the</text>
+  <text x="340" y="292" font-size="14" fill="#111111" text-anchor="middle">wording</text>
+
+  <rect x="424" y="240" width="152" height="76" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2.5"/>
+  <text x="500" y="274" font-size="14" fill="#111111" text-anchor="middle">Adds two</text>
+  <text x="500" y="292" font-size="14" fill="#111111" text-anchor="middle">caveats</text>
+
+  <rect x="584" y="240" width="152" height="76" fill="url(#hatch)" stroke="#1F3B5C" stroke-width="2" stroke-dasharray="8 4"/>
+  <rect x="596" y="258" width="128" height="42" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <text x="660" y="274" font-size="14" fill="#111111" text-anchor="middle">Asks for</text>
+  <text x="660" y="292" font-size="14" fill="#111111" text-anchor="middle">each date</text>
+
+  <rect x="744" y="240" width="152" height="76" fill="#FFFFFF" stroke="#333333" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <text x="820" y="274" font-size="14" fill="#111111" text-anchor="middle">No change to</text>
+  <text x="820" y="292" font-size="14" fill="#111111" text-anchor="middle">sentences</text>
+
+  <!-- Editor row: cells at y=336 -->
+  <rect x="264" y="336" width="152" height="76" fill="#FFFFFF" stroke="#333333" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <text x="340" y="370" font-size="14" fill="#111111" text-anchor="middle">No change</text>
+  <text x="340" y="388" font-size="14" fill="#111111" text-anchor="middle">to the rule</text>
+
+  <rect x="424" y="336" width="152" height="76" fill="url(#hatch)" stroke="#1F3B5C" stroke-width="2" stroke-dasharray="8 4"/>
+  <rect x="436" y="354" width="128" height="42" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <text x="500" y="370" font-size="14" fill="#111111" text-anchor="middle">Keeps caveats,</text>
+  <text x="500" y="388" font-size="14" fill="#111111" text-anchor="middle">plainer</text>
+
+  <rect x="584" y="336" width="152" height="76" fill="#FFFFFF" stroke="#333333" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <text x="660" y="370" font-size="14" fill="#111111" text-anchor="middle">Dates</text>
+  <text x="660" y="388" font-size="14" fill="#111111" text-anchor="middle">unchanged</text>
+
+  <rect x="744" y="336" width="152" height="76" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2.5"/>
+  <text x="820" y="370" font-size="14" fill="#111111" text-anchor="middle">Shortens</text>
+  <text x="820" y="388" font-size="14" fill="#111111" text-anchor="middle">sentences</text>
+
+  <!-- legend: shape and words, not colour alone -->
+  <rect x="260" y="440" width="40" height="22" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2.5"/>
+  <text x="312" y="456" font-size="15" fill="#111111">Clear contribution</text>
+  <rect x="470" y="440" width="40" height="22" fill="url(#hatch)" stroke="#1F3B5C" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="522" y="456" font-size="15" fill="#111111">Partial contribution</text>
+  <rect x="700" y="440" width="40" height="22" fill="#FFFFFF" stroke="#333333" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <text x="752" y="456" font-size="15" fill="#111111">No visible contribution</text>
+
+  <text x="260" y="500" font-size="14" fill="#111111">Illustrative cell content. The matrix is a checking tool, not measured data.</text>
+</svg>

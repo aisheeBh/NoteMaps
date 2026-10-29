@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Share of replies meeting all criteria across five model versions, with and without a specific role line</title>
+  <desc>Schematic line chart. The horizontal axis lists five model versions in release order. The vertical axis is the share of replies meeting all criteria, from 0 to 100 per cent. A solid line with circle markers shows a specific role line, which dips after a vendor update and recovers partly. A dashed line with square markers shows a generic title, which declines steadily across versions. A dotted vertical line marks the vendor update. Schematic; not plotted from a single dataset.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+
+  <text x="480" y="40" font-size="24" fill="#111111" text-anchor="middle" font-weight="bold">Drift in consistency across model versions</text>
+  <text x="480" y="66" font-size="16" fill="#111111" text-anchor="middle">Share of replies meeting all criteria, on the same fixed test set</text>
+
+  <!-- axes -->
+  <line x1="130" y1="120" x2="130" y2="440" stroke="#222222" stroke-width="2"/>
+  <line x1="130" y1="440" x2="900" y2="440" stroke="#222222" stroke-width="2"/>
+  <text x="118" y="125" font-size="14" fill="#111111" text-anchor="end">100%</text>
+  <text x="118" y="285" font-size="14" fill="#111111" text-anchor="end">50%</text>
+  <text x="118" y="445" font-size="14" fill="#111111" text-anchor="end">0%</text>
+  <text x="84" y="280" font-size="16" fill="#111111" text-anchor="middle" transform="rotate(-90 84 280)">Replies meeting all criteria (schematic)</text>
+
+  <!-- vendor update marker -->
+  <line x1="460" y1="120" x2="460" y2="440" stroke="#333333" stroke-width="2" stroke-dasharray="2 4"/>
+  <text x="460" y="108" font-size="14" fill="#111111" text-anchor="middle">Vendor model update</text>
+
+  <!-- series B: generic title (dashed, squares) -->
+  <polyline points="180,184 320,203 460,248 600,264 740,286" fill="none" stroke="#111111" stroke-width="2.5" stroke-dasharray="10 6"/>
+  <rect x="174" y="178" width="12" height="12" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+  <rect x="314" y="197" width="12" height="12" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+  <rect x="454" y="242" width="12" height="12" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+  <rect x="594" y="258" width="12" height="12" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+  <rect x="734" y="280" width="12" height="12" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+  <text x="762" y="291" font-size="16" fill="#111111">Generic title</text>
+
+  <!-- series A: specific role line (solid, circles) -->
+  <polyline points="180,146 320,152 460,190 600,158 740,152" fill="none" stroke="#1F3B5C" stroke-width="4"/>
+  <circle cx="180" cy="146" r="7" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="320" cy="152" r="7" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="460" cy="190" r="7" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="600" cy="158" r="7" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="740" cy="152" r="7" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+  <text x="762" y="157" font-size="16" fill="#111111" font-weight="bold">Specific role line</text>
+
+  <!-- x axis labels -->
+  <text x="180" y="466" font-size="15" fill="#111111" text-anchor="middle">Version 1</text>
+  <text x="320" y="466" font-size="15" fill="#111111" text-anchor="middle">Version 2</text>
+  <text x="460" y="466" font-size="15" fill="#111111" text-anchor="middle">Version 3</text>
+  <text x="600" y="466" font-size="15" fill="#111111" text-anchor="middle">Version 4</text>
+  <text x="740" y="466" font-size="15" fill="#111111" text-anchor="middle">Version 5</text>
+  <text x="515" y="500" font-size="16" fill="#111111" text-anchor="middle">Model version in release order (schematic)</text>
+
+  <text x="480" y="526" font-size="14" fill="#111111" text-anchor="middle">Schematic; not plotted from a single dataset. The pattern shows what to test for, not a measured result.</text>
+</svg>

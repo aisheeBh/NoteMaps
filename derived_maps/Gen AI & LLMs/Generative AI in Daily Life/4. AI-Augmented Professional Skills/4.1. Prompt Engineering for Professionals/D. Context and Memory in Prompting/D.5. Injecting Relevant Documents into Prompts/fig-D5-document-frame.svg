@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Anatomy of a framed document block in a request</title>
+  <desc>A request shown as stacked blocks: task instructions at the top, then a framed document block with start and end boundaries, identity fields, a role, a handling instruction and a citation rule, followed by the question. Schematic layout.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="46" text-anchor="middle" font-size="24" fill="#111111">A framed document block in a request</text>
+  <text x="480" y="74" text-anchor="middle" font-size="16" fill="#111111">Schematic layout; the frame is what the model reads</text>
+
+  <!-- task instructions -->
+  <rect x="60" y="100" width="500" height="64" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="80" y="128" font-size="16" fill="#111111">Task instructions</text>
+  <text x="80" y="152" font-size="14" fill="#111111">Answer the question from the governing document only.</text>
+
+  <!-- framed document block -->
+  <rect x="60" y="184" width="500" height="250" fill="#FAFAFA" stroke="#222222" stroke-width="3"/>
+  <text x="80" y="210" font-size="15" fill="#111111">START OF DOCUMENT</text>
+  <line x1="80" y1="220" x2="540" y2="220" stroke="#555555" stroke-width="1.5"/>
+
+  <rect x="80" y="232" width="200" height="34" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="90" y="254" font-size="14" fill="#111111">Identifier and version</text>
+  <rect x="290" y="232" width="250" height="34" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="300" y="254" font-size="14" fill="#111111">Effective date and owner</text>
+
+  <rect x="80" y="276" width="200" height="34" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="90" y="298" font-size="14" fill="#111111">Role: governing policy</text>
+  <rect x="290" y="276" width="250" height="34" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="300" y="298" font-size="14" fill="#111111">Handling: apply and quote</text>
+
+  <rect x="80" y="320" width="460" height="34" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="90" y="342" font-size="14" fill="#111111">Citation rule: name the identifier and clause number</text>
+
+  <text x="80" y="386" font-size="14" fill="#111111">Document text goes here, between the boundaries.</text>
+  <text x="80" y="418" font-size="15" fill="#111111">END OF DOCUMENT</text>
+
+  <!-- question -->
+  <rect x="60" y="452" width="500" height="54" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="80" y="484" font-size="16" fill="#111111">Question: can report 2025-114 be closed?</text>
+
+  <!-- annotations -->
+  <line x1="570" y1="200" x2="630" y2="200" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="640" y="196" font-size="15" fill="#111111">Boundaries show where</text>
+  <text x="640" y="216" font-size="15" fill="#111111">the document starts and ends</text>
+
+  <line x1="570" y1="292" x2="630" y2="292" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="640" y="288" font-size="15" fill="#111111">Identity and role say</text>
+  <text x="640" y="308" font-size="15" fill="#111111">which version governs</text>
+
+  <line x1="570" y1="336" x2="630" y2="336" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="640" y="332" font-size="15" fill="#111111">The citation rule makes</text>
+  <text x="640" y="352" font-size="15" fill="#111111">the answer checkable</text>
+
+  <text x="60" y="518" font-size="13" fill="#111111">Schematic layout; field names are illustrative.</text>
+</svg>

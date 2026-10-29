@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<title>Overlapping chunks of a long document</title>
+<desc>A long document is cut into chunks, and each chunk shares a band of text with its neighbour so that a statement split across a boundary appears whole in at least one chunk.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="60" y="95" font-size="18" font-weight="bold" text-anchor="start" fill="#111111">Source document, split into chunks with shared overlap bands</text>
+<rect x="60" y="130" width="230" height="120" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="175.0" y="184.7" font-size="17" text-anchor="middle" fill="#111111">Chunk 1</text>
+<text x="175.0" y="206.7" font-size="17" text-anchor="middle" fill="#111111">sections 1 to 4</text>
+<rect x="250" y="130" width="230" height="120" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="365.0" y="184.7" font-size="17" text-anchor="middle" fill="#111111">Chunk 2</text>
+<text x="365.0" y="206.7" font-size="17" text-anchor="middle" fill="#111111">sections 4 to 8</text>
+<rect x="440" y="130" width="230" height="120" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="555.0" y="184.7" font-size="17" text-anchor="middle" fill="#111111">Chunk 3</text>
+<text x="555.0" y="206.7" font-size="17" text-anchor="middle" fill="#111111">sections 8 to 11</text>
+<rect x="630" y="130" width="270" height="120" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="765.0" y="184.7" font-size="17" text-anchor="middle" fill="#111111">Chunk 4</text>
+<text x="765.0" y="206.7" font-size="17" text-anchor="middle" fill="#111111">sections 11 to 14</text>
+<rect x="250" y="130" width="40" height="120" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+<rect x="440" y="130" width="40" height="120" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+<rect x="630" y="130" width="40" height="120" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="270" y="290" font-size="15" font-weight="normal" text-anchor="middle" fill="#111111">shared band</text>
+<text x="460" y="290" font-size="15" font-weight="normal" text-anchor="middle" fill="#111111">shared band</text>
+<text x="650" y="290" font-size="15" font-weight="normal" text-anchor="middle" fill="#111111">shared band</text>
+<line x1="60" y1="330" x2="900" y2="330" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="60" y="360" font-size="16" font-weight="normal" text-anchor="start" fill="#111111">A clause that starts in section 4 and ends in section 5 is read whole in chunk 2.</text>
+<text x="60" y="390" font-size="16" font-weight="normal" text-anchor="start" fill="#111111">Each chunk's output is tagged with its section range, so duplicates</text>
+<text x="60" y="414" font-size="16" font-weight="normal" text-anchor="start" fill="#111111">from the shared bands can be merged in the reduce step.</text>
+<rect x="60" y="440" width="840" height="60" rx="8" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="480.0" y="475.3" font-size="16" text-anchor="middle" fill="#111111">Overlap is a cost: shared text is paid for twice, and a duplicate must be removed later</text>
+<text x="40" y="515" font-size="14" fill="#333333">Schematic; section numbers are illustrative.</text>
+</svg>

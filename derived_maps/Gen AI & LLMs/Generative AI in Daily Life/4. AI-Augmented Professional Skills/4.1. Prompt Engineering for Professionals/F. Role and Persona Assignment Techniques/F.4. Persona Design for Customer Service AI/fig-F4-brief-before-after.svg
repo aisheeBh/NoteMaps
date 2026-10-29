@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Two persona briefs for the same returns assistant</title>
+  <desc>Schematic comparison of a vague persona brief and a scoped persona brief for one customer-service assistant. The wording is illustrative and the figure is not drawn from a study.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="22" fill="#111111">Two persona briefs for the same returns assistant</text>
+
+  <rect x="40" y="90" width="420" height="340" fill="#FFFFFF" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <rect x="40" y="90" width="420" height="44" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="60" y="119" font-size="18" font-weight="bold" fill="#111111">Vague brief</text>
+  <text x="60" y="160" font-size="15" fill="#111111">You are Sam, a friendly and enthusiastic</text>
+  <text x="60" y="186" font-size="15" fill="#111111">support agent. Always make the customer</text>
+  <text x="60" y="212" font-size="15" fill="#111111">happy. Reassure them that their problem</text>
+  <text x="60" y="238" font-size="15" fill="#111111">will be solved quickly.</text>
+  <text x="60" y="290" font-size="15" font-weight="bold" fill="#111111">Failure seen (illustrative):</text>
+  <text x="60" y="316" font-size="15" fill="#111111">'I have issued your refund, so you should</text>
+  <text x="60" y="342" font-size="15" fill="#111111">see it soon!'</text>
+
+  <rect x="500" y="90" width="420" height="340" fill="#FFFFFF" stroke="#1E5E24" stroke-width="3"/>
+  <rect x="500" y="90" width="420" height="44" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="520" y="119" font-size="18" font-weight="bold" fill="#111111">Scoped brief</text>
+  <text x="520" y="160" font-size="15" fill="#111111">You are Sam, a support agent for orders.</text>
+  <text x="520" y="186" font-size="15" fill="#111111">You can look up orders and open return</text>
+  <text x="520" y="212" font-size="15" fill="#111111">requests. You cannot approve refunds or</text>
+  <text x="520" y="238" font-size="15" fill="#111111">exceptions. State only what the tools return.</text>
+  <text x="520" y="264" font-size="15" fill="#111111">Never confirm a refund the tool has not</text>
+  <text x="520" y="290" font-size="15" fill="#111111">recorded. If the customer asks for a person,</text>
+  <text x="520" y="316" font-size="15" fill="#111111">hand over at once.</text>
+
+  <line x1="466" y1="260" x2="494" y2="260" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="480" y="470" text-anchor="middle" font-size="16" fill="#111111">Rewritten after the difficult-message test fails</text>
+  <text x="480" y="508" text-anchor="middle" font-size="14" fill="#111111">Illustrative wording; schematic comparison, not drawn from a study.</text>
+</svg>

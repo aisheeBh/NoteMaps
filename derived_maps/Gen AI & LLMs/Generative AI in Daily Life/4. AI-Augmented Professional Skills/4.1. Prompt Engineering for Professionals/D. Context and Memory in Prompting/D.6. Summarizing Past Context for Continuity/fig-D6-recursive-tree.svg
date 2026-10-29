@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Recursive summarisation of a long document</title>
+  <desc>A tree with four sections at the base, paired into two summaries, which are then summarised into one final summary. Each level keeps less detail. Schematic; not measured.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="46" text-anchor="middle" font-size="24" fill="#111111">Recursive summarisation</text>
+  <text x="480" y="74" text-anchor="middle" font-size="16" fill="#111111">Schematic; each level keeps less detail</text>
+
+  <!-- top level -->
+  <rect x="370" y="110" width="220" height="64" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="480" y="138" text-anchor="middle" font-size="16" fill="#111111">Final summary</text>
+  <text x="480" y="160" text-anchor="middle" font-size="14" fill="#111111">fewest details</text>
+
+  <!-- middle level -->
+  <rect x="150" y="235" width="250" height="64" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="275" y="263" text-anchor="middle" font-size="16" fill="#111111">Summary of parts 1 and 2</text>
+  <text x="275" y="285" text-anchor="middle" font-size="14" fill="#111111">more compact</text>
+  <rect x="560" y="235" width="250" height="64" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="685" y="263" text-anchor="middle" font-size="16" fill="#111111">Summary of parts 3 and 4</text>
+  <text x="685" y="285" text-anchor="middle" font-size="14" fill="#111111">more compact</text>
+
+  <!-- base level -->
+  <rect x="60" y="390" width="180" height="60" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="150" y="418" text-anchor="middle" font-size="15" fill="#111111">Part 1 of the</text>
+  <text x="150" y="438" text-anchor="middle" font-size="15" fill="#111111">document, in full</text>
+  <rect x="270" y="390" width="180" height="60" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="360" y="418" text-anchor="middle" font-size="15" fill="#111111">Part 2 of the</text>
+  <text x="360" y="438" text-anchor="middle" font-size="15" fill="#111111">document, in full</text>
+  <rect x="510" y="390" width="180" height="60" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="600" y="418" text-anchor="middle" font-size="15" fill="#111111">Part 3 of the</text>
+  <text x="600" y="438" text-anchor="middle" font-size="15" fill="#111111">document, in full</text>
+  <rect x="720" y="390" width="180" height="60" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="810" y="418" text-anchor="middle" font-size="15" fill="#111111">Part 4 of the</text>
+  <text x="810" y="438" text-anchor="middle" font-size="15" fill="#111111">document, in full</text>
+
+  <!-- connectors -->
+  <line x1="420" y1="174" x2="275" y2="232" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="540" y1="174" x2="685" y2="232" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="200" y1="299" x2="150" y2="387" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="330" y1="299" x2="360" y2="387" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="610" y1="299" x2="600" y2="387" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="760" y1="299" x2="810" y2="387" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <text x="60" y="492" font-size="15" fill="#111111">Each level above is a summary of the level below, and keeps less of the detail.</text>
+  <text x="60" y="516" font-size="13" fill="#111111">Schematic; the tree shows the pattern, not a real document.</text>
+</svg>

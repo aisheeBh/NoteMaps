@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<title>Components of an orchestrated prompt chain</title>
+<desc>An orchestrator sits between the model, the tools, the state store and the human reviewer, and it is the only component that decides which step runs next.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<rect x="330" y="200" width="300" height="110" rx="8" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+<text x="480.0" y="238.7" font-size="17" text-anchor="middle" fill="#FFFFFF">Orchestrator</text>
+<text x="480.0" y="260.7" font-size="17" text-anchor="middle" fill="#FFFFFF">decides the next step from</text>
+<text x="480.0" y="282.7" font-size="17" text-anchor="middle" fill="#FFFFFF">the state and the rules</text>
+<rect x="40" y="80" width="230" height="80" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="155.0" y="114.8" font-size="16" text-anchor="middle" fill="#111111">Model stages</text>
+<text x="155.0" y="135.8" font-size="16" text-anchor="middle" fill="#111111">prompts with typed inputs</text>
+<rect x="365" y="360" width="230" height="80" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="480.0" y="394.8" font-size="16" text-anchor="middle" fill="#111111">Tools</text>
+<text x="480.0" y="415.8" font-size="16" text-anchor="middle" fill="#111111">search, data lookup, documents</text>
+<rect x="690" y="80" width="230" height="80" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="805.0" y="114.8" font-size="16" text-anchor="middle" fill="#111111">State store</text>
+<text x="805.0" y="135.8" font-size="16" text-anchor="middle" fill="#111111">every stage's record and status</text>
+<rect x="690" y="360" width="230" height="80" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="805.0" y="394.8" font-size="16" text-anchor="middle" fill="#111111">Human reviewer</text>
+<text x="805.0" y="415.8" font-size="16" text-anchor="middle" fill="#111111">approves or resumes a run</text>
+<rect x="40" y="360" width="230" height="80" rx="8" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="155.0" y="394.8" font-size="16" text-anchor="middle" fill="#222222">Logs and metrics</text>
+<text x="155.0" y="415.8" font-size="16" text-anchor="middle" fill="#222222">per stage, per run</text>
+<line x1="270" y1="120" x2="330" y2="230" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="290" y="160" font-size="14" text-anchor="middle" fill="#111111"><tspan fill="#111111" stroke="#FFFFFF" stroke-width="5" paint-order="stroke">call</tspan></text>
+<line x1="330" y1="290" x2="270" y2="380" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="300" y="345" font-size="14" text-anchor="middle" fill="#111111"><tspan fill="#111111" stroke="#FFFFFF" stroke-width="5" paint-order="stroke">check</tspan></text>
+<line x1="630" y1="240" x2="690" y2="140" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="660" y="180" font-size="14" text-anchor="middle" fill="#111111"><tspan fill="#111111" stroke="#FFFFFF" stroke-width="5" paint-order="stroke">write</tspan></text>
+<line x1="630" y1="280" x2="690" y2="380" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="668" y="340" font-size="14" text-anchor="middle" fill="#111111"><tspan fill="#111111" stroke="#FFFFFF" stroke-width="5" paint-order="stroke">pause</tspan></text>
+<line x1="480" y1="310" x2="480" y2="360" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="520" y="340" font-size="14" text-anchor="middle" fill="#111111"><tspan fill="#111111" stroke="#FFFFFF" stroke-width="5" paint-order="stroke">request</tspan></text>
+<text x="40" y="490" font-size="16" font-weight="normal" text-anchor="start" fill="#111111">Only the orchestrator writes to the state store and reads the tool permissions.</text>
+<text x="40" y="515" font-size="14" fill="#333333">Schematic architecture; not a particular product.</text>
+</svg>

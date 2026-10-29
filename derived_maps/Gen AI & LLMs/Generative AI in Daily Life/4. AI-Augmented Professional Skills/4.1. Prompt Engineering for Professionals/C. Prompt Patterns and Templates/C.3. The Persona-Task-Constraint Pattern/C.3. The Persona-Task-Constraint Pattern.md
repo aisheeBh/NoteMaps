@@ -128,7 +128,7 @@ A persona changes what the model attends to and how it phrases its judgement. It
 
 **Study card — Zheng and colleagues (2024), "When 'A Helpful Assistant' Is Not Really Helpful" (Findings of EMNLP 2024)**
 
-- **Design:** the researchers placed a large set of personas, 162 roles across several kinds of relationship and expertise, into system prompts and tested their effect on factual questions across several model families.
+- **Design:** the researchers placed a large set of personas, 162 roles across several kinds of relationship and expertise, into system prompts and tested their effect on factual questions.
 - **Finding:** personas did not reliably improve accuracy compared with no persona. The effect of a given persona looked largely random. When the best persona for each question was chosen in hindsight, accuracy rose, but predicting the best persona in advance was hard and often no better than chance.
 - **Significance:** a persona is an untested variable. For a given task, its effect has to be measured rather than assumed.
 

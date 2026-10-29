@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>An asserted answer compared with a cited answer</title>
+  <desc>Two side-by-side panels. The left panel shows an answer that asserts a closure rule with no source. The right panel shows the same rule with a clause identifier and a quotation, and a note that the quotation is checked against the source. Schematic layout.</desc>
+  <defs>
+    <pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#F6CACA"/><path d="M0 5H10" stroke="#8B0000" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="46" text-anchor="middle" font-size="24" fill="#111111">Asserted and cited answers</text>
+  <text x="480" y="74" text-anchor="middle" font-size="16" fill="#111111">Same rule, different traceability</text>
+
+  <!-- left panel -->
+  <rect x="50" y="110" width="410" height="350" fill="url(#lines)" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3"/>
+  <rect x="70" y="130" width="370" height="320" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="90" y="162" font-size="18" fill="#111111">Asserted</text>
+  <text x="90" y="200" font-size="15" fill="#111111">"The report cannot be closed yet:</text>
+  <text x="90" y="224" font-size="15" fill="#111111">a second review is needed for any</text>
+  <text x="90" y="248" font-size="15" fill="#111111">dosing error that reached a patient."</text>
+  <text x="90" y="300" font-size="15" fill="#111111">No identifier, no version,</text>
+  <text x="90" y="324" font-size="15" fill="#111111">no quotation.</text>
+  <text x="90" y="372" font-size="15" fill="#111111">A reader cannot tell which</text>
+  <text x="90" y="396" font-size="15" fill="#111111">document this is, or whether</text>
+  <text x="90" y="420" font-size="15" fill="#111111">it is still current.</text>
+
+  <!-- right panel -->
+  <rect x="500" y="110" width="410" height="350" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <rect x="520" y="130" width="370" height="320" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="540" y="162" font-size="18" fill="#111111">Cited</text>
+  <text x="540" y="200" font-size="15" fill="#111111">"The report cannot be closed yet.</text>
+  <text x="540" y="224" font-size="15" fill="#111111">Clause 6.2 (version 3) states:</text>
+  <text x="540" y="248" font-size="15" fill="#111111">a second review is required for</text>
+  <text x="540" y="272" font-size="15" fill="#111111">any dosing error reaching a patient."</text>
+  <text x="540" y="324" font-size="15" fill="#111111">Identifier, version and quotation</text>
+  <text x="540" y="348" font-size="15" fill="#111111">are present, so the claim is</text>
+  <text x="540" y="372" font-size="15" fill="#111111">checkable against the source.</text>
+  <text x="540" y="420" font-size="15" fill="#111111">Checking still applies.</text>
+
+  <text x="50" y="492" font-size="13" fill="#111111">Schematic layout. Clause numbers and texts are illustrative only.</text>
+</svg>
