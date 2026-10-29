@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>A justified answer as layers, each checked against different evidence</title>
+  <desc>A claim box sits above five parts of a justification: assumptions, quoted evidence, alternatives, conditions and expressed uncertainty. Each part is labelled with the check it needs. Quoted evidence links down to a source document box that the quotations must match.</desc>
+
+  <text x="480" y="40" font-size="22" fill="#111111" text-anchor="middle">Parts of a justified answer and what each is checked against</text>
+
+  <!-- claim -->
+  <rect x="330" y="72" width="300" height="62" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="98" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Claim</text>
+  <text x="480" y="120" font-size="15" fill="#FFFFFF" text-anchor="middle">applicant rated high risk</text>
+
+  <!-- connectors -->
+  <line x1="480" y1="134" x2="128" y2="190" stroke="#333333" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="480" y1="134" x2="304" y2="190" stroke="#333333" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="480" y1="134" x2="480" y2="190" stroke="#333333" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="480" y1="134" x2="656" y2="190" stroke="#333333" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="480" y1="134" x2="832" y2="190" stroke="#333333" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- five parts -->
+  <rect x="48" y="190" width="160" height="104" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="128" y="216" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Assumptions</text>
+  <text x="128" y="240" font-size="14" fill="#111111" text-anchor="middle">is it true</text>
+  <text x="128" y="260" font-size="14" fill="#111111" text-anchor="middle">for this case?</text>
+
+  <rect x="224" y="190" width="160" height="104" rx="4" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="304" y="216" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Quoted evidence</text>
+  <text x="304" y="240" font-size="14" fill="#111111" text-anchor="middle">does the passage</text>
+  <text x="304" y="260" font-size="14" fill="#111111" text-anchor="middle">appear in the source?</text>
+
+  <rect x="400" y="190" width="160" height="104" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480" y="216" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Alternatives</text>
+  <text x="480" y="240" font-size="14" fill="#111111" text-anchor="middle">are they live</text>
+  <text x="480" y="260" font-size="14" fill="#111111" text-anchor="middle">and fairly weighed?</text>
+
+  <rect x="576" y="190" width="160" height="104" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="656" y="216" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Conditions</text>
+  <text x="656" y="240" font-size="14" fill="#111111" text-anchor="middle">change one input</text>
+  <text x="656" y="260" font-size="14" fill="#111111" text-anchor="middle">does the answer move?</text>
+
+  <rect x="752" y="190" width="160" height="104" rx="4" fill="#FFFFFF" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="832" y="216" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Uncertainty</text>
+  <text x="832" y="240" font-size="14" fill="#111111" text-anchor="middle">is it matched</text>
+  <text x="832" y="260" font-size="14" fill="#111111" text-anchor="middle">by the evidence?</text>
+
+  <!-- source document -->
+  <line x1="304" y1="294" x2="480" y2="380" stroke="#333333" stroke-width="2" stroke-dasharray="10 6" marker-end="url(#arrow)"/>
+  <rect x="380" y="380" width="200" height="60" rx="4" fill="#E6E6E6" stroke="#666666" stroke-width="1.5"/>
+  <text x="480" y="406" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Source document</text>
+  <text x="480" y="428" font-size="14" fill="#111111" text-anchor="middle">the material supplied</text>
+  <text x="402" y="332" font-size="14" fill="#111111">located by quotation</text>
+
+  <text x="480" y="500" font-size="14" fill="#111111" text-anchor="middle">Schematic layout of parts a justification may contain, each with its own check.</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>The four questions a reusable prompt must answer before it is trusted</title>
+  <desc>A central core labelled reusable prompt is surrounded by four boxes, one per question: what problem it solves, for whom and in what context, what evidence shows it works, and under what limits it may be used. Each box gives a short explanation of the answer that is expected.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="50" font-size="22" font-weight="bold" fill="#111111">Four questions before a reusable prompt is trusted</text>
+  <text x="40" y="80" font-size="15" fill="#111111">Each question must be answered in writing, for every pattern, template and entry.</text>
+
+  <rect x="60" y="120" width="330" height="150" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <text x="80" y="152" font-size="18" font-weight="bold" fill="#111111">1. What problem does it solve?</text>
+  <text x="80" y="180" font-size="14" fill="#111111">A recurring problem named without</text>
+  <text x="80" y="200" font-size="14" fill="#111111">reference to a tool or a person.</text>
+  <text x="80" y="226" font-size="14" fill="#111111">Lets users recognise when it applies.</text>
+
+  <rect x="570" y="120" width="330" height="150" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <text x="590" y="152" font-size="18" font-weight="bold" fill="#111111">2. For whom, in what context?</text>
+  <text x="590" y="180" font-size="14" fill="#111111">Reader, audience, inputs, criteria</text>
+  <text x="590" y="200" font-size="14" fill="#111111">and the decision the output informs.</text>
+  <text x="590" y="226" font-size="14" fill="#111111">The context is part of the solution.</text>
+
+  <rect x="60" y="330" width="330" height="150" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <text x="80" y="362" font-size="18" font-weight="bold" fill="#111111">3. What evidence shows it works?</text>
+  <text x="80" y="390" font-size="14" fill="#111111">A test set of ordinary, edge, conflicting</text>
+  <text x="80" y="410" font-size="14" fill="#111111">and hostile inputs, with recorded results.</text>
+  <text x="80" y="436" font-size="14" fill="#111111">One successful run is not evidence.</text>
+
+  <rect x="570" y="330" width="330" height="150" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <text x="590" y="362" font-size="18" font-weight="bold" fill="#111111">4. Under what limits?</text>
+  <text x="590" y="390" font-size="14" fill="#111111">Scope, data classification, decision role</text>
+  <text x="590" y="410" font-size="14" fill="#111111">and known failures, written down.</text>
+  <text x="590" y="436" font-size="14" fill="#111111">Unwritten limits are crossed.</text>
+
+  <circle cx="480" cy="270" r="78" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="264" font-size="18" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Reusable</text>
+  <text x="480" y="288" font-size="18" font-weight="bold" text-anchor="middle" fill="#FFFFFF">prompt</text>
+
+  <line x1="400" y1="200" x2="402" y2="232" stroke="#222222" stroke-width="2"/>
+  <line x1="560" y1="200" x2="558" y2="232" stroke="#222222" stroke-width="2"/>
+  <line x1="400" y1="400" x2="402" y2="338" stroke="#222222" stroke-width="2"/>
+  <line x1="560" y1="400" x2="558" y2="338" stroke="#222222" stroke-width="2"/>
+
+  <text x="40" y="516" font-size="14" fill="#111111">Schematic summary of the four questions; the wording of each answer will vary by task.</text>
+</svg>

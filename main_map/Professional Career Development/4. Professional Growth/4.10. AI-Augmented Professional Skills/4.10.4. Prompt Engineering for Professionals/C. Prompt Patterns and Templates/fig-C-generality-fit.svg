@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Generality against fit to a specific task, shown schematically</title>
+  <desc>A schematic curve with generality on the horizontal axis and fit to a specific task on the vertical axis. Fit falls as generality rises. A narrow template sits at high fit and low generality, a general template at the opposite end, and a modular core sits between them above the line joining the two, keeping more fit than a general template covering the same tasks. The chart is not plotted from data.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="50" font-size="22" font-weight="bold" fill="#111111">Generality is bought with fit</text>
+  <text x="40" y="80" font-size="15" fill="#111111">Schematic relationship between how many tasks a template covers and how well it fits each.</text>
+
+  <line x1="140" y1="440" x2="860" y2="440" stroke="#111111" stroke-width="2"/>
+  <line x1="140" y1="100" x2="140" y2="440" stroke="#111111" stroke-width="2"/>
+  <text x="140" y="466" font-size="14" fill="#111111">Narrow</text>
+  <text x="860" y="466" font-size="14" text-anchor="end" fill="#111111">General</text>
+  <text x="500" y="500" font-size="16" text-anchor="middle" fill="#111111">Number of tasks a template covers</text>
+  <text transform="translate(62,270) rotate(-90)" font-size="16" text-anchor="middle" fill="#111111">Fit to each task (schematic)</text>
+
+  <polyline points="160,150 300,185 460,215 620,310 800,410" fill="none" stroke="#111111" stroke-width="3"/>
+
+  <circle cx="160" cy="150" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="180" y="122" font-size="15" font-weight="bold" fill="#111111">Narrow template</text>
+  <text x="180" y="140" font-size="14" fill="#111111">high fit, many versions to maintain</text>
+
+  <circle cx="460" cy="215" r="9" fill="#FFFFFF" stroke="#000000" stroke-width="2.5"/>
+  <text x="500" y="168" font-size="15" font-weight="bold" fill="#111111">Modular core</text>
+  <text x="500" y="186" font-size="14" fill="#111111">tested core with domain modules</text>
+
+  <circle cx="800" cy="410" r="9" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="500" y="382" font-size="15" font-weight="bold" fill="#111111">General template</text>
+  <text x="500" y="400" font-size="14" fill="#111111">broad reach, assumptions hidden</text>
+
+  <text x="40" y="516" font-size="14" fill="#111111">Schematic; not plotted from data. The shape illustrates the trade-off described in the text.</text>
+</svg>

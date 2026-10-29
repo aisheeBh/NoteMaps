@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>A scorecard with neutral labels, shared criteria and an explicit NOT STATED cell</title>
+  <desc>A grid with five criteria as rows and three columns: the criterion, and the rating for Option A and for Option B. Every option is rated on the same criteria. One cell for Option B reads NOT STATED and is hatched, so the gap stays visible rather than being filled.</desc>
+  <defs>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#FFFFFF"/><line x1="0" y1="0" x2="0" y2="8" stroke="#555555" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="50" font-size="22" font-weight="bold" fill="#111111">A scorecard with neutral labels and a visible gap</text>
+  <text x="40" y="80" font-size="15" fill="#111111">Every option is rated on the same criteria, using the same evidence fields.</text>
+
+  <rect x="40" y="100" width="300" height="44" fill="#1F3B5C"/>
+  <rect x="340" y="100" width="260" height="44" fill="#1F3B5C"/>
+  <rect x="600" y="100" width="150" height="44" fill="#1F3B5C"/>
+  <rect x="750" y="100" width="170" height="44" fill="#1F3B5C"/>
+  <text x="56" y="128" font-size="16" font-weight="bold" fill="#FFFFFF">Criterion</text>
+  <text x="356" y="128" font-size="16" font-weight="bold" fill="#FFFFFF">Definition</text>
+  <text x="616" y="128" font-size="16" font-weight="bold" fill="#FFFFFF">Option A</text>
+  <text x="766" y="128" font-size="16" font-weight="bold" fill="#FFFFFF">Option B</text>
+
+  <rect x="40" y="144" width="300" height="56" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <rect x="340" y="144" width="260" height="56" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <rect x="600" y="144" width="150" height="56" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <rect x="750" y="144" width="170" height="56" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <text x="56" y="178" font-size="16" fill="#111111">Recovery time</text>
+  <text x="356" y="178" font-size="14" fill="#111111">Decisive if above four hours</text>
+  <text x="616" y="178" font-size="15" fill="#111111">Meets</text>
+  <text x="766" y="178" font-size="15" fill="#111111">Meets</text>
+
+  <rect x="40" y="200" width="300" height="56" fill="#F2F2F2" stroke="#333333" stroke-width="1"/>
+  <rect x="340" y="200" width="260" height="56" fill="#F2F2F2" stroke="#333333" stroke-width="1"/>
+  <rect x="600" y="200" width="150" height="56" fill="#F2F2F2" stroke="#333333" stroke-width="1"/>
+  <rect x="750" y="200" width="170" height="56" fill="#F2F2F2" stroke="#333333" stroke-width="1"/>
+  <text x="56" y="234" font-size="16" fill="#111111">Three-year cost</text>
+  <text x="356" y="234" font-size="14" fill="#111111">Equal weight</text>
+  <text x="616" y="234" font-size="15" fill="#111111">Lower</text>
+  <text x="766" y="234" font-size="15" fill="#111111">Higher</text>
+
+  <rect x="40" y="256" width="300" height="56" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <rect x="340" y="256" width="260" height="56" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <rect x="600" y="256" width="150" height="56" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <rect x="750" y="256" width="170" height="56" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <text x="56" y="290" font-size="16" fill="#111111">Security controls</text>
+  <text x="356" y="290" font-size="14" fill="#111111">Equal weight</text>
+  <text x="616" y="290" font-size="15" fill="#111111">Partly meets</text>
+  <text x="766" y="290" font-size="15" fill="#111111">Meets</text>
+
+  <rect x="40" y="312" width="300" height="56" fill="#F2F2F2" stroke="#333333" stroke-width="1"/>
+  <rect x="340" y="312" width="260" height="56" fill="#F2F2F2" stroke="#333333" stroke-width="1"/>
+  <rect x="600" y="312" width="150" height="56" fill="#F2F2F2" stroke="#333333" stroke-width="1"/>
+  <rect x="750" y="312" width="170" height="56" fill="#F2F2F2" stroke="#333333" stroke-width="1"/>
+  <text x="56" y="346" font-size="16" fill="#111111">Data location</text>
+  <text x="356" y="346" font-size="14" fill="#111111">Equal weight</text>
+  <text x="616" y="346" font-size="15" fill="#111111">Meets</text>
+  <text x="766" y="346" font-size="15" fill="#111111">Meets</text>
+
+  <rect x="40" y="368" width="300" height="56" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <rect x="340" y="368" width="260" height="56" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <rect x="600" y="368" width="150" height="56" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <rect x="750" y="368" width="170" height="56" fill="url(#hatch)" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="56" y="402" font-size="16" fill="#111111">Exit terms</text>
+  <text x="356" y="402" font-size="14" fill="#111111">Equal weight</text>
+  <text x="616" y="402" font-size="15" fill="#111111">Meets</text>
+  <rect x="758" y="378" width="154" height="36" fill="#FFFFFF"/>
+  <text x="766" y="402" font-size="15" font-weight="bold" fill="#111111">NOT STATED</text>
+
+  <text x="40" y="470" font-size="15" fill="#111111">A verdict must cite the rating and the field it relies on.</text>
+  <text x="40" y="506" font-size="14" fill="#111111">Schematic layout with illustrative entries; the gap is shown, not filled from the other option.</text>
+</svg>

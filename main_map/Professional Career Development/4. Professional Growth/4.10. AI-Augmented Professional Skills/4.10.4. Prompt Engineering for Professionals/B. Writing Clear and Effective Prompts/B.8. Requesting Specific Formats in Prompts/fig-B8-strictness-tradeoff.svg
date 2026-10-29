@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Format strictness against content quality on a reasoning-heavy task, schematic</title>
+  <desc>Schematic line falling from left to right. The horizontal axis is the strictness of a format requirement, from loose to strict. The vertical axis is the quality of content on a reasoning-heavy task. The line starts high where the layout is loose and declines as the layout becomes stricter.</desc>
+
+  <text x="130" y="50" font-size="22" fill="#111111">Format strictness against content quality on a reasoning-heavy task</text>
+
+  <!-- axes -->
+  <line x1="130" y1="440" x2="800" y2="440" stroke="#111111" stroke-width="2"/>
+  <line x1="130" y1="110" x2="130" y2="440" stroke="#111111" stroke-width="2"/>
+
+  <!-- axis end labels -->
+  <text x="130" y="466" font-size="14" fill="#111111" text-anchor="middle">Loose</text>
+  <text x="800" y="466" font-size="14" fill="#111111" text-anchor="middle">Strict</text>
+  <text x="465" y="496" font-size="16" fill="#111111" text-anchor="middle">Strictness of the format requirement</text>
+  <text x="116" y="444" font-size="14" fill="#111111" text-anchor="end">Lower</text>
+  <text x="116" y="118" font-size="14" fill="#111111" text-anchor="end">Higher</text>
+  <text transform="translate(62 275) rotate(-90)" font-size="16" fill="#111111" text-anchor="middle">Quality of the content</text>
+
+  <!-- declining curve -->
+  <path d="M163.5 189.2 L297.5 195.8 L465 221.8 L632.5 258.5 L766.5 294.8" fill="none" stroke="#111111" stroke-width="3"/>
+  <circle cx="163.5" cy="189.2" r="4.5" fill="#111111"/>
+  <circle cx="297.5" cy="195.8" r="4.5" fill="#111111"/>
+  <circle cx="465" cy="221.8" r="4.5" fill="#111111"/>
+  <circle cx="632.5" cy="258.5" r="4.5" fill="#111111"/>
+  <circle cx="766.5" cy="294.8" r="4.5" fill="#111111"/>
+
+  <!-- direct labels -->
+  <text x="180" y="168" font-size="15" fill="#111111">Reasoning-heavy task</text>
+  <text x="470" y="318" font-size="15" fill="#111111">Quality tends to fall as the</text>
+  <text x="470" y="338" font-size="15" fill="#111111">layout is fixed more tightly</text>
+
+  <text x="130" y="524" font-size="14" fill="#111111">Schematic; not plotted from a single dataset. Direction follows the decline reported for reasoning tasks under format restrictions.</text>
+</svg>

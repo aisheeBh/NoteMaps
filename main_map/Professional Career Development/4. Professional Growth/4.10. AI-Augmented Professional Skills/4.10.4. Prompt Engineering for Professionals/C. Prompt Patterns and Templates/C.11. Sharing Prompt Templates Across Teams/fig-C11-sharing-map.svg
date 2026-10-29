@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>A sharing map: owning teams publish to a catalogue, users take the current version, and a copied fork is cut off from updates</title>
+  <desc>Two owning teams publish templates to a shared catalogue. Two user groups are shown. One uses the current version from the catalogue, and the other holds a local copy with a dotted border, cut off from updates and change requests. Labels on the arrows explain each relationship.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="50" font-size="22" font-weight="bold" fill="#111111">Sharing keeps templates linked to their owners</text>
+  <text x="40" y="80" font-size="15" fill="#111111">Publication, use and feedback run through the catalogue; a copy does not.</text>
+
+  <rect x="60" y="150" width="220" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="76" y="184" font-size="16" font-weight="bold" fill="#111111">Owning team A</text>
+  <text x="76" y="208" font-size="14" fill="#111111">Owns its templates</text>
+
+  <rect x="60" y="330" width="220" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="76" y="364" font-size="16" font-weight="bold" fill="#111111">Owning team B</text>
+  <text x="76" y="388" font-size="14" fill="#111111">Owns its templates</text>
+
+  <rect x="370" y="200" width="220" height="170" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="386" y="234" font-size="16" font-weight="bold" fill="#FFFFFF">Shared catalogue</text>
+  <text x="386" y="262" font-size="14" fill="#FFFFFF">Name, owner, version</text>
+  <text x="386" y="284" font-size="14" fill="#FFFFFF">Scope and data class</text>
+  <text x="386" y="306" font-size="14" fill="#FFFFFF">Test record and limits</text>
+  <text x="386" y="328" font-size="14" fill="#FFFFFF">Route for change</text>
+
+  <rect x="680" y="150" width="220" height="90" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <text x="696" y="184" font-size="16" font-weight="bold" fill="#111111">Teams C and D</text>
+  <text x="696" y="208" font-size="14" fill="#111111">Use the current version</text>
+
+  <rect x="680" y="330" width="220" height="90" fill="#FFFFFF" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="696" y="364" font-size="16" font-weight="bold" fill="#111111">Team E</text>
+  <text x="696" y="388" font-size="14" fill="#111111">Holds a local copy, no updates</text>
+
+  <line x1="280" y1="195" x2="370" y2="240" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="280" y1="375" x2="370" y2="330" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="590" y1="240" x2="680" y2="195" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="590" y1="330" x2="680" y2="370" stroke="#8B0000" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+
+  <text x="300" y="186" font-size="14" font-weight="bold" fill="#111111">publish</text>
+  <text x="296" y="394" font-size="14" font-weight="bold" fill="#111111">publish</text>
+  <text x="604" y="214" font-size="14" font-weight="bold" fill="#111111">use</text>
+  <text x="604" y="392" font-size="14" font-weight="bold" fill="#8B0000">copied</text>
+
+  <text x="40" y="470" font-size="15" fill="#111111">Change requests and failure reports travel back to the owner through the catalogue.</text>
+  <text x="40" y="496" font-size="15" fill="#111111">A copy made by team E receives no fixes and cannot send its experience back.</text>
+  <text x="40" y="520" font-size="14" fill="#111111">Schematic of relationships; not a description of any particular organisation.</text>
+</svg>

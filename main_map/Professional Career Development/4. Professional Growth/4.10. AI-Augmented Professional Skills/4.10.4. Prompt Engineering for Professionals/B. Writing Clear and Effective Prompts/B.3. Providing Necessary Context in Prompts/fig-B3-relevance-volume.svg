@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Relevance and volume in a context block</title>
+  <desc>A two by two grid placing a block of context by whether it bears on the task and by how much it contains.</desc>
+  <text x="480" y="46" text-anchor="middle" font-size="22" fill="#111111">Relevance and volume in a context block</text>
+  <text x="370" y="104" text-anchor="middle" font-size="18" fill="#111111">Short</text>
+  <text x="710" y="104" text-anchor="middle" font-size="18" fill="#111111">Long</text>
+  <text x="60" y="210" font-size="18" fill="#111111">Relevant</text>
+  <text x="60" y="370" font-size="18" fill="#111111">Irrelevant</text>
+  <rect x="200" y="120" width="340" height="160" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <rect x="540" y="120" width="340" height="160" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="200" y="290" width="340" height="160" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <rect x="540" y="290" width="340" height="160" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="370" y="152" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Short and relevant</text>
+  <text x="370" y="182" text-anchor="middle" font-size="16" fill="#111111">The decisive facts, stated once</text>
+  <text x="370" y="210" text-anchor="middle" font-size="16" fill="#111111">Usually the most useful</text>
+  <text x="710" y="152" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Long and relevant</text>
+  <text x="710" y="182" text-anchor="middle" font-size="16" fill="#111111">Necessary background, ordered</text>
+  <text x="710" y="210" text-anchor="middle" font-size="16" fill="#111111">Justified when each part is used</text>
+  <text x="370" y="322" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Short and irrelevant</text>
+  <text x="370" y="352" text-anchor="middle" font-size="16" fill="#111111">Brief, but off target</text>
+  <text x="370" y="380" text-anchor="middle" font-size="16" fill="#111111">Answers a different question</text>
+  <text x="710" y="322" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Long and irrelevant</text>
+  <text x="710" y="352" text-anchor="middle" font-size="16" fill="#111111">Buries the task in noise</text>
+  <text x="710" y="380" text-anchor="middle" font-size="16" fill="#111111">Hides the facts that matter</text>
+  <text x="480" y="490" text-anchor="middle" font-size="14" fill="#111111">Schematic; a judgement grid, not measured data.</text>
+</svg>

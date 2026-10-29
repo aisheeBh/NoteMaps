@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Candidate library entries placed by how often the task recurs and how serious a wrong output would be</title>
+  <desc>A two-by-two matrix. The horizontal axis shows how often the task recurs, and the vertical axis shows the consequence of a wrong output. The four quadrants give the treatment: build first and carefully, build simply, consider a reviewed entry, or do not build. Six illustrative task families are placed in the quadrants.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="50" font-size="22" font-weight="bold" fill="#111111">Where each candidate entry belongs</text>
+  <text x="40" y="80" font-size="15" fill="#111111">Frequency and consequence set the treatment; the placements are illustrative.</text>
+
+  <rect x="160" y="100" width="350" height="165" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="510" y="100" width="350" height="165" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <rect x="160" y="265" width="350" height="165" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <rect x="510" y="265" width="350" height="165" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+
+  <text x="176" y="122" font-size="15" font-weight="bold" fill="#111111">Consider a reviewed entry</text>
+  <text x="526" y="122" font-size="15" font-weight="bold" fill="#111111">Build first, carefully</text>
+  <text x="176" y="287" font-size="15" font-weight="bold" fill="#111111">Do not build</text>
+  <text x="526" y="287" font-size="15" font-weight="bold" fill="#111111">Build simply, light tests</text>
+
+  <line x1="160" y1="430" x2="860" y2="430" stroke="#111111" stroke-width="2"/>
+  <line x1="160" y1="100" x2="160" y2="430" stroke="#111111" stroke-width="2"/>
+  <text x="160" y="458" font-size="14" fill="#111111">Rare</text>
+  <text x="860" y="458" font-size="14" text-anchor="end" fill="#111111">Frequent</text>
+  <text x="510" y="486" font-size="16" text-anchor="middle" fill="#111111">How often the task recurs</text>
+  <text transform="translate(120,265) rotate(-90)" font-size="16" text-anchor="middle" fill="#111111">Consequence of a wrong output</text>
+  <text x="150" y="112" font-size="14" text-anchor="end" fill="#111111">High</text>
+  <text x="150" y="426" font-size="14" text-anchor="end" fill="#111111">Low</text>
+
+  <circle cx="300" cy="170" r="8" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="314" y="175" font-size="14" fill="#111111">Contract clause review</text>
+
+  <circle cx="510" cy="166" r="8" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="524" y="171" font-size="14" fill="#111111">Vendor comparisons</text>
+
+  <circle cx="720" cy="151" r="8" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="734" y="156" font-size="14" fill="#111111">Client letters</text>
+
+  <circle cx="600" cy="325" r="8" fill="#FFFFFF" stroke="#000000" stroke-width="2.5"/>
+  <text x="614" y="330" font-size="14" fill="#111111">Consultation summaries</text>
+
+  <circle cx="720" cy="347" r="8" fill="#FFFFFF" stroke="#000000" stroke-width="2.5"/>
+  <text x="734" y="352" font-size="14" fill="#111111">Meeting minutes</text>
+
+  <circle cx="790" cy="397" r="8" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="790" y="418" font-size="14" text-anchor="middle" fill="#111111">Brainstorming</text>
+
+  <text x="40" y="516" font-size="14" fill="#111111">Schematic placement based on the illustrative figures in the text, not measured data.</text>
+</svg>

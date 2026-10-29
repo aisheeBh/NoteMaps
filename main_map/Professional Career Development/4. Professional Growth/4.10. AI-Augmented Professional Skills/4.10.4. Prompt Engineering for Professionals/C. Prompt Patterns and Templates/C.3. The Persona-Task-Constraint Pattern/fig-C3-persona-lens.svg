@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>The persona as a lens that frames the task, with constraints as the boundary around both</title>
+  <desc>A dashed outer boundary labelled constraints encloses an ellipse labelled persona, which frames a rectangle labelled task. The persona carries perspective, audience and register. The task carries action, object, purpose and coverage. The constraints bound both.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="50" font-size="22" font-weight="bold" fill="#111111">The persona frames the task; constraints bound both</text>
+  <text x="40" y="80" font-size="15" fill="#111111">A schematic of how the three parts of the pattern sit relative to one another.</text>
+
+  <rect x="60" y="110" width="840" height="360" fill="#FFFFFF" stroke="#222222" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="80" y="140" font-size="16" font-weight="bold" fill="#111111">CONSTRAINTS</text>
+  <text x="80" y="162" font-size="14" fill="#111111">Scope, evidence, conduct and uncertainty bound both parts.</text>
+
+  <ellipse cx="300" cy="318" rx="190" ry="118" fill="#F2F2F2" stroke="#333333" stroke-width="2"/>
+  <text x="300" y="302" font-size="18" font-weight="bold" text-anchor="middle" fill="#111111">PERSONA</text>
+  <text x="300" y="326" font-size="14" text-anchor="middle" fill="#111111">perspective, audience, register</text>
+
+  <line x1="490" y1="318" x2="520" y2="318" stroke="#222222" stroke-width="2.5"/>
+
+  <rect x="520" y="230" width="340" height="140" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="540" y="266" font-size="18" font-weight="bold" fill="#FFFFFF">TASK</text>
+  <text x="540" y="292" font-size="14" fill="#FFFFFF">action, object, purpose, coverage</text>
+  <text x="540" y="314" font-size="14" fill="#FFFFFF">one defined output that can be checked</text>
+
+  <text x="40" y="516" font-size="14" fill="#111111">Schematic; the persona shapes how the task is read, and it does not add knowledge.</text>
+</svg>

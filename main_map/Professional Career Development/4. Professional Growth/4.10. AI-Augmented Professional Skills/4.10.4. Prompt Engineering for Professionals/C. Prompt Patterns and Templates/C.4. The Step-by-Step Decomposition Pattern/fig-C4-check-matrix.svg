@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Common shapes of a decomposed answer and the check that suits each</title>
+  <desc>A table with three columns: the shape of the answer, a typical example, and the check that suits that shape. Four rows cover a sum of parts, an ordered derivation, a structured review and a plan-based report.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="50" font-size="22" font-weight="bold" fill="#111111">Shapes of a decomposed answer and the check that suits each</text>
+  <text x="40" y="80" font-size="15" fill="#111111">The check follows the shape of the answer, not the length of the prompt.</text>
+
+  <rect x="40" y="100" width="260" height="40" fill="#1F3B5C"/>
+  <rect x="300" y="100" width="270" height="40" fill="#1F3B5C"/>
+  <rect x="570" y="100" width="350" height="40" fill="#1F3B5C"/>
+  <text x="54" y="127" font-size="16" font-weight="bold" fill="#FFFFFF">Shape of answer</text>
+  <text x="314" y="127" font-size="16" font-weight="bold" fill="#FFFFFF">Typical example</text>
+  <text x="584" y="127" font-size="16" font-weight="bold" fill="#FFFFFF">Check that suits it</text>
+
+  <rect x="40" y="140" width="260" height="80" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <rect x="300" y="140" width="270" height="80" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <rect x="570" y="140" width="350" height="80" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <text x="54" y="170" font-size="16" font-weight="bold" fill="#111111">Sum of parts</text>
+  <text x="314" y="170" font-size="15" fill="#111111">Cost estimate by category</text>
+  <text x="584" y="170" font-size="15" fill="#111111">Each part has a stated rate and quantity;</text>
+  <text x="584" y="192" font-size="15" fill="#111111">the total is recomputed independently.</text>
+
+  <rect x="40" y="220" width="260" height="80" fill="#F2F2F2" stroke="#333333" stroke-width="1"/>
+  <rect x="300" y="220" width="270" height="80" fill="#F2F2F2" stroke="#333333" stroke-width="1"/>
+  <rect x="570" y="220" width="350" height="80" fill="#F2F2F2" stroke="#333333" stroke-width="1"/>
+  <text x="54" y="250" font-size="16" font-weight="bold" fill="#111111">Ordered derivation</text>
+  <text x="314" y="250" font-size="15" fill="#111111">Multi-stage calculation</text>
+  <text x="584" y="250" font-size="15" fill="#111111">Each intermediate result is reproduced</text>
+  <text x="584" y="272" font-size="15" fill="#111111">from its stated inputs.</text>
+
+  <rect x="40" y="300" width="260" height="80" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <rect x="300" y="300" width="270" height="80" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <rect x="570" y="300" width="350" height="80" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <text x="54" y="330" font-size="16" font-weight="bold" fill="#111111">Structured review</text>
+  <text x="314" y="330" font-size="15" fill="#111111">Assessment against criteria</text>
+  <text x="584" y="330" font-size="15" fill="#111111">Each criterion has a located finding,</text>
+  <text x="584" y="352" font-size="15" fill="#111111">or is marked as absent from the source.</text>
+
+  <rect x="40" y="380" width="260" height="80" fill="#F2F2F2" stroke="#333333" stroke-width="1"/>
+  <rect x="300" y="380" width="270" height="80" fill="#F2F2F2" stroke="#333333" stroke-width="1"/>
+  <rect x="570" y="380" width="350" height="80" fill="#F2F2F2" stroke="#333333" stroke-width="1"/>
+  <text x="54" y="410" font-size="16" font-weight="bold" fill="#111111">Plan-based report</text>
+  <text x="314" y="410" font-size="15" fill="#111111">Project risk analysis</text>
+  <text x="584" y="410" font-size="15" fill="#111111">A reviewer confirms that each listed</text>
+  <text x="584" y="432" font-size="15" fill="#111111">sub-task applies and that none is missing.</text>
+
+  <text x="40" y="500" font-size="14" fill="#111111">Schematic summary of the checks described in the text; not a measured comparison.</text>
+</svg>

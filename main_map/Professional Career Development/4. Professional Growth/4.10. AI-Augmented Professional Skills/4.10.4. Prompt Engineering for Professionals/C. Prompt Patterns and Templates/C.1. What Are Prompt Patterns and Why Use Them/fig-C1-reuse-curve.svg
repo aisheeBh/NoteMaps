@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Total effort for a run of similar tasks, with and without a reusable structure</title>
+  <desc>Schematic chart. A solid line rises steeply from zero for ad hoc prompting, where each task starts from a blank page. A dashed line starts higher because building a template takes effort, and rises more slowly. The two lines cross at a break-even point near the sixth task.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="120" y="60" font-size="22" font-weight="bold" fill="#111111">Total effort for a run of similar tasks</text>
+  <text x="120" y="88" font-size="15" fill="#111111">Ad hoc prompting against a reusable structure</text>
+
+  <line x1="120" y1="90" x2="120" y2="430" stroke="#111111" stroke-width="2"/>
+  <line x1="120" y1="430" x2="860" y2="430" stroke="#111111" stroke-width="2"/>
+  <line x1="490" y1="430" x2="490" y2="436" stroke="#111111" stroke-width="2"/>
+  <line x1="860" y1="430" x2="860" y2="436" stroke="#111111" stroke-width="2"/>
+  <text x="120" y="456" font-size="14" text-anchor="middle" fill="#111111">0</text>
+  <text x="490" y="456" font-size="14" text-anchor="middle" fill="#111111">5</text>
+  <text x="860" y="456" font-size="14" text-anchor="middle" fill="#111111">10</text>
+  <text x="490" y="482" font-size="16" text-anchor="middle" fill="#111111">Number of similar tasks</text>
+  <text transform="translate(62,260) rotate(-90)" font-size="16" text-anchor="middle" fill="#111111">Total effort (schematic units)</text>
+
+  <line x1="120" y1="430" x2="860" y2="90" stroke="#111111" stroke-width="3"/>
+  <line x1="120" y1="294" x2="860" y2="192" stroke="#111111" stroke-width="3" stroke-dasharray="10 6"/>
+
+  <circle cx="542" cy="236" r="6" fill="#FFFFFF" stroke="#111111" stroke-width="2.5"/>
+  <line x1="505" y1="205" x2="537" y2="231" stroke="#111111" stroke-width="1.5"/>
+  <text x="330" y="205" font-size="15" fill="#111111">Break-even (schematic)</text>
+
+  <text x="540" y="150" font-size="16" font-weight="bold" fill="#111111">Ad hoc prompting</text>
+  <text x="640" y="252" font-size="16" font-weight="bold" fill="#111111">Pattern and template reuse</text>
+
+  <text x="120" y="508" font-size="14" fill="#111111">Schematic; not plotted from a single dataset. Units are illustrative.</text>
+</svg>

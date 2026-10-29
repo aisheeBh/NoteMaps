@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Three tiers of control for shared templates, rising with the consequence of error</title>
+  <desc>Three rows, one per tier. Each row gives the tier name, the typical use of templates in that tier and the controls required. Tier one covers routine drafting, tier two client-facing or team decision support, and tier three regulated, safety-related or consequential decisions. A vertical arrow on the left shows that the consequence of error rises from the first tier to the third.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="50" font-size="22" font-weight="bold" fill="#111111">Tiers of control follow the consequence of error</text>
+  <text x="40" y="80" font-size="15" fill="#111111">The higher the consequence, the stronger the review before a template is shared.</text>
+
+  <line x1="30" y1="470" x2="30" y2="112" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text transform="translate(18,300) rotate(-90)" font-size="15" text-anchor="middle" fill="#111111">Consequence of error rises</text>
+
+  <rect x="60" y="110" width="200" height="110" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="76" y="144" font-size="18" font-weight="bold" fill="#111111">Tier one</text>
+  <text x="76" y="168" font-size="15" fill="#111111">Routine drafting</text>
+  <rect x="280" y="110" width="290" height="110" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="296" y="144" font-size="14" fill="#111111">Internal drafts that a person</text>
+  <text x="296" y="166" font-size="14" fill="#111111">reads and edits before use.</text>
+  <rect x="590" y="110" width="330" height="110" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="606" y="144" font-size="14" fill="#111111">Named owner and a test record.</text>
+  <text x="606" y="166" font-size="14" fill="#111111">Known limits stated in the record.</text>
+
+  <rect x="60" y="240" width="200" height="110" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="76" y="274" font-size="18" font-weight="bold" fill="#111111">Tier two</text>
+  <text x="76" y="298" font-size="15" fill="#111111">Client-facing or team</text>
+  <text x="76" y="318" font-size="15" fill="#111111">decision support</text>
+  <rect x="280" y="240" width="290" height="110" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <text x="296" y="274" font-size="14" fill="#111111">Output read by clients, or used</text>
+  <text x="296" y="296" font-size="14" fill="#111111">to inform team decisions.</text>
+  <rect x="590" y="240" width="330" height="110" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <text x="606" y="274" font-size="14" fill="#111111">Review by a second reader.</text>
+  <text x="606" y="296" font-size="14" fill="#111111">Documented test set and scope.</text>
+
+  <rect x="60" y="370" width="200" height="110" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="76" y="404" font-size="18" font-weight="bold" fill="#FFFFFF">Tier three</text>
+  <text x="76" y="428" font-size="15" fill="#FFFFFF">Regulated, safety or</text>
+  <text x="76" y="448" font-size="15" fill="#FFFFFF">consequential decisions</text>
+  <rect x="280" y="370" width="290" height="110" fill="#FFFFFF" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="296" y="404" font-size="14" fill="#111111">Output may inform a significant</text>
+  <text x="296" y="426" font-size="14" fill="#111111">judgement, a safety decision or money.</text>
+  <rect x="590" y="370" width="330" height="110" fill="#FFFFFF" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="606" y="404" font-size="14" fill="#111111">Domain expert approval.</text>
+  <text x="606" y="426" font-size="14" fill="#111111">Formal change process and full test record.</text>
+
+  <text x="40" y="516" font-size="14" fill="#111111">Schematic summary; the tiers are examples of a common structure, not a standard.</text>
+</svg>

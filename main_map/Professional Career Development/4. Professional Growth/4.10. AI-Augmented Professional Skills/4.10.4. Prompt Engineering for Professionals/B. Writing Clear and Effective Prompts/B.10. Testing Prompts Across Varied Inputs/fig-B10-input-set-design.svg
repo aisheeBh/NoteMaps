@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>An input set built around one typical case</title>
+  <desc>A typical input sits at the centre. Six variations surround it: extreme length, damaged format, missing field, contradictory material, reworded request, and other language or register.</desc>
+
+  <text x="48" y="58" font-size="22" fill="#111111">An input set built around one typical case</text>
+
+  <!-- Spokes, drawn first so the boxes sit on top -->
+  <line x1="480" y1="275" x2="168" y2="130" stroke="#333333" stroke-width="2"/>
+  <line x1="480" y1="275" x2="792" y2="130" stroke="#333333" stroke-width="2"/>
+  <line x1="480" y1="275" x2="168" y2="270" stroke="#333333" stroke-width="2"/>
+  <line x1="480" y1="275" x2="792" y2="270" stroke="#333333" stroke-width="2"/>
+  <line x1="480" y1="275" x2="168" y2="410" stroke="#333333" stroke-width="2"/>
+  <line x1="480" y1="275" x2="792" y2="410" stroke="#333333" stroke-width="2"/>
+
+  <!-- Centre -->
+  <rect x="370" y="240" width="220" height="70" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2.5"/>
+  <text x="480" y="268" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">Typical input</text>
+  <text x="480" y="292" font-size="14" text-anchor="middle" fill="#111111">a clean, complete example</text>
+
+  <!-- Top left -->
+  <rect x="48" y="98" width="240" height="64" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="62" y="124" font-size="16" font-weight="bold" fill="#111111">Extreme length</text>
+  <text x="62" y="147" font-size="14" fill="#111111">very short or very long</text>
+
+  <!-- Top right -->
+  <rect x="672" y="98" width="240" height="64" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="686" y="124" font-size="16" font-weight="bold" fill="#111111">Damaged format</text>
+  <text x="686" y="147" font-size="14" fill="#111111">broken lines, duplicates</text>
+
+  <!-- Middle left -->
+  <rect x="48" y="238" width="240" height="64" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="62" y="264" font-size="16" font-weight="bold" fill="#111111">Missing field</text>
+  <text x="62" y="287" font-size="14" fill="#111111">no date or reference</text>
+
+  <!-- Middle right -->
+  <rect x="672" y="238" width="240" height="64" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="686" y="264" font-size="16" font-weight="bold" fill="#111111">Contradictory material</text>
+  <text x="686" y="287" font-size="14" fill="#111111">two statements that conflict</text>
+
+  <!-- Bottom left -->
+  <rect x="48" y="378" width="240" height="64" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="62" y="404" font-size="16" font-weight="bold" fill="#111111">Reworded request</text>
+  <text x="62" y="427" font-size="14" fill="#111111">same meaning, new wording</text>
+
+  <!-- Bottom right -->
+  <rect x="672" y="378" width="240" height="64" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="686" y="404" font-size="16" font-weight="bold" fill="#111111">Other language</text>
+  <text x="686" y="427" font-size="14" fill="#111111">or informal register</text>
+
+  <text x="48" y="500" font-size="14" fill="#111111">Schematic. The six variations are dimensions of use, not a fixed list.</text>
+</svg>

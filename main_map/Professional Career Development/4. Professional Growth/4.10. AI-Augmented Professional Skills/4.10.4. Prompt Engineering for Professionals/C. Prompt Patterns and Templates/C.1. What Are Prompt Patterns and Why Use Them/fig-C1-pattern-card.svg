@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Anatomy of a prompt pattern card</title>
+  <desc>A card with eight fields arranged in two columns: name, intent, problem, context, forces, solution, consequences and example. The name field is emphasised, the solution field is shaded to show it is the reusable core, and the consequences field carries a dotted border to show that recorded failures belong there.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <rect x="40" y="40" width="880" height="440" fill="#FFFFFF" stroke="#222222" stroke-width="2" rx="6"/>
+  <text x="70" y="84" font-size="22" font-weight="bold" fill="#111111">Anatomy of a prompt pattern card</text>
+  <text x="70" y="108" font-size="15" fill="#111111">The fields a shared library records for each pattern</text>
+
+  <rect x="70" y="128" width="400" height="74" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="86" y="156" font-size="17" font-weight="bold" fill="#FFFFFF">1. Name</text>
+  <text x="86" y="180" font-size="14" fill="#FFFFFF">A short label people can use in conversation.</text>
+  <text x="86" y="196" font-size="14" fill="#FFFFFF">It describes the move, not the outcome.</text>
+
+  <rect x="490" y="128" width="400" height="74" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <text x="506" y="156" font-size="17" font-weight="bold" fill="#111111">2. Intent</text>
+  <text x="506" y="180" font-size="14" fill="#111111">The one thing the pattern is for.</text>
+  <text x="506" y="196" font-size="14" fill="#111111">Stated as the outcome the user needs.</text>
+
+  <rect x="70" y="214" width="400" height="74" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <text x="86" y="242" font-size="17" font-weight="bold" fill="#111111">3. Problem</text>
+  <text x="86" y="266" font-size="14" fill="#111111">The recurring difficulty, without tool detail.</text>
+  <text x="86" y="282" font-size="14" fill="#111111">Observed in more than one task.</text>
+
+  <rect x="490" y="214" width="400" height="74" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <text x="506" y="242" font-size="17" font-weight="bold" fill="#111111">4. Context</text>
+  <text x="506" y="266" font-size="14" fill="#111111">The conditions in which the pattern applies.</text>
+  <text x="506" y="282" font-size="14" fill="#111111">Inputs, criteria, reviewer and stakes.</text>
+
+  <rect x="70" y="300" width="400" height="74" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <text x="86" y="328" font-size="17" font-weight="bold" fill="#111111">5. Forces</text>
+  <text x="86" y="352" font-size="14" fill="#111111">The trade-offs the solution must balance.</text>
+  <text x="86" y="368" font-size="14" fill="#111111">For example, thoroughness against length.</text>
+
+  <rect x="490" y="300" width="400" height="74" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="506" y="328" font-size="17" font-weight="bold" fill="#111111">6. Solution</text>
+  <text x="506" y="352" font-size="14" fill="#111111">The structure, written as a template.</text>
+  <text x="506" y="368" font-size="14" fill="#111111">Fixed text with named placeholders.</text>
+
+  <rect x="70" y="386" width="400" height="74" fill="#FFFFFF" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="86" y="414" font-size="17" font-weight="bold" fill="#111111">7. Consequences</text>
+  <text x="86" y="438" font-size="14" fill="#111111">Benefits, costs and side effects.</text>
+  <text x="86" y="454" font-size="14" fill="#111111">Including the failures seen in testing.</text>
+
+  <rect x="490" y="386" width="400" height="74" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <text x="506" y="414" font-size="17" font-weight="bold" fill="#111111">8. Example</text>
+  <text x="506" y="438" font-size="14" fill="#111111">One worked use, with input and output.</text>
+  <text x="506" y="454" font-size="14" fill="#111111">Dated, with the model version recorded.</text>
+
+  <text x="70" y="505" font-size="14" fill="#111111">Field names are a common convention; organisations often adapt them.</text>
+</svg>

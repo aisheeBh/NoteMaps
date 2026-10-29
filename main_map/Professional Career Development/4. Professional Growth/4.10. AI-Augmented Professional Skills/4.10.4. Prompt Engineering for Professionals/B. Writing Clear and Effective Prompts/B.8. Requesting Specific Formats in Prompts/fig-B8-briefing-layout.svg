@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Layout requested for a monthly project briefing, illustrative</title>
+  <desc>A page outline containing four sections in fixed order: status, top three risks, decisions needed and notes. Each section carries its limit, shown in annotations at the right. The risks section also carries a missing-content rule.</desc>
+
+  <text x="60" y="44" font-size="22" fill="#111111">Layout requested for a monthly project briefing</text>
+
+  <!-- page -->
+  <rect x="60" y="70" width="500" height="400" fill="#FFFFFF" stroke="#333333" stroke-width="2"/>
+
+  <!-- section 1 -->
+  <rect x="84" y="92" width="452" height="62" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <text x="98" y="116" font-size="16" font-weight="bold" fill="#111111">1. Status</text>
+  <text x="98" y="140" font-size="14" fill="#111111">one line: On track, At risk or Off track</text>
+
+  <!-- section 2 -->
+  <rect x="84" y="170" width="452" height="110" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="98" y="194" font-size="16" font-weight="bold" fill="#111111">2. Top three risks</text>
+  <text x="98" y="218" font-size="14" fill="#111111">name, owner and due date for each</text>
+  <text x="98" y="240" font-size="14" fill="#111111">no owner named: write owner not stated</text>
+
+  <!-- section 3 -->
+  <rect x="84" y="296" width="452" height="80" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <text x="98" y="320" font-size="16" font-weight="bold" fill="#111111">3. Decisions needed</text>
+  <text x="98" y="344" font-size="14" fill="#111111">each as a yes-or-no question for the board</text>
+
+  <!-- section 4 -->
+  <rect x="84" y="392" width="452" height="60" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <text x="98" y="416" font-size="16" font-weight="bold" fill="#111111">4. Notes</text>
+  <text x="98" y="438" font-size="14" fill="#111111">anything the board does not need to act on</text>
+
+  <!-- annotations -->
+  <line x1="536" y1="123" x2="594" y2="123" stroke="#333333" stroke-width="1.5"/>
+  <text x="600" y="128" font-size="15" fill="#111111">Limit: one line</text>
+
+  <line x1="536" y1="225" x2="594" y2="225" stroke="#333333" stroke-width="1.5"/>
+  <text x="600" y="230" font-size="15" fill="#111111">Count: exactly three</text>
+
+  <line x1="536" y1="240" x2="594" y2="262" stroke="#333333" stroke-width="1.5"/>
+  <text x="600" y="267" font-size="15" fill="#111111">Rule: missing owner is stated</text>
+
+  <line x1="536" y1="344" x2="594" y2="344" stroke="#333333" stroke-width="1.5"/>
+  <text x="600" y="349" font-size="15" fill="#111111">Count: at most two</text>
+
+  <line x1="536" y1="422" x2="594" y2="422" stroke="#333333" stroke-width="1.5"/>
+  <text x="600" y="427" font-size="15" fill="#111111">Limit: 80 words</text>
+
+  <text x="60" y="508" font-size="14" fill="#111111">Illustrative layout for a monthly briefing; the sections and figures are invented for this example.</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>A shared core with domain modules, showing where each change belongs</title>
+  <desc>Two domain modules, one for IT operations and one for estates, sit on a shared core. The core holds structure, format, safety rules and the test harness. A change to a module is approved by its domain expert, and a change to the core is reviewed by the core owner and every module owner.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="50" font-size="22" font-weight="bold" fill="#111111">A shared core with domain modules</text>
+  <text x="40" y="80" font-size="15" fill="#111111">Each change is made at the layer whose owner can judge it.</text>
+
+  <rect x="60" y="130" width="400" height="150" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="80" y="162" font-size="18" font-weight="bold" fill="#111111">IT operations module</text>
+  <text x="80" y="190" font-size="14" fill="#111111">Vocabulary, criteria, sources</text>
+  <text x="80" y="210" font-size="14" fill="#111111">risk settings and examples</text>
+  <text x="80" y="246" font-size="14" fill="#111111">Approved by the IT operations expert</text>
+
+  <rect x="500" y="130" width="400" height="150" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="520" y="162" font-size="18" font-weight="bold" fill="#111111">Estates module</text>
+  <text x="520" y="190" font-size="14" fill="#111111">Vocabulary, criteria, sources</text>
+  <text x="520" y="210" font-size="14" fill="#111111">risk settings and examples</text>
+  <text x="520" y="246" font-size="14" fill="#111111">Approved by the estates expert</text>
+
+  <line x1="260" y1="280" x2="260" y2="372" stroke="#222222" stroke-width="2.5"/>
+  <line x1="700" y1="280" x2="700" y2="372" stroke="#222222" stroke-width="2.5"/>
+
+  <rect x="60" y="372" width="840" height="110" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="80" y="406" font-size="18" font-weight="bold" fill="#FFFFFF">Shared core</text>
+  <text x="80" y="432" font-size="14" fill="#FFFFFF">Task structure, output format, rules for missing information,</text>
+  <text x="80" y="454" font-size="14" fill="#FFFFFF">handling of inserted material and the test harness.</text>
+  <text x="80" y="474" font-size="14" fill="#FFFFFF">Changed only by the core owner, with review by every module owner.</text>
+
+  <text x="40" y="516" font-size="14" fill="#111111">Schematic; a change to a module stays in its domain unless it alters the core.</text>
+</svg>
