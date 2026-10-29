@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>How a briefing request changes as elements are specified</title>
+  <desc>Three stacked versions of the same request, each adding purpose, material and standard, with a marker showing which elements are fixed.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">How a briefing request changes as elements are specified</text>
+  <rect x="60" y="90" width="260" height="110" fill="#FFFFFF" stroke="#7A5200" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="190" y="122" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Version 1: casual</text>
+  <text x="190" y="150" text-anchor="middle" font-size="15" fill="#111111">Make this shorter.</text>
+  <text x="190" y="178" text-anchor="middle" font-size="14" fill="#111111">Purpose, material, standard: none</text>
+  <rect x="350" y="90" width="260" height="110" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <text x="480" y="122" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Version 2: purpose</text>
+  <text x="480" y="150" text-anchor="middle" font-size="15" fill="#111111">One-page summary for managers</text>
+  <text x="480" y="178" text-anchor="middle" font-size="14" fill="#111111">Standard still unstated</text>
+  <rect x="640" y="90" width="260" height="110" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="770" y="122" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Version 3: specified</text>
+  <text x="770" y="150" text-anchor="middle" font-size="15" fill="#111111">Purpose, policy text only,</text>
+  <text x="770" y="178" text-anchor="middle" font-size="14" fill="#111111">every limit kept, gaps listed</text>
+  <line x1="320" y1="145" x2="345" y2="145" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="610" y1="145" x2="635" y2="145" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="480" y="252" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Elements fixed in each version</text>
+  <text x="60" y="300" text-anchor="start" font-size="16" fill="#111111">Purpose</text>
+  <text x="60" y="335" text-anchor="start" font-size="16" fill="#111111">Material</text>
+  <text x="60" y="370" text-anchor="start" font-size="16" fill="#111111">Standard</text>
+  <text x="60" y="405" text-anchor="start" font-size="16" fill="#111111">Form</text>
+  <g font-size="16" text-anchor="middle" fill="#111111">
+    <text x="190" y="300">Left open</text><text x="480" y="300">Fixed</text><text x="770" y="300">Fixed</text>
+    <text x="190" y="335">Left open</text><text x="480" y="335">Left open</text><text x="770" y="335">Fixed</text>
+    <text x="190" y="370">Left open</text><text x="480" y="370">Left open</text><text x="770" y="370">Fixed</text>
+    <text x="190" y="405">Left open</text><text x="480" y="405">Left open</text><text x="770" y="405">Fixed</text>
+  </g>
+  <text x="480" y="510" text-anchor="middle" font-size="13" fill="#111111">Illustrative figures for a schematic comparison of three requests.</text>
+</svg>

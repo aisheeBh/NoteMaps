@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Clarity of a zero-shot instruction against consistency of its output</title>
+  <desc>A schematic rising curve on axes running from a vague instruction to a fully specified one and from inconsistent to consistent output, with three labelled stages along the curve.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">Clarity of an instruction and consistency of its output</text>
+  <line x1="120" y1="440" x2="880" y2="440" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="120" y1="440" x2="120" y2="110" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="500" y="485" text-anchor="middle" font-size="18" fill="#111111">Instruction clarity: vague to fully specified</text>
+  <text x="60" y="275" text-anchor="middle" font-size="18" fill="#111111" transform="rotate(-90 60 275)">Output consistency</text>
+  <path d="M150 400 C 300 370, 420 300, 540 240 S 760 150, 850 130" fill="none" stroke="#1F3B5C" stroke-width="4"/>
+  <circle cx="190" cy="392" r="10" fill="#F6CACA" stroke="#8B0000" stroke-width="2"/>
+  <circle cx="520" cy="250" r="10" fill="#FFE6A8" stroke="#7A5200" stroke-width="2"/>
+  <circle cx="800" cy="140" r="10" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="225" y="425" text-anchor="start" font-size="16" fill="#111111">Action undefined</text>
+  <text x="560" y="306" text-anchor="start" font-size="16" fill="#111111">Action and object given</text>
+  <text x="470" y="150" text-anchor="start" font-size="16" fill="#111111">Outcome, form and exit stated</text>
+  <text x="620" y="412" text-anchor="start" font-size="16" fill="#111111">Schematic; not plotted from data.</text>
+</svg>

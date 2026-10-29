@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Anatomy of a prompt template: fixed text, delimited placeholders, delimiters and governing record</title>
+  <desc>A schematic template page with four blocks: fixed text, a placeholder with its type, rule and limit, a delimited area for inserted material, and a record of version, owner and tests. Annotations on the right explain the purpose of each block.</desc>
+  <defs>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#FFE6A8"/><circle cx="5" cy="5" r="1.6" fill="#7A5200"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="50" font-size="22" font-weight="bold" fill="#111111">Anatomy of a prompt template</text>
+  <text x="40" y="80" font-size="15" fill="#111111">Fixed text, delimited placeholders and the rules that govern each.</text>
+
+  <rect x="60" y="110" width="460" height="390" fill="#FFFFFF" stroke="#222222" stroke-width="2"/>
+
+  <rect x="80" y="130" width="420" height="100" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <text x="96" y="158" font-size="16" font-weight="bold" fill="#111111">Fixed text</text>
+  <text x="96" y="184" font-size="14" fill="#111111">The task, the criteria and the output format</text>
+  <text x="96" y="206" font-size="14" fill="#111111">The exact sentence to use for missing information</text>
+
+  <rect x="80" y="250" width="420" height="70" fill="url(#dots)" stroke="#7A5200" stroke-width="2"/>
+  <rect x="96" y="266" width="388" height="38" fill="#FFFFFF" stroke="#7A5200" stroke-width="1"/>
+  <text x="106" y="290" font-size="15" font-weight="bold" fill="#111111">{{project_name}}: type, required, limit</text>
+
+  <rect x="80" y="340" width="420" height="70" fill="#FFFFFF" stroke="#333333" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <text x="96" y="366" font-size="16" font-weight="bold" fill="#111111">Delimited material</text>
+  <text x="96" y="390" font-size="14" fill="#111111">Between the markers; read, not obeyed</text>
+
+  <rect x="80" y="430" width="420" height="50" fill="#E6E6E6" stroke="#666666" stroke-width="1"/>
+  <text x="96" y="460" font-size="15" fill="#111111">Version, owner and test record</text>
+
+  <line x1="500" y1="180" x2="556" y2="180" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="500" y1="285" x2="556" y2="285" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="500" y1="375" x2="556" y2="375" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="500" y1="455" x2="556" y2="455" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <text x="566" y="172" font-size="15" font-weight="bold" fill="#111111">Fixed text</text>
+  <text x="566" y="194" font-size="14" fill="#111111">Changes only when the task changes.</text>
+  <text x="566" y="277" font-size="15" font-weight="bold" fill="#111111">Placeholder</text>
+  <text x="566" y="299" font-size="14" fill="#111111">Each names its type, rule and limit.</text>
+  <text x="566" y="367" font-size="15" font-weight="bold" fill="#111111">Delimiters</text>
+  <text x="566" y="389" font-size="14" fill="#111111">Separate inserted material from instructions.</text>
+  <text x="566" y="447" font-size="15" font-weight="bold" fill="#111111">Record</text>
+  <text x="566" y="469" font-size="14" fill="#111111">Required for every published version.</text>
+
+  <text x="40" y="516" font-size="14" fill="#111111">Schematic example; the placeholder name is illustrative.</text>
+</svg>

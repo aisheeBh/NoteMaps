@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Layers of judgement above the mechanism of prompting</title>
+  <desc>Four nested layers from the model at the centre, through the prompt, the process of testing and recording, to professional judgement on the outside. Schematic.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">Layers of judgement above the mechanism</text>
+  <ellipse cx="480" cy="290" rx="400" ry="200" fill="#F2F2F2" stroke="#555555" stroke-width="2"/>
+  <text x="480" y="132" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Judgement: rigour matched to the cost of error</text>
+  <ellipse cx="480" cy="290" rx="310" ry="155" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="163" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Testing and recording: fixed sets, records</text>
+  <ellipse cx="480" cy="290" rx="220" ry="115" fill="#FFFFFF" stroke="#333333" stroke-width="2"/>
+  <text x="480" y="216" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">The prompt: purpose, material,</text>
+  <text x="480" y="239" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">standard, form, examples, budget</text>
+  <ellipse cx="480" cy="345" rx="120" ry="50" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="340" text-anchor="middle" font-size="18" font-weight="bold" fill="#FFFFFF">The model</text>
+  <text x="480" y="362" text-anchor="middle" font-size="14" fill="#FFFFFF">predicts the next token</text>
+  <text x="480" y="500" text-anchor="middle" font-size="13" fill="#111111">Schematic layering; the outer layers depend on the inner ones.</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Composition of a first test set by kind of case</title>
+  <desc>Three vertical bars showing the number of test items of each kind: typical, edge and awkward. The counts are illustrative for a set of twenty items.</desc>
+  <defs>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#BCD5EE"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1F3B5C" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">A first test set of twenty items, by kind of case</text>
+  <line x1="150" y1="420" x2="810" y2="420" stroke="#222222" stroke-width="2"/>
+  <line x1="150" y1="120" x2="150" y2="420" stroke="#222222" stroke-width="2"/>
+  <text x="120" y="270" text-anchor="middle" font-size="18" fill="#111111" transform="rotate(-90 120 270)">Number of items</text>
+  <rect x="210" y="200" width="150" height="220" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="285" y="186" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">10</text>
+  <text x="285" y="448" text-anchor="middle" font-size="18" fill="#111111">Typical</text>
+  <text x="285" y="472" text-anchor="middle" font-size="14" fill="#111111">normal use</text>
+  <rect x="420" y="290" width="150" height="130" fill="url(#hatch)" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="495" y="276" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">5</text>
+  <text x="495" y="448" text-anchor="middle" font-size="18" fill="#111111">Edge</text>
+  <text x="495" y="472" text-anchor="middle" font-size="14" fill="#111111">at the limits of a rule</text>
+  <rect x="630" y="290" width="150" height="130" fill="#FFFFFF" stroke="#333333" stroke-width="2" stroke-dasharray="10 6"/>
+  <text x="705" y="276" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">5</text>
+  <text x="705" y="448" text-anchor="middle" font-size="18" fill="#111111">Awkward</text>
+  <text x="705" y="472" text-anchor="middle" font-size="14" fill="#111111">unusual form or conflicts</text>
+  <text x="480" y="508" text-anchor="middle" font-size="13" fill="#111111">Illustrative counts for one first set; not a recommended proportion.</text>
+</svg>

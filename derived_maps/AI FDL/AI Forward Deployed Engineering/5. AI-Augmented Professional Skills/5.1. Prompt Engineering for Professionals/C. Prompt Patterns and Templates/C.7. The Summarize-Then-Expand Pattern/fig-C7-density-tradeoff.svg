@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Trade-off between information carried and readability as summary density increases</title>
+  <desc>A schematic chart. As the density of specific facts rises, the information carried by a summary rises steeply at first and then flattens, while readability falls. A shaded band marks the middle range where most readers can use a summary. The chart is schematic and not plotted from a dataset.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="50" font-size="22" font-weight="bold" fill="#111111">Density trades information against readability</text>
+  <text x="40" y="80" font-size="15" fill="#111111">As more specific facts are packed into a summary, its character changes.</text>
+
+  <rect x="380" y="100" width="240" height="340" fill="#F2F2F2" stroke="#777777" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="500" y="122" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">Useful range (schematic)</text>
+
+  <line x1="140" y1="440" x2="860" y2="440" stroke="#111111" stroke-width="2"/>
+  <line x1="140" y1="100" x2="140" y2="440" stroke="#111111" stroke-width="2"/>
+  <text x="140" y="466" font-size="14" fill="#111111">Low density</text>
+  <text x="860" y="466" font-size="14" text-anchor="end" fill="#111111">High density</text>
+  <text x="500" y="500" font-size="16" text-anchor="middle" fill="#111111">Density of specific facts per summary</text>
+  <text transform="translate(62,270) rotate(-90)" font-size="16" text-anchor="middle" fill="#111111">Relative score (schematic)</text>
+
+  <polyline points="140,390 300,320 500,230 700,180 860,160" fill="none" stroke="#111111" stroke-width="3"/>
+  <polyline points="140,160 300,190 500,250 700,330 860,400" fill="none" stroke="#111111" stroke-width="3" stroke-dasharray="10 6"/>
+
+  <text x="640" y="150" font-size="16" font-weight="bold" fill="#111111">Information carried</text>
+  <text x="716" y="316" font-size="16" font-weight="bold" fill="#111111">Readability</text>
+
+  <text x="40" y="516" font-size="14" fill="#111111">Schematic; not plotted from a dataset. Shapes follow the trade-off the study authors described.</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>A single request before and after the instruction-context-format pattern</title>
+  <desc>Two panels. The left panel shows one sentence as the whole prompt, with the missing facts, boundaries and format listed beneath it. The right panel shows the same request divided into three labelled blocks: instruction, context and format. An arrow links the two panels.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="50" font-size="22" font-weight="bold" fill="#111111">One request before and after the pattern</text>
+
+  <rect x="40" y="80" width="390" height="400" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <text x="60" y="114" font-size="18" font-weight="bold" fill="#111111">Before</text>
+  <rect x="60" y="130" width="350" height="134" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="76" y="162" font-size="16" fill="#111111">Write a short note for patients</text>
+  <text x="76" y="188" font-size="16" fill="#111111">about the new car park.</text>
+  <text x="76" y="222" font-size="14" fill="#111111">One sentence holds the task, the facts</text>
+  <text x="76" y="240" font-size="14" fill="#111111">and the format together.</text>
+  <text x="60" y="284" font-size="16" font-weight="bold" fill="#111111">Missing from the prompt</text>
+  <text x="60" y="314" font-size="15" fill="#111111">- No confirmed facts about the site</text>
+  <text x="60" y="342" font-size="15" fill="#111111">- No boundary on dates or charges</text>
+  <text x="60" y="370" font-size="15" fill="#111111">- No headings, order or length limit</text>
+  <text x="60" y="398" font-size="15" fill="#111111">- No wording for unknown details</text>
+
+  <line x1="430" y1="280" x2="526" y2="280" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="530" y="80" width="390" height="400" fill="#FFFFFF" stroke="#222222" stroke-width="2"/>
+  <text x="550" y="114" font-size="18" font-weight="bold" fill="#111111">After</text>
+
+  <rect x="550" y="130" width="350" height="98" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="566" y="160" font-size="16" font-weight="bold" fill="#111111">INSTRUCTION</text>
+  <text x="566" y="186" font-size="14" fill="#111111">Notice for patients; action, audience and</text>
+  <text x="566" y="206" font-size="14" fill="#111111">boundaries on dates and charges stated.</text>
+
+  <rect x="550" y="244" width="350" height="98" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <text x="566" y="274" font-size="16" font-weight="bold" fill="#111111">CONTEXT</text>
+  <text x="566" y="300" font-size="14" fill="#111111">Confirmed facts, provisional facts marked,</text>
+  <text x="566" y="320" font-size="14" fill="#111111">and the known gap about the north entrance.</text>
+
+  <rect x="550" y="358" width="350" height="98" fill="#FFFFFF" stroke="#1E5E24" stroke-width="3"/>
+  <text x="566" y="388" font-size="16" font-weight="bold" fill="#111111">FORMAT</text>
+  <text x="566" y="414" font-size="14" fill="#111111">Four headings in order, word limits under</text>
+  <text x="566" y="434" font-size="14" fill="#111111">each, and exact wording for unknown details.</text>
+
+  <text x="40" y="512" font-size="14" fill="#111111">Schematic of the same request in two forms; the wording is abbreviated.</text>
+</svg>

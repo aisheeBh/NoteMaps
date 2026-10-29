@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Candidate next tokens after one prompt fragment</title>
+  <desc>Horizontal bars show illustrative probabilities for candidate next tokens after the fragment "The case was decided in", with direct value labels.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">Candidate next tokens after one fragment</text>
+  <text x="480" y="90" text-anchor="middle" font-size="18" fill="#111111">Fragment so far: "The case was decided in"</text>
+  <text x="250" y="150" text-anchor="end" font-size="16" fill="#111111">Candidate token</text>
+  <text x="270" y="150" text-anchor="start" font-size="16" fill="#111111">Probability (illustrative)</text>
+  <text x="250" y="200" text-anchor="end" font-size="18" fill="#111111">"1994"</text>
+  <rect x="270" y="178" width="400" height="30" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="682" y="200" text-anchor="start" font-size="16" fill="#111111">0.30</text>
+  <text x="250" y="250" text-anchor="end" font-size="18" fill="#111111">"2011"</text>
+  <rect x="270" y="228" width="300" height="30" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="582" y="250" text-anchor="start" font-size="16" fill="#111111">0.22</text>
+  <text x="250" y="300" text-anchor="end" font-size="18" fill="#111111">"2016"</text>
+  <rect x="270" y="278" width="200" height="30" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="482" y="300" text-anchor="start" font-size="16" fill="#111111">0.15</text>
+  <text x="250" y="350" text-anchor="end" font-size="18" fill="#111111">"the"</text>
+  <rect x="270" y="328" width="110" height="30" fill="#FFFFFF" stroke="#333333" stroke-width="1.5" stroke-dasharray="10 6"/>
+  <text x="392" y="350" text-anchor="start" font-size="16" fill="#111111">0.08</text>
+  <text x="250" y="400" text-anchor="end" font-size="18" fill="#111111">"unclear"</text>
+  <rect x="270" y="378" width="40" height="30" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="322" y="400" text-anchor="start" font-size="16" fill="#111111">0.03</text>
+  <line x1="270" y1="170" x2="270" y2="420" stroke="#333333" stroke-width="2"/>
+  <text x="480" y="462" text-anchor="middle" font-size="16" fill="#111111">The most probable token is not guaranteed to be the true one; probability reflects patterns in text.</text>
+  <text x="480" y="500" text-anchor="middle" font-size="13" fill="#111111">Illustrative probabilities for a simple sentence; not taken from a specific model.</text>
+</svg>

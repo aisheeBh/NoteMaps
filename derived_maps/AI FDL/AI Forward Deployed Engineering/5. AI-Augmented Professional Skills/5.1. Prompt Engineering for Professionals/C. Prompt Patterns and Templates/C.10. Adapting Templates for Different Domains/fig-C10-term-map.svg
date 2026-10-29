@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>A term map showing the same words carrying different meanings in IT operations and in estates</title>
+  <desc>A grid with three terms as rows, severity, workaround and root cause, and two columns giving the meaning of each term in IT operations and in estates. The meanings diverge in each row, so a template copied from one domain to the other can change its meaning without any visible error.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="50" font-size="22" font-weight="bold" fill="#111111">The same word, two meanings</text>
+  <text x="40" y="80" font-size="15" fill="#111111">A term map is built before a template is adapted from one domain to another.</text>
+
+  <rect x="40" y="100" width="210" height="44" fill="#1F3B5C"/>
+  <rect x="250" y="100" width="340" height="44" fill="#1F3B5C"/>
+  <rect x="590" y="100" width="330" height="44" fill="#1F3B5C"/>
+  <text x="56" y="128" font-size="16" font-weight="bold" fill="#FFFFFF">Term</text>
+  <text x="266" y="128" font-size="16" font-weight="bold" fill="#FFFFFF">IT operations meaning</text>
+  <text x="606" y="128" font-size="16" font-weight="bold" fill="#FFFFFF">Estates meaning</text>
+
+  <rect x="40" y="144" width="210" height="100" fill="#F2F2F2" stroke="#333333" stroke-width="1"/>
+  <rect x="250" y="144" width="340" height="100" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <rect x="590" y="144" width="330" height="100" fill="#FFFFFF" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="56" y="184" font-size="18" font-weight="bold" fill="#111111">severity</text>
+  <text x="266" y="178" font-size="15" fill="#111111">Operational impact level for</text>
+  <text x="266" y="200" font-size="15" fill="#111111">a service</text>
+  <text x="606" y="178" font-size="15" fill="#111111">Grade that may affect the care</text>
+  <text x="606" y="200" font-size="15" fill="#111111">or safety of occupants</text>
+
+  <rect x="40" y="250" width="210" height="100" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <rect x="250" y="250" width="340" height="100" fill="#F2F2F2" stroke="#333333" stroke-width="1"/>
+  <rect x="590" y="250" width="330" height="100" fill="#F2F2F2" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="56" y="290" font-size="18" font-weight="bold" fill="#111111">workaround</text>
+  <text x="266" y="284" font-size="15" fill="#111111">Temporary way of restoring</text>
+  <text x="266" y="306" font-size="15" fill="#111111">a service to users</text>
+  <text x="606" y="284" font-size="15" fill="#111111">Temporary measure that may</text>
+  <text x="606" y="306" font-size="15" fill="#111111">leave a hazard in place</text>
+
+  <rect x="40" y="356" width="210" height="100" fill="#F2F2F2" stroke="#333333" stroke-width="1"/>
+  <rect x="250" y="356" width="340" height="100" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <rect x="590" y="356" width="330" height="100" fill="#FFFFFF" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="56" y="396" font-size="18" font-weight="bold" fill="#111111">root cause</text>
+  <text x="266" y="390" font-size="15" fill="#111111">Technical cause found by</text>
+  <text x="266" y="412" font-size="15" fill="#111111">an investigation</text>
+  <text x="606" y="390" font-size="15" fill="#111111">Cause that may include wear,</text>
+  <text x="606" y="412" font-size="15" fill="#111111">design or procedure</text>
+
+  <text x="40" y="500" font-size="15" fill="#111111">Dashed borders mark the meanings that a copied template would silently change.</text>
+  <text x="40" y="522" font-size="14" fill="#111111">Illustrative definitions for the purpose of this comparison.</text>
+</svg>

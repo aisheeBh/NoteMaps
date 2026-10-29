@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Number of library entries by task category</title>
+  <desc>Horizontal bars showing illustrative counts of library entries in four task categories, with direct value labels.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">Library entries by task category</text>
+  <line x1="300" y1="110" x2="300" y2="440" stroke="#222222" stroke-width="2"/>
+  <text x="280" y="162" text-anchor="end" font-size="18" fill="#111111">Reporting</text>
+  <rect x="300" y="140" width="360" height="36" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="672" y="164" text-anchor="start" font-size="16" fill="#111111">6</text>
+  <text x="280" y="242" text-anchor="end" font-size="18" fill="#111111">Client communication</text>
+  <rect x="300" y="220" width="300" height="36" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="612" y="244" text-anchor="start" font-size="16" fill="#111111">5</text>
+  <text x="280" y="322" text-anchor="end" font-size="18" fill="#111111">Analysis</text>
+  <rect x="300" y="300" width="240" height="36" fill="#FFFFFF" stroke="#333333" stroke-width="2" stroke-dasharray="10 6"/>
+  <text x="552" y="324" text-anchor="start" font-size="16" fill="#111111">4</text>
+  <text x="280" y="402" text-anchor="end" font-size="18" fill="#111111">Internal admin</text>
+  <rect x="300" y="380" width="180" height="36" fill="#E6E6E6" stroke="#666666" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <text x="492" y="404" text-anchor="start" font-size="16" fill="#111111">3</text>
+  <text x="480" y="492" text-anchor="middle" font-size="13" fill="#111111">Illustrative counts for one personal library; not a recommended size.</text>
+</svg>

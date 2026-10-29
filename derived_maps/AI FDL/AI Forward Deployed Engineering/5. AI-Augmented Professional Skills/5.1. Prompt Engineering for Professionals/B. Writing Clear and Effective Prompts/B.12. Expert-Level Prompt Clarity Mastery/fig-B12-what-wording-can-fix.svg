@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Sorting a shortfall into what wording can and cannot repair</title>
+<desc>A two-by-two matrix. The horizontal axis asks whether the information the task needs is present in the prompt or material. The vertical axis asks whether the model can perform the operation reliably. Each quadrant names a kind of shortfall and what repairs it. Schematic placement, not a measured result.</desc>
+<text x="30" y="40" font-size="22" fill="#111111">Sorting a shortfall into what wording can and cannot repair</text>
+
+<rect x="150" y="110" width="365" height="160" fill="#F2F2F2" stroke="#555555" stroke-width="1.5"/>
+<rect x="515" y="110" width="365" height="160" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+<rect x="150" y="270" width="365" height="160" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+<rect x="515" y="270" width="365" height="160" fill="#F2F2F2" stroke="#555555" stroke-width="1.5"/>
+
+<text x="170" y="140" font-size="18" font-weight="bold" fill="#111111">Supply what is missing</text>
+<text x="170" y="168" font-size="16" fill="#111111">A house rule the model cannot know</text>
+<text x="170" y="190" font-size="16" fill="#111111">is repaired by stating it or attaching it.</text>
+
+<text x="535" y="140" font-size="18" font-weight="bold" fill="#111111">Wording can usually fix it</text>
+<text x="535" y="168" font-size="16" fill="#111111">The rule is in the material but is</text>
+<text x="535" y="190" font-size="16" fill="#111111">not named in the request; name it.</text>
+
+<text x="170" y="300" font-size="18" font-weight="bold" fill="#111111">Neither wording nor material fixes it</text>
+<text x="170" y="328" font-size="16" fill="#111111">Events after a training cutoff with no</text>
+<text x="170" y="350" font-size="16" fill="#111111">current source; change the task instead.</text>
+
+<text x="535" y="300" font-size="18" font-weight="bold" fill="#111111">Wording cannot create capability</text>
+<text x="535" y="328" font-size="16" fill="#111111">Long multi-step arithmetic the model is</text>
+<text x="535" y="350" font-size="16" fill="#111111">unreliable at; change the design or tool.</text>
+
+<text x="140" y="130" font-size="14" text-anchor="end" fill="#111111">Yes</text>
+<text x="140" y="425" font-size="14" text-anchor="end" fill="#111111">No</text>
+<text x="60" y="270" font-size="14" text-anchor="middle" fill="#111111" transform="rotate(-90 60 270)">Can the model perform the operation reliably?</text>
+
+<text x="150" y="458" font-size="14" fill="#111111">No: absent from prompt and material</text>
+<text x="880" y="458" font-size="14" text-anchor="end" fill="#111111">Yes: present in prompt or material</text>
+<text x="515" y="490" font-size="14" text-anchor="middle" fill="#111111">Is the information the task needs present?</text>
+
+<text x="30" y="516" font-size="14" fill="#111111">Schematic placement of examples, not a measured result.</text>
+</svg>

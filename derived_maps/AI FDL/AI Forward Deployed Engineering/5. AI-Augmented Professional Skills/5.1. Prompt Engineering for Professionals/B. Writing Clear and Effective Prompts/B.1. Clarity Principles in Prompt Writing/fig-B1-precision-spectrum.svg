@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The same request at four points on a precision scale</title>
+  <desc>Four versions of one request, from vague to precise, each paired with the guesses a model must make when it reads it.</desc>
+
+  <text x="480" y="48" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">The same request at four points on a precision scale</text>
+
+  <text x="40" y="96" font-size="16" font-weight="bold" fill="#111111">The request as written</text>
+
+  <!-- Requests -->
+  <text x="140" y="164" text-anchor="middle" font-size="15" fill="#111111">Make this better.</text>
+
+  <text x="360" y="144" text-anchor="middle" font-size="15" fill="#111111">Make it shorter and</text>
+  <text x="360" y="164" text-anchor="middle" font-size="15" fill="#111111">friendlier.</text>
+
+  <text x="580" y="124" text-anchor="middle" font-size="15" fill="#111111">Cut to about 150 words</text>
+  <text x="580" y="144" text-anchor="middle" font-size="15" fill="#111111">for first-time customers</text>
+  <text x="580" y="164" text-anchor="middle" font-size="15" fill="#111111">in plain English.</text>
+
+  <text x="800" y="104" text-anchor="middle" font-size="15" fill="#111111">Cut to 150 words</text>
+  <text x="800" y="124" text-anchor="middle" font-size="15" fill="#111111">for new customers.</text>
+  <text x="800" y="144" text-anchor="middle" font-size="15" fill="#111111">Keep the price, refund</text>
+  <text x="800" y="164" text-anchor="middle" font-size="15" fill="#111111">window and cancellation.</text>
+
+  <!-- Connectors from text to scale -->
+  <line x1="140" y1="172" x2="140" y2="250" stroke="#666666" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <line x1="360" y1="172" x2="360" y2="250" stroke="#666666" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <line x1="580" y1="172" x2="580" y2="250" stroke="#666666" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <line x1="800" y1="172" x2="800" y2="250" stroke="#666666" stroke-width="1.5" stroke-dasharray="2 4"/>
+
+  <!-- Scale -->
+  <line x1="60" y1="260" x2="905" y2="260" stroke="#333333" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <circle cx="140" cy="260" r="8" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+  <circle cx="360" cy="260" r="8" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+  <circle cx="580" cy="260" r="8" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+  <circle cx="800" cy="260" r="8" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+
+  <text x="40" y="292" font-size="16" fill="#111111">Vague</text>
+  <text x="920" y="292" text-anchor="end" font-size="16" fill="#111111">Precise</text>
+
+  <!-- Guesses -->
+  <text x="40" y="336" font-size="16" font-weight="bold" fill="#111111">What the model must guess</text>
+
+  <text x="140" y="362" text-anchor="middle" font-size="15" fill="#111111">Many guesses:</text>
+  <text x="140" y="382" text-anchor="middle" font-size="15" fill="#111111">what counts as better?</text>
+
+  <text x="360" y="362" text-anchor="middle" font-size="15" fill="#111111">How short? Friendlier</text>
+  <text x="360" y="382" text-anchor="middle" font-size="15" fill="#111111">for whom?</text>
+
+  <text x="580" y="362" text-anchor="middle" font-size="15" fill="#111111">Which points to keep</text>
+  <text x="580" y="382" text-anchor="middle" font-size="15" fill="#111111">from the original?</text>
+
+  <text x="800" y="362" text-anchor="middle" font-size="15" fill="#111111">Few guesses are left</text>
+  <text x="800" y="382" text-anchor="middle" font-size="15" fill="#111111">for the reader to make.</text>
+
+  <text x="480" y="480" text-anchor="middle" font-size="14" fill="#111111">Schematic. The four requests are invented examples for illustration.</text>
+</svg>

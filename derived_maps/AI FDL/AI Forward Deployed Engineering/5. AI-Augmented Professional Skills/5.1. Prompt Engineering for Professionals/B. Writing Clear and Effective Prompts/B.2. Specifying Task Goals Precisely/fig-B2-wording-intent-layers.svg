@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The gap between the words of a goal and the intended outcome</title>
+  <desc>Three nested rings: intended outcome outside, stated goal in the middle, literal wording at the centre, with explanations and an illustrative example beside them.</desc>
+
+  <text x="480" y="48" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">The gap between wording and intent</text>
+
+  <!-- Rings -->
+  <circle cx="260" cy="285" r="195" fill="#FFFFFF" stroke="#222222" stroke-width="2"/>
+  <circle cx="260" cy="285" r="130" fill="#F2F2F2" stroke="#222222" stroke-width="2"/>
+  <circle cx="260" cy="285" r="65" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+
+  <text x="260" y="130" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Intended outcome</text>
+  <text x="260" y="188" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Stated goal</text>
+  <text x="260" y="284" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Literal</text>
+  <text x="260" y="304" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">wording</text>
+
+  <!-- Explanations -->
+  <text x="500" y="150" font-size="18" font-weight="bold" fill="#111111">Intended outcome</text>
+  <text x="500" y="176" font-size="16" fill="#111111">What the reader needs in order to act.</text>
+
+  <text x="500" y="230" font-size="18" font-weight="bold" fill="#111111">Stated goal</text>
+  <text x="500" y="256" font-size="16" fill="#111111">What the prompt says, in the words</text>
+  <text x="500" y="278" font-size="16" fill="#111111">the writer chose.</text>
+
+  <text x="500" y="332" font-size="18" font-weight="bold" fill="#111111">Literal wording</text>
+  <text x="500" y="358" font-size="16" fill="#111111">Whatever the output can satisfy while</text>
+  <text x="500" y="380" font-size="16" fill="#111111">missing the other two rings.</text>
+
+  <!-- Example -->
+  <text x="500" y="424" font-size="16" font-weight="bold" fill="#111111">Example (illustrative)</text>
+  <text x="500" y="448" font-size="16" fill="#111111">Goal: “Make the FAQ answers better.”</text>
+  <text x="500" y="470" font-size="16" fill="#111111">Literal output: shorter answers</text>
+  <text x="500" y="492" font-size="16" fill="#111111">that drop the refund warning.</text>
+
+  <text x="480" y="520" text-anchor="middle" font-size="14" fill="#111111">Illustrative layering of one request, not a measurement.</text>
+</svg>

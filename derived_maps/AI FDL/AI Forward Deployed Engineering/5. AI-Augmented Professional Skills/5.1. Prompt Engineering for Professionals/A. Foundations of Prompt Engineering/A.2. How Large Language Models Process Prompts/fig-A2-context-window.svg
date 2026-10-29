@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>A context window holding the prompt and the output</title>
+  <desc>A fixed-length strip divided into the instructions, source material, examples, request and output being generated, with the limit marked at the right-hand end.</desc>
+  <defs>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#BCD5EE"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1F3B5C" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">A context window holding the prompt and the output</text>
+  <rect x="60" y="200" width="150" height="90" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="135" y="238" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Instructions</text>
+  <text x="135" y="262" text-anchor="middle" font-size="14" fill="#FFFFFF">and standard</text>
+  <rect x="210" y="200" width="300" height="90" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="360" y="238" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Source material</text>
+  <text x="360" y="262" text-anchor="middle" font-size="14" fill="#111111">pasted document or extracts</text>
+  <rect x="510" y="200" width="130" height="90" fill="#F2F2F2" stroke="#333333" stroke-width="1.5" stroke-dasharray="10 6"/>
+  <text x="575" y="238" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Examples</text>
+  <text x="575" y="262" text-anchor="middle" font-size="14" fill="#111111">optional</text>
+  <rect x="640" y="200" width="110" height="90" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="695" y="238" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Request</text>
+  <text x="695" y="262" text-anchor="middle" font-size="14" fill="#111111">the question</text>
+  <rect x="750" y="200" width="150" height="90" fill="url(#hatch)" stroke="#1F3B5C" stroke-width="2"/>
+  <rect x="755" y="250" width="140" height="34" fill="#FFFFFF"/>
+  <text x="825" y="238" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Output</text>
+  <text x="825" y="268" text-anchor="middle" font-size="14" fill="#111111">being generated</text>
+  <line x1="60" y1="170" x2="900" y2="170" stroke="#222222" stroke-width="2"/>
+  <line x1="60" y1="162" x2="60" y2="178" stroke="#222222" stroke-width="2"/>
+  <line x1="900" y1="162" x2="900" y2="178" stroke="#222222" stroke-width="2"/>
+  <text x="480" y="150" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">One fixed-length window, measured in tokens</text>
+  <line x1="900" y1="310" x2="900" y2="340" stroke="#222222" stroke-width="2"/>
+  <text x="900" y="366" text-anchor="end" font-size="16" fill="#111111">Window limit</text>
+  <text x="480" y="330" text-anchor="middle" font-size="16" fill="#111111">Text beyond the limit is not seen by the model in that request.</text>
+  <text x="480" y="400" text-anchor="middle" font-size="16" fill="#111111">Output also occupies the window, so a longer answer leaves less room for the material.</text>
+  <rect x="60" y="430" width="840" height="60" fill="#FFFFFF" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="480" y="466" text-anchor="middle" font-size="16" fill="#111111">Segment widths are illustrative. Real limits differ between models and over time.</text>
+  <text x="480" y="520" text-anchor="middle" font-size="13" fill="#111111">Schematic; segment sizes are not measured.</text>
+</svg>

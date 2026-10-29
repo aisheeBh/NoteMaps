@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>A prompt library arranged by task, with risk marked on each entry</title>
+  <desc>Three shelves labelled by task. Each entry is a box with its name and a text label for its risk level. Illustrative entries.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="48" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">A library arranged by task</text>
+  <text x="60" y="110" text-anchor="start" font-size="18" font-weight="bold" fill="#111111">Reporting</text>
+  <line x1="60" y1="122" x2="900" y2="122" stroke="#333333" stroke-width="3"/>
+  <rect x="60" y="134" width="180" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="150" y="166" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Quarterly summary</text>
+  <text x="150" y="190" text-anchor="middle" font-size="14" fill="#111111">High risk</text>
+  <rect x="260" y="134" width="180" height="90" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="350" y="166" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Weekly status</text>
+  <text x="350" y="190" text-anchor="middle" font-size="14" fill="#111111">Routine</text>
+  <rect x="460" y="134" width="180" height="90" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="550" y="166" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Metric definitions</text>
+  <text x="550" y="190" text-anchor="middle" font-size="14" fill="#111111">Routine</text>
+  <text x="60" y="270" text-anchor="start" font-size="18" font-weight="bold" fill="#111111">Client communication</text>
+  <line x1="60" y1="282" x2="900" y2="282" stroke="#333333" stroke-width="3"/>
+  <rect x="60" y="294" width="180" height="90" fill="#F6CACA" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="150" y="326" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Contract follow-up</text>
+  <text x="150" y="350" text-anchor="middle" font-size="14" fill="#111111">High risk</text>
+  <rect x="260" y="294" width="180" height="90" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="350" y="326" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Meeting thank-you</text>
+  <text x="350" y="350" text-anchor="middle" font-size="14" fill="#111111">Routine</text>
+  <rect x="460" y="294" width="180" height="90" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="550" y="326" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Tone check</text>
+  <text x="550" y="350" text-anchor="middle" font-size="14" fill="#111111">Routine</text>
+  <text x="60" y="430" text-anchor="start" font-size="18" font-weight="bold" fill="#111111">Analysis</text>
+  <line x1="60" y1="442" x2="900" y2="442" stroke="#333333" stroke-width="3"/>
+  <rect x="60" y="454" width="180" height="58" fill="#F6CACA" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="150" y="480" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Interview themes</text>
+  <text x="150" y="500" text-anchor="middle" font-size="14" fill="#111111">High risk</text>
+  <rect x="260" y="454" width="180" height="58" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="350" y="480" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Survey coding</text>
+  <text x="350" y="500" text-anchor="middle" font-size="14" fill="#111111">Routine</text>
+  <text x="480" y="530" text-anchor="middle" font-size="13" fill="#111111">Illustrative entries; risk labels show the cost of an error.</text>
+</svg>

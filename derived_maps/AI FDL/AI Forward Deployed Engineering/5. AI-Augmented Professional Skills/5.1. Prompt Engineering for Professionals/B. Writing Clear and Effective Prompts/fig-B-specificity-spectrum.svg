@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>From open wording to checkable wording</title>
+  <desc>A horizontal line runs from open-ended wording on the left to checkable wording on the right, with five example requests placed along it at points that show increasing checkability.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="60" text-anchor="middle" font-size="22" fill="#111111">From open wording to checkable wording</text>
+
+  <line x1="60" y1="280" x2="900" y2="280" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <line x1="160" y1="220" x2="160" y2="270" stroke="#555555" stroke-width="1.5"/>
+  <line x1="500" y1="220" x2="500" y2="270" stroke="#555555" stroke-width="1.5"/>
+  <line x1="820" y1="220" x2="820" y2="270" stroke="#555555" stroke-width="1.5"/>
+  <line x1="330" y1="289" x2="330" y2="304" stroke="#555555" stroke-width="1.5"/>
+  <line x1="670" y1="289" x2="670" y2="304" stroke="#555555" stroke-width="1.5"/>
+
+  <circle cx="160" cy="280" r="9" fill="#1F3B5C"/>
+  <circle cx="330" cy="280" r="9" fill="#1F3B5C"/>
+  <circle cx="500" cy="280" r="9" fill="#1F3B5C"/>
+  <circle cx="670" cy="280" r="9" fill="#1F3B5C"/>
+  <circle cx="820" cy="280" r="9" fill="#1F3B5C"/>
+
+  <text x="160" y="190" text-anchor="middle" font-size="15" fill="#111111">Make this better</text>
+  <text x="160" y="210" text-anchor="middle" font-size="15" fill="#111111">no criterion stated</text>
+
+  <text x="500" y="190" text-anchor="middle" font-size="15" fill="#111111">Cut to about 120</text>
+  <text x="500" y="210" text-anchor="middle" font-size="15" fill="#111111">words, one limit</text>
+
+  <text x="820" y="190" text-anchor="middle" font-size="15" fill="#111111">List each changed</text>
+  <text x="820" y="210" text-anchor="middle" font-size="15" fill="#111111">clause with its date</text>
+
+  <text x="330" y="325" text-anchor="middle" font-size="15" fill="#111111">Make it shorter</text>
+  <text x="330" y="345" text-anchor="middle" font-size="15" fill="#111111">no number or unit</text>
+
+  <text x="670" y="325" text-anchor="middle" font-size="15" fill="#111111">Cut to 120 words,</text>
+  <text x="670" y="345" text-anchor="middle" font-size="15" fill="#111111">keep the four dates</text>
+
+  <text x="60" y="400" text-anchor="start" font-size="16" fill="#111111">Open to interpretation</text>
+  <text x="900" y="400" text-anchor="end" font-size="16" fill="#111111">Checkable by a reader</text>
+
+  <text x="480" y="470" text-anchor="middle" font-size="14" fill="#111111">Illustrative examples; positions along the line are judgements, not measurements.</text>
+</svg>
