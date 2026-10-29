@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Three patterns for combining roles in one prompt</title>
+  <desc>Schematic comparison of three patterns. Left: one role with several lenses feeding a single reply. Middle: a prompt with two labelled parallel role sections that join into one combined reply. Right: a sequence of drafter, reviewer and editor steps ending in a final text. Schematic; not a ranking of quality.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+
+  <text x="480" y="40" font-size="24" fill="#111111" text-anchor="middle" font-weight="bold">Three patterns for combining roles</text>
+  <text x="480" y="66" font-size="16" fill="#111111" text-anchor="middle">Each pattern trades visibility against cost and control</text>
+
+  <!-- column headings -->
+  <text x="170" y="114" font-size="17" fill="#111111" text-anchor="middle" font-weight="bold">One role, several lenses</text>
+  <text x="480" y="114" font-size="17" fill="#111111" text-anchor="middle" font-weight="bold">Parallel roles</text>
+  <text x="790" y="114" font-size="17" fill="#111111" text-anchor="middle" font-weight="bold">Sequential roles</text>
+
+  <!-- A: one role with lenses -->
+  <rect x="60" y="140" width="220" height="50" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="170" y="170" font-size="16" fill="#FFFFFF" text-anchor="middle">Benefits officer</text>
+  <line x1="170" y1="190" x2="170" y2="208" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="80" y="210" width="180" height="30" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="1.5"/>
+  <text x="170" y="230" font-size="14" fill="#111111" text-anchor="middle">Applicant's view</text>
+  <rect x="80" y="250" width="180" height="30" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="1.5"/>
+  <text x="170" y="270" font-size="14" fill="#111111" text-anchor="middle">Council's view</text>
+  <rect x="80" y="290" width="180" height="30" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="1.5"/>
+  <text x="170" y="310" font-size="14" fill="#111111" text-anchor="middle">Plain English</text>
+  <line x1="170" y1="322" x2="170" y2="350" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="60" y="352" width="220" height="40" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="170" y="377" font-size="16" fill="#111111" text-anchor="middle">One reply</text>
+
+  <!-- B: parallel roles -->
+  <rect x="380" y="140" width="200" height="50" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="480" y="170" font-size="15" fill="#FFFFFF" text-anchor="middle">Prompt with two roles</text>
+  <line x1="430" y1="190" x2="426" y2="228" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="530" y1="190" x2="534" y2="228" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="380" y="230" width="92" height="56" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="426" y="263" font-size="15" fill="#111111" text-anchor="middle">Reviewer</text>
+  <rect x="488" y="230" width="92" height="56" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="534" y="263" font-size="15" fill="#111111" text-anchor="middle">Editor</text>
+  <line x1="426" y1="288" x2="448" y2="342" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="534" y1="288" x2="512" y2="342" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="380" y="344" width="200" height="40" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480" y="369" font-size="15" fill="#111111" text-anchor="middle">Combined reply, labelled</text>
+
+  <!-- C: sequential roles -->
+  <rect x="680" y="140" width="220" height="44" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="790" y="167" font-size="16" fill="#111111" text-anchor="middle">Drafter</text>
+  <line x1="790" y1="184" x2="790" y2="210" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="680" y="212" width="220" height="44" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="790" y="239" font-size="16" fill="#111111" text-anchor="middle">Reviewer</text>
+  <line x1="790" y1="256" x2="790" y2="282" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="680" y="284" width="220" height="44" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="790" y="311" font-size="16" fill="#111111" text-anchor="middle">Editor</text>
+  <line x1="790" y1="328" x2="790" y2="354" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="680" y="356" width="220" height="40" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2.5"/>
+  <text x="790" y="381" font-size="16" fill="#111111" text-anchor="middle">Final text</text>
+
+  <!-- captions -->
+  <g font-size="15" fill="#111111" text-anchor="middle">
+    <text x="170" y="430">One pass;</text>
+    <text x="170" y="450">lenses can blur</text>
+    <text x="480" y="430">Parts stay visible;</text>
+    <text x="480" y="450">the join is unchecked</text>
+    <text x="790" y="430">Each step inspectable;</text>
+    <text x="790" y="450">errors can pass forward</text>
+  </g>
+
+  <text x="40" y="514" font-size="14" fill="#111111">Schematic of three patterns; not a ranking of their quality.</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<title>Per-chunk extraction with a shared glossary</title>
+<desc>Each chunk is processed by the same extraction prompt with a short shared glossary; the outputs are then merged into one record set by code.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<rect x="60" y="80" width="300" height="90" rx="8" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+<text x="210.0" y="108.7" font-size="17" text-anchor="middle" fill="#FFFFFF">Shared glossary</text>
+<text x="210.0" y="130.7" font-size="17" text-anchor="middle" fill="#FFFFFF">defined terms and names</text>
+<text x="210.0" y="152.7" font-size="17" text-anchor="middle" fill="#FFFFFF">kept short</text>
+<rect x="60" y="200" width="300" height="70" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="210.0" y="240.3" font-size="16" text-anchor="middle" fill="#111111">Chunk 1 with glossary</text>
+<line x1="360" y1="235" x2="480" y2="235" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="480" y="200" width="260" height="70" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="610.0" y="230.0" font-size="15" text-anchor="middle" fill="#111111">Records from chunk 1</text>
+<text x="610.0" y="250.0" font-size="15" text-anchor="middle" fill="#111111">each with section range</text>
+<rect x="60" y="300" width="300" height="70" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="210.0" y="340.3" font-size="16" text-anchor="middle" fill="#111111">Chunk 2 with glossary</text>
+<line x1="360" y1="335" x2="480" y2="335" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="480" y="300" width="260" height="70" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="610.0" y="330.0" font-size="15" text-anchor="middle" fill="#111111">Records from chunk 2</text>
+<text x="610.0" y="350.0" font-size="15" text-anchor="middle" fill="#111111">each with section range</text>
+<rect x="60" y="400" width="300" height="70" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="210.0" y="440.3" font-size="16" text-anchor="middle" fill="#111111">Chunk 3 with glossary</text>
+<line x1="360" y1="435" x2="480" y2="435" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="480" y="400" width="260" height="70" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="610.0" y="430.0" font-size="15" text-anchor="middle" fill="#111111">Records from chunk 3</text>
+<text x="610.0" y="450.0" font-size="15" text-anchor="middle" fill="#111111">each with section range</text>
+<line x1="210" y1="170" x2="210" y2="200" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="780" y="200" width="140" height="270" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="850.0" y="311.2" font-size="14" text-anchor="middle" fill="#111111">Merge in code</text>
+<text x="850.0" y="330.2" font-size="14" text-anchor="middle" fill="#111111">remove duplicates</text>
+<text x="850.0" y="349.2" font-size="14" text-anchor="middle" fill="#111111">reconcile names</text>
+<text x="850.0" y="368.2" font-size="14" text-anchor="middle" fill="#111111">flag conflicts</text>
+<line x1="740" y1="235" x2="780" y2="335" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="740" y1="335" x2="780" y2="335" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="740" y1="435" x2="780" y2="335" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="60" y="500" font-size="16" font-weight="normal" text-anchor="start" fill="#111111">The glossary is the only shared context each chunk receives.</text>
+<text x="40" y="515" font-size="14" fill="#333333">Schematic of the map-and-merge pattern.</text>
+</svg>

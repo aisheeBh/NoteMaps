@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>The same role with and without supplied passages</title>
+  <desc>Schematic comparison of two prompts with the same role. The left prompt gives the role alone and produces an unsupported citation. The right prompt adds supplied passages, a quotation requirement and an abstention rule. The wording and the reply are illustrative; the figure is not drawn from a study.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="22" fill="#111111">The same role, with and without supplied passages</text>
+
+  <rect x="40" y="90" width="420" height="340" fill="#FFFFFF" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <rect x="40" y="90" width="420" height="44" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="60" y="119" font-size="18" font-weight="bold" fill="#111111">Role alone</text>
+  <text x="60" y="160" font-size="15" fill="#111111">Role: consultant physician.</text>
+  <text x="60" y="186" font-size="15" fill="#111111">Task: summarise the evidence for early</text>
+  <text x="60" y="212" font-size="15" fill="#111111">mobilisation after surgery, citing trials.</text>
+  <text x="60" y="264" font-size="15" font-weight="bold" fill="#111111">Reply (illustrative):</text>
+  <text x="60" y="290" font-size="15" fill="#111111">'As Hallett and Lowe (2019) showed, early</text>
+  <text x="60" y="316" font-size="15" fill="#111111">mobilisation is safer.'</text>
+  <text x="60" y="366" font-size="15" fill="#8B0000">The cited study is not in the source pack</text>
+  <text x="60" y="390" font-size="15" fill="#8B0000">and could not be found in any check.</text>
+
+  <rect x="500" y="90" width="420" height="340" fill="#FFFFFF" stroke="#1E5E24" stroke-width="3"/>
+  <rect x="500" y="90" width="420" height="44" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="520" y="119" font-size="18" font-weight="bold" fill="#111111">Role with supplied passages</text>
+  <text x="520" y="160" font-size="15" fill="#111111">Role: consultant physician, for register.</text>
+  <text x="520" y="186" font-size="15" fill="#111111">Use only the passages in the source pack.</text>
+  <text x="520" y="212" font-size="15" fill="#111111">Quote each claim with its location. If the</text>
+  <text x="520" y="238" font-size="15" fill="#111111">pack does not cover a point, say so and</text>
+  <text x="520" y="264" font-size="15" fill="#111111">name the next step.</text>
+  <text x="520" y="314" font-size="15" font-weight="bold" fill="#111111">Reply (illustrative):</text>
+  <text x="520" y="340" font-size="15" fill="#111111">'The pack does not include trial evidence on</text>
+  <text x="520" y="366" font-size="15" fill="#111111">this point. Route the question to the clinical lead.'</text>
+
+  <line x1="466" y1="260" x2="494" y2="260" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="480" y="470" text-anchor="middle" font-size="16" fill="#111111">Same role, same question; only the material and the rule differ</text>
+  <text x="480" y="508" text-anchor="middle" font-size="14" fill="#111111">Illustrative wording; schematic comparison, not drawn from a study.</text>
+</svg>

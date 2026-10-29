@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Three reported gains judged against zero and a minimum worth keeping</title>
+  <desc>Three rows show an average gain as a diamond and its interval across inputs as a horizontal bar. Row A's interval crosses zero. Row B's interval clears zero but its lower end falls below a dashed minimum of 0.5. Row C's interval clears the minimum. Schematic; the values are illustrative.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+
+  <text x="480" y="40" font-size="22" fill="#111111" text-anchor="middle">When a persona gain is reliable enough to keep</text>
+  <text x="480" y="72" font-size="15" fill="#111111" text-anchor="middle">Diamond: average gain. Bar: interval across inputs. Scale: gain in points.</text>
+
+  <!-- reference lines -->
+  <line x1="520" y1="120" x2="520" y2="470" stroke="#333333" stroke-width="2"/>
+  <text x="526" y="120" font-size="14" fill="#111111">zero gain</text>
+  <line x1="670" y1="120" x2="670" y2="470" stroke="#333333" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="676" y="136" font-size="14" fill="#111111">minimum worth keeping (0.5)</text>
+
+  <!-- axis -->
+  <line x1="220" y1="470" x2="820" y2="470" stroke="#333333" stroke-width="1.5"/>
+  <line x1="220" y1="470" x2="220" y2="476" stroke="#333333" stroke-width="1.5"/>
+  <line x1="370" y1="470" x2="370" y2="476" stroke="#333333" stroke-width="1.5"/>
+  <line x1="520" y1="470" x2="520" y2="476" stroke="#333333" stroke-width="1.5"/>
+  <line x1="670" y1="470" x2="670" y2="476" stroke="#333333" stroke-width="1.5"/>
+  <line x1="820" y1="470" x2="820" y2="476" stroke="#333333" stroke-width="1.5"/>
+  <text x="220" y="494" font-size="15" fill="#111111" text-anchor="middle">-1</text>
+  <text x="370" y="494" font-size="15" fill="#111111" text-anchor="middle">-0.5</text>
+  <text x="520" y="494" font-size="15" fill="#111111" text-anchor="middle">0</text>
+  <text x="670" y="494" font-size="15" fill="#111111" text-anchor="middle">0.5</text>
+  <text x="820" y="494" font-size="15" fill="#111111" text-anchor="middle">1</text>
+  <text x="520" y="515" font-size="15" fill="#111111" text-anchor="middle">Average gain in points (persona minus baseline)</text>
+
+  <!-- Row A: mean 0.4, interval -0.1 to 0.9 -->
+  <text x="40" y="180" font-size="16" fill="#111111">A. Interval crosses zero</text>
+  <text x="40" y="202" font-size="14" fill="#111111">Mean +0.4</text>
+  <text x="40" y="222" font-size="14" fill="#111111">Interval -0.1 to +0.9</text>
+  <line x1="490" y1="190" x2="790" y2="190" stroke="#333333" stroke-width="4"/>
+  <line x1="490" y1="180" x2="490" y2="200" stroke="#333333" stroke-width="3"/>
+  <line x1="790" y1="180" x2="790" y2="200" stroke="#333333" stroke-width="3"/>
+  <polygon points="640,180 650,190 640,200 630,190" fill="#1F3B5C" stroke="#000000" stroke-width="1"/>
+  <rect x="362" y="217" width="316" height="22" fill="#FFFFFF"/>
+  <text x="520" y="233" font-size="15" fill="#111111" text-anchor="middle">Not reliable: the interval includes zero</text>
+
+  <!-- Row B: mean 0.6, interval 0.2 to 1.0 -->
+  <text x="40" y="300" font-size="16" fill="#111111">B. Clears zero, not the minimum</text>
+  <text x="40" y="322" font-size="14" fill="#111111">Mean +0.6</text>
+  <text x="40" y="342" font-size="14" fill="#111111">Interval +0.2 to +1.0</text>
+  <line x1="580" y1="310" x2="820" y2="310" stroke="#333333" stroke-width="4" stroke-dasharray="10 5"/>
+  <line x1="580" y1="300" x2="580" y2="320" stroke="#333333" stroke-width="3"/>
+  <line x1="820" y1="300" x2="820" y2="320" stroke="#333333" stroke-width="3"/>
+  <polygon points="700,300 710,310 700,320 690,310" fill="#1F3B5C" stroke="#000000" stroke-width="1"/>
+  <rect x="322" y="337" width="396" height="22" fill="#FFFFFF"/>
+  <text x="520" y="353" font-size="15" fill="#111111" text-anchor="middle">Positive, but the lower end falls below the minimum</text>
+
+  <!-- Row C: mean 0.8, interval 0.6 to 1.0 -->
+  <text x="40" y="410" font-size="16" fill="#111111">C. Clears the minimum</text>
+  <text x="40" y="432" font-size="14" fill="#111111">Mean +0.8</text>
+  <text x="40" y="452" font-size="14" fill="#111111">Interval +0.6 to +1.0</text>
+  <line x1="700" y1="420" x2="820" y2="420" stroke="#1F3B5C" stroke-width="6"/>
+  <line x1="700" y1="410" x2="700" y2="430" stroke="#1F3B5C" stroke-width="3"/>
+  <line x1="820" y1="410" x2="820" y2="430" stroke="#1F3B5C" stroke-width="3"/>
+  <polygon points="760,410 770,420 760,430 750,420" fill="#1F3B5C" stroke="#000000" stroke-width="1"/>
+  <rect x="352" y="443" width="336" height="22" fill="#FFFFFF"/>
+  <text x="520" y="459" font-size="15" fill="#111111" text-anchor="middle">Keep, if holdout and group checks also pass</text>
+
+  <text x="480" y="533" font-size="13" fill="#111111" text-anchor="middle">Schematic; the values are illustrative and not plotted from a single dataset.</text>
+</svg>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Context contracts for each component with declared failure behaviour</title>
+  <desc>A table with one row per component: source, selector, preparer, assembler and recorder. Columns give what the component accepts, what it guarantees, and what it does when it cannot comply. Schematic layout.</desc>
+  <defs>
+    <pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#F6CACA"/><path d="M0 5H10" stroke="#8B0000" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="46" text-anchor="middle" font-size="24" fill="#111111">Context contracts</text>
+  <text x="480" y="74" text-anchor="middle" font-size="16" fill="#111111">What each component promises, and what it declares when it cannot</text>
+
+  <!-- header row -->
+  <rect x="40" y="100" width="170" height="44" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <rect x="210" y="100" width="240" height="44" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <rect x="450" y="100" width="240" height="44" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <rect x="690" y="100" width="230" height="44" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <g font-size="15" fill="#FFFFFF">
+    <text x="55" y="128">Component</text>
+    <text x="225" y="128">Accepts</text>
+    <text x="465" y="128">Guarantees</text>
+    <text x="705" y="128">Declares when it cannot comply</text>
+  </g>
+
+  <!-- rows -->
+  <rect x="40" y="144" width="170" height="64" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="1.5"/>
+  <rect x="210" y="144" width="240" height="64" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="450" y="144" width="240" height="64" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="690" y="144" width="230" height="64" fill="#FBEAEA" stroke="#8B0000" stroke-width="1.5"/>
+  <g font-size="14" fill="#111111">
+    <text x="55" y="170">Source</text>
+    <text x="225" y="170">Query by key</text>
+    <text x="465" y="170">Records with version and time</text>
+    <text x="705" y="170">Unavailable, or stale beyond limit</text>
+  </g>
+
+  <rect x="40" y="208" width="170" height="64" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="1.5"/>
+  <rect x="210" y="208" width="240" height="64" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="450" y="208" width="240" height="64" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="690" y="208" width="230" height="64" fill="#FBEAEA" stroke="#8B0000" stroke-width="1.5"/>
+  <g font-size="14" fill="#111111">
+    <text x="55" y="234">Selector</text>
+    <text x="225" y="234">Question and a bound of N items</text>
+    <text x="465" y="234">Up to N items, each with a reason</text>
+    <text x="705" y="234">Returns nothing, with the reason</text>
+  </g>
+
+  <rect x="40" y="272" width="170" height="64" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="1.5"/>
+  <rect x="210" y="272" width="240" height="64" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="450" y="272" width="240" height="64" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="690" y="272" width="230" height="64" fill="#FBEAEA" stroke="#8B0000" stroke-width="1.5"/>
+  <g font-size="14" fill="#111111">
+    <text x="55" y="298">Preparer</text>
+    <text x="225" y="298">Items in the agreed form</text>
+    <text x="465" y="298">Agreed form; marked if altered</text>
+    <text x="705" y="298">Flags the item as unconverted</text>
+  </g>
+
+  <rect x="40" y="336" width="170" height="64" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="1.5"/>
+  <rect x="210" y="336" width="240" height="64" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="450" y="336" width="240" height="64" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="690" y="336" width="230" height="64" fill="#FBEAEA" stroke="#8B0000" stroke-width="1.5"/>
+  <g font-size="14" fill="#111111">
+    <text x="55" y="362">Assembler</text>
+    <text x="225" y="362">Items, slots and a budget</text>
+    <text x="465" y="362">Governing items in reserved slots</text>
+    <text x="705" y="362">States each omission</text>
+  </g>
+
+  <rect x="40" y="400" width="170" height="64" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="1.5"/>
+  <rect x="210" y="400" width="240" height="64" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="450" y="400" width="240" height="64" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="690" y="400" width="230" height="64" fill="#FBEAEA" stroke="#8B0000" stroke-width="1.5"/>
+  <g font-size="14" fill="#111111">
+    <text x="55" y="426">Recorder</text>
+    <text x="225" y="426">The exact request and output</text>
+    <text x="465" y="426">Reproducible; access governed</text>
+    <text x="705" y="426">Writes a failure record</text>
+  </g>
+
+  <text x="40" y="500" font-size="13" fill="#111111">Schematic layout; the entries are examples of the kind of obligation each component can declare.</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<title>Least-privilege access for each tool</title>
+<desc>Each tool is granted only the actions one stage needs, with read access separated from write access, and every write requires an approved run.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="60" y="90" font-size="17" font-weight="bold" text-anchor="start" fill="#111111">Stage</text>
+<text x="330" y="90" font-size="17" font-weight="bold" text-anchor="start" fill="#111111">Allowed</text>
+<text x="640" y="90" font-size="17" font-weight="bold" text-anchor="start" fill="#111111">Not allowed</text>
+<rect x="60" y="110" width="230" height="90" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="175.0" y="160.7" font-size="17" text-anchor="middle" fill="#111111">Lookup stage</text>
+<rect x="330" y="110" width="280" height="90" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="470.0" y="160.3" font-size="16" text-anchor="middle" fill="#111111">read-only access to one table</text>
+<rect x="640" y="110" width="280" height="90" rx="8" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="780.0" y="160.3" font-size="16" text-anchor="middle" fill="#222222">no write, no export</text>
+<rect x="60" y="230" width="230" height="90" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="175.0" y="280.7" font-size="17" text-anchor="middle" fill="#111111">Drafting stage</text>
+<rect x="330" y="230" width="280" height="90" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="470.0" y="280.3" font-size="16" text-anchor="middle" fill="#111111">read the documents named in the run</text>
+<rect x="640" y="230" width="280" height="90" rx="8" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="780.0" y="280.3" font-size="16" text-anchor="middle" fill="#222222">no access to other clients</text>
+<rect x="60" y="350" width="230" height="90" rx="8" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="175.0" y="400.7" font-size="17" text-anchor="middle" fill="#111111">Update stage</text>
+<rect x="330" y="350" width="280" height="90" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="470.0" y="400.3" font-size="16" text-anchor="middle" fill="#111111">write one field after approval</text>
+<rect x="640" y="350" width="280" height="90" rx="8" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="780.0" y="400.3" font-size="16" text-anchor="middle" fill="#222222">only after a human approval record</text>
+<text x="60" y="480" font-size="16" font-weight="normal" text-anchor="start" fill="#111111">Permissions belong to the stage, not to the model's own request.</text>
+<text x="40" y="515" font-size="14" fill="#333333">Schematic; the stage names are illustrative.</text>
+</svg>

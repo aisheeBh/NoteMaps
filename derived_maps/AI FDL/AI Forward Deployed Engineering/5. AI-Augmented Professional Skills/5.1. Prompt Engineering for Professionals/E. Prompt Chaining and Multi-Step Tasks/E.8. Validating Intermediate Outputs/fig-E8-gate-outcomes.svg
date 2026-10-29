@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<title>A gate with three outcomes</title>
+<desc>A validation gate returns pass, pass with a flag, or block, each with its own effect on the next stage and on the reviewer.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<rect x="60" y="210" width="220" height="110" rx="8" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+<text x="170.0" y="259.7" font-size="17" text-anchor="middle" fill="#FFFFFF">Validation gate</text>
+<text x="170.0" y="281.7" font-size="17" text-anchor="middle" fill="#FFFFFF">rules applied in order</text>
+<line x1="280" y1="265" x2="400" y2="110" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="330" y="170" font-size="14" text-anchor="middle" fill="#111111"><tspan fill="#111111" stroke="#FFFFFF" stroke-width="5" paint-order="stroke">pass</tspan></text>
+<line x1="280" y1="265" x2="400" y2="265" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="340" y="252" font-size="14" text-anchor="middle" fill="#111111"><tspan fill="#111111" stroke="#FFFFFF" stroke-width="5" paint-order="stroke">pass with flag</tspan></text>
+<line x1="280" y1="265" x2="400" y2="420" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="330" y="355" font-size="14" text-anchor="middle" fill="#111111"><tspan fill="#111111" stroke="#FFFFFF" stroke-width="5" paint-order="stroke">block</tspan></text>
+<rect x="400" y="70" width="500" height="90" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="650.0" y="109.8" font-size="16" text-anchor="middle" fill="#111111">Pass: next stage receives the record</text>
+<text x="650.0" y="130.8" font-size="16" text-anchor="middle" fill="#111111">no change to the record, status ok</text>
+<rect x="400" y="225" width="500" height="90" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="650.0" y="264.8" font-size="16" text-anchor="middle" fill="#111111">Pass with flag: next stage receives it</text>
+<text x="650.0" y="285.8" font-size="16" text-anchor="middle" fill="#111111">flag travels with the value</text>
+<rect x="400" y="380" width="500" height="90" rx="8" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="650.0" y="419.8" font-size="16" text-anchor="middle" fill="#111111">Block: the record stops here</text>
+<text x="650.0" y="440.8" font-size="16" text-anchor="middle" fill="#111111">a person decides, reason logged</text>
+<text x="40" y="515" font-size="14" fill="#333333">Schematic of gate design; not measured.</text>
+</svg>

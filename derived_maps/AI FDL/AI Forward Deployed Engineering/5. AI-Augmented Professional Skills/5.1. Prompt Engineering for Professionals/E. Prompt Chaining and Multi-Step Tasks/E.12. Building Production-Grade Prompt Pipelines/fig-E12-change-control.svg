@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<title>Change control for a prompt or model change</title>
+<desc>A change to a prompt, schema or model follows a fixed path: it is proposed, re-tested on the saved set, compared per stratum, approved and released with a rollback version kept.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<rect x="40" y="200" width="150" height="110" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="115.0" y="249.8" font-size="16" text-anchor="middle" fill="#111111">Propose</text>
+<text x="115.0" y="270.8" font-size="16" text-anchor="middle" fill="#111111">change</text>
+<line x1="190" y1="255" x2="224" y2="255" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="224" y="200" width="150" height="110" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="299.0" y="249.8" font-size="16" text-anchor="middle" fill="#111111">Re-run</text>
+<text x="299.0" y="270.8" font-size="16" text-anchor="middle" fill="#111111">saved set</text>
+<line x1="374" y1="255" x2="408" y2="255" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="408" y="200" width="150" height="110" rx="8" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="483.0" y="249.8" font-size="16" text-anchor="middle" fill="#111111">Compare per</text>
+<text x="483.0" y="270.8" font-size="16" text-anchor="middle" fill="#111111">stratum</text>
+<line x1="558" y1="255" x2="592" y2="255" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="592" y="200" width="150" height="110" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="667.0" y="249.8" font-size="16" text-anchor="middle" fill="#111111">Approve</text>
+<text x="667.0" y="270.8" font-size="16" text-anchor="middle" fill="#111111">by owner</text>
+<line x1="742" y1="255" x2="776" y2="255" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="776" y="200" width="150" height="110" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="851.0" y="249.8" font-size="16" text-anchor="middle" fill="#111111">Release, keep</text>
+<text x="851.0" y="270.8" font-size="16" text-anchor="middle" fill="#111111">rollback</text>
+<rect x="40" y="380" width="420" height="90" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="250.0" y="420.0" font-size="15" text-anchor="middle" fill="#111111">Rollback: the previous version and its</text>
+<text x="250.0" y="440.0" font-size="15" text-anchor="middle" fill="#111111">test results stay available for a defined period</text>
+<rect x="500" y="380" width="420" height="90" rx="8" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="710.0" y="420.0" font-size="15" text-anchor="middle" fill="#111111">Stop: any stratum worse than its limit</text>
+<text x="710.0" y="440.0" font-size="15" text-anchor="middle" fill="#111111">returns the change to its proposer</text>
+<text x="40" y="515" font-size="14" fill="#333333">Schematic of a release path, not a particular tool.</text>
+</svg>

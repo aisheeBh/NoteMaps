@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Two requests with the same question and different context</title>
+  <desc>Two stacked bars of illustrative proportions. Request A includes a large share of unrelated material, shown with hatching. Request B includes only the current policy, the instructions and the message. Schematic proportions; not measured.</desc>
+  <defs>
+    <pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#F6CACA"/><path d="M0 5H10" stroke="#8B0000" stroke-width="1"/>
+    </pattern>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#FFFFFF"/><line x1="0" y1="0" x2="0" y2="8" stroke="#666666" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="52" text-anchor="middle" font-size="24" fill="#111111">Same question, different context</text>
+  <text x="480" y="80" text-anchor="middle" font-size="16" fill="#111111">Question: can we accept a 60-day payment term?</text>
+
+  <!-- Request A -->
+  <text x="60" y="150" font-size="18" fill="#111111">Request A</text>
+  <rect x="60" y="165" width="90" height="70" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <rect x="150" y="165" width="70" height="70" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <rect x="220" y="165" width="150" height="70" fill="url(#hatch)" stroke="#333333" stroke-width="1.5"/>
+  <rect x="370" y="165" width="260" height="70" fill="url(#hatch)" stroke="#333333" stroke-width="1.5"/>
+  <rect x="630" y="165" width="150" height="70" fill="url(#lines)" stroke="#8B0000" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <text x="60" y="258" font-size="15" fill="#111111">Instructions</text>
+  <text x="150" y="258" font-size="15" fill="#111111">Message</text>
+  <text x="220" y="258" font-size="15" fill="#111111">Unrelated contracts</text>
+  <text x="370" y="258" font-size="15" fill="#111111">Correspondence from other suppliers</text>
+  <text x="630" y="258" font-size="15" fill="#111111">Superseded policy</text>
+
+  <!-- Request B -->
+  <text x="60" y="350" font-size="18" fill="#111111">Request B</text>
+  <rect x="60" y="365" width="90" height="70" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <rect x="150" y="365" width="70" height="70" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <rect x="220" y="365" width="410" height="70" fill="#FFFFFF" stroke="#1E5E24" stroke-width="3"/>
+  <text x="60" y="458" font-size="15" fill="#111111">Instructions</text>
+  <text x="150" y="458" font-size="15" fill="#111111">Message</text>
+  <text x="220" y="458" font-size="15" fill="#111111">Current policy and the liability annex</text>
+
+  <text x="60" y="510" font-size="13" fill="#111111">Schematic proportions; not measured. Hatched and striped blocks are material that does not bear on the answer.</text>
+</svg>

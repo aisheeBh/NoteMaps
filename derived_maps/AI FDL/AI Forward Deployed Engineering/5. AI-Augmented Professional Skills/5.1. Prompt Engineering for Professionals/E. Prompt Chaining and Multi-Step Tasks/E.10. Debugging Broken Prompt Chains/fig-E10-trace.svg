@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<title>A trace of one run, stage by stage</title>
+<desc>Each stage of a run is a lane showing its status, with the first failing stage marked; the view shows where a failure began rather than where it was noticed.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="60" y="95" font-size="18" font-weight="bold" text-anchor="start" fill="#111111">Run 2025-03-14-0412, stage by stage (schematic)</text>
+<text x="60" y="159" font-size="16" font-weight="bold" text-anchor="start" fill="#111111">1 Intake</text>
+<rect x="210" y="125" width="210" height="50" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="315.0" y="155.3" font-size="16" text-anchor="middle" fill="#111111">ok</text>
+<text x="440" y="159" font-size="16" font-weight="normal" text-anchor="start" fill="#111111">passed</text>
+<text x="60" y="221" font-size="16" font-weight="bold" text-anchor="start" fill="#111111">2 Extract</text>
+<rect x="210" y="187" width="210" height="50" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="315.0" y="217.3" font-size="16" text-anchor="middle" fill="#111111">ok</text>
+<text x="440" y="221" font-size="16" font-weight="normal" text-anchor="start" fill="#111111">passed</text>
+<text x="60" y="283" font-size="16" font-weight="bold" text-anchor="start" fill="#111111">3 Date check</text>
+<rect x="210" y="249" width="210" height="50" rx="8" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="315.0" y="279.3" font-size="16" text-anchor="middle" fill="#111111">fault</text>
+<text x="440" y="283" font-size="16" font-weight="normal" text-anchor="start" fill="#111111">failed: value not a date</text>
+<text x="60" y="345" font-size="16" font-weight="bold" text-anchor="start" fill="#111111">4 Classify</text>
+<rect x="210" y="311" width="210" height="50" rx="8" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="315.0" y="341.3" font-size="16" text-anchor="middle" fill="#111111">fallback</text>
+<text x="440" y="345" font-size="16" font-weight="normal" text-anchor="start" fill="#111111">ran on fallback value</text>
+<text x="60" y="407" font-size="16" font-weight="bold" text-anchor="start" fill="#111111">5 Draft</text>
+<rect x="210" y="373" width="210" height="50" rx="8" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="315.0" y="403.3" font-size="16" text-anchor="middle" fill="#111111">fallback</text>
+<text x="440" y="407" font-size="16" font-weight="normal" text-anchor="start" fill="#111111">drafted with 'unknown' date</text>
+<text x="60" y="469" font-size="16" font-weight="bold" text-anchor="start" fill="#111111">6 Write</text>
+<rect x="210" y="435" width="210" height="50" rx="8" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="315.0" y="465.3" font-size="16" text-anchor="middle" fill="#111111">fault</text>
+<text x="440" y="469" font-size="16" font-weight="normal" text-anchor="start" fill="#111111">wrote record</text>
+<text x="40" y="515" font-size="14" fill="#333333">Schematic of a trace view; the run identifier is invented.</text>
+</svg>

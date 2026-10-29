@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Schematic reliability falling as input length increases</title>
+  <desc>A schematic decreasing curve showing reliability of use of relevant information as input length increases, with a dashed band marking the region where the decline becomes steep. Schematic; not plotted from a single dataset.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="46" text-anchor="middle" font-size="24" fill="#111111">Reliability as input length grows</text>
+  <text x="480" y="74" text-anchor="middle" font-size="16" fill="#111111">Schematic; not plotted from a single dataset</text>
+
+  <line x1="140" y1="440" x2="860" y2="440" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="140" y1="440" x2="140" y2="130" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="500" y="496" text-anchor="middle" font-size="16" fill="#111111">Length of input the model must use</text>
+  <text transform="translate(78 290) rotate(-90)" text-anchor="middle" font-size="16" fill="#111111">Reliability of use</text>
+
+  <!-- region of steep decline -->
+  <rect x="520" y="150" width="200" height="290" fill="#F2F2F2" stroke="#666666" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <text x="620" y="172" text-anchor="middle" font-size="15" fill="#111111">Steeper decline</text>
+
+  <!-- curve: falling, flattening then steeper -->
+  <path d="M170 170 C 300 190, 420 260, 540 330 C 620 376, 700 400, 820 410" fill="none" stroke="#1F3B5C" stroke-width="4"/>
+
+  <text x="180" y="150" font-size="15" fill="#111111">Short input: reliable use</text>
+  <text x="620" y="466" text-anchor="middle" font-size="15" fill="#111111">Long input: use depends on placement and labels</text>
+
+  <text x="140" y="520" font-size="13" fill="#111111">Schematic; the point at which decline begins depends on the task and the model.</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<title>A router with an explicit unclear branch</title>
+<desc>A router sends each item to one specialist branch, and any item it cannot place with confidence goes to a review queue rather than a guess.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<rect x="60" y="230" width="200" height="100" rx="8" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+<text x="160.0" y="274.8" font-size="16" text-anchor="middle" fill="#FFFFFF">Router step</text>
+<text x="160.0" y="295.8" font-size="16" text-anchor="middle" fill="#FFFFFF">one label from a fixed list</text>
+<line x1="260" y1="280" x2="360" y2="150" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="300" y="190" font-size="14" text-anchor="middle" fill="#111111"><tspan fill="#111111" stroke="#FFFFFF" stroke-width="5" paint-order="stroke">billing</tspan></text>
+<line x1="260" y1="280" x2="360" y2="260" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="305" y="262" font-size="14" text-anchor="middle" fill="#111111"><tspan fill="#111111" stroke="#FFFFFF" stroke-width="5" paint-order="stroke">technical</tspan></text>
+<line x1="260" y1="280" x2="360" y2="370" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="305" y="345" font-size="14" text-anchor="middle" fill="#111111"><tspan fill="#111111" stroke="#FFFFFF" stroke-width="5" paint-order="stroke">safety</tspan></text>
+<line x1="260" y1="280" x2="360" y2="470" stroke="#222222" stroke-width="2" stroke-dasharray="10 6" marker-end="url(#arrow)"/>
+<text x="300" y="445" font-size="14" text-anchor="middle" fill="#111111"><tspan fill="#111111" stroke="#FFFFFF" stroke-width="5" paint-order="stroke">unclear</tspan></text>
+<rect x="360" y="115" width="220" height="70" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="470.0" y="144.8" font-size="16" text-anchor="middle" fill="#111111">Billing prompt</text>
+<text x="470.0" y="165.8" font-size="16" text-anchor="middle" fill="#111111">specialist instructions</text>
+<rect x="360" y="225" width="220" height="70" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="470.0" y="254.8" font-size="16" text-anchor="middle" fill="#111111">Technical prompt</text>
+<text x="470.0" y="275.8" font-size="16" text-anchor="middle" fill="#111111">specialist instructions</text>
+<rect x="360" y="335" width="220" height="70" rx="8" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="470.0" y="364.8" font-size="16" text-anchor="middle" fill="#111111">Safety prompt</text>
+<text x="470.0" y="385.8" font-size="16" text-anchor="middle" fill="#111111">plus human notification</text>
+<rect x="360" y="440" width="220" height="60" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="470.0" y="464.8" font-size="16" text-anchor="middle" fill="#111111">Review queue</text>
+<text x="470.0" y="485.8" font-size="16" text-anchor="middle" fill="#111111">a person assigns the branch</text>
+<rect x="640" y="225" width="260" height="110" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="770.0" y="264.3" font-size="16" text-anchor="middle" fill="#111111">Each branch is tested</text>
+<text x="770.0" y="285.3" font-size="16" text-anchor="middle" fill="#111111">on its own examples</text>
+<text x="770.0" y="306.3" font-size="16" text-anchor="middle" fill="#111111">before the router is released</text>
+<text x="40" y="515" font-size="14" fill="#333333">Schematic; category names are illustrative.</text>
+</svg>

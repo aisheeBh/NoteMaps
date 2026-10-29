@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<title>Locating a fault by substitution</title>
+<desc>A chain is run with stages replaced in turn by recorded known-good outputs; the first substitution that makes the final output correct points to the faulty stage.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="60" y="95" font-size="18" font-weight="bold" text-anchor="start" fill="#111111">Replace stages with recorded good outputs, one at a time</text>
+<rect x="60" y="150" width="150" height="70" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="135.0" y="190.3" font-size="16" text-anchor="middle" fill="#111111">Intake</text>
+<line x1="210" y1="185" x2="230" y2="185" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="230" y="150" width="150" height="70" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="305.0" y="190.3" font-size="16" text-anchor="middle" fill="#111111">Extract</text>
+<line x1="380" y1="185" x2="400" y2="185" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="400" y="150" width="150" height="70" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="475.0" y="190.3" font-size="16" text-anchor="middle" fill="#111111">Date check</text>
+<line x1="550" y1="185" x2="570" y2="185" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="570" y="150" width="150" height="70" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="645.0" y="190.3" font-size="16" text-anchor="middle" fill="#111111">Classify</text>
+<line x1="720" y1="185" x2="740" y2="185" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="740" y="150" width="150" height="70" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="815.0" y="190.3" font-size="16" text-anchor="middle" fill="#111111">Draft</text>
+<text x="60" y="255" font-size="16" font-weight="normal" text-anchor="start" fill="#111111">Test A: real output from stage 3 onward, stages 1 and 2 replaced by recorded good outputs</text>
+<text x="60" y="285" font-size="16" font-weight="normal" text-anchor="start" fill="#111111">Test B: stages 1 to 3 replaced, stages 4 and 5 run for real</text>
+<rect x="60" y="320" width="380" height="80" rx="8" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="250.0" y="354.8" font-size="16" text-anchor="middle" fill="#111111">Output wrong in Test A and correct in Test B:</text>
+<text x="250.0" y="375.8" font-size="16" text-anchor="middle" fill="#111111">fault is in stage 3 or in the handoff to it</text>
+<rect x="500" y="320" width="380" height="80" rx="8" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="690.0" y="354.8" font-size="16" text-anchor="middle" fill="#111111">Output correct in Test A and wrong in Test B:</text>
+<text x="690.0" y="375.8" font-size="16" text-anchor="middle" fill="#111111">fault is in stage 4 or 5</text>
+<text x="60" y="455" font-size="16" font-weight="normal" text-anchor="start" fill="#111111">Each test changes one thing; the recorded outputs must be from a known-good run.</text>
+<text x="40" y="515" font-size="14" fill="#333333">Schematic of the method; stage names are illustrative.</text>
+</svg>

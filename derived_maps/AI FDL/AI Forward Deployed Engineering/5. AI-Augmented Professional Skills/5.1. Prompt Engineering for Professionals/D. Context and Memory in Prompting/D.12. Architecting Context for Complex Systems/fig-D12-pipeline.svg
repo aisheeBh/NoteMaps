@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Components of a context pipeline</title>
+  <desc>Left to right: sources feed selectors, which feed preparers, which feed the assembler. The assembler places material into the request sent to the model. The output goes to a recorder that stores the exact request, and to an evaluator that checks results. Schematic.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="46" text-anchor="middle" font-size="24" fill="#111111">A context pipeline and its components</text>
+  <text x="480" y="74" text-anchor="middle" font-size="16" fill="#111111">Schematic; the assembler is the convergence point</text>
+
+  <!-- column headers -->
+  <g font-size="14" fill="#111111" text-anchor="middle">
+    <text x="105" y="112">Sources</text>
+    <text x="260" y="112">Selectors</text>
+    <text x="415" y="112">Preparers</text>
+    <text x="570" y="112">Assembler</text>
+    <text x="725" y="112">Model call</text>
+    <text x="860" y="112">Recorder and evaluator</text>
+  </g>
+
+  <!-- sources -->
+  <rect x="40" y="130" width="130" height="62" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="105" y="165" text-anchor="middle" font-size="14" fill="#111111">Records</text>
+  <rect x="40" y="210" width="130" height="62" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="105" y="245" text-anchor="middle" font-size="14" fill="#111111">Policies</text>
+  <rect x="40" y="290" width="130" height="62" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="105" y="325" text-anchor="middle" font-size="14" fill="#111111">Histories</text>
+  <rect x="40" y="370" width="130" height="62" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="105" y="405" text-anchor="middle" font-size="14" fill="#111111">User input</text>
+
+  <!-- selectors -->
+  <rect x="200" y="150" width="120" height="62" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="260" y="185" text-anchor="middle" font-size="14" fill="#111111">Selector A</text>
+  <rect x="200" y="320" width="120" height="62" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="260" y="355" text-anchor="middle" font-size="14" fill="#111111">Selector B</text>
+
+  <!-- preparers -->
+  <rect x="355" y="200" width="120" height="62" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="415" y="235" text-anchor="middle" font-size="14" fill="#111111">Preparer</text>
+
+  <!-- assembler -->
+  <rect x="510" y="200" width="120" height="120" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="570" y="256" text-anchor="middle" font-size="16" fill="#FFFFFF">Assembler</text>
+
+  <!-- model -->
+  <rect x="665" y="200" width="120" height="120" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="725" y="256" text-anchor="middle" font-size="14" fill="#111111">Model</text>
+
+  <!-- recorder and evaluator -->
+  <rect x="800" y="150" width="130" height="62" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="865" y="185" text-anchor="middle" font-size="14" fill="#111111">Recorder</text>
+  <rect x="800" y="320" width="130" height="62" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="865" y="355" text-anchor="middle" font-size="14" fill="#111111">Evaluator</text>
+
+  <!-- arrows -->
+  <line x1="172" y1="161" x2="196" y2="175" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="172" y1="241" x2="196" y2="185" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="172" y1="321" x2="196" y2="345" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="172" y1="401" x2="196" y2="360" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="320" y1="175" x2="352" y2="222" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="320" y1="350" x2="352" y2="245" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="475" y1="231" x2="506" y2="231" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="630" y1="260" x2="661" y2="260" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="785" y1="245" x2="798" y2="185" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="785" y1="275" x2="798" y2="345" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <text x="60" y="478" font-size="15" fill="#111111">Every component has a contract; every request should be recorded exactly as sent.</text>
+  <text x="60" y="504" font-size="13" fill="#111111">Schematic; the number of sources and selectors varies by system.</text>
+</svg>

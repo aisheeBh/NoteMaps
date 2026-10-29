@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>The role as a layer of conditioning on top of the model's learned patterns</title>
+  <desc>Schematic layered model. At the base, the model's learned patterns, fixed for each request. Above it, the stated role, which conditions the text and adds no new facts. At the top, the reply, whose style follows the role while its facts still depend on learned patterns and supplied text. Schematic; not a measured architecture.</desc>
+  <defs>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#FFE6A8"/><circle cx="5" cy="5" r="1.6" fill="#7A5200"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+
+  <text x="480" y="40" font-size="24" fill="#111111" text-anchor="middle" font-weight="bold">Where the role sits in the reply</text>
+  <text x="480" y="66" font-size="16" fill="#111111" text-anchor="middle">The role conditions the text; the model's knowledge is unchanged</text>
+
+  <!-- top: reply -->
+  <rect x="200" y="100" width="560" height="110" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480" y="140" font-size="20" fill="#111111" text-anchor="middle" font-weight="bold">The reply</text>
+  <text x="480" y="170" font-size="16" fill="#111111" text-anchor="middle">Tone, vocabulary and emphasis follow the role</text>
+  <text x="480" y="196" font-size="16" fill="#111111" text-anchor="middle">Facts still depend on learned patterns and supplied text</text>
+
+  <!-- middle: role layer -->
+  <rect x="200" y="240" width="560" height="100" fill="url(#dots)" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <rect x="230" y="262" width="500" height="56" fill="#FFFFFF" stroke="#7A5200" stroke-width="1.5"/>
+  <text x="480" y="288" font-size="18" fill="#111111" text-anchor="middle" font-weight="bold">Stated role: perspective, register, audience</text>
+  <text x="480" y="308" font-size="15" fill="#111111" text-anchor="middle">Conditions the text and adds no facts</text>
+
+  <!-- bottom: learned patterns -->
+  <rect x="200" y="380" width="560" height="100" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="420" font-size="20" fill="#FFFFFF" text-anchor="middle" font-weight="bold">The model's learned patterns</text>
+  <text x="480" y="446" font-size="16" fill="#FFFFFF" text-anchor="middle">Fixed for each request; the role does not change them</text>
+
+  <!-- arrows: upward influence -->
+  <line x1="480" y1="378" x2="480" y2="344" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="480" y1="238" x2="480" y2="214" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- side annotation: what the role does not add -->
+  <line x1="760" y1="290" x2="790" y2="290" stroke="#8B0000" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <rect x="790" y="262" width="150" height="56" fill="#FFFFFF" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="865" y="285" font-size="15" fill="#111111" text-anchor="middle">No new facts</text>
+  <text x="865" y="305" font-size="15" fill="#111111" text-anchor="middle">added by the role</text>
+
+  <text x="200" y="516" font-size="14" fill="#111111">Schematic; the layers illustrate conditioning and are not a measured architecture.</text>
+</svg>

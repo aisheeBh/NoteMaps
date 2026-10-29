@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Frame strength and the size of presentation and claim changes</title>
+  <desc>Schematic line chart. The horizontal axis runs from no frame to a detailed role. The solid line shows presentation change rising steadily with frame strength. The dashed line with a shaded range shows claim change, which stays small for weak frames and becomes less predictable for strong frames. Schematic; not plotted from a single dataset.</desc>
+  <defs>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#FFE6A8"/><circle cx="5" cy="5" r="1.6" fill="#7A5200"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="22" fill="#111111">Presentation and claim changes as a frame gets stronger</text>
+  <text x="840" y="100" text-anchor="end" font-size="14" fill="#111111">Schematic; not plotted from a single dataset.</text>
+
+  <line x1="120" y1="470" x2="840" y2="470" stroke="#222222" stroke-width="2"/>
+  <line x1="120" y1="470" x2="120" y2="110" stroke="#222222" stroke-width="2"/>
+
+  <polygon points="120,392 840,262 840,358 120,408" fill="url(#dots)" stroke="#7A5200" stroke-width="1"/>
+  <line x1="120" y1="440" x2="840" y2="380" stroke="#111111" stroke-width="2.5" stroke-dasharray="10 6"/>
+  <rect x="596" y="326" width="176" height="26" fill="#FFFFFF" stroke="#7A5200" stroke-width="1"/>
+  <text x="604" y="345" font-size="16" fill="#111111">Claims: shaded range</text>
+
+  <line x1="120" y1="420" x2="840" y2="190" stroke="#1F3B5C" stroke-width="3.5"/>
+  <text x="150" y="300" font-size="16" fill="#111111">Presentation change</text>
+  <text x="150" y="324" font-size="16" fill="#111111">register, length, hedging</text>
+
+  <text x="120" y="492" text-anchor="middle" font-size="16" fill="#111111">No frame</text>
+  <text x="840" y="492" text-anchor="middle" font-size="16" fill="#111111">Detailed role</text>
+  <text x="480" y="518" text-anchor="middle" font-size="16" fill="#111111">Strength of the frame, from none to a detailed role</text>
+  <text transform="translate(70,290) rotate(-90)" text-anchor="middle" font-size="16" fill="#111111">Size of change in the reply</text>
+</svg>

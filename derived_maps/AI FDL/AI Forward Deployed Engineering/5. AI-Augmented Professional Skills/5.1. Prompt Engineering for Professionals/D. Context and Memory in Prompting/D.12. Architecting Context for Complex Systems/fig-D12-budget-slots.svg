@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Fixed budget slots across components in one request</title>
+  <desc>One request window divided into fixed slots: the reserved output, governing rules, the current task, the records, the history and a safety margin. The history is shortened first when space is short. Schematic proportions; not measured.</desc>
+  <defs>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#BCD5EE"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1F3B5C" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#FFE6A8"/><circle cx="5" cy="5" r="1.6" fill="#7A5200"/>
+    </pattern>
+    <pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#F6CACA"/><path d="M0 5H10" stroke="#8B0000" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="46" text-anchor="middle" font-size="24" fill="#111111">Fixed slots in one request</text>
+  <text x="480" y="74" text-anchor="middle" font-size="16" fill="#111111">Schematic proportions; not measured</text>
+
+  <!-- window -->
+  <rect x="50" y="120" width="860" height="90" fill="#FFFFFF" stroke="#222222" stroke-width="3"/>
+  <text x="50" y="106" font-size="15" fill="#111111">Whole window (hard limit)</text>
+
+  <!-- slots: reserved output, governing rules, task, records, history, margin -->
+  <rect x="50" y="120" width="130" height="90" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <rect x="180" y="120" width="170" height="90" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <rect x="350" y="120" width="110" height="90" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="460" y="120" width="210" height="90" fill="url(#hatch)" stroke="#1F3B5C" stroke-width="2"/>
+  <rect x="670" y="120" width="170" height="90" fill="url(#dots)" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <rect x="840" y="120" width="70" height="90" fill="url(#lines)" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3"/>
+
+  <!-- labels under slots -->
+  <g font-size="14" fill="#111111" text-anchor="middle">
+    <text x="115" y="240">Reserved</text>
+    <text x="115" y="258">output</text>
+    <text x="265" y="240">Governing</text>
+    <text x="265" y="258">rules first</text>
+    <text x="405" y="240">Task</text>
+    <text x="405" y="258">in hand</text>
+    <text x="565" y="240">Records</text>
+    <text x="565" y="258">by priority</text>
+    <text x="755" y="240">History</text>
+    <text x="755" y="258">shortened first</text>
+    <text x="875" y="240">Margin</text>
+  </g>
+
+  <!-- priority arrow -->
+  <line x1="670" y1="290" x2="840" y2="290" stroke="#8B0000" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <defs>
+    <marker id="arrowhead" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#8B0000"/>
+    </marker>
+  </defs>
+  <text x="755" y="312" text-anchor="middle" font-size="14" fill="#8B0000">Dropped or shortened first when space is short</text>
+
+  <!-- explanatory notes -->
+  <rect x="50" y="340" width="860" height="150" fill="#FAFAFA" stroke="#555555" stroke-width="1.5"/>
+  <text x="70" y="372" font-size="16" fill="#111111">Reserved and governing items are placed before any variable material.</text>
+  <text x="70" y="402" font-size="16" fill="#111111">Each slot has a maximum size, so one large source cannot crowd out the others.</text>
+  <text x="70" y="432" font-size="16" fill="#111111">Every omission or shortening is recorded with its reason.</text>
+  <text x="70" y="462" font-size="16" fill="#111111">A margin below the limit absorbs an unusually large input.</text>
+
+  <text x="50" y="516" font-size="13" fill="#111111">Schematic proportions; slot sizes are set per system and are not measured values.</text>
+</svg>

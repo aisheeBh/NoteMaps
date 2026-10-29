@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Cumulative background sent across requests, full and trimmed prompt</title>
+  <desc>Two lines show cumulative background words sent over a month. A full standing prompt rises faster than a trimmed one. Schematic; not measured from any deployment.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="48" text-anchor="middle" font-size="24" fill="#111111">Background repeated on every request</text>
+  <text x="480" y="78" text-anchor="middle" font-size="16" fill="#111111">Schematic; illustrates the pattern, not measured values</text>
+
+  <line x1="150" y1="440" x2="860" y2="440" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="150" y1="440" x2="150" y2="120" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="505" y="482" text-anchor="middle" font-size="16" fill="#111111">Requests sent in the month</text>
+  <text transform="translate(92 280) rotate(-90)" text-anchor="middle" font-size="16" fill="#111111">Cumulative background words sent</text>
+
+  <text x="150" y="462" text-anchor="middle" font-size="14" fill="#111111">0</text>
+  <text x="475" y="462" text-anchor="middle" font-size="14" fill="#111111">half</text>
+  <text x="800" y="462" text-anchor="middle" font-size="14" fill="#111111">full month</text>
+
+  <!-- full prompt: solid, steep -->
+  <line x1="150" y1="440" x2="800" y2="150" stroke="#1F3B5C" stroke-width="4"/>
+  <!-- trimmed prompt: dashed, shallower -->
+  <line x1="150" y1="440" x2="800" y2="330" stroke="#1E5E24" stroke-width="4" stroke-dasharray="10 6"/>
+
+  <rect x="560" y="132" width="250" height="28" fill="#FFFFFF"/>
+  <text x="572" y="152" font-size="15" fill="#111111">Full standing prompt (solid)</text>
+  <rect x="560" y="300" width="290" height="28" fill="#FFFFFF"/>
+  <text x="572" y="320" font-size="15" fill="#111111">Trimmed standing prompt (dashed)</text>
+
+  <text x="150" y="505" font-size="13" fill="#111111">Schematic; the gap between the lines is the repeated cost of the standing block.</text>
+</svg>
