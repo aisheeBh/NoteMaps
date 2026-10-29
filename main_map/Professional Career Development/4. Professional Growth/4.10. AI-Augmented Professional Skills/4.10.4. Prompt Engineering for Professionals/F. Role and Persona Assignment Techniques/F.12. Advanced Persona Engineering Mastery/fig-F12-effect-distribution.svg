@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Distribution of gains from screening sixty roles on one task</title>
+  <desc>A histogram of the average gain over baseline for sixty roles screened on one task. Most roles sit near zero. A few lie in the upper tail above a keep threshold of 0.5, and a few in the lower tail below minus 0.5. The highest band, about 0.6, is held by two roles. Schematic; illustrative counts, not plotted from a single dataset.</desc>
+  <defs>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#F6CACA"/><line x1="0" y1="0" x2="0" y2="8" stroke="#8B0000" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+
+  <text x="480" y="46" font-size="22" fill="#111111" text-anchor="middle">Gains from screening sixty roles on one task</text>
+  <text x="480" y="78" font-size="15" fill="#111111" text-anchor="middle">Each bar counts roles whose average gain falls in that band (illustrative counts)</text>
+
+  <!-- reference lines -->
+  <line x1="500" y1="120" x2="500" y2="430" stroke="#333333" stroke-width="2"/>
+  <text x="506" y="134" font-size="14" fill="#111111">no gain</text>
+  <line x1="675" y1="120" x2="675" y2="430" stroke="#333333" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="681" y="134" font-size="14" fill="#111111">keep threshold (0.5)</text>
+
+  <!-- bars: centre x = 500 + v*350, width 30, baseline y = 430, 14 px per role -->
+  <rect x="275" y="416" width="30" height="14" fill="url(#hatch)" stroke="#8B0000" stroke-width="1.5"/>
+  <rect x="310" y="416" width="30" height="14" fill="url(#hatch)" stroke="#8B0000" stroke-width="1.5"/>
+  <rect x="345" y="402" width="30" height="28" fill="url(#hatch)" stroke="#8B0000" stroke-width="1.5"/>
+  <rect x="380" y="388" width="30" height="42" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="415" y="360" width="30" height="70" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="450" y="318" width="30" height="112" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="1.5"/>
+  <rect x="485" y="290" width="30" height="140" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="1.5"/>
+  <rect x="520" y="304" width="30" height="126" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="1.5"/>
+  <rect x="555" y="332" width="30" height="98" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="1.5"/>
+  <rect x="590" y="360" width="30" height="70" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="625" y="374" width="30" height="56" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+  <rect x="660" y="388" width="30" height="42" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+  <rect x="695" y="402" width="30" height="28" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+
+  <!-- tails and centre labels -->
+  <text x="150" y="366" font-size="14" fill="#111111">lower tail: roles that harmed</text>
+  <text x="508" y="276" font-size="14" fill="#111111">most sit near zero</text>
+  <text x="740" y="366" font-size="14" fill="#111111">upper tail: above threshold</text>
+
+  <!-- best result band -->
+  <line x1="710" y1="216" x2="710" y2="396" stroke="#222222" stroke-width="1.5"/>
+  <text x="716" y="196" font-size="14" fill="#111111">highest band: about 0.6,</text>
+  <text x="716" y="214" font-size="14" fill="#111111">held by two roles</text>
+
+  <!-- axis -->
+  <line x1="150" y1="430" x2="850" y2="430" stroke="#333333" stroke-width="1.5"/>
+  <line x1="150" y1="430" x2="150" y2="436" stroke="#333333" stroke-width="1.5"/>
+  <line x1="325" y1="430" x2="325" y2="436" stroke="#333333" stroke-width="1.5"/>
+  <line x1="500" y1="430" x2="500" y2="436" stroke="#333333" stroke-width="1.5"/>
+  <line x1="675" y1="430" x2="675" y2="436" stroke="#333333" stroke-width="1.5"/>
+  <line x1="850" y1="430" x2="850" y2="436" stroke="#333333" stroke-width="1.5"/>
+  <text x="150" y="454" font-size="15" fill="#111111" text-anchor="middle">-1</text>
+  <text x="325" y="454" font-size="15" fill="#111111" text-anchor="middle">-0.5</text>
+  <text x="500" y="454" font-size="15" fill="#111111" text-anchor="middle">0</text>
+  <text x="675" y="454" font-size="15" fill="#111111" text-anchor="middle">0.5</text>
+  <text x="850" y="454" font-size="15" fill="#111111" text-anchor="middle">1</text>
+  <text x="500" y="482" font-size="16" fill="#111111" text-anchor="middle">Average gain over baseline, one value per role screened (points)</text>
+
+  <text x="480" y="520" font-size="13" fill="#111111" text-anchor="middle">Schematic; illustrative counts, not plotted from a single dataset.</text>
+</svg>

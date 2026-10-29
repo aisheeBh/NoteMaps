@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Anatomy of a memory record</title>
+  <desc>A memory record shown as a card with seven labelled fields: type, content, source, date and author, status, scope and review date. A superseded record points to its replacement. Schematic layout; field values are illustrative.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="46" text-anchor="middle" font-size="24" fill="#111111">A memory record and its fields</text>
+  <text x="480" y="74" text-anchor="middle" font-size="16" fill="#111111">Schematic layout; field values are illustrative</text>
+
+  <rect x="60" y="100" width="520" height="390" fill="#FFFFFF" stroke="#222222" stroke-width="3"/>
+  <rect x="60" y="100" width="520" height="44" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="80" y="130" font-size="17" fill="#FFFFFF">Record R-114 (illustrative)</text>
+
+  <g font-size="15" fill="#111111">
+    <text x="80" y="174"><tspan font-weight="bold">Type:</tspan> decision</text>
+    <text x="80" y="204"><tspan font-weight="bold">Content:</tspan> methods section limited to</text>
+    <text x="80" y="226">        twelve pages, agreed in month two</text>
+    <text x="80" y="256"><tspan font-weight="bold">Source:</tspan> committee minute, item 7</text>
+    <text x="80" y="286"><tspan font-weight="bold">Date and author:</tspan> 14 March, chair</text>
+    <text x="80" y="316"><tspan font-weight="bold">Status:</tspan> superseded by R-131</text>
+    <text x="80" y="346"><tspan font-weight="bold">Scope:</tspan> methods section only</text>
+    <text x="80" y="376"><tspan font-weight="bold">Review date:</tspan> 30 September</text>
+  </g>
+  <rect x="80" y="402" width="480" height="70" fill="#FAFAFA" stroke="#555555" stroke-width="1.5"/>
+  <text x="94" y="428" font-size="14" fill="#111111">A record is a claim with a source, an owner and a</text>
+  <text x="94" y="452" font-size="14" fill="#111111">lifetime. Without status it cannot be trusted as current.</text>
+
+  <!-- replacement record -->
+  <rect x="640" y="180" width="280" height="150" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="660" y="212" font-size="16" fill="#111111">Record R-131 (illustrative)</text>
+  <text x="660" y="244" font-size="14" fill="#111111">Type: decision</text>
+  <text x="660" y="268" font-size="14" fill="#111111">Content: methods limited to</text>
+  <text x="660" y="290" font-size="14" fill="#111111">fifteen pages after the criteria change</text>
+  <text x="660" y="314" font-size="14" fill="#111111">Status: current</text>
+
+  <line x1="640" y1="316" x2="580" y2="316" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="610" y="302" text-anchor="middle" font-size="13" fill="#111111">replaces</text>
+
+  <text x="640" y="380" font-size="14" fill="#111111">Both records remain for audit.</text>
+  <text x="640" y="404" font-size="14" fill="#111111">Only R-131 is read as current.</text>
+</svg>

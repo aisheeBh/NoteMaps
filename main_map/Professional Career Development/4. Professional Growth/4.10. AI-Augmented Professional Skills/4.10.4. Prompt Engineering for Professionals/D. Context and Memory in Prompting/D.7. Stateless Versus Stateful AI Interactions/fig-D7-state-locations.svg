@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Where the state of a conversation can be kept</title>
+  <desc>Five places where conversational state can be held: the application database, the provider session, a separate memory service, the user's own material, and the trained model weights, which hold general knowledge rather than a record of the conversation. Each is linked to what the request carries. Schematic.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="46" text-anchor="middle" font-size="24" fill="#111111">Where conversational state can be held</text>
+  <text x="480" y="74" text-anchor="middle" font-size="16" fill="#111111">Schematic; each place implies what the request carries</text>
+
+  <!-- request box -->
+  <rect x="700" y="130" width="220" height="280" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="810" y="160" text-anchor="middle" font-size="18" fill="#111111">The request</text>
+  <text x="810" y="200" text-anchor="middle" font-size="15" fill="#111111">Full history sent</text>
+  <text x="810" y="226" text-anchor="middle" font-size="15" fill="#111111">(stateless design)</text>
+  <text x="810" y="270" text-anchor="middle" font-size="15" fill="#111111">Only a session reference</text>
+  <text x="810" y="296" text-anchor="middle" font-size="15" fill="#111111">(stateful design)</text>
+  <text x="810" y="340" text-anchor="middle" font-size="15" fill="#111111">Retrieved facts or</text>
+  <text x="810" y="366" text-anchor="middle" font-size="15" fill="#111111">the user's own text</text>
+
+  <!-- state locations -->
+  <rect x="40" y="120" width="330" height="60" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="205" y="148" text-anchor="middle" font-size="16" fill="#111111">Application database</text>
+  <text x="205" y="170" text-anchor="middle" font-size="14" fill="#111111">holds the transcript and assembles requests</text>
+
+  <rect x="40" y="200" width="330" height="60" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="205" y="228" text-anchor="middle" font-size="16" fill="#111111">Provider session</text>
+  <text x="205" y="250" text-anchor="middle" font-size="14" fill="#111111">holds history; retention set by the provider</text>
+
+  <rect x="40" y="280" width="330" height="60" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="205" y="308" text-anchor="middle" font-size="16" fill="#111111">Separate memory service</text>
+  <text x="205" y="330" text-anchor="middle" font-size="14" fill="#111111">holds facts or summaries; queried when needed</text>
+
+  <rect x="40" y="360" width="330" height="60" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="205" y="388" text-anchor="middle" font-size="16" fill="#111111">User's own material</text>
+  <text x="205" y="410" text-anchor="middle" font-size="14" fill="#111111">pasted into the request by the person</text>
+
+  <rect x="40" y="440" width="330" height="60" fill="#F6CACA" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="205" y="468" text-anchor="middle" font-size="16" fill="#111111">Trained model weights</text>
+  <text x="205" y="490" text-anchor="middle" font-size="14" fill="#111111">general knowledge, not a conversation record</text>
+
+  <!-- arrows to request -->
+  <line x1="372" y1="150" x2="696" y2="230" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="372" y1="230" x2="696" y2="270" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="372" y1="310" x2="696" y2="340" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="372" y1="390" x2="696" y2="370" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="372" y1="470" x2="696" y2="400" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3"/>
+</svg>

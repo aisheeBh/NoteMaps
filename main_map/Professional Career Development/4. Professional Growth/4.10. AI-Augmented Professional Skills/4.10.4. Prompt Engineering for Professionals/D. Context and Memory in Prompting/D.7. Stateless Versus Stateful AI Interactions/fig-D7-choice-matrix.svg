@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>When each design suits the work</title>
+  <desc>A two-by-two matrix. The horizontal axis is the need to audit exact inputs; the vertical axis is the wish to avoid building history management. Four quadrants give the design that suits each combination. Schematic.</desc>
+  <defs>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#F2F2F2"/><circle cx="5" cy="5" r="1.2" fill="#666666"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="46" text-anchor="middle" font-size="24" fill="#111111">Choosing between the two designs</text>
+  <text x="480" y="74" text-anchor="middle" font-size="16" fill="#111111">Schematic; the quadrants are a starting point, not a rule</text>
+
+  <!-- quadrants -->
+  <rect x="150" y="110" width="350" height="180" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <rect x="500" y="110" width="350" height="180" fill="#FFFFFF" stroke="#333333" stroke-width="2"/>
+  <rect x="150" y="290" width="350" height="180" fill="url(#dots)" stroke="#666666" stroke-width="2" stroke-dasharray="2 4"/>
+  <rect x="500" y="290" width="350" height="180" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+
+  <!-- quadrant text on white backing -->
+  <rect x="165" y="130" width="320" height="110" fill="#FFFFFF"/>
+  <text x="325" y="160" text-anchor="middle" font-size="16" fill="#111111">Low audit need, high</text>
+  <text x="325" y="182" text-anchor="middle" font-size="16" fill="#111111">convenience need:</text>
+  <text x="325" y="212" text-anchor="middle" font-size="16" fill="#111111">stateful session, provider</text>
+  <text x="325" y="232" text-anchor="middle" font-size="16" fill="#111111">holds history with verified retention</text>
+
+  <rect x="515" y="130" width="320" height="110" fill="#FFFFFF"/>
+  <text x="675" y="160" text-anchor="middle" font-size="16" fill="#111111">High audit need, high</text>
+  <text x="675" y="182" text-anchor="middle" font-size="16" fill="#111111">convenience need:</text>
+  <text x="675" y="212" text-anchor="middle" font-size="16" fill="#111111">hybrid: pin regulated</text>
+  <text x="675" y="232" text-anchor="middle" font-size="16" fill="#111111">facts, refer to the session</text>
+
+  <rect x="165" y="310" width="320" height="140" fill="#FFFFFF"/>
+  <text x="325" y="340" text-anchor="middle" font-size="16" fill="#111111">Low audit need, low</text>
+  <text x="325" y="362" text-anchor="middle" font-size="16" fill="#111111">convenience need:</text>
+  <text x="325" y="392" text-anchor="middle" font-size="16" fill="#111111">either design; choose the</text>
+  <text x="325" y="412" text-anchor="middle" font-size="16" fill="#111111">simpler one to govern</text>
+
+  <rect x="515" y="310" width="320" height="140" fill="#FFFFFF"/>
+  <text x="675" y="340" text-anchor="middle" font-size="16" fill="#111111">High audit need, low</text>
+  <text x="675" y="362" text-anchor="middle" font-size="16" fill="#111111">convenience need:</text>
+  <text x="675" y="392" text-anchor="middle" font-size="16" fill="#111111">stateless, application holds</text>
+  <text x="675" y="412" text-anchor="middle" font-size="16" fill="#111111">and replays every request</text>
+
+  <!-- axes -->
+  <text x="500" y="508" text-anchor="middle" font-size="16" fill="#111111">Need to audit exact inputs (low to high)</text>
+  <text transform="translate(96 290) rotate(-90)" text-anchor="middle" font-size="16" fill="#111111">Wish to avoid building history management (low to high)</text>
+  <text x="150" y="98" font-size="13" fill="#111111">Low</text>
+  <text x="480" y="98" font-size="13" fill="#111111">High</text>
+</svg>

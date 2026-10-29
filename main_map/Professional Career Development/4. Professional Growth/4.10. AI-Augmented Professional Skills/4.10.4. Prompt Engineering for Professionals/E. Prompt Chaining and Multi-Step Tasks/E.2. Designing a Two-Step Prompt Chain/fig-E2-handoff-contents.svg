@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<title>Contents of the handoff between the two steps</title>
+<desc>Step one writes a structured record that step two reads; the original contract is kept for citation checks.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<rect x="60" y="120" width="230" height="150" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="175.0" y="168.8" font-size="16" text-anchor="middle" fill="#111111">Step 1: extract</text>
+<text x="175.0" y="189.8" font-size="16" text-anchor="middle" fill="#111111">one job, one schema</text>
+<text x="175.0" y="210.8" font-size="16" text-anchor="middle" fill="#111111">returns clause fields</text>
+<text x="175.0" y="231.8" font-size="16" text-anchor="middle" fill="#111111">and verbatim quotes</text>
+<rect x="360" y="120" width="230" height="150" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="475.0" y="168.8" font-size="16" text-anchor="middle" fill="#111111">Handoff record</text>
+<text x="475.0" y="189.8" font-size="16" text-anchor="middle" fill="#111111">clause name, value,</text>
+<text x="475.0" y="210.8" font-size="16" text-anchor="middle" fill="#111111">quotation, page,</text>
+<text x="475.0" y="231.8" font-size="16" text-anchor="middle" fill="#111111">confidence flag</text>
+<rect x="670" y="120" width="230" height="150" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="785.0" y="168.8" font-size="16" text-anchor="middle" fill="#111111">Step 2: judge</text>
+<text x="785.0" y="189.8" font-size="16" text-anchor="middle" fill="#111111">reads only the record</text>
+<text x="785.0" y="210.8" font-size="16" text-anchor="middle" fill="#111111">and the playbook</text>
+<text x="785.0" y="231.8" font-size="16" text-anchor="middle" fill="#111111">returns verdict and reason</text>
+<line x1="290" y1="195" x2="360" y2="195" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="590" y1="195" x2="670" y2="195" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="360" y="330" width="230" height="90" rx="8" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="475.0" y="369.8" font-size="16" text-anchor="middle" fill="#222222">Original contract</text>
+<text x="475.0" y="390.8" font-size="16" text-anchor="middle" fill="#222222">kept for citation check</text>
+<line x1="475" y1="330" x2="475" y2="270" stroke="#222222" stroke-width="2" stroke-dasharray="10 6" marker-end="url(#arrow)"/>
+<text x="60" y="470" font-size="16" font-weight="normal" text-anchor="start" fill="#111111">Step 2 never sees the full contract, so its claims are limited to the record.</text>
+<text x="40" y="515" font-size="14" fill="#333333">Schematic of one design; field names are illustrative.</text>
+</svg>

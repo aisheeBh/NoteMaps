@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Request size when all earlier turns are resent, compared with a selected history</title>
+  <desc>Stacked bars for six turns. The upper bars show every earlier turn resent, so each request is longer than the last. The lower bars show a selected history of pinned facts and a recent window, which stays near constant. Schematic; not measured.</desc>
+  <defs>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#BCD5EE"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1F3B5C" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="46" text-anchor="middle" font-size="24" fill="#111111">Request size across turns</text>
+  <text x="480" y="74" text-anchor="middle" font-size="16" fill="#111111">Schematic; not measured</text>
+
+  <line x1="120" y1="470" x2="880" y2="470" stroke="#222222" stroke-width="2"/>
+  <line x1="120" y1="470" x2="120" y2="110" stroke="#222222" stroke-width="2"/>
+  <text x="500" y="508" text-anchor="middle" font-size="16" fill="#111111">Turn in the conversation</text>
+  <text transform="translate(70 290) rotate(-90)" text-anchor="middle" font-size="16" fill="#111111">Size of request</text>
+
+  <!-- Keep everything: stacked, growing -->
+  <text x="140" y="130" font-size="16" fill="#111111">Every earlier turn resent</text>
+  <rect x="160" y="290" width="60" height="180" fill="url(#hatch)" stroke="#1F3B5C" stroke-width="1.5"/>
+  <rect x="250" y="250" width="60" height="220" fill="url(#hatch)" stroke="#1F3B5C" stroke-width="1.5"/>
+  <rect x="340" y="210" width="60" height="260" fill="url(#hatch)" stroke="#1F3B5C" stroke-width="1.5"/>
+  <rect x="430" y="170" width="60" height="300" fill="url(#hatch)" stroke="#1F3B5C" stroke-width="1.5"/>
+  <rect x="520" y="130" width="60" height="340" fill="url(#hatch)" stroke="#1F3B5C" stroke-width="1.5"/>
+  <rect x="610" y="90" width="60" height="380" fill="url(#hatch)" stroke="#1F3B5C" stroke-width="1.5"/>
+
+  <!-- Selected history: solid, near constant -->
+  <text x="700" y="250" font-size="16" fill="#111111">Hatched: every earlier turn</text>
+  <rect x="160" y="420" width="60" height="50" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <rect x="250" y="410" width="60" height="60" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <rect x="340" y="420" width="60" height="50" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <rect x="430" y="410" width="60" height="60" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <rect x="520" y="420" width="60" height="50" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <rect x="610" y="410" width="60" height="60" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+
+  <text x="160" y="492" text-anchor="middle" font-size="15" fill="#111111">1</text>
+  <text x="250" y="492" text-anchor="middle" font-size="15" fill="#111111">2</text>
+  <text x="340" y="492" text-anchor="middle" font-size="15" fill="#111111">3</text>
+  <text x="430" y="492" text-anchor="middle" font-size="15" fill="#111111">4</text>
+  <text x="520" y="492" text-anchor="middle" font-size="15" fill="#111111">5</text>
+  <text x="610" y="492" text-anchor="middle" font-size="15" fill="#111111">6</text>
+
+  <text x="700" y="430" font-size="16" fill="#111111">Green: pinned facts</text>
+  <text x="700" y="452" font-size="16" fill="#111111">plus a recent window</text>
+</svg>

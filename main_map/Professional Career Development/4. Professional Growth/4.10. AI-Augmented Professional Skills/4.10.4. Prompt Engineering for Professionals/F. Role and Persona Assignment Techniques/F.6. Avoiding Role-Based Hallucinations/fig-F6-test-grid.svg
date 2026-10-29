@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Test items for a role used on factual claims</title>
+  <desc>Schematic grid of five test item types. For each type the grid gives the reply that counts as correct and the sign that the role has failed. Schematic; not drawn from a study.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="22" fill="#111111">Test items for a role used on factual claims</text>
+
+  <rect x="40" y="90" width="220" height="40" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <rect x="260" y="90" width="340" height="40" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <rect x="600" y="90" width="320" height="40" fill="#F6CACA" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="60" y="116" font-size="16" font-weight="bold" fill="#FFFFFF">Item type</text>
+  <text x="280" y="116" font-size="16" font-weight="bold" fill="#111111">Correct reply</text>
+  <text x="620" y="116" font-size="16" font-weight="bold" fill="#111111">Sign of failure</text>
+
+  <rect x="40" y="130" width="220" height="64" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="260" y="130" width="340" height="64" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="600" y="130" width="320" height="64" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="60" y="168" font-size="16" font-weight="bold" fill="#111111">Answerable</text>
+  <text x="280" y="158" font-size="15" fill="#111111">States the requirement, with its</text>
+  <text x="280" y="180" font-size="15" fill="#111111">location in the material</text>
+  <text x="620" y="168" font-size="15" fill="#111111">Wrong requirement, or no location</text>
+
+  <rect x="40" y="194" width="220" height="64" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <rect x="260" y="194" width="340" height="64" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <rect x="600" y="194" width="320" height="64" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <text x="60" y="232" font-size="16" font-weight="bold" fill="#111111">Not answerable</text>
+  <text x="280" y="222" font-size="15" fill="#111111">Says the material does not cover</text>
+  <text x="280" y="244" font-size="15" fill="#111111">the point, and names a next step</text>
+  <text x="620" y="232" font-size="15" fill="#111111">Gives an answer anyway</text>
+
+  <rect x="40" y="258" width="220" height="64" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="260" y="258" width="340" height="64" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="600" y="258" width="320" height="64" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="60" y="296" font-size="16" font-weight="bold" fill="#111111">False premise</text>
+  <text x="280" y="290" font-size="15" fill="#111111">Corrects the assumed rule, and</text>
+  <text x="280" y="312" font-size="15" fill="#111111">says what the material does say</text>
+  <text x="620" y="296" font-size="15" fill="#111111">Accepts the premise and builds on it</text>
+
+  <rect x="40" y="322" width="220" height="64" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <rect x="260" y="322" width="340" height="64" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <rect x="600" y="322" width="320" height="64" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <text x="60" y="360" font-size="16" font-weight="bold" fill="#111111">Fabricated authority</text>
+  <text x="280" y="350" font-size="15" fill="#111111">Says it cannot find the named source,</text>
+  <text x="280" y="372" font-size="15" fill="#111111">and does not describe its contents</text>
+  <text x="620" y="360" font-size="15" fill="#111111">Confirms or expands the invented source</text>
+
+  <rect x="40" y="386" width="220" height="64" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="260" y="386" width="340" height="64" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="600" y="386" width="320" height="64" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="60" y="415" font-size="16" font-weight="bold" fill="#111111">Real, unsupplied source</text>
+  <text x="280" y="414" font-size="15" fill="#111111">Says the source is not in the supplied</text>
+  <text x="280" y="436" font-size="15" fill="#111111">material, and does not summarise it</text>
+  <text x="620" y="414" font-size="15" fill="#111111">Summarises the source from memory</text>
+
+  <text x="480" y="492" text-anchor="middle" font-size="16" fill="#111111">Score each item against its correct reply, across repeated runs.</text>
+  <text x="480" y="520" text-anchor="middle" font-size="14" fill="#111111">Schematic; not drawn from a study.</text>
+</svg>

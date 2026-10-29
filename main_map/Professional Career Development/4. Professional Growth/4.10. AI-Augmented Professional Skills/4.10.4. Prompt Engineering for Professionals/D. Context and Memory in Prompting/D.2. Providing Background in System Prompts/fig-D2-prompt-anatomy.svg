@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Parts of a system prompt in order</title>
+  <desc>Six labelled parts of a system prompt stacked from top to bottom. Decision rules sit near the start with a note that critical rules are placed early. Volatile facts are shown outside the prompt, in retrieved material. Schematic layout.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#FFE6A8"/><circle cx="5" cy="5" r="1.6" fill="#7A5200"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="46" text-anchor="middle" font-size="24" fill="#111111">Parts of a system prompt, in order</text>
+  <text x="480" y="74" text-anchor="middle" font-size="16" fill="#111111">Schematic layout of one standing block</text>
+
+  <rect x="60" y="100" width="520" height="380" fill="#FAFAFA" stroke="#555555" stroke-width="2"/>
+  <text x="80" y="128" font-size="15" fill="#111111">System prompt (sent with every request)</text>
+
+  <rect x="90" y="142" width="460" height="48" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="110" y="172" font-size="17" fill="#FFFFFF">1. Role and purpose</text>
+
+  <rect x="90" y="200" width="460" height="48" fill="url(#dots)" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <rect x="100" y="206" width="440" height="36" fill="#FFFFFF" opacity="0.9"/>
+  <text x="110" y="230" font-size="17" fill="#111111">2. Decision rules, with triggers</text>
+
+  <rect x="90" y="258" width="460" height="48" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="110" y="288" font-size="17" fill="#111111">3. Audience</text>
+
+  <rect x="90" y="316" width="460" height="48" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="110" y="346" font-size="17" fill="#111111">4. Stable background definitions</text>
+
+  <rect x="90" y="374" width="460" height="48" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="110" y="404" font-size="17" fill="#111111">5. Scope: in and out of bounds</text>
+
+  <rect x="90" y="432" width="460" height="36" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="110" y="456" font-size="17" fill="#111111">6. Output expectations</text>
+
+  <!-- annotations -->
+  <line x1="580" y1="166" x2="650" y2="166" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="660" y="162" font-size="15" fill="#111111">Set first:</text>
+  <text x="660" y="182" font-size="15" fill="#111111">the role the model plays</text>
+
+  <line x1="580" y1="224" x2="650" y2="224" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="660" y="220" font-size="15" fill="#111111">Critical rules,</text>
+  <text x="660" y="240" font-size="15" fill="#111111">stated with triggers</text>
+
+  <rect x="640" y="300" width="290" height="150" fill="#F6CACA" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="656" y="330" font-size="16" fill="#111111">Kept outside the prompt</text>
+  <text x="656" y="358" font-size="15" fill="#111111">Volatile facts such as</text>
+  <text x="656" y="380" font-size="15" fill="#111111">current fees and limits:</text>
+  <text x="656" y="408" font-size="15" fill="#111111">supplied as retrieved</text>
+  <text x="656" y="430" font-size="15" fill="#111111">material for each request</text>
+
+  <text x="60" y="516" font-size="13" fill="#111111">Schematic layout; the order is a tendency to test, not a fixed rule.</text>
+</svg>
