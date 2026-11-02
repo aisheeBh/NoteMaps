@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Gain per search round against a stop threshold</title>
+<desc>Schematic bars of the gain from each search round, with a stop threshold line and the stopping point marked.</desc>
+<defs>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#BCD5EE"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1F3B5C" stroke-width="1.5"/></pattern>
+<pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#FFE6A8"/><circle cx="5" cy="5" r="1.8" fill="#7A5200"/></pattern>
+<pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#F6CACA"/><path d="M0 5H10" stroke="#8B0000" stroke-width="1.2"/></pattern>
+</defs>
+<text x="480" y="50" font-size="20" text-anchor="middle" font-weight="bold" fill="#111111">Gain per search round against a stop threshold (schematic)</text>
+<line x1="115" y1="440.0" x2="120" y2="440.0" stroke="#222222" stroke-width="1.5"/>
+<text x="110" y="445.0" font-size="15" text-anchor="end" font-weight="normal" fill="#111111">0</text>
+<line x1="115" y1="370.0" x2="120" y2="370.0" stroke="#222222" stroke-width="1.5"/>
+<text x="110" y="375.0" font-size="15" text-anchor="end" font-weight="normal" fill="#111111">2</text>
+<line x1="115" y1="300.0" x2="120" y2="300.0" stroke="#222222" stroke-width="1.5"/>
+<text x="110" y="305.0" font-size="15" text-anchor="end" font-weight="normal" fill="#111111">4</text>
+<line x1="115" y1="230.0" x2="120" y2="230.0" stroke="#222222" stroke-width="1.5"/>
+<text x="110" y="235.0" font-size="15" text-anchor="end" font-weight="normal" fill="#111111">6</text>
+<line x1="115" y1="160.0" x2="120" y2="160.0" stroke="#222222" stroke-width="1.5"/>
+<text x="110" y="165.0" font-size="15" text-anchor="end" font-weight="normal" fill="#111111">8</text>
+<line x1="115" y1="90.0" x2="120" y2="90.0" stroke="#222222" stroke-width="1.5"/>
+<text x="110" y="95.0" font-size="15" text-anchor="end" font-weight="normal" fill="#111111">10</text>
+<line x1="120" y1="90" x2="120" y2="440" stroke="#222222" stroke-width="1.5"/>
+<line x1="120" y1="440" x2="900" y2="440" stroke="#222222" stroke-width="1.5"/>
+<rect x="145.0" y="125.0" width="80" height="315.0" fill="#BCD5EE" stroke="#111111" stroke-width="1.5"/>
+<text x="185.0" y="117.0" font-size="15" text-anchor="middle" font-weight="bold" fill="#111111">9.0</text>
+<text x="185.0" y="464" font-size="15" text-anchor="middle" font-weight="normal" fill="#111111">Round 1</text>
+<rect x="275.0" y="230.0" width="80" height="210.0" fill="#BCD5EE" stroke="#111111" stroke-width="1.5"/>
+<text x="315.0" y="222.0" font-size="15" text-anchor="middle" font-weight="bold" fill="#111111">6.0</text>
+<text x="315.0" y="464" font-size="15" text-anchor="middle" font-weight="normal" fill="#111111">Round 2</text>
+<rect x="405.0" y="317.5" width="80" height="122.5" fill="#BCD5EE" stroke="#111111" stroke-width="1.5"/>
+<text x="445.0" y="309.5" font-size="15" text-anchor="middle" font-weight="bold" fill="#111111">3.5</text>
+<text x="445.0" y="464" font-size="15" text-anchor="middle" font-weight="normal" fill="#111111">Round 3</text>
+<rect x="535.0" y="387.5" width="80" height="52.5" fill="#BCD5EE" stroke="#111111" stroke-width="1.5"/>
+<text x="575.0" y="379.5" font-size="15" text-anchor="middle" font-weight="bold" fill="#111111">1.5</text>
+<text x="575.0" y="464" font-size="15" text-anchor="middle" font-weight="normal" fill="#111111">Round 4</text>
+<rect x="665.0" y="412.0" width="80" height="28.0" fill="url(#lines)" stroke="#111111" stroke-width="1.5"/>
+<rect x="685.0" y="418" width="40" height="20" fill="#FFFFFF" stroke="none"/>
+<text x="705.0" y="433" font-size="15" text-anchor="middle" font-weight="bold" fill="#111111">0.8</text>
+<text x="705.0" y="464" font-size="15" text-anchor="middle" font-weight="normal" fill="#111111">Round 5</text>
+<rect x="795.0" y="426.0" width="80" height="14.0" fill="url(#lines)" stroke="#111111" stroke-width="1.5"/>
+<rect x="815.0" y="418" width="40" height="20" fill="#FFFFFF" stroke="none"/>
+<text x="835.0" y="433" font-size="15" text-anchor="middle" font-weight="bold" fill="#111111">0.4</text>
+<text x="835.0" y="464" font-size="15" text-anchor="middle" font-weight="normal" fill="#111111">Round 6</text>
+<line x1="120" y1="405.0" x2="900" y2="405.0" stroke="#111111" stroke-width="2" stroke-dasharray="10 6"/>
+<line x1="690" y1="128" x2="730" y2="128" stroke="#111111" stroke-width="2" stroke-dasharray="10 6"/>
+<text x="740" y="133" font-size="15" text-anchor="start" font-weight="normal" fill="#111111">Stop threshold: 1.0 point</text>
+<line x1="660.0" y1="356.0" x2="880.0" y2="356.0" stroke="#111111" stroke-width="1.5"/>
+<text x="770.0" y="346.0" font-size="15" text-anchor="middle" font-weight="bold" fill="#111111">Two rounds below threshold: stop</text>
+<text x="510.0" y="490" font-size="16" text-anchor="middle" font-weight="normal" fill="#111111">Search round</text>
+<text x="40" y="265.0" font-size="16" text-anchor="middle" font-weight="normal" fill="#111111" transform="rotate(-90 40 265.0)">Gain over previous round (points, illustrative)</text>
+<text x="480" y="524" font-size="14" text-anchor="middle" font-weight="normal" fill="#111111">Schematic; not plotted from a single dataset.</text>
+</svg>

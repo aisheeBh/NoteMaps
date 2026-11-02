@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Anatomy of one field specification for an invoice total</title>
+  <desc>Schematic card listing the properties of one illustrative field: name, meaning, type, required status, rule and placeholder. Each row is one property a reader can check.</desc>
+  <text x="40" y="50" font-size="22" font-weight="bold" fill="#111111">One field, specified in full</text>
+
+  <rect x="40" y="80" width="880" height="400" rx="6" fill="#FFFFFF" stroke="#1F3B5C" stroke-width="2"/>
+  <rect x="40" y="80" width="880" height="48" rx="6" fill="#1F3B5C" stroke="#1F3B5C" stroke-width="2"/>
+  <rect x="40" y="110" width="880" height="18" fill="#1F3B5C"/>
+  <text x="62" y="112" font-size="20" font-weight="bold" fill="#FFFFFF">Field specification (illustrative invoice total)</text>
+
+  <line x1="40" y1="150" x2="920" y2="150" stroke="#999999" stroke-width="1"/>
+  <text x="62" y="184" font-size="16" font-weight="bold" fill="#111111">Name</text>
+  <text x="300" y="184" font-size="16" fill="#111111">total_gbp_excluding_vat</text>
+  <line x1="40" y1="200" x2="920" y2="200" stroke="#999999" stroke-width="1"/>
+  <text x="62" y="234" font-size="16" font-weight="bold" fill="#111111">Meaning</text>
+  <text x="300" y="234" font-size="16" fill="#111111">Sum of line totals after discounts, before VAT</text>
+  <line x1="40" y1="250" x2="920" y2="250" stroke="#999999" stroke-width="1"/>
+  <text x="62" y="284" font-size="16" font-weight="bold" fill="#111111">Type</text>
+  <text x="300" y="284" font-size="16" fill="#111111">Number with two decimal places, in pounds</text>
+  <line x1="40" y1="300" x2="920" y2="300" stroke="#999999" stroke-width="1"/>
+  <text x="62" y="334" font-size="16" font-weight="bold" fill="#111111">Required</text>
+  <text x="300" y="334" font-size="16" fill="#111111">Yes; a record without it goes to review</text>
+  <line x1="40" y1="350" x2="920" y2="350" stroke="#999999" stroke-width="1"/>
+  <text x="62" y="384" font-size="16" font-weight="bold" fill="#111111">Rule</text>
+  <text x="300" y="384" font-size="16" fill="#111111">Copy the printed total; do not recalculate it</text>
+  <line x1="40" y1="400" x2="920" y2="400" stroke="#999999" stroke-width="1"/>
+  <text x="62" y="434" font-size="16" font-weight="bold" fill="#111111">Placeholder</text>
+  <text x="300" y="434" font-size="16" fill="#111111">"number, two decimal places"</text>
+  <line x1="40" y1="450" x2="920" y2="450" stroke="#999999" stroke-width="1"/>
+
+  <text x="40" y="515" font-size="14" fill="#111111">Schematic. Each row is one property that a reader or a validator can check.</text>
+</svg>

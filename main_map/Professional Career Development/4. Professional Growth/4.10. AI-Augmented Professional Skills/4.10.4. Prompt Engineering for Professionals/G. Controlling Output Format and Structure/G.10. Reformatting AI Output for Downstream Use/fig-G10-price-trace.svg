@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>One price traced from the canonical record through four renderings</title>
+  <desc>Schematic with illustrative values. A record price with its basis and condition is compared with four renderings; the slide rendering keeps the number and drops the qualifiers.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="40" y="50" font-size="22" font-weight="bold" fill="#111111">One price traced through four renderings</text>
+  <text x="40" y="78" font-size="16" fill="#111111">Illustrative values. Each rendering is compared with the record.</text>
+
+  <rect x="40" y="130" width="290" height="300" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="58" y="168" font-size="18" font-weight="bold" fill="#FFFFFF">Canonical record</text>
+  <text x="58" y="208" font-size="16" fill="#FFFFFF">Price: 1,080.00 GBP</text>
+  <text x="58" y="238" font-size="16" fill="#FFFFFF">Basis: excluding VAT</text>
+  <text x="58" y="268" font-size="16" fill="#FFFFFF">Condition: subject to</text>
+  <text x="58" y="292" font-size="16" fill="#FFFFFF">approval</text>
+
+  <line x1="330" y1="280" x2="396" y2="161" stroke="#333333" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="330" y1="280" x2="396" y2="251" stroke="#333333" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="330" y1="280" x2="396" y2="341" stroke="#333333" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="330" y1="280" x2="396" y2="431" stroke="#333333" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="400" y="130" width="520" height="62" rx="6" fill="#FFFFFF" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="420" y="157" font-size="18" font-weight="bold" fill="#111111">Web page</text>
+  <text x="420" y="181" font-size="16" fill="#111111">1,080 excluding VAT, subject to approval</text>
+  <text x="900" y="157" font-size="16" font-weight="bold" text-anchor="end" fill="#111111">Matches record</text>
+
+  <rect x="400" y="220" width="520" height="62" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="420" y="247" font-size="18" font-weight="bold" fill="#111111">Slide</text>
+  <text x="420" y="271" font-size="16" fill="#111111">1,080 GBP</text>
+  <text x="900" y="247" font-size="16" font-weight="bold" text-anchor="end" fill="#111111">Qualifiers dropped</text>
+
+  <rect x="400" y="310" width="520" height="62" rx="6" fill="#FFFFFF" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="420" y="337" font-size="18" font-weight="bold" fill="#111111">Customer email</text>
+  <text x="420" y="361" font-size="16" fill="#111111">1,080 excluding VAT, subject to approval</text>
+  <text x="900" y="337" font-size="16" font-weight="bold" text-anchor="end" fill="#111111">Matches record</text>
+
+  <rect x="400" y="400" width="520" height="62" rx="6" fill="#FFFFFF" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="420" y="427" font-size="18" font-weight="bold" fill="#111111">Spreadsheet row</text>
+  <text x="420" y="451" font-size="16" fill="#111111">1080.00, basis column: excluding VAT</text>
+  <text x="900" y="427" font-size="16" font-weight="bold" text-anchor="end" fill="#111111">Matches record</text>
+
+  <text x="40" y="500" font-size="14" fill="#111111">Schematic. The slide keeps the number but loses the basis and the condition.</text>
+</svg>

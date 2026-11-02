@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>What one prompt version record holds</title>
+<desc>Six groups of fields in one version record: identity, exact text, settings, model identifier, conditions of use and evidence. The exact text and the model identifier are shaded as the groups that most often explain a changed output.</desc>
+<text x="40" y="50" font-size="22" font-weight="bold" fill="#111111">One version record, in six groups</text>
+<rect x="40" y="88" width="880" height="62" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="60" y="124" font-size="17" font-weight="bold" fill="#111111">Identity</text>
+<text x="300" y="113" font-size="15" fill="#111111">Prompt name, version number, owner and status</text>
+<rect x="40" y="160" width="880" height="62" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2.5"/>
+<text x="60" y="196" font-size="17" font-weight="bold" fill="#111111">Exact text</text>
+<text x="300" y="185" font-size="15" fill="#111111">Rendered prompt as sent, after template fields are filled;</text>
+<text x="300" y="207" font-size="15" fill="#111111">content hash, so any change in wording can be detected</text>
+<rect x="40" y="232" width="880" height="62" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="60" y="268" font-size="17" font-weight="bold" fill="#111111">Settings</text>
+<text x="300" y="257" font-size="15" fill="#111111">Sampling values, maximum output length and enabled tools</text>
+<text x="300" y="279" font-size="15" fill="#111111">plus any seed value used in the request</text>
+<rect x="40" y="304" width="880" height="62" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2.5"/>
+<text x="60" y="340" font-size="17" font-weight="bold" fill="#111111">Model identifier</text>
+<text x="300" y="329" font-size="15" fill="#111111">Dated snapshot or alias, as the provider names it</text>
+<text x="300" y="351" font-size="15" fill="#111111">plus any configuration fingerprint the provider returns</text>
+<rect x="40" y="376" width="880" height="62" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="60" y="412" font-size="17" font-weight="bold" fill="#111111">Conditions of use</text>
+<text x="300" y="401" font-size="15" fill="#111111">Date and time of each run, data class and reference to the input</text>
+<text x="300" y="423" font-size="15" fill="#111111">and the name of the person who reviewed the output</text>
+<rect x="40" y="448" width="880" height="62" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="60" y="484" font-size="17" font-weight="bold" fill="#111111">Evidence</text>
+<text x="300" y="473" font-size="15" fill="#111111">Test set identifier and results before and after the change</text>
+<text x="300" y="495" font-size="15" fill="#111111">and the reason the change was made</text>
+<text x="40" y="530" font-size="14" fill="#111111">Schematic; not plotted from a single dataset.</text>
+</svg>

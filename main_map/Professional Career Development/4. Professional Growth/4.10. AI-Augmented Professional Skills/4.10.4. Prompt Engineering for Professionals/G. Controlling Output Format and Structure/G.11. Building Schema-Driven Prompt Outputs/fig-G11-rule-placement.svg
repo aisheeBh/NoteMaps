@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Where the rule for each field should live</title>
+  <desc>Schematic two-by-two matrix. The horizontal axis asks whether a program can check the value. The vertical axis asks whether the meaning needs written rules. Each quadrant names a kind of field and where its rule belongs.</desc>
+  <text x="40" y="50" font-size="22" font-weight="bold" fill="#111111">Where the rule for each field should live</text>
+
+  <rect x="150" y="100" width="380" height="180" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="530" y="100" width="380" height="180" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <rect x="150" y="280" width="380" height="180" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <rect x="530" y="280" width="380" height="180" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+
+  <text x="170" y="134" font-size="18" font-weight="bold" fill="#111111">Judgement fields</text>
+  <text x="170" y="162" font-size="16" fill="#111111">Precise written rule, with a</text>
+  <text x="170" y="184" font-size="16" fill="#111111">reviewer's spot check on samples</text>
+
+  <text x="550" y="134" font-size="18" font-weight="bold" fill="#111111">Checkable fields with rules</text>
+  <text x="550" y="162" font-size="16" fill="#111111">Written rule plus an automatic</text>
+  <text x="550" y="184" font-size="16" fill="#111111">validator for type and format</text>
+
+  <text x="170" y="314" font-size="18" font-weight="bold" fill="#111111">Free-text remarks</text>
+  <text x="170" y="342" font-size="16" fill="#111111">A stated scope and length; read</text>
+  <text x="170" y="364" font-size="16" fill="#111111">mainly by people</text>
+
+  <text x="550" y="314" font-size="18" font-weight="bold" fill="#111111">Closed or fixed values</text>
+  <text x="550" y="342" font-size="16" fill="#111111">A validator against the permitted</text>
+  <text x="550" y="364" font-size="16" fill="#111111">list, with a short label rule</text>
+
+  <text x="150" y="482" font-size="16" fill="#111111">Not checkable by code</text>
+  <text x="910" y="482" font-size="16" text-anchor="end" fill="#111111">Checkable by code</text>
+
+  <text x="40" y="150" font-size="16" fill="#111111">Needs</text>
+  <text x="40" y="172" font-size="16" fill="#111111">written</text>
+  <text x="40" y="194" font-size="16" fill="#111111">rules</text>
+  <text x="40" y="340" font-size="16" fill="#111111">Needs no</text>
+  <text x="40" y="362" font-size="16" fill="#111111">detailed rule</text>
+
+  <text x="40" y="515" font-size="14" fill="#111111">Schematic. Placement is a judgement about each field, not a fixed scoring rule.</text>
+</svg>

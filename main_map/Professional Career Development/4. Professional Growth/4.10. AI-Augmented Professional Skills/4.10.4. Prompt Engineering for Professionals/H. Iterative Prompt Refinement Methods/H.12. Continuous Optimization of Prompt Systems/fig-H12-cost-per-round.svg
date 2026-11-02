@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Model calls per search round under three designs</title>
+<desc>Schematic stacked bars of model calls per search round for three illustrative designs, split by component.</desc>
+<defs>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#BCD5EE"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1F3B5C" stroke-width="1.5"/></pattern>
+<pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#FFE6A8"/><circle cx="5" cy="5" r="1.8" fill="#7A5200"/></pattern>
+<pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#F6CACA"/><path d="M0 5H10" stroke="#8B0000" stroke-width="1.2"/></pattern>
+</defs>
+<text x="480" y="50" font-size="20" text-anchor="middle" font-weight="bold" fill="#111111">Model calls per search round under three designs (schematic)</text>
+<line x1="115" y1="440.0" x2="120" y2="440.0" stroke="#222222" stroke-width="1.5"/>
+<text x="110" y="445.0" font-size="15" text-anchor="end" font-weight="normal" fill="#111111">0</text>
+<line x1="115" y1="331.2" x2="120" y2="331.2" stroke="#222222" stroke-width="1.5"/>
+<text x="110" y="336.2" font-size="15" text-anchor="end" font-weight="normal" fill="#111111">4,000</text>
+<line x1="115" y1="222.4" x2="120" y2="222.4" stroke="#222222" stroke-width="1.5"/>
+<text x="110" y="227.4" font-size="15" text-anchor="end" font-weight="normal" fill="#111111">8,000</text>
+<line x1="115" y1="113.6" x2="120" y2="113.6" stroke="#222222" stroke-width="1.5"/>
+<text x="110" y="118.60000000000002" font-size="15" text-anchor="end" font-weight="normal" fill="#111111">12,000</text>
+<line x1="120" y1="90" x2="120" y2="440" stroke="#222222" stroke-width="1.5"/>
+<line x1="120" y1="440" x2="900" y2="440" stroke="#222222" stroke-width="1.5"/>
+<rect x="165" y="426.1" width="130" height="13.6" fill="#BCD5EE" stroke="#222222" stroke-width="1.2"/>
+<rect x="165" y="412.5" width="130" height="13.6" fill="url(#hatch)" stroke="#222222" stroke-width="1.2"/>
+<text x="230" y="401.168" font-size="15" text-anchor="middle" font-weight="bold" fill="#111111">1,060 calls</text>
+<text x="230" y="466" font-size="15" text-anchor="middle" font-weight="normal" fill="#111111">10 candidates, 50 inputs</text>
+<text x="230" y="486" font-size="15" text-anchor="middle" font-weight="normal" fill="#111111">1 run</text>
+<rect x="355" y="330.7" width="130" height="108.8" fill="#BCD5EE" stroke="#222222" stroke-width="1.2"/>
+<rect x="355" y="221.9" width="130" height="108.8" fill="url(#hatch)" stroke="#222222" stroke-width="1.2"/>
+<rect x="355" y="219.1" width="130" height="2.7" fill="url(#dots)" stroke="#222222" stroke-width="1.2"/>
+<text x="420" y="209.13600000000002" font-size="15" text-anchor="middle" font-weight="bold" fill="#111111">8,120 calls</text>
+<text x="420" y="466" font-size="15" text-anchor="middle" font-weight="normal" fill="#111111">20 candidates, 100 inputs</text>
+<text x="420" y="486" font-size="15" text-anchor="middle" font-weight="normal" fill="#111111">2 runs</text>
+<rect x="545" y="276.3" width="130" height="163.2" fill="#BCD5EE" stroke="#222222" stroke-width="1.2"/>
+<rect x="545" y="113.1" width="130" height="163.2" fill="url(#hatch)" stroke="#222222" stroke-width="1.2"/>
+<rect x="545" y="110.3" width="130" height="2.7" fill="url(#dots)" stroke="#222222" stroke-width="1.2"/>
+<text x="610" y="100.33600000000001" font-size="15" text-anchor="middle" font-weight="bold" fill="#111111">12,120 calls</text>
+<text x="610" y="466" font-size="15" text-anchor="middle" font-weight="normal" fill="#111111">20 candidates, 100 inputs</text>
+<text x="610" y="486" font-size="15" text-anchor="middle" font-weight="normal" fill="#111111">3 runs</text>
+<text x="480" y="520" font-size="14" text-anchor="middle" font-weight="normal" fill="#111111">Schematic; illustrative counts, not measured from a single dataset.</text>
+<text x="40" y="265" font-size="16" text-anchor="middle" font-weight="normal" fill="#111111" transform="rotate(-90 40 265)">Model calls per round</text>
+<rect x="676" y="90" width="236" height="150" fill="#FFFFFF" stroke="#555555" stroke-width="1"/>
+<text x="690" y="114" font-size="16" text-anchor="start" font-weight="bold" fill="#111111">Component of the round</text>
+<rect x="690" y="124" width="26" height="18" fill="#1F3B5C" stroke="#222222" stroke-width="1.2"/>
+<text x="726" y="138" font-size="15" text-anchor="start" font-weight="normal" fill="#111111">Candidate generation</text>
+<rect x="690" y="154" width="26" height="18" fill="#BCD5EE" stroke="#222222" stroke-width="1.2"/>
+<text x="726" y="168" font-size="15" text-anchor="start" font-weight="normal" fill="#111111">Outputs scored</text>
+<rect x="690" y="184" width="26" height="18" fill="url(#hatch)" stroke="#222222" stroke-width="1.2"/>
+<text x="726" y="198" font-size="15" text-anchor="start" font-weight="normal" fill="#111111">Judge calls</text>
+<rect x="690" y="214" width="26" height="18" fill="url(#dots)" stroke="#222222" stroke-width="1.2"/>
+<text x="726" y="228" font-size="15" text-anchor="start" font-weight="normal" fill="#111111">Held-out check</text>
+</svg>

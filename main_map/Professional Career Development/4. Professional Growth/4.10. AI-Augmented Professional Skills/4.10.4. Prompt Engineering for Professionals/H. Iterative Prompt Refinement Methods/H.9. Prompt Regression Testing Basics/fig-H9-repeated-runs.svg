@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Repeated runs separate a clear regression from ordinary variation</title>
+<desc>Two cases, each run ten times on a previous and a new prompt version. For case A the new version passes far fewer runs than the previous version, a clear drop. For case B the two versions pass similar numbers of runs, a difference inside the spread of runs. Filled circles are passing runs and open circles are failing runs.</desc>
+<text x="40" y="50" font-size="22" font-weight="bold" fill="#111111">Repeated runs separate a clear drop from ordinary variation</text>
+<text x="40" y="80" font-size="15" fill="#111111">Filled circles: runs that passed. Open circles: runs that failed. Ten runs per case per version.</text>
+
+<text x="40" y="130" font-size="17" font-weight="bold" fill="#111111">Case A: order summary keeps the payment deadline</text>
+
+<text x="40" y="176" font-size="15" fill="#111111">Previous version</text>
+<circle cx="300" cy="170" r="12" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+<circle cx="346" cy="170" r="12" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+<circle cx="392" cy="170" r="12" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+<circle cx="438" cy="170" r="12" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+<circle cx="484" cy="170" r="12" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+<circle cx="530" cy="170" r="12" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+<circle cx="576" cy="170" r="12" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+<circle cx="622" cy="170" r="12" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+<circle cx="668" cy="170" r="12" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+<circle cx="714" cy="170" r="12" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+<text x="760" y="176" font-size="15" fill="#111111">10 of 10 pass</text>
+
+<text x="40" y="216" font-size="15" fill="#111111">New version</text>
+<circle cx="300" cy="210" r="12" fill="#FFFFFF" stroke="#333333" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="346" cy="210" r="12" fill="#FFFFFF" stroke="#333333" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="392" cy="210" r="12" fill="#FFFFFF" stroke="#333333" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="438" cy="210" r="12" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+<circle cx="484" cy="210" r="12" fill="#FFFFFF" stroke="#333333" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="530" cy="210" r="12" fill="#FFFFFF" stroke="#333333" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="576" cy="210" r="12" fill="#FFFFFF" stroke="#333333" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="622" cy="210" r="12" fill="#FFFFFF" stroke="#333333" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="668" cy="210" r="12" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+<circle cx="714" cy="210" r="12" fill="#FFFFFF" stroke="#333333" stroke-width="2" stroke-dasharray="3 2"/>
+<text x="760" y="216" font-size="15" fill="#111111">2 of 10 pass</text>
+
+<text x="40" y="276" font-size="17" font-weight="bold" fill="#111111">Case B: tone of the greeting</text>
+
+<text x="40" y="316" font-size="15" fill="#111111">Previous version</text>
+<circle cx="300" cy="310" r="12" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+<circle cx="346" cy="310" r="12" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+<circle cx="392" cy="310" r="12" fill="#FFFFFF" stroke="#333333" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="438" cy="310" r="12" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+<circle cx="484" cy="310" r="12" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+<circle cx="530" cy="310" r="12" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+<circle cx="576" cy="310" r="12" fill="#FFFFFF" stroke="#333333" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="622" cy="310" r="12" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+<circle cx="668" cy="310" r="12" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+<circle cx="714" cy="310" r="12" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+<text x="760" y="316" font-size="15" fill="#111111">8 of 10 pass</text>
+
+<text x="40" y="356" font-size="15" fill="#111111">New version</text>
+<circle cx="300" cy="350" r="12" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+<circle cx="346" cy="350" r="12" fill="#FFFFFF" stroke="#333333" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="392" cy="350" r="12" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+<circle cx="438" cy="350" r="12" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+<circle cx="484" cy="350" r="12" fill="#FFFFFF" stroke="#333333" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="530" cy="350" r="12" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+<circle cx="576" cy="350" r="12" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+<circle cx="622" cy="350" r="12" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+<circle cx="668" cy="350" r="12" fill="#FFFFFF" stroke="#333333" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="714" cy="350" r="12" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+<text x="760" y="356" font-size="15" fill="#111111">7 of 10 pass</text>
+
+<text x="40" y="414" font-size="16" font-weight="bold" fill="#111111">Case A: a large, consistent drop, so a candidate regression to confirm.</text>
+<text x="40" y="440" font-size="16" fill="#111111">Case B: a one-run difference lies inside the spread of ten runs, so it is</text>
+<text x="40" y="462" font-size="16" fill="#111111">treated as noise until further runs show otherwise.</text>
+<text x="40" y="520" font-size="14" fill="#111111">Schematic; not plotted from a single dataset.</text>
+</svg>

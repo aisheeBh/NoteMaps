@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The same order written as JSON and as XML</title>
+  <desc>Two side-by-side panels show one order with an order identifier, a total and one line item, first as a JSON object and then as an XML document. Schematic only.</desc>
+
+  <text x="40" y="50" font-size="22" font-weight="bold" fill="#111111">The same order written as JSON and as XML</text>
+  <text x="40" y="84" font-size="16" fill="#111111">Same values, different surface: names and nesting carry the meaning in both</text>
+
+  <!-- JSON panel -->
+  <rect x="40" y="110" width="420" height="330" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="40" y="110" width="420" height="40" fill="#BCD5EE" stroke="#333333" stroke-width="1.5"/>
+  <text x="60" y="137" font-size="18" font-weight="bold" fill="#111111">JSON</text>
+  <text x="60" y="180" font-size="15" fill="#111111">{</text>
+  <text x="60" y="206" font-size="15" fill="#111111">  "order_id": "A-20417",</text>
+  <text x="60" y="232" font-size="15" fill="#111111">  "total_gbp": 1080.00,</text>
+  <text x="60" y="258" font-size="15" fill="#111111">  "lines": [</text>
+  <text x="60" y="284" font-size="15" fill="#111111">    {"sku": "PX-22", "quantity": 3}</text>
+  <text x="60" y="310" font-size="15" fill="#111111">  ]</text>
+  <text x="60" y="336" font-size="15" fill="#111111">}</text>
+  <text x="60" y="394" font-size="14" fill="#111111">Square brackets hold the list.</text>
+  <text x="60" y="416" font-size="14" fill="#111111">Commas separate pairs and items.</text>
+
+  <!-- XML panel -->
+  <rect x="500" y="110" width="420" height="330" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="500" y="110" width="420" height="40" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <text x="520" y="137" font-size="18" font-weight="bold" fill="#111111">XML</text>
+  <text x="520" y="180" font-size="15" fill="#111111">&lt;order&gt;</text>
+  <text x="520" y="206" font-size="15" fill="#111111">  &lt;order_id&gt;A-20417&lt;/order_id&gt;</text>
+  <text x="520" y="232" font-size="15" fill="#111111">  &lt;total_gbp&gt;1080.00&lt;/total_gbp&gt;</text>
+  <text x="520" y="258" font-size="15" fill="#111111">  &lt;line&gt;</text>
+  <text x="520" y="284" font-size="15" fill="#111111">    &lt;sku&gt;PX-22&lt;/sku&gt;</text>
+  <text x="520" y="310" font-size="15" fill="#111111">    &lt;quantity&gt;3&lt;/quantity&gt;</text>
+  <text x="520" y="336" font-size="15" fill="#111111">  &lt;/line&gt;</text>
+  <text x="520" y="362" font-size="15" fill="#111111">&lt;/order&gt;</text>
+  <text x="520" y="394" font-size="14" fill="#111111">A repeated element stands for each item.</text>
+  <text x="520" y="416" font-size="14" fill="#111111">Every start tag needs a matching end tag.</text>
+
+  <text x="40" y="482" font-size="15" fill="#111111">Both panels describe one order with one line item.</text>
+  <text x="40" y="508" font-size="14" fill="#111111">Schematic; not plotted from a single dataset.</text>
+</svg>

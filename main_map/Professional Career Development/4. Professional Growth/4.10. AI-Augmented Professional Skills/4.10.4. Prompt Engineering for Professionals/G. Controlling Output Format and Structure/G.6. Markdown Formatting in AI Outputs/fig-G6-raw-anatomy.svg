@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Anatomy of a markup-bearing reply</title>
+  <desc>Five lines of raw reply text, each annotated with the symbol it uses and the formatting it requests from a renderer. Schematic.</desc>
+  <text x="40" y="52" font-size="22" fill="#111111">Raw reply text, before any renderer</text>
+  <rect x="40" y="82" width="520" height="340" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="64" y="130" font-size="18" fill="#111111">## Incident summary</text>
+  <text x="64" y="180" font-size="18" fill="#111111">**Impact:** checkout failed for 40 minutes</text>
+  <text x="64" y="230" font-size="18" fill="#111111">- Cause: expired certificate</text>
+  <text x="64" y="280" font-size="18" fill="#111111">- Fix: certificate renewed</text>
+  <text x="64" y="330" font-size="18" fill="#111111">1. Add an expiry alert</text>
+  <line x1="566" y1="124" x2="604" y2="124" stroke="#333333" stroke-width="1.5"/>
+  <line x1="566" y1="174" x2="604" y2="174" stroke="#333333" stroke-width="1.5"/>
+  <line x1="566" y1="224" x2="604" y2="224" stroke="#333333" stroke-width="1.5"/>
+  <line x1="566" y1="274" x2="604" y2="274" stroke="#333333" stroke-width="1.5"/>
+  <line x1="566" y1="324" x2="604" y2="324" stroke="#333333" stroke-width="1.5"/>
+  <text x="614" y="130" font-size="16" fill="#111111">Two hash signs: heading, level two</text>
+  <text x="614" y="180" font-size="16" fill="#111111">Asterisks around a word: bold text</text>
+  <text x="614" y="230" font-size="16" fill="#111111">Hyphen at line start: bullet item</text>
+  <text x="614" y="280" font-size="16" fill="#111111">Same marker: a second bullet item</text>
+  <text x="614" y="330" font-size="16" fill="#111111">Digit and full stop: numbered item</text>
+  <text x="40" y="470" font-size="14" fill="#111111">Schematic; symbols shown as typed.</text>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Four traditions behind iterative prompt refinement, from experimental design to model self-critique</title>
+  <desc>Schematic timeline of the traditions and studies that shaped iterative prompt refinement, from 1935 to 2024. Events alternate above and below a single axis.</desc>
+  <text x="40" y="50" font-size="24" font-weight="bold" fill="#111111">Where the methods come from</text>
+  <line x1="60" y1="270" x2="900" y2="270" stroke="#333333" stroke-width="2"/>
+
+  <!-- 1935 above -->
+  <line x1="110" y1="205" x2="110" y2="270" stroke="#555555" stroke-width="1.5"/>
+  <circle cx="110" cy="270" r="7" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="110" y="110" font-size="20" font-weight="bold" fill="#111111" text-anchor="middle">1935</text>
+  <text x="110" y="134" font-size="15" fill="#111111" text-anchor="middle">Fisher's factorial</text>
+  <text x="110" y="154" font-size="15" fill="#111111" text-anchor="middle">designs reveal how</text>
+  <text x="110" y="174" font-size="15" fill="#111111" text-anchor="middle">factors interact</text>
+
+  <!-- 1939 below -->
+  <line x1="216" y1="270" x2="216" y2="335" stroke="#555555" stroke-width="1.5"/>
+  <circle cx="216" cy="270" r="7" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="216" y="352" font-size="20" font-weight="bold" fill="#111111" text-anchor="middle">1939</text>
+  <text x="216" y="374" font-size="15" fill="#111111" text-anchor="middle">Shewhart's cycle of</text>
+  <text x="216" y="394" font-size="15" fill="#111111" text-anchor="middle">specification,</text>
+  <text x="216" y="414" font-size="15" fill="#111111" text-anchor="middle">production, inspection</text>
+
+  <!-- 1950 above -->
+  <line x1="322" y1="205" x2="322" y2="270" stroke="#555555" stroke-width="1.5"/>
+  <circle cx="322" cy="270" r="7" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="322" y="110" font-size="20" font-weight="bold" fill="#111111" text-anchor="middle">1950</text>
+  <text x="322" y="134" font-size="15" fill="#111111" text-anchor="middle">Deming presents the</text>
+  <text x="322" y="154" font-size="15" fill="#111111" text-anchor="middle">cycle to Japanese</text>
+  <text x="322" y="174" font-size="15" fill="#111111" text-anchor="middle">engineers</text>
+
+  <!-- 1993 below -->
+  <line x1="427" y1="270" x2="427" y2="335" stroke="#555555" stroke-width="1.5"/>
+  <circle cx="427" cy="270" r="7" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="427" y="352" font-size="20" font-weight="bold" fill="#111111" text-anchor="middle">1993</text>
+  <text x="427" y="374" font-size="15" fill="#111111" text-anchor="middle">Deming's PDSA revision</text>
+  <text x="427" y="394" font-size="15" fill="#111111" text-anchor="middle">replaces "check" with</text>
+  <text x="427" y="414" font-size="15" fill="#111111" text-anchor="middle">"study"</text>
+
+  <!-- 2020 above -->
+  <line x1="533" y1="205" x2="533" y2="270" stroke="#555555" stroke-width="1.5"/>
+  <circle cx="533" cy="270" r="7" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="533" y="110" font-size="20" font-weight="bold" fill="#111111" text-anchor="middle">2020</text>
+  <text x="533" y="134" font-size="15" fill="#111111" text-anchor="middle">CheckList: behavioural</text>
+  <text x="533" y="154" font-size="15" fill="#111111" text-anchor="middle">tests reveal failures</text>
+  <text x="533" y="174" font-size="15" fill="#111111" text-anchor="middle">that accuracy hides</text>
+
+  <!-- 2022 below -->
+  <line x1="639" y1="270" x2="639" y2="335" stroke="#555555" stroke-width="1.5"/>
+  <circle cx="639" cy="270" r="7" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="639" y="352" font-size="20" font-weight="bold" fill="#111111" text-anchor="middle">2022</text>
+  <text x="639" y="374" font-size="15" fill="#111111" text-anchor="middle">Models trained to critique</text>
+  <text x="639" y="394" font-size="15" fill="#111111" text-anchor="middle">and revise their outputs</text>
+
+  <!-- 2023 above -->
+  <line x1="744" y1="205" x2="744" y2="270" stroke="#555555" stroke-width="1.5"/>
+  <circle cx="744" cy="270" r="7" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="744" y="110" font-size="20" font-weight="bold" fill="#111111" text-anchor="middle">2023</text>
+  <text x="744" y="134" font-size="15" fill="#111111" text-anchor="middle">Self-Refine: a model</text>
+  <text x="744" y="154" font-size="15" fill="#111111" text-anchor="middle">generates, critiques</text>
+  <text x="744" y="174" font-size="15" fill="#111111" text-anchor="middle">and refines its output</text>
+
+  <!-- 2024 below -->
+  <line x1="850" y1="270" x2="850" y2="335" stroke="#555555" stroke-width="1.5"/>
+  <circle cx="850" cy="270" r="7" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="850" y="352" font-size="20" font-weight="bold" fill="#111111" text-anchor="middle">2024</text>
+  <text x="850" y="374" font-size="15" fill="#111111" text-anchor="middle">Self-correction without</text>
+  <text x="850" y="394" font-size="15" fill="#111111" text-anchor="middle">outside feedback is</text>
+  <text x="850" y="414" font-size="15" fill="#111111" text-anchor="middle">questioned</text>
+
+  <text x="40" y="490" font-size="14" fill="#111111">Schematic timeline; not to scale. Dates are those of the cited work or event.</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Review effort against the expected cost of uncaught errors</title>
+  <desc>Schematic chart. The horizontal axis is the share of changes that receive full review. A rising solid line shows review time. A falling dashed line shows the expected cost of errors that reach users uncaught.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="60" text-anchor="middle" font-size="22" fill="#111111">Review effort against the cost of uncaught errors</text>
+
+  <line x1="120" y1="440" x2="860" y2="440" stroke="#111111" stroke-width="2"/>
+  <line x1="120" y1="440" x2="120" y2="110" stroke="#111111" stroke-width="2"/>
+  <text x="490" y="484" text-anchor="middle" font-size="16" fill="#111111">Share of changes that receive full review</text>
+  <text x="120" y="468" text-anchor="start" font-size="14" fill="#111111">0%</text>
+  <text x="860" y="468" text-anchor="end" font-size="14" fill="#111111">100%</text>
+  <text x="50" y="275" text-anchor="middle" font-size="16" fill="#111111" transform="rotate(-90 50 275)">Relative size (schematic)</text>
+
+  <polyline points="120,440 490,270 860,120" fill="none" stroke="#1F3B5C" stroke-width="3.5"/>
+  <text x="560" y="165" font-size="15" font-weight="bold" fill="#111111">Review time rises</text>
+
+  <path d="M120 130 C 280 150, 420 330, 860 410" fill="none" stroke="#111111" stroke-width="3" stroke-dasharray="10 6"/>
+  <text x="470" y="388" font-size="15" font-weight="bold" fill="#111111">Expected cost of uncaught</text>
+  <text x="470" y="408" font-size="15" font-weight="bold" fill="#111111">errors falls</text>
+
+  <text x="480" y="515" text-anchor="middle" font-size="13" fill="#111111">Schematic; not plotted from data. The point of balance depends on error rate and on how well review catches errors.</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>A 300-word answer divided into four budgeted parts</title>
+  <desc>A horizontal bar of 300 words divided into four parts: the answer, the reasons, a reserved caveat slot and the next step. Budgets are illustrative.</desc>
+  <defs>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#BCD5EE"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1F3B5C" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#FFE6A8"/><circle cx="5" cy="5" r="1.6" fill="#7A5200"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="60" text-anchor="middle" font-size="22" fill="#111111">Dividing a 300-word answer before drafting</text>
+  <text x="480" y="92" text-anchor="middle" font-size="16" fill="#111111">Each part receives a share fixed in advance (illustrative budgets)</text>
+
+  <line x1="60" y1="150" x2="900" y2="150" stroke="#555555" stroke-width="1.5"/>
+  <line x1="60" y1="140" x2="60" y2="160" stroke="#555555" stroke-width="1.5"/>
+  <line x1="340" y1="140" x2="340" y2="160" stroke="#555555" stroke-width="1.5"/>
+  <line x1="620" y1="140" x2="620" y2="160" stroke="#555555" stroke-width="1.5"/>
+  <line x1="900" y1="140" x2="900" y2="160" stroke="#555555" stroke-width="1.5"/>
+  <text x="60" y="134" text-anchor="middle" font-size="14" fill="#111111">0</text>
+  <text x="340" y="134" text-anchor="middle" font-size="14" fill="#111111">100</text>
+  <text x="620" y="134" text-anchor="middle" font-size="14" fill="#111111">200</text>
+  <text x="900" y="134" text-anchor="middle" font-size="14" fill="#111111">300 words</text>
+
+  <rect x="60" y="180" width="252" height="110" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <rect x="312" y="180" width="336" height="110" fill="url(#hatch)" stroke="#1F3B5C" stroke-width="2"/>
+  <rect x="648" y="180" width="112" height="110" fill="url(#dots)" stroke="#7A5200" stroke-width="2"/>
+  <rect x="760" y="180" width="140" height="110" fill="#E6E6E6" stroke="#666666" stroke-width="2" stroke-dasharray="6 4"/>
+
+  <rect x="90" y="220" width="190" height="34" fill="#FFFFFF"/>
+  <text x="185" y="242" text-anchor="middle" font-size="16" fill="#111111">Answer: 90 words</text>
+  <rect x="340" y="220" width="280" height="34" fill="#FFFFFF"/>
+  <text x="480" y="242" text-anchor="middle" font-size="16" fill="#111111">Reasons: 120 words</text>
+  <rect x="656" y="220" width="96" height="34" fill="#FFFFFF"/>
+  <text x="704" y="242" text-anchor="middle" font-size="15" fill="#111111">Caveat 40</text>
+  <rect x="772" y="220" width="116" height="34" fill="#FFFFFF"/>
+  <text x="830" y="242" text-anchor="middle" font-size="15" fill="#111111">Next step 50</text>
+
+  <line x1="704" y1="290" x2="704" y2="350" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="704" y="372" text-anchor="middle" font-size="16" fill="#111111">Reserved slot:</text>
+  <text x="704" y="394" text-anchor="middle" font-size="16" fill="#111111">the caveat is never cut</text>
+
+  <text x="185" y="330" text-anchor="middle" font-size="15" fill="#111111">Lead answer, stated first</text>
+  <text x="480" y="330" text-anchor="middle" font-size="15" fill="#111111">Three reasons, about 40 each</text>
+  <text x="830" y="330" text-anchor="middle" font-size="15" fill="#111111">Owner and date</text>
+
+  <text x="480" y="470" text-anchor="middle" font-size="14" fill="#111111">Schematic; budgets are illustrative, not measured. Totals are 90 + 120 + 40 + 50 = 300 words.</text>
+</svg>

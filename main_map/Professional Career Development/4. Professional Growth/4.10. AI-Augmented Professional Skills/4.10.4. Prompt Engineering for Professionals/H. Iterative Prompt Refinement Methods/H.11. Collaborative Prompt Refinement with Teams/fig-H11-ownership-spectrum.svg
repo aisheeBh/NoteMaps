@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Three ownership models for a shared prompt</title>
+  <desc>A horizontal spectrum from authority concentrated in one person to authority spread across a group. Three boxes sit along it: single author, named owner with contributors, and committee, each with its typical failure.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="60" text-anchor="middle" font-size="22" fill="#111111">Who holds authority over a shared prompt</text>
+  <line x1="90" y1="110" x2="870" y2="110" stroke="#333333" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="90" y="95" font-size="15" fill="#111111">Concentrated in one person</text>
+  <text x="870" y="95" text-anchor="end" font-size="15" fill="#111111">Spread across the group</text>
+
+  <rect x="60" y="150" width="250" height="250" rx="8" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="185" y="195" text-anchor="middle" font-size="18" font-weight="bold" fill="#FFFFFF">Single author</text>
+  <text x="185" y="230" text-anchor="middle" font-size="14" fill="#FFFFFF">One person drafts and decides.</text>
+  <text x="185" y="252" text-anchor="middle" font-size="14" fill="#FFFFFF">Typical failure:</text>
+  <text x="185" y="274" text-anchor="middle" font-size="14" fill="#FFFFFF">unexamined assumptions;</text>
+  <text x="185" y="296" text-anchor="middle" font-size="14" fill="#FFFFFF">no one else understands</text>
+  <text x="185" y="318" text-anchor="middle" font-size="14" fill="#FFFFFF">the text.</text>
+
+  <rect x="355" y="150" width="250" height="250" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="195" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Named owner with</text>
+  <text x="480" y="217" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">contributors</text>
+  <text x="480" y="252" text-anchor="middle" font-size="14" fill="#111111">Anyone may propose;</text>
+  <text x="480" y="274" text-anchor="middle" font-size="14" fill="#111111">the owner decides on</text>
+  <text x="480" y="296" text-anchor="middle" font-size="14" fill="#111111">review and test records.</text>
+  <text x="480" y="326" text-anchor="middle" font-size="14" fill="#111111">Typical failure: owner</text>
+  <text x="480" y="348" text-anchor="middle" font-size="14" fill="#111111">becomes a bottleneck.</text>
+
+  <rect x="650" y="150" width="250" height="250" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5" stroke-dasharray="8 4"/>
+  <text x="775" y="195" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Committee</text>
+  <text x="775" y="230" text-anchor="middle" font-size="14" fill="#111111">Any member edits;</text>
+  <text x="775" y="252" text-anchor="middle" font-size="14" fill="#111111">majority or consensus</text>
+  <text x="775" y="274" text-anchor="middle" font-size="14" fill="#111111">decides.</text>
+  <text x="775" y="304" text-anchor="middle" font-size="14" fill="#111111">Typical failure: design by</text>
+  <text x="775" y="326" text-anchor="middle" font-size="14" fill="#111111">committee; contradictory</text>
+  <text x="775" y="348" text-anchor="middle" font-size="14" fill="#111111">rules; no one accountable.</text>
+
+  <text x="480" y="460" text-anchor="middle" font-size="14" fill="#111111">The named-owner model keeps accountability in one place while spreading checking and testing.</text>
+  <text x="480" y="500" text-anchor="middle" font-size="13" fill="#111111">Schematic placement; the three models are described qualitatively.</text>
+</svg>
