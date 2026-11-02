@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Matching the depth of refinement to the cost of an error and the ease of checking the output</title>
+  <desc>Two-by-two schematic relating the cost of an error and the ease of checking an output to the depth of refinement and evaluation a prompt should receive. Schematic; not plotted from a single dataset.</desc>
+  <text x="40" y="50" font-size="24" font-weight="bold" fill="#111111">Matching the depth of refinement to the stakes</text>
+
+  <!-- Quadrants -->
+  <rect x="150" y="90" width="360" height="175" fill="#F2F2F2" stroke="#555555" stroke-width="2"/>
+  <rect x="510" y="90" width="360" height="175" fill="#FFFFFF" stroke="#333333" stroke-width="2"/>
+  <rect x="150" y="265" width="360" height="175" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="510" y="265" width="360" height="175" fill="#F2F2F2" stroke="#555555" stroke-width="1.5"/>
+
+  <!-- Top-left: high cost, hard to check -->
+  <text x="165" y="122" font-size="18" font-weight="bold" fill="#111111">High cost, hard to check</text>
+  <text x="165" y="150" font-size="15" fill="#111111">Full cycle, with people judging</text>
+  <text x="165" y="172" font-size="15" fill="#111111">against a rubric, logged versions</text>
+  <text x="165" y="194" font-size="15" fill="#111111">and staged release</text>
+
+  <!-- Top-right: high cost, easy to check -->
+  <text x="525" y="122" font-size="18" font-weight="bold" fill="#111111">High cost, easy to check</text>
+  <text x="525" y="150" font-size="15" fill="#111111">Fixed test set and automated checks</text>
+  <text x="525" y="172" font-size="15" fill="#111111">on every version, with regression runs</text>
+  <text x="525" y="194" font-size="15" fill="#111111">and a named reviewer</text>
+
+  <!-- Bottom-left: low cost, hard to check -->
+  <text x="165" y="297" font-size="18" font-weight="bold" fill="#111111">Low cost, hard to check</text>
+  <text x="165" y="325" font-size="15" fill="#111111">Small test set, outputs treated</text>
+  <text x="165" y="347" font-size="15" fill="#111111">as drafts, with sampled review</text>
+
+  <!-- Bottom-right: low cost, easy to check -->
+  <text x="525" y="297" font-size="18" font-weight="bold" fill="#111111">Low cost, easy to check</text>
+  <text x="525" y="325" font-size="15" fill="#111111">Quick one-change trials and</text>
+  <text x="525" y="347" font-size="15" fill="#111111">a short change log</text>
+
+  <!-- Axes -->
+  <line x1="150" y1="440" x2="870" y2="440" stroke="#222222" stroke-width="2" marker-end="url(#ax)"/>
+  <line x1="150" y1="440" x2="150" y2="90" stroke="#222222" stroke-width="2" marker-end="url(#ay)"/>
+  <defs>
+    <marker id="ax" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+    <marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="510" y="478" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Ease of checking the output</text>
+  <text x="150" y="462" font-size="14" fill="#111111">hard</text>
+  <text x="870" y="462" font-size="14" fill="#111111" text-anchor="end">easy</text>
+  <text x="105" y="265" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle" transform="rotate(-90 105 265)">Cost of an error</text>
+  <text x="140" y="440" font-size="14" fill="#111111" text-anchor="end">low</text>
+  <text x="140" y="100" font-size="14" fill="#111111" text-anchor="end">high</text>
+
+  <text x="40" y="512" font-size="14" fill="#111111">Schematic; not plotted from a single dataset.</text>
+</svg>

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Where identifiers hide in a clinical note</title>
+  <desc>An invented clinical note with numbered identifier categories marked in place, beside a key naming each category.</desc>
+  <defs>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#BCD5EE"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1F3B5C" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#FFE6A8"/><circle cx="5" cy="5" r="1.6" fill="#7A5200"/>
+    </pattern>
+    <pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#F6CACA"/><path d="M0 5H10" stroke="#8B0000" stroke-width="1"/>
+    </pattern>
+    <marker id="arrowUp" viewBox="0 0 10 10" refX="5" refY="0" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 10L5 0L10 10z" fill="#222222"/></marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+
+<text x="40" y="52" font-size="22" fill="#111111" font-weight="bold">Where identifiers hide in a clinical note</text>
+<rect x="40" y="80" width="590" height="395" rx="8" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+<text x="56" y="104" font-size="15" fill="#333333">Invented note (illustrative)</text>
+<text x="56.0" y="150" font-size="16" fill="#111111">Ward 4, bed 12. Admitted </text>
+<rect x="263.5" y="131" width="145.9" height="26" rx="4" fill="#FFE6A8" stroke="#7A5200" stroke-width="1.5" stroke-dasharray="5 3"/>
+<circle cx="274.5" cy="144" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="1"/>
+<text x="274.5" y="148" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="287.5" y="150" font-size="16" fill="#111111">12 March 2026</text>
+<text x="415.4" y="150" font-size="16" fill="#111111">.</text>
+<text x="56.0" y="190" font-size="16" fill="#111111">Patient </text>
+<rect x="122.4" y="171" width="129.3" height="26" rx="4" fill="#FFE6A8" stroke="#7A5200" stroke-width="1.5" stroke-dasharray="5 3"/>
+<circle cx="133.4" cy="184" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="1"/>
+<text x="133.4" y="188" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="146.4" y="190" font-size="16" fill="#111111">Adam Carver</text>
+<text x="257.7" y="190" font-size="16" fill="#111111">, record </text>
+<rect x="332.4" y="171" width="129.3" height="26" rx="4" fill="#FFE6A8" stroke="#7A5200" stroke-width="1.5" stroke-dasharray="5 3"/>
+<circle cx="343.4" cy="184" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="1"/>
+<text x="343.4" y="188" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="356.4" y="190" font-size="16" fill="#111111">MRN 7741839</text>
+<text x="467.7" y="190" font-size="16" fill="#111111">.</text>
+<text x="56.0" y="230" font-size="16" fill="#111111">Lives alone in </text>
+<rect x="180.5" y="211" width="154.2" height="26" rx="4" fill="#FFE6A8" stroke="#7A5200" stroke-width="1.5" stroke-dasharray="5 3"/>
+<circle cx="191.5" cy="224" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="1"/>
+<text x="191.5" y="228" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="204.5" y="230" font-size="16" fill="#111111">Little Dunmere</text>
+<text x="340.7" y="230" font-size="16" fill="#111111">, a village of 90 people.</text>
+<text x="56.0" y="270" font-size="16" fill="#111111">Rare diagnosis: </text>
+<rect x="188.8" y="251" width="320.2" height="26" rx="4" fill="#FFE6A8" stroke="#7A5200" stroke-width="1.5" stroke-dasharray="5 3"/>
+<circle cx="199.8" cy="264" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="1"/>
+<text x="199.8" y="268" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="212.8" y="270" font-size="16" fill="#111111">only documented case in the region</text>
+<text x="515.0" y="270" font-size="16" fill="#111111">.</text>
+<text x="56.0" y="310" font-size="16" fill="#111111">Next of kin </text>
+<rect x="155.6" y="291" width="370.0" height="26" rx="4" fill="#FFE6A8" stroke="#7A5200" stroke-width="1.5" stroke-dasharray="5 3"/>
+<circle cx="166.6" cy="304" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="1"/>
+<text x="166.6" y="308" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">6</text>
+<text x="179.6" y="310" font-size="16" fill="#111111">son David, a teacher at the local school</text>
+<text x="531.6" y="310" font-size="16" fill="#111111">.</text>
+<text x="56.0" y="350" font-size="16" fill="#111111">Clinic on </text>
+<rect x="139.0" y="331" width="137.6" height="26" rx="4" fill="#FFE6A8" stroke="#7A5200" stroke-width="1.5" stroke-dasharray="5 3"/>
+<circle cx="150.0" cy="344" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="1"/>
+<text x="150.0" y="348" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="163.0" y="350" font-size="16" fill="#111111">2 April 2026</text>
+<text x="282.6" y="350" font-size="16" fill="#111111"> with </text>
+<rect x="332.4" y="331" width="129.3" height="26" rx="4" fill="#FFE6A8" stroke="#7A5200" stroke-width="1.5" stroke-dasharray="5 3"/>
+<circle cx="343.4" cy="344" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="1"/>
+<text x="343.4" y="348" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="356.4" y="350" font-size="16" fill="#111111">Dr Helen Ng</text>
+<text x="467.7" y="350" font-size="16" fill="#111111">.</text>
+<text x="56.0" y="390" font-size="16" fill="#111111">Plan: 5 mg once daily. No known allergies.</text>
+<text x="56.0" y="430" font-size="16" fill="#111111">File name </text>
+<rect x="139.0" y="411" width="428.1" height="26" rx="4" fill="#FFE6A8" stroke="#7A5200" stroke-width="1.5" stroke-dasharray="5 3"/>
+<circle cx="150.0" cy="424" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="1"/>
+<text x="150.0" y="428" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">7</text>
+<text x="163.0" y="430" font-size="16" fill="#111111">adam-carver-discharge-march.docx (author H. Ng)</text>
+<text x="660" y="104" font-size="18" font-weight="bold" fill="#111111">Identifier categories</text>
+<circle cx="672" cy="134" r="11" fill="#1F3B5C" stroke="#000000" stroke-width="1"/>
+<text x="672" y="139" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="692" y="140" font-size="15" fill="#111111">Name of a patient or clinician</text>
+<circle cx="672" cy="175" r="11" fill="#1F3B5C" stroke="#000000" stroke-width="1"/>
+<text x="672" y="180" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="692" y="181" font-size="15" fill="#111111">Dates other than the year</text>
+<circle cx="672" cy="216" r="11" fill="#1F3B5C" stroke="#000000" stroke-width="1"/>
+<text x="672" y="221" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="692" y="222" font-size="15" fill="#111111">Record and account numbers</text>
+<circle cx="672" cy="257" r="11" fill="#1F3B5C" stroke="#000000" stroke-width="1"/>
+<text x="672" y="262" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="692" y="263" font-size="15" fill="#111111">Small place names</text>
+<circle cx="672" cy="298" r="11" fill="#1F3B5C" stroke="#000000" stroke-width="1"/>
+<text x="672" y="303" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="692" y="304" font-size="15" fill="#111111">Rare diagnosis with other details</text>
+<circle cx="672" cy="339" r="11" fill="#1F3B5C" stroke="#000000" stroke-width="1"/>
+<text x="672" y="344" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">6</text>
+<text x="692" y="345" font-size="15" fill="#111111">Relatives and occupations</text>
+<text x="692" y="364" font-size="15" fill="#111111">in free text</text>
+<circle cx="672" cy="399" r="11" fill="#1F3B5C" stroke="#000000" stroke-width="1"/>
+<text x="672" y="404" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">7</text>
+<text x="692" y="405" font-size="15" fill="#111111">File names and document</text>
+<text x="692" y="424" font-size="15" fill="#111111">metadata</text>
+<text x="40" y="508" font-size="14" fill="#333333">Dashed boxes mark identifiers. The note is invented for illustration and describes no real person.</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Six components of a domain brief</title>
+  <desc>Six stacked layers that a professional can state in a domain brief: terminology, governing standards, implicit constraints, audience and purpose, stakes of error, and what counts as a correct answer. Each layer carries a short example. Schematic.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="48" text-anchor="middle" font-size="24" fill="#111111">Six components of a domain brief</text>
+  <text x="480" y="78" text-anchor="middle" font-size="16" fill="#111111">What a professional states before the task, so the model reads it in the right field</text>
+
+  <rect x="60" y="110" width="840" height="56" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="60" y="110" width="200" height="56" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="160" y="134" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">1. Terminology</text>
+  <text x="180" y="150" text-anchor="middle" font-size="13" fill="#FFFFFF">defined terms</text>
+  <text x="280" y="144" font-size="15" fill="#111111">"Exposure" means the amount at risk, not the number of customers.</text>
+
+  <rect x="60" y="176" width="840" height="56" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="60" y="176" width="200" height="56" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="160" y="200" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">2. Standards</text>
+  <text x="160" y="216" text-anchor="middle" font-size="13" fill="#111111">rules that govern the work</text>
+  <text x="280" y="210" font-size="15" fill="#111111">Answers must follow the named inspection standard and its edition.</text>
+
+  <rect x="60" y="242" width="840" height="56" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="60" y="242" width="200" height="56" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="160" y="266" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">3. Constraints</text>
+  <text x="160" y="282" text-anchor="middle" font-size="13" fill="#111111">assumed, unstated limits</text>
+  <text x="280" y="276" font-size="15" fill="#111111">Do not recommend a repair that needs a permit the team does not hold.</text>
+
+  <rect x="60" y="308" width="840" height="56" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="60" y="308" width="200" height="56" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="160" y="332" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">4. Audience</text>
+  <text x="160" y="348" text-anchor="middle" font-size="13" fill="#111111">who reads and why</text>
+  <text x="280" y="342" font-size="15" fill="#111111">A summary for a site manager who needs the next action, not the history.</text>
+
+  <rect x="60" y="374" width="840" height="56" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="60" y="374" width="200" height="56" fill="#F6CACA" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="160" y="398" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">5. Stakes</text>
+  <text x="160" y="414" text-anchor="middle" font-size="13" fill="#111111">cost of an error</text>
+  <text x="280" y="408" font-size="15" fill="#111111">A missed defect can injure a person, so flag any doubt rather than omit it.</text>
+
+  <rect x="60" y="440" width="840" height="56" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <rect x="60" y="440" width="200" height="56" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="160" y="464" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">6. Correct answer</text>
+  <text x="160" y="480" text-anchor="middle" font-size="13" fill="#111111">what success looks like</text>
+  <text x="280" y="474" font-size="15" fill="#111111">Every asset named in the log appears once, with its grade and a source line.</text>
+
+  <text x="480" y="520" text-anchor="middle" font-size="13" fill="#111111">Schematic. Examples are illustrative and are not drawn from a dataset.</text>
+</svg>

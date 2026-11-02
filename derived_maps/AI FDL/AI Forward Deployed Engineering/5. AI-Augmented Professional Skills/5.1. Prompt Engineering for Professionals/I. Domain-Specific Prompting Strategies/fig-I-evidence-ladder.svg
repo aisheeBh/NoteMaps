@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Evidence ladder for a domain prompt</title>
+  <desc>Five stacked rungs running from a benchmark score on a public question set to routine use with logging and sampling. Each rung states what it shows. Schematic; not plotted from a single dataset.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="60" y="52" font-size="22" font-weight="bold" fill="#111111">Evidence ladder for a domain prompt</text>
+  <text x="610" y="82" font-size="16" font-weight="bold" fill="#111111">What the rung shows</text>
+  <rect x="60" y="95" width="520" height="62" fill="#FFFFFF" stroke="#222222" stroke-width="1.5"/>
+  <text x="76" y="133" font-size="17" font-weight="bold" fill="#111111">1. Benchmark score on a public question set</text>
+  <line x1="580" y1="126" x2="606" y2="126" stroke="#333333" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <text x="614" y="132" font-size="15" fill="#111111">Shows general capability only</text>
+  <rect x="60" y="170" width="520" height="62" fill="#F2F2F2" stroke="#222222" stroke-width="2"/>
+  <text x="76" y="208" font-size="17" font-weight="bold" fill="#111111">2. Expert rating against a written rubric</text>
+  <line x1="580" y1="201" x2="606" y2="201" stroke="#333333" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <text x="614" y="207" font-size="15" fill="#111111">Shows judgement on sample outputs</text>
+  <rect x="60" y="245" width="520" height="62" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="76" y="283" font-size="17" font-weight="bold" fill="#111111">3. Trial on the organisation's own anonymised cases</text>
+  <line x1="580" y1="276" x2="606" y2="276" stroke="#333333" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <text x="614" y="282" font-size="15" fill="#111111">Shows fit with local documents and terms</text>
+  <rect x="60" y="320" width="520" height="62" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="76" y="358" font-size="17" font-weight="bold" fill="#FFFFFF">4. Supervised use with a named reviewer</text>
+  <line x1="580" y1="351" x2="606" y2="351" stroke="#333333" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <text x="614" y="357" font-size="15" fill="#111111">Shows the workflow with people in the loop</text>
+  <rect x="60" y="395" width="520" height="62" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="76" y="433" font-size="17" font-weight="bold" fill="#111111">5. Routine use with logging and sampling</text>
+  <line x1="580" y1="426" x2="606" y2="426" stroke="#333333" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <text x="614" y="432" font-size="15" fill="#111111">Shows drift, new cases and model changes</text>
+  <text x="60" y="500" font-size="14" fill="#111111">Schematic; not plotted from a single dataset. Each rung tests the prompt closer to real use.</text>
+</svg>

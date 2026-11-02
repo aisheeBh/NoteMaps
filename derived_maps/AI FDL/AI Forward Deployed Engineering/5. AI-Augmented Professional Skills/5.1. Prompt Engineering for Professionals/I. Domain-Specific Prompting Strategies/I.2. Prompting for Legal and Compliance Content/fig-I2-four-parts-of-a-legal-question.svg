@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Four parts a legal prompt must fix</title>
+  <desc>Four stacked parts of a legal question, jurisdiction, date, source and authority, each feeding an arrow to a checkable answer. Schematic with illustrative examples.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="52" font-size="24" fill="#111111" font-weight="bold">Four parts a legal prompt must fix</text>
+  <text x="40" y="82" font-size="16" fill="#111111">Each part narrows the answer and gives the reviewer something specific to check.</text>
+
+  <rect x="40" y="108" width="560" height="84" fill="#F2F2F2" stroke="#222222" stroke-width="1.5"/>
+  <rect x="40" y="108" width="200" height="84" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="60" y="144" font-size="20" fill="#FFFFFF" font-weight="bold">Jurisdiction</text>
+  <text x="60" y="170" font-size="15" fill="#FFFFFF">Which legal system</text>
+  <text x="260" y="140" font-size="17" fill="#111111">The legal system and territory</text>
+  <text x="260" y="168" font-size="15" fill="#111111">e.g. England and Wales; a US state; EU law</text>
+
+  <rect x="40" y="208" width="560" height="84" fill="#F2F2F2" stroke="#222222" stroke-width="1.5"/>
+  <rect x="40" y="208" width="200" height="84" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="60" y="244" font-size="20" fill="#FFFFFF" font-weight="bold">Date</text>
+  <text x="60" y="270" font-size="15" fill="#FFFFFF">Which version applies</text>
+  <text x="260" y="240" font-size="17" fill="#111111">The law in force on a stated date</text>
+  <text x="260" y="268" font-size="15" fill="#111111">e.g. later amendments are flagged</text>
+
+  <rect x="40" y="308" width="560" height="84" fill="#F2F2F2" stroke="#222222" stroke-width="1.5"/>
+  <rect x="40" y="308" width="200" height="84" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="60" y="344" font-size="20" fill="#FFFFFF" font-weight="bold">Source</text>
+  <text x="60" y="370" font-size="15" fill="#FFFFFF">What it rests on</text>
+  <text x="260" y="340" font-size="17" fill="#111111">The governing text, with identifiers</text>
+  <text x="260" y="368" font-size="15" fill="#111111">e.g. section 3 pasted in full, numbering kept</text>
+
+  <rect x="40" y="408" width="560" height="84" fill="#F2F2F2" stroke="#222222" stroke-width="1.5"/>
+  <rect x="40" y="408" width="200" height="84" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="60" y="444" font-size="20" fill="#FFFFFF" font-weight="bold">Authority</text>
+  <text x="60" y="470" font-size="15" fill="#FFFFFF">How much weight</text>
+  <text x="260" y="440" font-size="17" fill="#111111">Binding or persuasive status</text>
+  <text x="260" y="468" font-size="15" fill="#111111">e.g. statute, regulation, guidance or commentary</text>
+
+  <line x1="600" y1="250" x2="688" y2="250" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="692" y="190" width="236" height="120" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2.5"/>
+  <text x="710" y="226" font-size="19" fill="#111111" font-weight="bold">Checkable answer</text>
+  <text x="710" y="252" font-size="15" fill="#111111">Each claim traced to a</text>
+  <text x="710" y="274" font-size="15" fill="#111111">stated basis, or marked</text>
+  <text x="710" y="296" font-size="15" fill="#111111">not covered by the text</text>
+
+  <text x="40" y="520" font-size="14" fill="#111111">Schematic. Examples are illustrative and are not legal advice.</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Tags separate the parts of a prompt</title>
+  <desc>Four tagged sections of a prompt are stacked on the left: instructions, shape, source document and an empty result tag. Only the content of the result tag is extracted and parsed. Schematic only.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <text x="40" y="50" font-size="22" font-weight="bold" fill="#111111">Tags separate the parts of a prompt</text>
+  <text x="40" y="84" font-size="16" fill="#111111">The code reads the answer only from the result tag</text>
+
+  <!-- prompt sections -->
+  <rect x="40" y="110" width="520" height="72" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <text x="60" y="140" font-size="16" font-weight="bold" fill="#111111">&lt;instructions&gt;</text>
+  <text x="60" y="166" font-size="15" fill="#111111">Return one JSON object and nothing else.</text>
+
+  <rect x="40" y="198" width="520" height="72" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="60" y="228" font-size="16" font-weight="bold" fill="#111111">&lt;shape&gt;</text>
+  <text x="60" y="254" font-size="15" fill="#111111">Target keys with type descriptions, not data.</text>
+
+  <rect x="40" y="286" width="520" height="88" fill="#FFFFFF" stroke="#7A5200" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="60" y="316" font-size="16" font-weight="bold" fill="#111111">&lt;source_document&gt;</text>
+  <text x="60" y="342" font-size="15" fill="#111111">The order email, supplied in full.</text>
+
+  <rect x="40" y="394" width="520" height="86" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="60" y="424" font-size="16" font-weight="bold" fill="#111111">&lt;result&gt;</text>
+  <text x="60" y="450" font-size="15" fill="#111111">Empty container: the only place for the answer.</text>
+
+  <!-- extraction side -->
+  <line x1="560" y1="437" x2="614" y2="437" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="620" y="286" width="280" height="88" fill="#FFFFFF" stroke="#666666" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <text x="640" y="312" font-size="15" font-weight="bold" fill="#111111">Everything outside result</text>
+  <text x="640" y="334" font-size="15" fill="#111111">is discarded by the code,</text>
+  <text x="640" y="356" font-size="15" fill="#111111">not by the model.</text>
+
+  <rect x="620" y="394" width="280" height="86" fill="#FFFFFF" stroke="#1E5E24" stroke-width="2.5"/>
+  <text x="640" y="424" font-size="15" font-weight="bold" fill="#111111">Only this content is kept,</text>
+  <text x="640" y="446" font-size="15" fill="#111111">then parsed as JSON</text>
+  <text x="640" y="468" font-size="15" fill="#111111">and validated.</text>
+
+  <text x="40" y="512" font-size="14" fill="#111111">Schematic; not plotted from a single dataset.</text>
+</svg>

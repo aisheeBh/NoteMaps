@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Agreement table for two raters on one hundred outputs</title>
+<desc>A two-by-two table of pass and fail calls by two raters on the same one hundred outputs. Diagonal cells hold agreements, dashed cells hold disagreements. Below the table, the observed agreement, the chance agreement expected from the raters' pass rates, and the resulting kappa value are worked through.</desc>
+<text x="40" y="50" font-size="22" font-weight="bold" fill="#111111">Two raters' calls on the same one hundred outputs</text>
+<text x="40" y="80" font-size="16" fill="#111111">Solid cells: the raters agreed. Dashed cells: the raters disagreed.</text>
+
+<text x="365" y="172" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">Rater B: pass</text>
+<text x="515" y="172" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">Rater B: fail</text>
+<text x="635" y="172" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">Row total</text>
+
+<text x="280" y="240" font-size="16" font-weight="bold" text-anchor="end" fill="#111111">Rater A: pass</text>
+<text x="280" y="330" font-size="16" font-weight="bold" text-anchor="end" fill="#111111">Rater A: fail</text>
+<text x="280" y="400" font-size="16" font-weight="bold" text-anchor="end" fill="#111111">Column total</text>
+
+<rect x="290" y="190" width="150" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2.5"/>
+<text x="365" y="228" font-size="24" font-weight="bold" text-anchor="middle" fill="#111111">60</text>
+<text x="365" y="256" font-size="14" text-anchor="middle" fill="#111111">both pass</text>
+
+<rect x="440" y="190" width="150" height="90" fill="#FFFFFF" stroke="#333333" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="515" y="228" font-size="24" font-weight="bold" text-anchor="middle" fill="#111111">10</text>
+<text x="515" y="256" font-size="14" text-anchor="middle" fill="#111111">A pass, B fail</text>
+
+<rect x="290" y="280" width="150" height="90" fill="#FFFFFF" stroke="#333333" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="365" y="318" font-size="24" font-weight="bold" text-anchor="middle" fill="#111111">10</text>
+<text x="365" y="346" font-size="14" text-anchor="middle" fill="#111111">A fail, B pass</text>
+
+<rect x="440" y="280" width="150" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2.5"/>
+<text x="515" y="318" font-size="24" font-weight="bold" text-anchor="middle" fill="#111111">20</text>
+<text x="515" y="346" font-size="14" text-anchor="middle" fill="#111111">both fail</text>
+
+<text x="635" y="240" font-size="20" font-weight="bold" text-anchor="middle" fill="#111111">70</text>
+<text x="635" y="330" font-size="20" font-weight="bold" text-anchor="middle" fill="#111111">30</text>
+<text x="365" y="400" font-size="20" font-weight="bold" text-anchor="middle" fill="#111111">70</text>
+<text x="515" y="400" font-size="20" font-weight="bold" text-anchor="middle" fill="#111111">30</text>
+<text x="635" y="400" font-size="20" font-weight="bold" text-anchor="middle" fill="#111111">100</text>
+
+<text x="40" y="446" font-size="16" fill="#111111">Observed agreement = (60 + 20) / 100 = 0.80</text>
+<text x="40" y="472" font-size="16" fill="#111111">Chance agreement = (0.70 × 0.70) + (0.30 × 0.30) = 0.58</text>
+<text x="40" y="498" font-size="16" font-weight="bold" fill="#111111">Kappa = (0.80 − 0.58) / (1 − 0.58) = 0.52</text>
+
+<text x="40" y="528" font-size="13" fill="#111111">Illustrative counts, not taken from a study. Kappa corrects raw agreement for the agreement expected by chance.</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The same vendor rows in two raw text forms</title>
+  <desc>Schematic comparison of a Markdown table and a comma-separated text version of the same rows, with a failing unquoted comma highlighted.</desc>
+
+  <text x="40" y="50" font-size="22" font-weight="bold" fill="#111111">The same vendor rows in two raw text forms</text>
+
+  <!-- left panel: Markdown -->
+  <rect x="40" y="80" width="420" height="360" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="60" y="112" font-size="16" font-weight="bold" fill="#111111">Markdown table (raw text)</text>
+  <text x="60" y="148" font-size="14" fill="#111111">| Vendor | Annual price (GBP) | Support hours |</text>
+  <text x="60" y="176" font-size="14" fill="#111111">| --- | --- | --- |</text>
+  <text x="60" y="204" font-size="14" fill="#111111">| Vendor A | 42,000 | Mon-Fri, 09:00 to 17:30 |</text>
+  <text x="60" y="232" font-size="14" fill="#111111">| Vendor B | not stated | Mon-Fri only |</text>
+  <text x="60" y="260" font-size="14" fill="#111111">| Vendor C | 38,500 | 24 hours, 7 days |</text>
+  <line x1="60" y1="290" x2="440" y2="290" stroke="#333333" stroke-width="1"/>
+  <text x="60" y="318" font-size="15" fill="#111111">Commas inside a value are safe.</text>
+  <text x="60" y="346" font-size="15" fill="#111111">Bars or line breaks inside a value break the row.</text>
+  <text x="60" y="374" font-size="15" fill="#111111">Shows as a grid only where Markdown is rendered.</text>
+  <text x="60" y="402" font-size="15" fill="#111111">Otherwise it shows as bars and dashes.</text>
+
+  <!-- right panel: CSV -->
+  <rect x="500" y="80" width="420" height="360" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="520" y="112" font-size="16" font-weight="bold" fill="#111111">Delimited text, CSV (raw text)</text>
+  <text x="520" y="148" font-size="14" fill="#111111">Vendor,Annual price (GBP),Support hours</text>
+  <text x="520" y="176" font-size="14" fill="#111111">Vendor A,42000,"Mon-Fri, 09:00 to 17:30"</text>
+  <text x="520" y="204" font-size="14" fill="#111111">Vendor B,not stated,Mon-Fri only</text>
+  <rect x="514" y="216" width="392" height="26" fill="#F6CACA" stroke="#8B0000" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <text x="520" y="234" font-size="14" fill="#111111">Vendor C,38500,24 hours, 7 days</text>
+  <line x1="520" y1="290" x2="900" y2="290" stroke="#333333" stroke-width="1"/>
+  <text x="520" y="318" font-size="15" fill="#111111">Quoted fields may hold commas and line breaks.</text>
+  <text x="520" y="346" font-size="15" fill="#111111">The shaded row has an unquoted comma: it adds</text>
+  <text x="520" y="368" font-size="15" fill="#111111">a fourth field under a three-field header.</text>
+  <text x="520" y="396" font-size="15" fill="#111111">A thousands separator needs quotes or omission.</text>
+
+  <text x="40" y="500" font-size="13" fill="#111111">Schematic; not plotted from a single dataset.</text>
+</svg>

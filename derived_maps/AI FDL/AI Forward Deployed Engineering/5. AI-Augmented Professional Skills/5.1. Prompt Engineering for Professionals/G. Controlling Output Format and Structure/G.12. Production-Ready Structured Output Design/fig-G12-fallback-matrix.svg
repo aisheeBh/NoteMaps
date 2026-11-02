@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Choosing a fallback route by frequency and consequence</title>
+  <desc>Schematic two-by-two matrix. The horizontal axis is how often a fault occurs, from rare to frequent. The vertical axis is how serious a wrong acceptance would be, from low to high. Each quadrant names a fallback route.</desc>
+  <text x="40" y="50" font-size="22" font-weight="bold" fill="#111111">Choosing a fallback route</text>
+
+  <rect x="150" y="90" width="380" height="165" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <rect x="530" y="90" width="380" height="165" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+  <rect x="150" y="255" width="380" height="165" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="530" y="255" width="380" height="165" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+
+  <text x="170" y="122" font-size="18" font-weight="bold" fill="#111111">Rare and serious</text>
+  <text x="170" y="150" font-size="16" fill="#111111">Fail closed: hold for a person</text>
+  <text x="170" y="172" font-size="16" fill="#111111">and alert the team</text>
+  <text x="170" y="210" font-size="16" fill="#111111">Example: a payment amount is empty</text>
+
+  <text x="550" y="122" font-size="18" font-weight="bold" fill="#111111">Frequent and serious</text>
+  <text x="550" y="150" font-size="16" fill="#111111">Stop the batch and fix the cause</text>
+  <text x="550" y="172" font-size="16" fill="#111111">before resuming</text>
+  <text x="550" y="210" font-size="16" fill="#111111">Example: a date misread in many replies</text>
+
+  <text x="170" y="287" font-size="18" font-weight="bold" fill="#111111">Rare and minor</text>
+  <text x="170" y="315" font-size="16" fill="#111111">Reject, log and keep the raw reply</text>
+  <text x="170" y="337" font-size="16" fill="#111111">for later study</text>
+  <text x="170" y="375" font-size="16" fill="#111111">Example: one remark cut short</text>
+
+  <text x="550" y="287" font-size="18" font-weight="bold" fill="#111111">Frequent and minor</text>
+  <text x="550" y="315" font-size="16" fill="#111111">Split and retry, or accept with flags</text>
+  <text x="550" y="337" font-size="16" fill="#111111">and trend the rate</text>
+  <text x="550" y="375" font-size="16" fill="#111111">Example: extra spaces in names</text>
+
+  <text x="150" y="445" font-size="16" fill="#111111">Rare</text>
+  <text x="910" y="445" font-size="16" text-anchor="end" fill="#111111">Frequent</text>
+  <text x="530" y="475" font-size="16" text-anchor="middle" fill="#111111">How often the fault occurs</text>
+  <text x="140" y="122" font-size="16" text-anchor="end" fill="#111111">High</text>
+  <text x="140" y="400" font-size="16" text-anchor="end" fill="#111111">Low</text>
+  <text x="60" y="255" font-size="16" text-anchor="middle" fill="#111111" transform="rotate(-90 60 255)">Consequence if wrong</text>
+
+  <text x="40" y="512" font-size="14" fill="#111111">Schematic. Examples are illustrative; the route follows from where a fault falls.</text>
+</svg>
