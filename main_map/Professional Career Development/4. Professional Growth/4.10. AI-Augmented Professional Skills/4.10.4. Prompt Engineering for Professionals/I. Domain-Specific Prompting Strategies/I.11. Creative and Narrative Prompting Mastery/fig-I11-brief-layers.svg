@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Layers of a creative brief</title>
+  <desc>Seven stacked layers of a creative brief, from purpose at the top to exclusions at the bottom, each with a short description. Schematic.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="46" text-anchor="middle" font-size="24" fill="#111111">Layers of a creative brief</text>
+  <text x="480" y="74" text-anchor="middle" font-size="16" fill="#111111">From the purpose of the piece to what it must avoid</text>
+
+  <rect x="150" y="96" width="660" height="50" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="170" y="127" font-size="18" font-weight="bold" fill="#FFFFFF">Purpose</text>
+  <text x="330" y="127" font-size="15" fill="#FFFFFF">The effect on the reader, and the one to avoid</text>
+
+  <rect x="150" y="154" width="660" height="50" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="170" y="185" font-size="18" font-weight="bold" fill="#111111">Audience</text>
+  <text x="330" y="185" font-size="15" fill="#111111">Who reads it, what they know, what register they expect</text>
+
+  <rect x="150" y="212" width="660" height="50" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="170" y="243" font-size="18" font-weight="bold" fill="#111111">Form</text>
+  <text x="330" y="243" font-size="15" fill="#111111">Length, point of view, tense and the scope of the scene</text>
+
+  <rect x="150" y="270" width="660" height="50" fill="#E6EEF7" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="170" y="301" font-size="18" font-weight="bold" fill="#111111">Constraints</text>
+  <text x="330" y="301" font-size="15" fill="#111111">A few hard limits: setting, what the narrator knows, what is withheld</text>
+
+  <rect x="150" y="328" width="660" height="50" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="170" y="359" font-size="18" font-weight="bold" fill="#111111">Voice</text>
+  <text x="330" y="359" font-size="15" fill="#111111">A sample of the writer's own prose, or a precise description</text>
+
+  <rect x="150" y="386" width="660" height="50" fill="#FFFFFF" stroke="#333333" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <text x="170" y="417" font-size="18" font-weight="bold" fill="#111111">World rules</text>
+  <text x="330" y="417" font-size="15" fill="#111111">Facts that must hold, such as how a system works or who is alive</text>
+
+  <rect x="150" y="444" width="660" height="50" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="170" y="475" font-size="18" font-weight="bold" fill="#111111">Exclusions</text>
+  <text x="330" y="475" font-size="15" fill="#111111">Named devices, phrases and explanations to avoid</text>
+
+  <text x="480" y="520" text-anchor="middle" font-size="13" fill="#111111">Schematic. The order runs from the purpose of the piece to the limits on its execution.</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Options for putting domain expertise into a model-based system</title>
+  <desc>Five options arranged along an arrow from less to more domain engineering: a plain prompt, a prompt with a domain brief, retrieval over an expert corpus, a programmatic pipeline and domain-specific model training. Schematic.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="48" text-anchor="middle" font-size="24" fill="#111111">Options for putting domain expertise into a system</text>
+  <text x="480" y="76" text-anchor="middle" font-size="16" fill="#111111">From less to more domain engineering and maintenance</text>
+
+  <line x1="60" y1="150" x2="900" y2="150" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Option 1 -->
+  <circle cx="110" cy="150" r="10" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+  <rect x="40" y="180" width="150" height="150" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="115" y="214" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Plain prompt</text>
+  <text x="115" y="246" text-anchor="middle" font-size="14" fill="#111111">General model</text>
+  <text x="115" y="266" text-anchor="middle" font-size="14" fill="#111111">knowledge only</text>
+
+  <!-- Option 2 -->
+  <circle cx="290" cy="150" r="10" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+  <rect x="222" y="180" width="150" height="150" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="297" y="214" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Domain brief</text>
+  <text x="297" y="246" text-anchor="middle" font-size="14" fill="#111111">Expert rules and</text>
+  <text x="297" y="266" text-anchor="middle" font-size="14" fill="#111111">vocabulary in prompt</text>
+
+  <!-- Option 3 -->
+  <circle cx="470" cy="150" r="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <rect x="404" y="180" width="150" height="150" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="479" y="214" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Retrieval</text>
+  <text x="479" y="246" text-anchor="middle" font-size="14" fill="#111111">Governing documents</text>
+  <text x="479" y="266" text-anchor="middle" font-size="14" fill="#111111">supplied per request</text>
+
+  <!-- Option 4 -->
+  <circle cx="650" cy="150" r="10" fill="#FFE6A8" stroke="#7A5200" stroke-width="2"/>
+  <rect x="584" y="180" width="150" height="150" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="659" y="214" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Pipeline</text>
+  <text x="659" y="246" text-anchor="middle" font-size="14" fill="#111111">Modules tuned</text>
+  <text x="659" y="266" text-anchor="middle" font-size="14" fill="#111111">against a metric</text>
+
+  <!-- Option 5 -->
+  <circle cx="830" cy="150" r="10" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <rect x="766" y="180" width="150" height="150" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="841" y="214" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Domain model</text>
+  <text x="841" y="246" text-anchor="middle" font-size="14" fill="#FFFFFF">Training on domain</text>
+  <text x="841" y="266" text-anchor="middle" font-size="14" fill="#FFFFFF">material</text>
+
+  <!-- Justification band -->
+  <rect x="40" y="370" width="880" height="80" fill="#F2F2F2" stroke="#666666" stroke-width="1"/>
+  <text x="480" y="402" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Move up only when a tested gap remains</text>
+  <text x="480" y="428" text-anchor="middle" font-size="14" fill="#111111">Every level still needs decision rules, checks and an expert-judged evaluation set</text>
+
+  <text x="480" y="508" text-anchor="middle" font-size="13" fill="#111111">Schematic. Positions show the order of increasing domain engineering, not measured cost or accuracy.</text>
+</svg>

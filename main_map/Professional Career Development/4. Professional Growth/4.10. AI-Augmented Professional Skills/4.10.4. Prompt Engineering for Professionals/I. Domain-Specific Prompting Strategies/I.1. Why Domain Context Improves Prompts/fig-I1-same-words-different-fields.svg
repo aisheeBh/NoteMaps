@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>One word, different meanings in different fields</title>
+  <desc>Two terms, claim and exposure, each shown with three meanings that depend on the professional field named in the prompt. Schematic illustration of how a stated domain changes the reading of a word.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="48" text-anchor="middle" font-size="24" fill="#111111">One word, different meanings in different fields</text>
+  <text x="480" y="78" text-anchor="middle" font-size="16" fill="#111111">The field named in the prompt decides which meaning the model should use</text>
+
+  <!-- Band 1: claim -->
+  <text x="40" y="170" font-size="20" font-weight="bold" fill="#111111">Term:</text>
+  <text x="40" y="196" font-size="20" font-weight="bold" fill="#111111">claim</text>
+
+  <rect x="200" y="120" width="220" height="130" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="200" y="120" width="220" height="34" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="1.5"/>
+  <text x="310" y="143" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Insurance</text>
+  <text x="214" y="178" font-size="15" fill="#111111">A request for payment</text>
+  <text x="214" y="200" font-size="15" fill="#111111">under a policy.</text>
+  <text x="214" y="230" font-size="14" fill="#111111">Reading: a loss event.</text>
+
+  <rect x="450" y="120" width="220" height="130" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="450" y="120" width="220" height="34" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="1.5"/>
+  <text x="560" y="143" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Patents</text>
+  <text x="464" y="178" font-size="15" fill="#111111">The numbered part that</text>
+  <text x="464" y="200" font-size="15" fill="#111111">defines what is protected.</text>
+  <text x="464" y="230" font-size="14" fill="#111111">Reading: a legal scope.</text>
+
+  <rect x="700" y="120" width="220" height="130" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="700" y="120" width="220" height="34" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="1.5"/>
+  <text x="810" y="143" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Everyday speech</text>
+  <text x="714" y="178" font-size="15" fill="#111111">An assertion that</text>
+  <text x="714" y="200" font-size="15" fill="#111111">may need support.</text>
+  <text x="714" y="230" font-size="14" fill="#111111">Reading: a statement.</text>
+
+  <!-- Band 2: exposure -->
+  <text x="40" y="350" font-size="20" font-weight="bold" fill="#111111">Term:</text>
+  <text x="40" y="376" font-size="20" font-weight="bold" fill="#111111">exposure</text>
+
+  <rect x="200" y="300" width="220" height="130" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="200" y="300" width="220" height="34" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="1.5"/>
+  <text x="310" y="323" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Finance</text>
+  <text x="214" y="358" font-size="15" fill="#111111">The amount of value</text>
+  <text x="214" y="380" font-size="15" fill="#111111">at risk in a position.</text>
+  <text x="214" y="410" font-size="14" fill="#111111">Reading: a quantity.</text>
+
+  <rect x="450" y="300" width="220" height="130" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="450" y="300" width="220" height="34" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="1.5"/>
+  <text x="560" y="323" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Health and safety</text>
+  <text x="464" y="358" font-size="15" fill="#111111">Contact with a hazard,</text>
+  <text x="464" y="380" font-size="15" fill="#111111">such as dust or noise.</text>
+  <text x="464" y="410" font-size="14" fill="#111111">Reading: a condition.</text>
+
+  <rect x="700" y="300" width="220" height="130" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="700" y="300" width="220" height="34" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="1.5"/>
+  <text x="810" y="323" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Security</text>
+  <text x="714" y="358" font-size="15" fill="#111111">A weakness that an</text>
+  <text x="714" y="380" font-size="15" fill="#111111">attacker could reach.</text>
+  <text x="714" y="410" font-size="14" fill="#111111">Reading: a vulnerability.</text>
+
+  <text x="480" y="480" text-anchor="middle" font-size="15" fill="#111111">Prompt: "Summarise the exposure in this report for a board paper." Stating the field removes the guesswork.</text>
+  <text x="480" y="510" text-anchor="middle" font-size="13" fill="#111111">Schematic illustration of common professional usages. Not drawn from a dataset.</text>
+</svg>

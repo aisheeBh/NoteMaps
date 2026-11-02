@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Parametric and non-parametric memory in a retrieval-augmented system</title>
+  <desc>Schematic of a question passing to a retriever that draws passages from a document index, which are supplied to a generator holding knowledge in its parameters. The answer returns with passages available for checking.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#FFE6A8"/><circle cx="5" cy="5" r="1.6" fill="#7A5200"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="48" text-anchor="middle" font-size="24" fill="#111111">Retrieval and generation as separate components</text>
+  <text x="480" y="76" text-anchor="middle" font-size="16" fill="#111111">Knowledge in an inspectable index and in model parameters</text>
+
+  <!-- Question -->
+  <rect x="40" y="230" width="160" height="80" fill="#FFFFFF" stroke="#333333" stroke-width="2"/>
+  <text x="120" y="265" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Question</text>
+  <text x="120" y="290" text-anchor="middle" font-size="14" fill="#111111">from the researcher</text>
+
+  <!-- Retriever -->
+  <rect x="250" y="230" width="160" height="80" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="330" y="265" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Retriever</text>
+  <text x="330" y="290" text-anchor="middle" font-size="14" fill="#111111">selects passages</text>
+
+  <!-- Index: non-parametric -->
+  <rect x="250" y="380" width="160" height="90" fill="#FFFFFF" stroke="#1F3B5C" stroke-width="2" stroke-dasharray="10 6"/>
+  <text x="330" y="415" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Document index</text>
+  <text x="330" y="438" text-anchor="middle" font-size="14" fill="#111111">non-parametric memory</text>
+
+  <!-- Passages -->
+  <rect x="470" y="230" width="150" height="80" fill="#FFFFFF" stroke="#333333" stroke-width="2"/>
+  <text x="545" y="265" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Passages</text>
+  <text x="545" y="290" text-anchor="middle" font-size="14" fill="#111111">supplied with question</text>
+
+  <!-- Generator: parametric -->
+  <rect x="680" y="230" width="240" height="80" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="800" y="265" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Generator</text>
+  <text x="800" y="290" text-anchor="middle" font-size="14" fill="#111111">parametric memory in weights</text>
+
+  <!-- Answer -->
+  <rect x="680" y="380" width="240" height="90" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="800" y="415" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Answer</text>
+  <text x="800" y="438" text-anchor="middle" font-size="14" fill="#111111">checkable against passages</text>
+
+  <!-- arrows -->
+  <line x1="200" y1="270" x2="250" y2="270" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="330" y1="380" x2="330" y2="312" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="410" y1="270" x2="470" y2="270" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="620" y1="270" x2="680" y2="270" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="800" y1="310" x2="800" y2="380" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <text x="480" y="508" text-anchor="middle" font-size="13" fill="#111111">Schematic, after Lewis and colleagues (2020). The index can be inspected; the generator's parameters cannot.</text>
+</svg>

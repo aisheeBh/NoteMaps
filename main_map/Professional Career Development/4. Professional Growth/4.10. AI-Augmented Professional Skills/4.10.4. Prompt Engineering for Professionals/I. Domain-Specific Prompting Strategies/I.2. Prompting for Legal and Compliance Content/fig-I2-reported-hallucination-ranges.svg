@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Reported hallucination range in one study of legal questions</title>
+  <desc>One horizontal range bar on a 0 to 100 per cent axis showing 58 to 88 per cent of answers judged hallucinated for general-purpose models on verifiable federal court questions, as reported in one study. Schematic; one study only, not a fixed rate.</desc>
+  <defs>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#BCD5EE"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1F3B5C" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="52" font-size="24" fill="#111111" font-weight="bold">Reported hallucination range in one study</text>
+  <text x="40" y="82" font-size="16" fill="#111111">Share of answers to verifiable federal court questions judged hallucinated, as reported</text>
+
+  <!-- axis -->
+  <line x1="330" y1="130" x2="330" y2="330" stroke="#333333" stroke-width="1.5"/>
+  <line x1="330" y1="330" x2="870" y2="330" stroke="#333333" stroke-width="1.5"/>
+  <line x1="465" y1="130" x2="465" y2="330" stroke="#BBBBBB" stroke-width="1"/>
+  <line x1="600" y1="130" x2="600" y2="330" stroke="#BBBBBB" stroke-width="1"/>
+  <line x1="735" y1="130" x2="735" y2="330" stroke="#BBBBBB" stroke-width="1"/>
+  <line x1="870" y1="130" x2="870" y2="330" stroke="#BBBBBB" stroke-width="1"/>
+  <text x="330" y="354" font-size="14" fill="#111111" text-anchor="middle">0%</text>
+  <text x="465" y="354" font-size="14" fill="#111111" text-anchor="middle">25%</text>
+  <text x="600" y="354" font-size="14" fill="#111111" text-anchor="middle">50%</text>
+  <text x="735" y="354" font-size="14" fill="#111111" text-anchor="middle">75%</text>
+  <text x="870" y="354" font-size="14" fill="#111111" text-anchor="middle">100%</text>
+  <text x="600" y="384" font-size="15" fill="#111111" text-anchor="middle">Share of answers judged hallucinated</text>
+
+  <!-- single row -->
+  <text x="40" y="170" font-size="17" fill="#111111" font-weight="bold">General-purpose models</text>
+  <text x="40" y="192" font-size="15" fill="#111111">Federal court questions (2024)</text>
+  <rect x="330" y="150" width="540" height="44" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+  <rect x="643.2" y="150" width="162" height="44" fill="url(#hatch)" stroke="#1F3B5C" stroke-width="2.5"/>
+  <text x="815" y="178" font-size="16" fill="#111111" font-weight="bold">58% to 88%</text>
+
+  <text x="40" y="436" font-size="14" fill="#111111">Schematic bar showing the range reported in one study. It describes those models,</text>
+  <text x="40" y="458" font-size="14" fill="#111111">questions and dates, and is not a fixed rate for any model or tool.</text>
+</svg>

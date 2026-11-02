@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>From job analysis to a reviewed output in an HR screening prompt</title>
+  <desc>Five steps run left to right from the job analysis to a human decision. Before the input reaches the model, names, addresses, dates of birth, protected characteristics and proxies are removed.</desc>
+  <defs>
+    <pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#F6CACA"/><path d="M0 5H10" stroke="#8B0000" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="60" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">From job analysis to a reviewed output</text>
+
+  <g stroke="#1F3B5C" stroke-width="2" fill="#BCD5EE">
+    <rect x="40" y="170" width="160" height="120" rx="8"/>
+    <rect x="215" y="170" width="160" height="120" rx="8"/>
+    <rect x="390" y="170" width="160" height="120" rx="8"/>
+    <rect x="565" y="170" width="160" height="120" rx="8"/>
+    <rect x="740" y="170" width="160" height="120" rx="8"/>
+  </g>
+  <g font-size="15" fill="#111111" text-anchor="middle">
+    <text x="120" y="208" font-size="16" font-weight="bold">Job analysis</text>
+    <text x="120" y="234">tasks, skills,</text>
+    <text x="120" y="256">behaviours</text>
+
+    <text x="295" y="208" font-size="16" font-weight="bold">Written criteria</text>
+    <text x="295" y="234">with the evidence</text>
+    <text x="295" y="256">each one needs</text>
+
+    <text x="470" y="208" font-size="16" font-weight="bold">Input prepared</text>
+    <text x="470" y="234">excluded fields</text>
+    <text x="470" y="256">removed first</text>
+
+    <text x="645" y="208" font-size="16" font-weight="bold">Model output</text>
+    <text x="645" y="234">scores quote</text>
+    <text x="645" y="256">their evidence</text>
+
+    <text x="820" y="208" font-size="16" font-weight="bold">Human decision</text>
+    <text x="820" y="234">reviewer checks</text>
+    <text x="820" y="256">and records why</text>
+  </g>
+
+  <g stroke="#222222" stroke-width="2" marker-end="url(#arrow)">
+    <line x1="200" y1="230" x2="215" y2="230"/>
+    <line x1="375" y1="230" x2="390" y2="230"/>
+    <line x1="550" y1="230" x2="565" y2="230"/>
+    <line x1="725" y1="230" x2="740" y2="230"/>
+  </g>
+
+  <line x1="470" y1="290" x2="470" y2="350" stroke="#8B0000" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="200" y="350" width="540" height="110" fill="url(#lines)" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <rect x="216" y="368" width="508" height="74" fill="#FFFFFF"/>
+  <g font-size="16" fill="#111111" text-anchor="middle">
+    <text x="470" y="394" font-size="17" font-weight="bold">Removed before the model sees the input</text>
+    <text x="470" y="418">names, addresses, dates of birth, protected</text>
+    <text x="470" y="438">characteristics and proxies for them</text>
+  </g>
+
+  <text x="480" y="504" text-anchor="middle" font-size="14" fill="#111111">Schematic of the process; the reviewer's decision is recorded, not delegated to the output.</text>
+</svg>
