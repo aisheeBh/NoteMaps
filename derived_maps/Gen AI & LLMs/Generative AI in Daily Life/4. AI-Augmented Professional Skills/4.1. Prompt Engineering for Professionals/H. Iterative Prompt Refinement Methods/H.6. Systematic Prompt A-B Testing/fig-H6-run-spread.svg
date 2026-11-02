@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Run-to-run spread of the pass rate for two prompt versions</title>
+<desc>Five runs of each prompt version over the same test set, each run plotted as the share of outputs that passed. Version A runs are filled circles and version B runs are open squares. The means are marked, and the ranges overlap, so a single run of each version could rank them either way.</desc>
+<text x="40" y="50" font-size="22" font-weight="bold" fill="#111111">Run-to-run spread of the pass rate for two prompt versions</text>
+<text x="40" y="80" font-size="16" fill="#111111">Each mark is one run over the same test set. Filled circle: version A. Open square: version B.</text>
+
+<line x1="120" y1="230" x2="840" y2="230" stroke="#BBBBBB" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="120" y1="340" x2="840" y2="340" stroke="#BBBBBB" stroke-width="1" stroke-dasharray="2 4"/>
+
+<text x="40" y="236" font-size="16" font-weight="bold" fill="#111111">Version A</text>
+<text x="40" y="262" font-size="14" fill="#111111">five runs</text>
+<text x="40" y="346" font-size="16" font-weight="bold" fill="#111111">Version B</text>
+<text x="40" y="372" font-size="14" fill="#111111">five runs</text>
+
+<line x1="595.2" y1="196" x2="595.2" y2="264" stroke="#111111" stroke-width="2"/>
+<text x="595.2" y="186" font-size="14" font-weight="bold" text-anchor="middle" fill="#111111">mean 66%</text>
+<line x1="635.5" y1="306" x2="635.5" y2="374" stroke="#111111" stroke-width="2"/>
+<text x="635.5" y="396" font-size="14" font-weight="bold" text-anchor="middle" fill="#111111">mean 72%</text>
+
+<circle cx="566.4" cy="230" r="7" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+<circle cx="624" cy="230" r="7" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+<circle cx="595.2" cy="230" r="7" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+<circle cx="652.8" cy="230" r="7" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+<circle cx="537.6" cy="230" r="7" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+
+<rect x="618" y="334" width="12" height="12" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<rect x="668.4" y="334" width="12" height="12" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<rect x="574.8" y="334" width="12" height="12" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<rect x="632.4" y="334" width="12" height="12" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<rect x="654" y="334" width="12" height="12" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+
+<line x1="120" y1="420" x2="840" y2="420" stroke="#333333" stroke-width="1.5"/>
+<line x1="120" y1="420" x2="120" y2="426" stroke="#333333" stroke-width="1.5"/>
+<line x1="300" y1="420" x2="300" y2="426" stroke="#333333" stroke-width="1.5"/>
+<line x1="480" y1="420" x2="480" y2="426" stroke="#333333" stroke-width="1.5"/>
+<line x1="660" y1="420" x2="660" y2="426" stroke="#333333" stroke-width="1.5"/>
+<line x1="840" y1="420" x2="840" y2="426" stroke="#333333" stroke-width="1.5"/>
+<text x="120" y="446" font-size="14" text-anchor="middle" fill="#111111">0%</text>
+<text x="300" y="446" font-size="14" text-anchor="middle" fill="#111111">25%</text>
+<text x="480" y="446" font-size="14" text-anchor="middle" fill="#111111">50%</text>
+<text x="660" y="446" font-size="14" text-anchor="middle" fill="#111111">75%</text>
+<text x="840" y="446" font-size="14" text-anchor="middle" fill="#111111">100%</text>
+<text x="480" y="474" font-size="15" text-anchor="middle" fill="#111111">Share of test-set outputs that pass in one run</text>
+
+<text x="40" y="504" font-size="16" fill="#111111">The ranges overlap, so one run of each version could rank them either way.</text>
+<text x="40" y="528" font-size="13" fill="#111111">Schematic; not plotted from a single dataset.</text>
+</svg>

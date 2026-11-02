@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Spectrum from free prose to strict machine output</title>
+  <desc>Schematic horizontal spectrum with six points, from free prose on the left to strict data formats enforced during generation on the right. Labels alternate above and below the line.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <text x="480" y="60" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">From free prose to strict machine output</text>
+
+  <line x1="60" y1="290" x2="926" y2="290" stroke="#333333" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Stop 1 (above) -->
+  <line x1="110" y1="258" x2="110" y2="278" stroke="#333333" stroke-width="1.5"/>
+  <text x="110" y="205" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Free prose</text>
+  <text x="110" y="229" text-anchor="middle" font-size="14" fill="#111111">read by a person</text>
+  <circle cx="110" cy="290" r="10" fill="#FFFFFF" stroke="#222222" stroke-width="2.5"/>
+
+  <!-- Stop 2 (below) -->
+  <line x1="270" y1="300" x2="270" y2="320" stroke="#333333" stroke-width="1.5"/>
+  <text x="270" y="342" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Prose with conventions</text>
+  <text x="270" y="366" text-anchor="middle" font-size="14" fill="#111111">headings and bold labels</text>
+  <circle cx="270" cy="290" r="10" fill="#F2F2F2" stroke="#222222" stroke-width="2.5"/>
+
+  <!-- Stop 3 (above) -->
+  <line x1="430" y1="258" x2="430" y2="278" stroke="#333333" stroke-width="1.5"/>
+  <text x="430" y="205" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Lists and outlines</text>
+  <text x="430" y="229" text-anchor="middle" font-size="14" fill="#111111">items and nesting</text>
+  <circle cx="430" cy="290" r="10" fill="#F2F2F2" stroke="#222222" stroke-width="2.5"/>
+
+  <!-- Stop 4 (below) -->
+  <line x1="590" y1="300" x2="590" y2="320" stroke="#333333" stroke-width="1.5"/>
+  <text x="590" y="342" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Tables</text>
+  <text x="590" y="366" text-anchor="middle" font-size="14" fill="#111111">rows and columns</text>
+  <circle cx="590" cy="290" r="10" fill="#D3ECD3" stroke="#222222" stroke-width="2.5"/>
+
+  <!-- Stop 5 (above) -->
+  <line x1="750" y1="258" x2="750" y2="278" stroke="#333333" stroke-width="1.5"/>
+  <text x="750" y="205" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Markup</text>
+  <text x="750" y="229" text-anchor="middle" font-size="14" fill="#111111">Markdown or XML tags</text>
+  <circle cx="750" cy="290" r="10" fill="#D3ECD3" stroke="#222222" stroke-width="2.5"/>
+
+  <!-- Stop 6 (below, right-aligned to stay inside the margin) -->
+  <line x1="890" y1="300" x2="890" y2="320" stroke="#333333" stroke-width="1.5"/>
+  <text x="936" y="342" text-anchor="end" font-size="16" font-weight="bold" fill="#111111">Strict data formats</text>
+  <text x="936" y="366" text-anchor="end" font-size="14" fill="#111111">enforced while generating</text>
+  <circle cx="890" cy="290" r="10" fill="#D3ECD3" stroke="#222222" stroke-width="3"/>
+
+  <text x="60" y="440" text-anchor="start" font-size="16" fill="#111111">Less control over form</text>
+  <text x="900" y="440" text-anchor="end" font-size="16" fill="#111111">More control over form</text>
+
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#111111">Schematic: positions show relative control of form, not measured quality.</text>
+</svg>

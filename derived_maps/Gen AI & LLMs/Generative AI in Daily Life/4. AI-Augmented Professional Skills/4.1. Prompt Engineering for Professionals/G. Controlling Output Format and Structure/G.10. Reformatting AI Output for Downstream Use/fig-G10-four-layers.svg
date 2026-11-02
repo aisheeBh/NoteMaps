@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Four layers of any output and whether reformatting may change them</title>
+  <desc>Schematic stack of four layers: content, structure, syntax and presentation. Each layer has a short description and a note on whether a reformatting step may change it.</desc>
+  <text x="40" y="50" font-size="22" font-weight="bold" fill="#111111">Four layers of any output</text>
+  <text x="40" y="118" font-size="16" font-weight="bold" fill="#111111">Layer and what it holds</text>
+  <text x="610" y="118" font-size="16" font-weight="bold" fill="#111111">May reformatting change it?</text>
+
+  <rect x="40" y="140" width="540" height="75" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="62" y="172" font-size="20" font-weight="bold" fill="#FFFFFF">Content</text>
+  <text x="62" y="199" font-size="16" fill="#FFFFFF">Facts, figures, claims and qualifiers</text>
+  <rect x="610" y="140" width="310" height="75" rx="6" fill="#FFFFFF" stroke="#000000" stroke-width="3"/>
+  <text x="630" y="172" font-size="18" font-weight="bold" fill="#111111">Keep fixed</text>
+  <text x="630" y="199" font-size="16" fill="#111111">Changes are edits to review</text>
+
+  <rect x="40" y="230" width="540" height="75" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="62" y="262" font-size="20" font-weight="bold" fill="#111111">Structure</text>
+  <text x="62" y="289" font-size="16" fill="#111111">Fields, their order and any nesting</text>
+  <rect x="610" y="230" width="310" height="75" rx="6" fill="#FFFFFF" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="630" y="262" font-size="18" font-weight="bold" fill="#111111">May change</text>
+  <text x="630" y="289" font-size="16" fill="#111111">Suits the destination</text>
+
+  <rect x="40" y="320" width="540" height="75" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5" stroke-dasharray="8 4"/>
+  <text x="62" y="352" font-size="20" font-weight="bold" fill="#111111">Syntax</text>
+  <text x="62" y="379" font-size="16" fill="#111111">Quotation marks, separators and escapes</text>
+  <rect x="610" y="320" width="310" height="75" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5" stroke-dasharray="8 4"/>
+  <text x="630" y="352" font-size="18" font-weight="bold" fill="#111111">Must match exactly</text>
+  <text x="630" y="379" font-size="16" fill="#111111">Quoting and separator rules</text>
+
+  <rect x="40" y="410" width="540" height="75" rx="6" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="62" y="442" font-size="20" font-weight="bold" fill="#111111">Presentation</text>
+  <text x="62" y="469" font-size="16" fill="#111111">Layout, line length, font and tone</text>
+  <rect x="610" y="410" width="310" height="75" rx="6" fill="#FFFFFF" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="630" y="442" font-size="18" font-weight="bold" fill="#111111">Free to change</text>
+  <text x="630" y="469" font-size="16" fill="#111111">Layout, length and tone</text>
+
+  <text x="40" y="515" font-size="14" fill="#111111">Schematic. The stack shows what an output is made of, not the order in which it is produced.</text>
+</svg>

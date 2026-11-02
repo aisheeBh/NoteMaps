@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Eight symptoms of a poor AI output</title>
+  <desc>Eight cards, each naming one symptom of a poor output with a one-line description: wrong content, omission, invention, wrong format, wrong length or scope, tone or audience mismatch, refusal, and instruction not followed.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="52" font-size="24" font-weight="bold" fill="#111111">Eight symptoms of a poor output</text>
+
+  <g fill="#FFFFFF" stroke="#333333" stroke-width="1.5">
+    <rect x="40" y="90" width="200" height="180" rx="4"/>
+    <rect x="270" y="90" width="200" height="180" rx="4"/>
+    <rect x="500" y="90" width="200" height="180" rx="4"/>
+    <rect x="730" y="90" width="200" height="180" rx="4"/>
+    <rect x="40" y="290" width="200" height="180" rx="4"/>
+    <rect x="270" y="290" width="200" height="180" rx="4"/>
+    <rect x="500" y="290" width="200" height="180" rx="4"/>
+    <rect x="730" y="290" width="200" height="180" rx="4"/>
+  </g>
+
+  <g font-size="18" font-weight="bold" fill="#111111">
+    <text x="54" y="124">1. Wrong content</text>
+    <text x="284" y="124">2. Omission</text>
+    <text x="514" y="124">3. Invention</text>
+    <text x="744" y="124">4. Wrong format</text>
+    <text x="54" y="324">5. Wrong length</text>
+    <text x="54" y="346">or scope</text>
+    <text x="284" y="324">6. Tone or audience</text>
+    <text x="284" y="346">mismatch</text>
+    <text x="514" y="324">7. Refusal</text>
+    <text x="744" y="324">8. Instruction</text>
+    <text x="744" y="346">not followed</text>
+  </g>
+
+  <g font-size="14" fill="#111111">
+    <text x="54" y="154">A claim, figure or fact</text>
+    <text x="54" y="174">is incorrect or does not</text>
+    <text x="54" y="194">match the source.</text>
+
+    <text x="284" y="154">A required item is</text>
+    <text x="284" y="174">missing from the output</text>
+    <text x="284" y="194">though the rest is sound.</text>
+
+    <text x="514" y="154">Content appears that the</text>
+    <text x="514" y="174">source does not contain,</text>
+    <text x="514" y="194">stated with confidence.</text>
+
+    <text x="744" y="154">Fields or structure</text>
+    <text x="744" y="174">differ from the stated</text>
+    <text x="744" y="194">output specification.</text>
+
+    <text x="54" y="384">Too long or short, or</text>
+    <text x="54" y="404">covers the wrong part</text>
+    <text x="54" y="424">of the task.</text>
+
+    <text x="284" y="384">Register or reader</text>
+    <text x="284" y="404">suits someone else</text>
+    <text x="284" y="424">than intended.</text>
+
+    <text x="514" y="384">Declines or hedges</text>
+    <text x="514" y="404">a legitimate request</text>
+    <text x="514" y="424">without a reason.</text>
+
+    <text x="744" y="384">A stated rule is broken</text>
+    <text x="744" y="404">while the rest looks</text>
+    <text x="744" y="424">acceptable.</text>
+  </g>
+
+  <text x="40" y="510" font-size="14" fill="#111111">Schematic; not plotted from a single dataset.</text>
+</svg>

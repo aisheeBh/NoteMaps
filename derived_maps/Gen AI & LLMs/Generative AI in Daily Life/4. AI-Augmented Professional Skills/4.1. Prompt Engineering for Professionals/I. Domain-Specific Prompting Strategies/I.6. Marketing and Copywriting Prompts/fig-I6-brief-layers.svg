@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Layers of a marketing brief</title>
+  <desc>Six parts of a marketing brief are stacked in order: audience, offer, single message, permitted claims, prohibited claims and voice. Each part has a one-line description.</desc>
+  <defs>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#FFFFFF"/><circle cx="5" cy="5" r="1.4" fill="#8B0000"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="60" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">What a marketing brief must state</text>
+
+  <rect x="120" y="100" width="720" height="50" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <rect x="120" y="160" width="720" height="50" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="120" y="220" width="720" height="50" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="120" y="280" width="720" height="50" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="120" y="340" width="720" height="50" fill="#FFFFFF" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3"/>
+  <rect x="120" y="400" width="720" height="50" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+
+  <g font-size="18" font-weight="bold" fill="#111111">
+    <text x="140" y="131">Audience</text>
+    <text x="140" y="191">Offer</text>
+    <text x="140" y="251">Single message</text>
+    <text x="140" y="311">Permitted claims</text>
+    <text x="140" y="371">Prohibited claims</text>
+    <text x="140" y="431">Voice</text>
+  </g>
+  <g font-size="16" fill="#111111">
+    <rect x="352" y="112" width="474" height="26" fill="#FFFFFF"/>
+    <text x="360" y="131">A named group with a need, not a general public</text>
+    <rect x="352" y="172" width="474" height="26" fill="#FFFFFF"/>
+    <text x="360" y="191">Price, dates, eligibility and exclusions as available</text>
+    <rect x="352" y="232" width="474" height="26" fill="#FFFFFF"/>
+    <text x="360" y="251">One idea the reader must take away</text>
+    <rect x="352" y="292" width="474" height="26" fill="#FFFFFF"/>
+    <text x="360" y="311">Each claim paired with the evidence held for it</text>
+    <rect x="352" y="352" width="474" height="26" fill="#FFFFFF"/>
+    <text x="360" y="371">Unsupported claims listed as not permitted</text>
+    <rect x="352" y="412" width="474" height="26" fill="#FFFFFF"/>
+    <text x="360" y="431">Approved examples, banned words, reading level</text>
+  </g>
+
+  <text x="480" y="496" text-anchor="middle" font-size="14" fill="#111111">Schematic of the parts of a brief; the order is the order in which decisions are made.</text>
+</svg>

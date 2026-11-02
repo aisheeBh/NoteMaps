@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Triage grid of severity band against failure frequency</title>
+  <desc>A four-by-three grid. Rows are severity bands one to four, from harm or exposure down to cosmetic. Columns are frequency, rising from rare to frequent. Each cell states the response. Schematic; not plotted from a single dataset.</desc>
+  <text x="40" y="44" font-size="22" font-weight="bold" fill="#111111">Triage: severity band against frequency</text>
+  <text x="40" y="74" font-size="15" fill="#111111">Frequency rises from left to right. Band one is always handled at once.</text>
+
+  <text x="40" y="104" font-size="16" font-weight="bold" fill="#111111">Severity band</text>
+  <text x="350" y="104" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">Rare</text>
+  <text x="550" y="104" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">Occasional</text>
+  <text x="750" y="104" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">Frequent</text>
+
+  <!-- Row labels -->
+  <text x="40" y="148" font-size="18" font-weight="bold" fill="#111111">Band one</text>
+  <text x="40" y="172" font-size="15" fill="#111111">harm or exposure</text>
+  <text x="40" y="233" font-size="18" font-weight="bold" fill="#111111">Band two</text>
+  <text x="40" y="257" font-size="15" fill="#111111">consequential error</text>
+  <text x="40" y="318" font-size="18" font-weight="bold" fill="#111111">Band three</text>
+  <text x="40" y="342" font-size="15" fill="#111111">degraded output</text>
+  <text x="40" y="403" font-size="18" font-weight="bold" fill="#111111">Band four</text>
+  <text x="40" y="427" font-size="15" fill="#111111">cosmetic</text>
+
+  <!-- Row one: band one -->
+  <rect x="250" y="120" width="200" height="85" fill="#F6CACA" stroke="#111111" stroke-width="3"/>
+  <text x="350" y="158" font-size="15" text-anchor="middle" fill="#111111">Contain at once</text>
+  <text x="350" y="182" font-size="15" text-anchor="middle" fill="#111111">Roll back if needed</text>
+  <rect x="450" y="120" width="200" height="85" fill="#F6CACA" stroke="#111111" stroke-width="3"/>
+  <text x="550" y="158" font-size="15" text-anchor="middle" fill="#111111">Contain at once</text>
+  <text x="550" y="182" font-size="15" text-anchor="middle" fill="#111111">Roll back if needed</text>
+  <rect x="650" y="120" width="200" height="85" fill="#F6CACA" stroke="#111111" stroke-width="3"/>
+  <text x="750" y="158" font-size="15" text-anchor="middle" fill="#111111">Contain at once</text>
+  <text x="750" y="182" font-size="15" text-anchor="middle" fill="#111111">Roll back if needed</text>
+
+  <!-- Row two: band two -->
+  <rect x="250" y="205" width="200" height="85" fill="#FFE6A8" stroke="#111111" stroke-width="2"/>
+  <text x="350" y="243" font-size="15" text-anchor="middle" fill="#111111">Reproduce this week</text>
+  <text x="350" y="267" font-size="15" text-anchor="middle" fill="#111111">Next change cycle</text>
+  <rect x="450" y="205" width="200" height="85" fill="#FFE6A8" stroke="#111111" stroke-width="2"/>
+  <text x="550" y="243" font-size="15" text-anchor="middle" fill="#111111">Reproduce within days</text>
+  <text x="550" y="267" font-size="15" text-anchor="middle" fill="#111111">Next change cycle</text>
+  <rect x="650" y="205" width="200" height="85" fill="#FFE6A8" stroke="#111111" stroke-width="2"/>
+  <text x="750" y="243" font-size="15" text-anchor="middle" fill="#111111">Reproduce at once</text>
+  <text x="750" y="267" font-size="15" text-anchor="middle" fill="#111111">Change cycle, first</text>
+
+  <!-- Row three: band three -->
+  <rect x="250" y="290" width="200" height="85" fill="#BCD5EE" stroke="#111111" stroke-width="1.5"/>
+  <text x="350" y="328" font-size="15" text-anchor="middle" fill="#111111">Backlog</text>
+  <text x="350" y="352" font-size="15" text-anchor="middle" fill="#111111">Review monthly</text>
+  <rect x="450" y="290" width="200" height="85" fill="#BCD5EE" stroke="#111111" stroke-width="1.5"/>
+  <text x="550" y="328" font-size="15" text-anchor="middle" fill="#111111">Backlog, ordered</text>
+  <text x="550" y="352" font-size="15" text-anchor="middle" fill="#111111">Review weekly</text>
+  <rect x="650" y="290" width="200" height="85" fill="#BCD5EE" stroke="#111111" stroke-width="1.5"/>
+  <text x="750" y="328" font-size="15" text-anchor="middle" fill="#111111">Backlog, first in line</text>
+  <text x="750" y="352" font-size="15" text-anchor="middle" fill="#111111">Review weekly</text>
+
+  <!-- Row four: band four -->
+  <rect x="250" y="375" width="200" height="85" fill="#F2F2F2" stroke="#111111" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="350" y="413" font-size="15" text-anchor="middle" fill="#111111">Close or batch</text>
+  <text x="350" y="437" font-size="15" text-anchor="middle" fill="#111111">Review monthly</text>
+  <rect x="450" y="375" width="200" height="85" fill="#F2F2F2" stroke="#111111" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="550" y="413" font-size="15" text-anchor="middle" fill="#111111">Batch with formatting</text>
+  <text x="550" y="437" font-size="15" text-anchor="middle" fill="#111111">Review quarterly</text>
+  <rect x="650" y="375" width="200" height="85" fill="#F2F2F2" stroke="#111111" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="750" y="413" font-size="15" text-anchor="middle" fill="#111111">Batch with formatting</text>
+  <text x="750" y="437" font-size="15" text-anchor="middle" fill="#111111">Check the test set</text>
+
+  <text x="40" y="500" font-size="14" fill="#111111">Schematic; not plotted from a single dataset. Cell responses are illustrative.</text>
+</svg>

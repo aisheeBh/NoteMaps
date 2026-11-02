@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Baseline and candidate prompt versions tested under identical conditions</title>
+  <desc>Two prompt versions, the baseline V0 and the candidate V1, differ in exactly one dashed component. Both are run on the same test set with the same settings and run count, and their results are compared by criterion.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="52" font-size="22" font-weight="bold" fill="#111111">Baseline and candidate tested under identical conditions</text>
+
+  <!-- Version boxes -->
+  <rect x="40" y="110" width="260" height="130" fill="#F2F2F2" stroke="#222222" stroke-width="2" rx="4"/>
+  <text x="56" y="144" font-size="18" font-weight="bold" fill="#111111">Baseline V0</text>
+  <text x="56" y="170" font-size="15" fill="#111111">Instruction, example and</text>
+  <text x="56" y="190" font-size="15" fill="#111111">output format as recorded</text>
+
+  <rect x="40" y="290" width="260" height="170" fill="#FFFFFF" stroke="#222222" stroke-width="2" rx="4"/>
+  <text x="56" y="324" font-size="18" font-weight="bold" fill="#111111">Candidate V1</text>
+  <text x="56" y="350" font-size="15" fill="#111111">Identical except one part:</text>
+  <rect x="56" y="366" width="228" height="62" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4" rx="3"/>
+  <text x="70" y="392" font-size="15" fill="#111111">Changed: one example</text>
+  <text x="70" y="414" font-size="15" fill="#111111">replaced by a corrected one</text>
+
+  <!-- Shared conditions -->
+  <rect x="350" y="110" width="260" height="350" fill="#FAFAFA" stroke="#555555" stroke-width="1.5" rx="4"/>
+  <text x="366" y="144" font-size="18" font-weight="bold" fill="#111111">Shared conditions</text>
+  <text x="366" y="180" font-size="15" fill="#111111">Same fixed test set</text>
+  <text x="366" y="206" font-size="15" fill="#111111">Same model and settings</text>
+  <text x="366" y="232" font-size="15" fill="#111111">Same number of runs</text>
+  <text x="366" y="258" font-size="15" fill="#111111">Same input order</text>
+  <text x="366" y="284" font-size="15" fill="#111111">Same scoring rules</text>
+
+  <!-- Result boxes -->
+  <rect x="660" y="110" width="260" height="130" fill="#FFFFFF" stroke="#222222" stroke-width="2" rx="4"/>
+  <text x="676" y="144" font-size="18" font-weight="bold" fill="#111111">Results for V0</text>
+  <text x="676" y="170" font-size="15" fill="#111111">Pass count per criterion</text>
+  <text x="676" y="190" font-size="15" fill="#111111">for every run</text>
+
+  <rect x="660" y="290" width="260" height="170" fill="#FFFFFF" stroke="#222222" stroke-width="2" rx="4"/>
+  <text x="676" y="324" font-size="18" font-weight="bold" fill="#111111">Results for V1</text>
+  <text x="676" y="350" font-size="15" fill="#111111">Pass count per criterion</text>
+  <text x="676" y="370" font-size="15" fill="#111111">for every run</text>
+  <text x="676" y="410" font-size="15" fill="#111111">Compared with V0 item</text>
+  <text x="676" y="430" font-size="15" fill="#111111">by item and by criterion</text>
+
+  <!-- Arrows -->
+  <line x1="300" y1="175" x2="346" y2="215" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="300" y1="375" x2="346" y2="335" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="610" y1="215" x2="656" y2="175" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="610" y1="335" x2="656" y2="375" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <text x="40" y="504" font-size="15" fill="#111111">Only the dashed component differs between V0 and V1.</text>
+  <text x="40" y="528" font-size="14" fill="#111111">Schematic; not plotted from a single dataset.</text>
+</svg>

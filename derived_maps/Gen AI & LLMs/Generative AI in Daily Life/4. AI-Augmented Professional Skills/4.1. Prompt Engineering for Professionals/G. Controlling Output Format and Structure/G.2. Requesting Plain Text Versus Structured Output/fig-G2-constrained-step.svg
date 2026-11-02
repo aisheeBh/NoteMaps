@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>One generation step, unconstrained and constrained by a structure rule</title>
+  <desc>Schematic: two panels show the same partial output and four invented candidate next tokens; the unconstrained step allows all four, while the constrained step allows only the two that keep the output valid.</desc>
+
+  <text x="50" y="50" font-size="22" font-weight="bold" fill="#111111">One generation step under a structure rule</text>
+
+  <!-- Left panel: unconstrained -->
+  <rect x="40" y="90" width="430" height="350" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="60" y="122" font-size="18" font-weight="bold" fill="#111111">Unconstrained step</text>
+  <text x="60" y="146" font-size="14" fill="#111111">Every candidate may follow.</text>
+  <rect x="60" y="160" width="390" height="36" fill="#F2F2F2" stroke="#333333" stroke-width="1"/>
+  <text x="72" y="184" font-size="16" fill="#111111">{"sentiment": "</text>
+
+  <rect x="60" y="220" width="190" height="56" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="155" y="246" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">positive</text>
+  <text x="155" y="266" font-size="14" fill="#111111" text-anchor="middle">available</text>
+
+  <rect x="270" y="220" width="190" height="56" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="365" y="246" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">neutral</text>
+  <text x="365" y="266" font-size="14" fill="#111111" text-anchor="middle">available</text>
+
+  <rect x="60" y="300" width="190" height="56" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="155" y="326" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Sure here is</text>
+  <text x="155" y="346" font-size="14" fill="#111111" text-anchor="middle">available</text>
+
+  <rect x="270" y="300" width="190" height="56" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="365" y="326" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">I think</text>
+  <text x="365" y="346" font-size="14" fill="#111111" text-anchor="middle">available</text>
+
+  <text x="60" y="392" font-size="14" fill="#111111">Nothing outside the choice is blocked,</text>
+  <text x="60" y="412" font-size="14" fill="#111111">so the output can drift off the format.</text>
+
+  <!-- Right panel: constrained -->
+  <rect x="490" y="90" width="430" height="350" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="510" y="122" font-size="18" font-weight="bold" fill="#111111">Constrained step</text>
+  <text x="510" y="146" font-size="14" fill="#111111">Only candidates that keep the output valid.</text>
+  <rect x="510" y="160" width="390" height="36" fill="#F2F2F2" stroke="#333333" stroke-width="1"/>
+  <text x="522" y="184" font-size="16" fill="#111111">{"sentiment": "</text>
+
+  <rect x="510" y="220" width="190" height="56" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="605" y="246" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">positive</text>
+  <text x="605" y="266" font-size="14" fill="#111111" text-anchor="middle">allowed</text>
+
+  <rect x="720" y="220" width="190" height="56" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="815" y="246" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">neutral</text>
+  <text x="815" y="266" font-size="14" fill="#111111" text-anchor="middle">allowed</text>
+
+  <rect x="510" y="300" width="190" height="56" fill="#FFFFFF" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="605" y="326" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Sure here is</text>
+  <text x="605" y="346" font-size="14" fill="#111111" text-anchor="middle">not allowed</text>
+
+  <rect x="720" y="300" width="190" height="56" fill="#FFFFFF" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="815" y="326" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">I think</text>
+  <text x="815" y="346" font-size="14" fill="#111111" text-anchor="middle">not allowed</text>
+
+  <text x="510" y="392" font-size="14" fill="#111111">Invalid continuations are masked,</text>
+  <text x="510" y="412" font-size="14" fill="#111111">so each completed output matches the rule.</text>
+
+  <text x="480" y="484" font-size="16" fill="#111111" text-anchor="middle">Structure can be enforced at each step, not only checked afterwards.</text>
+  <text x="480" y="508" font-size="14" fill="#111111" text-anchor="middle">Candidate tokens are invented for illustration. (schematic)</text>
+</svg>

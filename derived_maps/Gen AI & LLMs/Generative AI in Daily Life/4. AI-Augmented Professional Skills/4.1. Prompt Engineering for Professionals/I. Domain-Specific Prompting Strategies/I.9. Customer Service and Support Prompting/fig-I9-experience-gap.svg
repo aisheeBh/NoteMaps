@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Direction of change in issues resolved per hour by agent experience</title>
+  <desc>Schematic dumbbell chart showing that the largest gain from an assistant appeared for novice agents and a small gain for experienced agents. Not plotted from a single dataset.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="48" text-anchor="middle" font-size="24" fill="#111111">Change in issues resolved per hour, by agent experience</text>
+  <text x="480" y="76" text-anchor="middle" font-size="16" fill="#111111">Before and after access to an assistant that supports human agents</text>
+
+  <line x1="200" y1="150" x2="200" y2="440" stroke="#333333" stroke-width="1.5"/>
+  <line x1="200" y1="440" x2="800" y2="440" stroke="#333333" stroke-width="1.5"/>
+  <text x="170" y="295" text-anchor="middle" font-size="15" fill="#111111" transform="rotate(-90 170 295)">Issues resolved per hour</text>
+
+  <!-- Novice row -->
+  <text x="220" y="206" font-size="17" font-weight="bold" fill="#111111">Novice and lower-skilled agents</text>
+  <line x1="420" y1="250" x2="700" y2="250" stroke="#8B0000" stroke-width="3" stroke-dasharray="10 6"/>
+  <circle cx="420" cy="250" r="9" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+  <circle cx="700" cy="250" r="9" fill="#111111" stroke="#111111" stroke-width="2"/>
+  <text x="420" y="282" text-anchor="middle" font-size="14" fill="#111111">Before</text>
+  <text x="700" y="282" text-anchor="middle" font-size="14" fill="#111111">After</text>
+  <text x="560" y="312" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Largest gain</text>
+
+  <!-- Experienced row -->
+  <text x="220" y="336" font-size="17" font-weight="bold" fill="#111111">Experienced and highly skilled agents</text>
+  <line x1="420" y1="380" x2="470" y2="380" stroke="#1F3B5C" stroke-width="3"/>
+  <circle cx="420" cy="380" r="9" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+  <circle cx="470" cy="380" r="9" fill="#111111" stroke="#111111" stroke-width="2"/>
+  <text x="420" y="410" text-anchor="middle" font-size="14" fill="#111111">Before</text>
+  <text x="470" y="410" text-anchor="middle" font-size="14" fill="#111111">After</text>
+  <text x="600" y="386" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Minimal gain</text>
+
+  <text x="480" y="500" text-anchor="middle" font-size="13" fill="#111111">Schematic; positions show direction and relative size only, not plotted from a single dataset.</text>
+</svg>

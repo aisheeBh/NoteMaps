@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Spread of ideas when writers work alone and when they share one source</title>
+  <desc>Two panels show dots for ideas. On the left, writers working alone produce ideas spread across a wide range. On the right, writers drawing on one shared source produce ideas clustered together.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="56" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Range of ideas across a set of campaigns</text>
+
+  <rect x="40" y="100" width="420" height="340" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="500" y="100" width="420" height="340" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="250" y="130" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Writers working alone</text>
+  <text x="710" y="130" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Writers drawing on one shared source</text>
+
+  <g fill="#1F3B5C">
+    <circle cx="90" cy="190" r="7"/><circle cx="150" cy="240" r="7"/><circle cx="210" cy="180" r="7"/>
+    <circle cx="280" cy="210" r="7"/><circle cx="350" cy="190" r="7"/><circle cx="400" cy="260" r="7"/>
+    <circle cx="120" cy="300" r="7"/><circle cx="190" cy="330" r="7"/><circle cx="260" cy="290" r="7"/>
+    <circle cx="330" cy="350" r="7"/><circle cx="400" cy="390" r="7"/><circle cx="140" cy="400" r="7"/>
+    <circle cx="230" cy="410" r="7"/><circle cx="300" cy="250" r="7"/><circle cx="370" cy="320" r="7"/>
+  </g>
+  <g fill="#1F3B5C">
+    <circle cx="660" cy="270" r="7"/><circle cx="675" cy="285" r="7"/><circle cx="690" cy="260" r="7"/>
+    <circle cx="705" cy="275" r="7"/><circle cx="720" cy="290" r="7"/><circle cx="680" cy="305" r="7"/>
+    <circle cx="695" cy="320" r="7"/><circle cx="710" cy="305" r="7"/><circle cx="665" cy="330" r="7"/>
+    <circle cx="700" cy="340" r="7"/><circle cx="725" cy="325" r="7"/><circle cx="650" cy="300" r="7"/>
+    <circle cx="740" cy="300" r="7"/><circle cx="688" cy="288" r="7"/><circle cx="702" cy="310" r="7"/>
+  </g>
+
+  <text x="250" y="478" text-anchor="middle" font-size="16" fill="#111111">Each dot is one idea; spread shows variety.</text>
+  <text x="710" y="478" text-anchor="middle" font-size="16" fill="#111111">Each dot is one idea; clustering shows sameness.</text>
+  <text x="480" y="512" text-anchor="middle" font-size="14" fill="#111111">Schematic; not plotted from the study data.</text>
+</svg>

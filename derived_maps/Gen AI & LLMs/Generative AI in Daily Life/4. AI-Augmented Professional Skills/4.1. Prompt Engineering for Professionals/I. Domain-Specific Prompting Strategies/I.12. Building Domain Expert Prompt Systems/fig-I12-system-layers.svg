@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Layers of a domain expert prompt system with owners and tests</title>
+  <desc>Six stacked layers of a domain system, each with its owner and the test that applies to it. Schematic.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="46" text-anchor="middle" font-size="24" fill="#111111">Layers of a domain expert prompt system</text>
+  <text x="480" y="74" text-anchor="middle" font-size="16" fill="#111111">Each layer has an owner and its own test</text>
+
+  <text x="60" y="104" text-anchor="start" font-size="14" font-weight="bold" fill="#111111">Layer</text>
+  <text x="400" y="104" text-anchor="start" font-size="14" font-weight="bold" fill="#111111">Owner</text>
+  <text x="690" y="104" text-anchor="start" font-size="14" font-weight="bold" fill="#111111">Test</text>
+
+  <rect x="40" y="114" width="880" height="56" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="60" y="148" font-size="17" font-weight="bold" fill="#FFFFFF">Rules</text>
+  <text x="400" y="148" font-size="15" fill="#FFFFFF">Senior domain experts</text>
+  <text x="690" y="148" font-size="15" fill="#FFFFFF">Expert-judged cases</text>
+
+  <rect x="40" y="176" width="880" height="56" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="60" y="210" font-size="17" font-weight="bold" fill="#111111">Sources</text>
+  <text x="400" y="210" font-size="15" fill="#111111">Issuing body of each document</text>
+  <text x="690" y="210" font-size="15" fill="#111111">Currency and completeness</text>
+
+  <rect x="40" y="238" width="880" height="56" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="60" y="272" font-size="17" font-weight="bold" fill="#111111">Retrieval</text>
+  <text x="400" y="272" font-size="15" fill="#111111">Builder</text>
+  <text x="690" y="272" font-size="15" fill="#111111">Decisive passages found</text>
+
+  <rect x="40" y="300" width="880" height="56" fill="#FFFFFF" stroke="#333333" stroke-width="1.5" stroke-dasharray="8 4"/>
+  <text x="60" y="334" font-size="17" font-weight="bold" fill="#111111">Modules</text>
+  <text x="400" y="334" font-size="15" fill="#111111">Builder with an expert</text>
+  <text x="690" y="334" font-size="15" fill="#111111">Expected output per module</text>
+
+  <rect x="40" y="362" width="880" height="56" fill="#FFFFFF" stroke="#333333" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <text x="60" y="396" font-size="17" font-weight="bold" fill="#111111">Tools</text>
+  <text x="400" y="396" font-size="15" fill="#111111">Tool or data maintainer</text>
+  <text x="690" y="396" font-size="15" fill="#111111">Known results reproduced</text>
+
+  <rect x="40" y="424" width="880" height="56" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="60" y="458" font-size="17" font-weight="bold" fill="#111111">Checks</text>
+  <text x="400" y="458" font-size="15" fill="#111111">Expert reviewers</text>
+  <text x="690" y="458" font-size="15" fill="#111111">Catches seeded failures</text>
+
+  <text x="480" y="520" text-anchor="middle" font-size="13" fill="#111111">Schematic. A failure is traced upward through the layers until its source is found.</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>One request read three ways: what the writer means, what the text states, what the model may produce</title>
+  <desc>Three columns compare the writer's intended meaning, the text as stated and the output a model may produce for one request, with the gaps between them listed below.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="40" y="50" font-size="24" fill="#111111">One request, three versions of its meaning</text>
+  <text x="40" y="80" font-size="16" fill="#111111">The request: "Summarise these customer interviews for the leadership team."</text>
+
+  <rect x="40" y="110" width="260" height="210" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="56" y="142" font-size="20" fill="#111111">What the writer means</text>
+  <text x="56" y="174" font-size="15" fill="#111111">Purpose: a decision on the</text>
+  <text x="56" y="196" font-size="15" fill="#111111">next pricing tier</text>
+  <text x="56" y="226" font-size="15" fill="#111111">Criterion: each pricing complaint</text>
+  <text x="56" y="248" font-size="15" fill="#111111">named with its account count</text>
+  <text x="56" y="278" font-size="15" fill="#111111">Background: the Q2 change is</text>
+  <text x="56" y="300" font-size="15" fill="#111111">already known to the team</text>
+
+  <rect x="350" y="110" width="260" height="210" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="366" y="142" font-size="20" fill="#111111">What the text states</text>
+  <text x="366" y="174" font-size="15" fill="#111111">Summarise these customer</text>
+  <text x="366" y="196" font-size="15" fill="#111111">interviews for the leadership</text>
+  <text x="366" y="218" font-size="15" fill="#111111">team.</text>
+  <text x="366" y="262" font-size="15" fill="#111111">No purpose, criterion or</text>
+  <text x="366" y="284" font-size="15" fill="#111111">background is written down.</text>
+
+  <rect x="660" y="110" width="260" height="210" rx="6" fill="#F2F2F2" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="676" y="142" font-size="20" fill="#111111">Possible model output</text>
+  <text x="676" y="174" font-size="15" fill="#111111">Equal weight to minor remarks</text>
+  <text x="676" y="200" font-size="15" fill="#111111">The Q2 change explained again</text>
+  <text x="676" y="226" font-size="15" fill="#111111">Pricing complaints not counted</text>
+  <text x="676" y="252" font-size="15" fill="#111111">and mixed with minor remarks</text>
+  <text x="676" y="284" font-size="15" fill="#111111">A fluent, tidy reply</text>
+
+  <line x1="300" y1="215" x2="346" y2="215" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="610" y1="215" x2="656" y2="215" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="302" y="206" font-size="14" fill="#111111">gap</text>
+  <text x="612" y="206" font-size="14" fill="#111111">gap</text>
+
+  <text x="40" y="362" font-size="20" fill="#111111">Where the gaps sit</text>
+  <text x="56" y="394" font-size="16" fill="#111111">A. The success criteria are not written as checks.</text>
+  <text x="56" y="422" font-size="16" fill="#111111">B. Background the writer takes for granted is absent.</text>
+  <text x="56" y="450" font-size="16" fill="#111111">C. Words such as "significant" carry a private meaning.</text>
+
+  <text x="40" y="510" font-size="14" fill="#111111">Schematic; not plotted from a single dataset. Wording is illustrative.</text>
+</svg>

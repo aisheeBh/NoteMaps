@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Format strictness and reasoning performance, with a hypothetical design</title>
+  <desc>Schematic: a solid curve falls as format restrictions become stricter for reasoning in a strict format from the start; a dashed hypothetical curve shows a two-stage design, which is not a measured result.</desc>
+
+  <text x="50" y="50" font-size="22" font-weight="bold" fill="#111111">Format strictness and reasoning performance</text>
+
+  <!-- axes -->
+  <line x1="120" y1="120" x2="120" y2="430" stroke="#111111" stroke-width="2"/>
+  <line x1="120" y1="430" x2="860" y2="430" stroke="#111111" stroke-width="2"/>
+
+  <text x="104" y="134" font-size="14" fill="#111111" text-anchor="end">High</text>
+  <text x="104" y="434" font-size="14" fill="#111111" text-anchor="end">Low</text>
+  <text x="120" y="456" font-size="14" fill="#111111" text-anchor="start">Lenient</text>
+  <text x="860" y="456" font-size="14" fill="#111111" text-anchor="end">Strict</text>
+
+  <text transform="rotate(-90 60 275)" x="60" y="275" font-size="16" fill="#111111" text-anchor="middle">Reasoning performance (schematic)</text>
+  <text x="490" y="484" font-size="16" fill="#111111" text-anchor="middle">Strictness of the format restriction (schematic)</text>
+
+  <!-- hypothetical two-stage design (dashed) -->
+  <path d="M140 150 C400 150 600 165 840 190" fill="none" stroke="#111111" stroke-width="2.5" stroke-dasharray="10 6"/>
+  <text x="380" y="132" font-size="16" fill="#111111">Hypothetical design: reasoning free, formatted afterwards</text>
+
+  <!-- stricter format from the start (solid) -->
+  <path d="M140 150 C300 160 500 240 840 380" fill="none" stroke="#111111" stroke-width="3.5"/>
+  <text x="500" y="412" font-size="16" fill="#111111">Reasoning and answer both in strict format</text>
+
+  <text x="480" y="512" font-size="14" fill="#111111" text-anchor="middle">Schematic; not plotted from data. The dashed line is hypothetical, not a measured result.</text>
+</svg>

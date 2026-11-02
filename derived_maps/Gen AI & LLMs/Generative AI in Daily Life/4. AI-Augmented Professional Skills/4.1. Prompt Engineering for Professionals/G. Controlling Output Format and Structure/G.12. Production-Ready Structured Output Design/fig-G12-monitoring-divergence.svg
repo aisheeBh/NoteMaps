@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Parse failures flat while content errors rise after a prompt change</title>
+  <desc>Schematic line chart with two series over time after a prompt change. The parse failure rate stays flat and low; the content error rate rises after the change. The chart is not plotted from data.</desc>
+  <text x="40" y="50" font-size="22" font-weight="bold" fill="#111111">A flat parse rate can hide rising content errors</text>
+  <text x="40" y="78" font-size="16" fill="#111111">Schematic; not plotted from data.</text>
+
+  <line x1="120" y1="440" x2="760" y2="440" stroke="#111111" stroke-width="2"/>
+  <line x1="120" y1="120" x2="120" y2="440" stroke="#111111" stroke-width="2"/>
+  <text x="440" y="478" font-size="16" text-anchor="middle" fill="#111111">Time after a prompt change</text>
+  <text x="60" y="280" font-size="16" text-anchor="middle" fill="#111111" transform="rotate(-90 60 280)">Rate (relative)</text>
+
+  <line x1="300" y1="120" x2="300" y2="440" stroke="#333333" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <text x="308" y="142" font-size="16" fill="#111111">Prompt change</text>
+
+  <path d="M120 400 L760 396" fill="none" stroke="#111111" stroke-width="3"/>
+  <text x="770" y="402" font-size="16" fill="#111111">Parse failures</text>
+  <text x="770" y="422" font-size="16" fill="#111111">(stay flat)</text>
+
+  <path d="M120 410 L300 405 C400 392 500 330 600 270 S720 190 760 170" fill="none" stroke="#111111" stroke-width="3" stroke-dasharray="10 6"/>
+  <text x="770" y="166" font-size="16" fill="#111111">Content errors</text>
+  <text x="770" y="186" font-size="16" fill="#111111">(rise after the change)</text>
+
+  <text x="40" y="512" font-size="14" fill="#111111">Schematic. The shapes illustrate a pattern and are not measured values.</text>
+</svg>

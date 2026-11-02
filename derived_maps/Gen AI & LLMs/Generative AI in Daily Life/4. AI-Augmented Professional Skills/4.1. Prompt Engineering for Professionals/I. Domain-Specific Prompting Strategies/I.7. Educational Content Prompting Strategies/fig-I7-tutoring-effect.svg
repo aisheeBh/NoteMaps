@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Reported size of tutoring effect in standard deviations</title>
+  <desc>A horizontal scale marks standard deviations above the conventional teaching average. An arc from zero to about two marks the effect reported for one-to-one tutoring with mastery learning.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="56" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">The size of the reported tutoring effect</text>
+
+  <line x1="100" y1="300" x2="860" y2="300" stroke="#222222" stroke-width="2"/>
+  <g stroke="#222222" stroke-width="2">
+    <line x1="100" y1="292" x2="100" y2="308"/>
+    <line x1="340" y1="292" x2="340" y2="308"/>
+    <line x1="580" y1="292" x2="580" y2="308"/>
+    <line x1="820" y1="292" x2="820" y2="308"/>
+  </g>
+  <g font-size="16" fill="#111111" text-anchor="middle">
+    <text x="100" y="330">0</text>
+    <text x="340" y="330">1</text>
+    <text x="580" y="330">2</text>
+    <text x="820" y="330">3</text>
+    <text x="480" y="362" font-size="16">Standard deviations above the conventional teaching average</text>
+  </g>
+
+  <path d="M100 262 Q340 150 580 262" fill="none" stroke="#222222" stroke-width="2.5" stroke-dasharray="10 6"/>
+  <polygon points="580,262 566,256 568,270" fill="#222222"/>
+  <rect x="250" y="170" width="420" height="30" fill="#FFFFFF"/>
+  <text x="460" y="191" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">About two standard deviations, as reported</text>
+
+  <circle cx="100" cy="300" r="11" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="580" cy="300" r="13" fill="#FFFFFF" stroke="#1F3B5C" stroke-width="4"/>
+  <g font-size="16" fill="#111111" text-anchor="middle">
+    <text x="100" y="420">Conventional</text>
+    <text x="100" y="442">teaching average</text>
+    <text x="580" y="420">One-to-one tutoring</text>
+    <text x="580" y="442">with mastery learning</text>
+  </g>
+
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#111111">Schematic; not plotted from a single dataset. Figure shown for the reported difference only.</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Four prompt versions, two factors, and the path a one-at-a-time sequence takes</title>
+  <desc>A two-by-two grid of prompt versions. Rows are the instruction, plain or specific. Columns are the example, none or one. A one-at-a-time sequence moves from the baseline to two single-change versions. The combined version, specific instruction with one example, is not reached by that sequence and has the highest illustrative pass rate.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="44" font-size="22" font-weight="bold" fill="#111111">Four versions, two factors, and a one-at-a-time path</text>
+
+  <!-- Column headers -->
+  <text x="390" y="100" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">No example</text>
+  <text x="710" y="100" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">One example</text>
+
+  <!-- Row headers -->
+  <text x="40" y="190" font-size="16" font-weight="bold" fill="#111111">Plain instruction</text>
+  <text x="40" y="360" font-size="16" font-weight="bold" fill="#111111">Specific instruction</text>
+
+  <!-- Cells -->
+  <rect x="260" y="120" width="260" height="130" fill="#F2F2F2" stroke="#222222" stroke-width="2.5"/>
+  <text x="390" y="152" font-size="17" font-weight="bold" fill="#111111" text-anchor="middle">V0 baseline</text>
+  <text x="390" y="180" font-size="15" fill="#111111" text-anchor="middle">Plain instruction, no example</text>
+  <text x="390" y="220" font-size="16" fill="#111111" text-anchor="middle">Pass rate 40%</text>
+
+  <rect x="580" y="120" width="260" height="130" fill="#FFFFFF" stroke="#222222" stroke-width="1.5"/>
+  <text x="710" y="152" font-size="17" font-weight="bold" fill="#111111" text-anchor="middle">V2</text>
+  <text x="710" y="180" font-size="15" fill="#111111" text-anchor="middle">Plain instruction, one example</text>
+  <text x="710" y="220" font-size="16" fill="#111111" text-anchor="middle">Pass rate 50%</text>
+
+  <rect x="260" y="300" width="260" height="130" fill="#FFFFFF" stroke="#222222" stroke-width="1.5"/>
+  <text x="390" y="332" font-size="17" font-weight="bold" fill="#111111" text-anchor="middle">V1</text>
+  <text x="390" y="360" font-size="15" fill="#111111" text-anchor="middle">Specific instruction, no example</text>
+  <text x="390" y="400" font-size="16" fill="#111111" text-anchor="middle">Pass rate 45%</text>
+
+  <rect x="580" y="300" width="260" height="130" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <text x="710" y="332" font-size="17" font-weight="bold" fill="#111111" text-anchor="middle">V3</text>
+  <text x="710" y="360" font-size="15" fill="#111111" text-anchor="middle">Specific instruction, one example</text>
+  <text x="710" y="400" font-size="16" fill="#111111" text-anchor="middle">Pass rate 80%</text>
+  <text x="710" y="420" font-size="14" fill="#111111" text-anchor="middle">Not reached by one-at-a-time steps</text>
+
+  <!-- One-at-a-time path -->
+  <line x1="390" y1="250" x2="390" y2="296" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="402" y="278" font-size="14" fill="#111111">step 1: change instruction</text>
+  <line x1="520" y1="185" x2="576" y2="185" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="524" y="168" font-size="14" fill="#111111">step 2</text>
+
+  <text x="40" y="478" font-size="15" fill="#111111">Pass rates are illustrative. Each step changes one factor from the baseline.</text>
+  <text x="40" y="504" font-size="14" fill="#111111">Schematic; not plotted from a single dataset.</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Variance bridge from budget to actual cost</title>
+  <desc>Bridge chart of a component cost: budget of 50,000 pounds, a favourable volume effect of minus 5,000 pounds, a flexed budget of 45,000 pounds, an adverse price effect of plus 3,600 pounds, and an actual cost of 48,600 pounds. Illustrative figures; bars start at zero.</desc>
+  <defs>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#BCD5EE"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#1F3B5C" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="22" fill="#111111">Variance bridge: budget to actual cost</text>
+  <text x="480" y="78" text-anchor="middle" font-size="16" fill="#111111">Pounds sterling; scale starts at zero</text>
+
+  <line x1="60" y1="440" x2="900" y2="440" stroke="#333333" stroke-width="1.5"/>
+
+  <rect x="90" y="140" width="110" height="300" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="145" y="128" text-anchor="middle" font-size="16" fill="#111111">50,000</text>
+
+  <rect x="245" y="140" width="110" height="30" fill="url(#hatch)" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="300" y="130" text-anchor="middle" font-size="16" fill="#111111">−5,000</text>
+
+  <rect x="400" y="170" width="110" height="270" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="455" y="160" text-anchor="middle" font-size="16" fill="#111111">45,000</text>
+
+  <rect x="555" y="148.4" width="110" height="21.6" fill="#F6CACA" stroke="#8B0000" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="610" y="140" text-anchor="middle" font-size="16" fill="#111111">+3,600</text>
+
+  <rect x="710" y="148.4" width="110" height="291.6" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="765" y="138" text-anchor="middle" font-size="16" fill="#111111">48,600</text>
+
+  <line x1="200" y1="140" x2="245" y2="140" stroke="#555555" stroke-width="1" stroke-dasharray="2 4"/>
+  <line x1="355" y1="170" x2="400" y2="170" stroke="#555555" stroke-width="1" stroke-dasharray="2 4"/>
+  <line x1="510" y1="170" x2="555" y2="170" stroke="#555555" stroke-width="1" stroke-dasharray="2 4"/>
+  <line x1="665" y1="148.4" x2="710" y2="148.4" stroke="#555555" stroke-width="1" stroke-dasharray="2 4"/>
+
+  <text x="145" y="466" text-anchor="middle" font-size="16" fill="#111111">Budget</text>
+  <text x="300" y="466" text-anchor="middle" font-size="16" fill="#111111">Volume effect</text>
+  <text x="455" y="466" text-anchor="middle" font-size="16" fill="#111111">Flexed budget</text>
+  <text x="610" y="466" text-anchor="middle" font-size="16" fill="#111111">Price effect</text>
+  <text x="765" y="466" text-anchor="middle" font-size="16" fill="#111111">Actual</text>
+
+  <text x="300" y="490" text-anchor="middle" font-size="14" fill="#111111">Favourable: fewer units</text>
+  <text x="610" y="490" text-anchor="middle" font-size="14" fill="#111111">Adverse: higher unit cost</text>
+  <text x="480" y="520" text-anchor="middle" font-size="14" fill="#111111">Illustrative figures. Hatched bar is a favourable effect; outlined bar is an adverse effect.</text>
+</svg>

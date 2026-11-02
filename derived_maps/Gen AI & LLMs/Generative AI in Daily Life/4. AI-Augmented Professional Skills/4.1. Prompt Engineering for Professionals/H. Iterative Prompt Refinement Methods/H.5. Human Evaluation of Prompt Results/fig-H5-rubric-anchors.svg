@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>An anchored rubric row with four score levels</title>
+<desc>One criterion for a complaint-reply draft, with four score cards. Each card describes what an output looks like at that level, so that two raters can apply the same scale to the same output.</desc>
+<text x="40" y="50" font-size="22" font-weight="bold" fill="#111111">An anchored rubric row with four score levels</text>
+<text x="40" y="80" font-size="16" fill="#111111">One criterion for complaint-reply drafts. Each level names something a rater can point to.</text>
+
+<rect x="40" y="104" width="880" height="56" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="60" y="138" font-size="18" font-weight="bold" fill="#111111">Criterion: the reply answers every question the customer asked.</text>
+
+<rect x="40" y="190" width="200" height="250" fill="#FFFFFF" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="56" y="222" font-size="18" font-weight="bold" fill="#111111">Score 1</text>
+<text x="56" y="252" font-size="15" fill="#111111">Answers none of the</text>
+<text x="56" y="274" font-size="15" fill="#111111">questions, or answers</text>
+<text x="56" y="296" font-size="15" fill="#111111">a different one.</text>
+
+<rect x="260" y="190" width="200" height="250" fill="#FFFFFF" stroke="#333333" stroke-width="1.5" stroke-dasharray="8 4"/>
+<text x="276" y="222" font-size="18" font-weight="bold" fill="#111111">Score 2</text>
+<text x="276" y="252" font-size="15" fill="#111111">Answers one of two or</text>
+<text x="276" y="274" font-size="15" fill="#111111">more questions; the</text>
+<text x="276" y="296" font-size="15" fill="#111111">rest are missing.</text>
+
+<rect x="480" y="190" width="200" height="250" fill="#FFFFFF" stroke="#333333" stroke-width="2.5"/>
+<text x="496" y="222" font-size="18" font-weight="bold" fill="#111111">Score 3</text>
+<text x="496" y="252" font-size="15" fill="#111111">Answers every question;</text>
+<text x="496" y="274" font-size="15" fill="#111111">one answer is vague or</text>
+<text x="496" y="296" font-size="15" fill="#111111">only partly correct.</text>
+
+<rect x="700" y="190" width="220" height="250" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="716" y="222" font-size="18" font-weight="bold" fill="#111111">Score 4</text>
+<text x="716" y="252" font-size="15" fill="#111111">Every question answered</text>
+<text x="716" y="274" font-size="15" fill="#111111">correctly and in full, with</text>
+<text x="716" y="296" font-size="15" fill="#111111">no claim beyond the file.</text>
+
+<text x="40" y="474" font-size="16" fill="#111111">Anchor test: a second rater, reading only the card text and the output, should reach the same level.</text>
+<text x="40" y="500" font-size="15" fill="#111111">Calibration examples should include outputs that sit between two adjacent levels.</text>
+
+<text x="40" y="528" font-size="14" fill="#111111">Illustrative rubric row for one criterion. Anchors describe observable features of an output.</text>
+</svg>

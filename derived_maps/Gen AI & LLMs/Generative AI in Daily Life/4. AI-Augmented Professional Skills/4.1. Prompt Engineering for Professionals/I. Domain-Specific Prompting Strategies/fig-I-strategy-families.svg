@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Strategy families around the domain specification</title>
+  <desc>A central domain specification feeds five strategy families. Each family card gives the main risk it addresses and its main control. Schematic grouping by kind of risk.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <rect x="40" y="60" width="880" height="80" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="95" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Domain prompt specification</text>
+  <text x="480" y="122" font-size="15" fill="#FFFFFF" text-anchor="middle">terms, standards, sources, audience, correctness criteria</text>
+  <line x1="126" y1="140" x2="126" y2="186" stroke="#333333" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="40" y="190" width="172" height="260" fill="#F2F2F2" stroke="#222222" stroke-width="2"/>
+  <text x="52" y="222" font-size="17" font-weight="bold" fill="#111111">Source-bound</text>
+  <line x1="52" y1="262" x2="200" y2="262" stroke="#555555" stroke-width="1"/>
+  <text x="52" y="290" font-size="14" fill="#111111">Risk: invented</text>
+  <text x="52" y="311" font-size="14" fill="#111111">authority and</text>
+  <text x="52" y="332" font-size="14" fill="#111111">unsupported claims</text>
+  <line x1="52" y1="356" x2="200" y2="356" stroke="#555555" stroke-width="1"/>
+  <text x="52" y="380" font-size="14" fill="#111111">Control: supplied</text>
+  <text x="52" y="401" font-size="14" fill="#111111">sources and a</text>
+  <text x="52" y="422" font-size="14" fill="#111111">quotation check</text>
+  <line x1="307" y1="140" x2="307" y2="186" stroke="#333333" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="221" y="190" width="172" height="260" fill="#FFFFFF" stroke="#222222" stroke-width="2"/>
+  <text x="233" y="222" font-size="17" font-weight="bold" fill="#111111">Computation and</text>
+  <text x="233" y="244" font-size="17" font-weight="bold" fill="#111111">verification</text>
+  <line x1="233" y1="262" x2="381" y2="262" stroke="#555555" stroke-width="1"/>
+  <text x="233" y="290" font-size="14" fill="#111111">Risk: misstated</text>
+  <text x="233" y="311" font-size="14" fill="#111111">figures and results</text>
+  <text x="233" y="332" font-size="14" fill="#111111">not traceable</text>
+  <line x1="233" y1="356" x2="381" y2="356" stroke="#555555" stroke-width="1"/>
+  <text x="233" y="380" font-size="14" fill="#111111">Control: recompute</text>
+  <text x="233" y="401" font-size="14" fill="#111111">and reconcile to</text>
+  <text x="233" y="422" font-size="14" fill="#111111">the source data</text>
+  <line x1="488" y1="140" x2="488" y2="186" stroke="#333333" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="402" y="190" width="172" height="260" fill="#F2F2F2" stroke="#222222" stroke-width="2"/>
+  <text x="414" y="222" font-size="17" font-weight="bold" fill="#111111">Register and</text>
+  <text x="414" y="244" font-size="17" font-weight="bold" fill="#111111">audience</text>
+  <line x1="414" y1="262" x2="562" y2="262" stroke="#555555" stroke-width="1"/>
+  <text x="414" y="290" font-size="14" fill="#111111">Risk: misleading or</text>
+  <text x="414" y="311" font-size="14" fill="#111111">off-brand copy and</text>
+  <text x="414" y="332" font-size="14" fill="#111111">unlawful claims</text>
+  <line x1="414" y1="356" x2="562" y2="356" stroke="#555555" stroke-width="1"/>
+  <text x="414" y="380" font-size="14" fill="#111111">Control: permitted</text>
+  <text x="414" y="401" font-size="14" fill="#111111">claims, voice</text>
+  <text x="414" y="422" font-size="14" fill="#111111">examples, review</text>
+  <line x1="669" y1="140" x2="669" y2="186" stroke="#333333" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="583" y="190" width="172" height="260" fill="#FFFFFF" stroke="#222222" stroke-width="2"/>
+  <text x="595" y="222" font-size="17" font-weight="bold" fill="#111111">Assessment and</text>
+  <text x="595" y="244" font-size="17" font-weight="bold" fill="#111111">feedback</text>
+  <line x1="595" y1="262" x2="743" y2="262" stroke="#555555" stroke-width="1"/>
+  <text x="595" y="290" font-size="14" fill="#111111">Risk: answers that</text>
+  <text x="595" y="311" font-size="14" fill="#111111">replace learning</text>
+  <text x="595" y="332" font-size="14" fill="#111111">and biased criteria</text>
+  <line x1="595" y1="356" x2="743" y2="356" stroke="#555555" stroke-width="1"/>
+  <text x="595" y="380" font-size="14" fill="#111111">Control: hint ladders,</text>
+  <text x="595" y="401" font-size="14" fill="#111111">job-related criteria</text>
+  <text x="595" y="422" font-size="14" fill="#111111">and fairness tests</text>
+  <line x1="850" y1="140" x2="850" y2="186" stroke="#333333" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="764" y="190" width="172" height="260" fill="#F2F2F2" stroke="#222222" stroke-width="2"/>
+  <text x="776" y="222" font-size="17" font-weight="bold" fill="#111111">System design</text>
+  <line x1="776" y1="262" x2="924" y2="262" stroke="#555555" stroke-width="1"/>
+  <text x="776" y="290" font-size="14" fill="#111111">Risk: stale or</text>
+  <text x="776" y="311" font-size="14" fill="#111111">conflicting sources</text>
+  <text x="776" y="332" font-size="14" fill="#111111">and silent drift</text>
+  <line x1="776" y1="356" x2="924" y2="356" stroke="#555555" stroke-width="1"/>
+  <text x="776" y="380" font-size="14" fill="#111111">Control: owned source</text>
+  <text x="776" y="401" font-size="14" fill="#111111">layer, evaluation set</text>
+  <text x="776" y="422" font-size="14" fill="#111111">and logging</text>
+  <text x="40" y="500" font-size="14" fill="#111111">Schematic. Families are grouped by the kind of risk a field carries, not by profession.</text>
+</svg>

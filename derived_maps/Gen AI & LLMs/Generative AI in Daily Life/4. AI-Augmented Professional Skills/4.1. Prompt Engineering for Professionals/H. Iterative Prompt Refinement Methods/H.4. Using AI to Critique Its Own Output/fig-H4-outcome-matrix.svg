@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Outcomes of a critique step tested against drafts with known faults</title>
+<desc>A two by two matrix. Rows are drafts with a planted fault and clean drafts. Columns are whether the critique flags a fault. Each cell gives an illustrative count.</desc>
+<text x="40" y="52" font-size="24" font-weight="bold" fill="#111111">Outcomes of a critique step on drafts with known faults</text>
+<text x="40" y="82" font-size="16" fill="#111111">Each draft is either seeded with a known fault or known to be clean.</text>
+
+<text x="420" y="134" font-size="18" font-weight="bold" fill="#111111" text-anchor="middle">Critique flags a fault</text>
+<text x="760" y="134" font-size="18" font-weight="bold" fill="#111111" text-anchor="middle">Critique passes the draft</text>
+
+<text x="240" y="208" font-size="18" font-weight="bold" fill="#111111" text-anchor="end">Draft has a</text>
+<text x="240" y="232" font-size="18" font-weight="bold" fill="#111111" text-anchor="end">planted fault</text>
+<text x="240" y="358" font-size="18" font-weight="bold" fill="#111111" text-anchor="end">Draft has</text>
+<text x="240" y="382" font-size="18" font-weight="bold" fill="#111111" text-anchor="end">no fault</text>
+
+<rect x="260" y="150" width="320" height="130" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="280" y="186" font-size="20" font-weight="bold" fill="#111111">Caught</text>
+<text x="280" y="216" font-size="16" fill="#111111">26 of 40 planted faults</text>
+<text x="280" y="242" font-size="16" fill="#111111">Recall: 26 out of 40</text>
+
+<rect x="600" y="150" width="320" height="130" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="620" y="186" font-size="20" font-weight="bold" fill="#111111">Missed</text>
+<text x="620" y="216" font-size="16" fill="#111111">14 of 40 planted faults</text>
+<text x="620" y="242" font-size="16" fill="#111111">Reached the reader</text>
+
+<rect x="260" y="300" width="320" height="130" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="280" y="336" font-size="20" font-weight="bold" fill="#111111">False alarm</text>
+<text x="280" y="366" font-size="16" fill="#111111">12 of 60 clean drafts</text>
+<text x="280" y="392" font-size="16" fill="#111111">Review time, possible damage</text>
+
+<rect x="600" y="300" width="320" height="130" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="620" y="336" font-size="20" font-weight="bold" fill="#111111">Correctly passed</text>
+<text x="620" y="366" font-size="16" fill="#111111">48 of 60 clean drafts</text>
+<text x="620" y="392" font-size="16" fill="#111111">No change needed</text>
+
+<text x="40" y="468" font-size="18" fill="#111111">Recall = caught ÷ planted = 26 ÷ 40 = 65 per cent</text>
+<text x="40" y="496" font-size="18" fill="#111111">False-alarm rate = flagged ÷ clean = 12 ÷ 60 = 20 per cent</text>
+<text x="40" y="524" font-size="14" fill="#111111">Illustrative counts, not measured results.</text>
+</svg>
