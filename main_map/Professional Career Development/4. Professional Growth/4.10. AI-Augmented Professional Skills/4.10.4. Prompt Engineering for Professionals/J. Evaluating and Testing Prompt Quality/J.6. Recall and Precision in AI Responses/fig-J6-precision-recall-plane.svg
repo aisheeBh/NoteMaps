@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Responses plotted on precision and recall</title>
+<desc>Scatter plot with precision on the horizontal axis and recall on the vertical axis; four illustrative responses sit at different positions, with a terse extreme and a verbose extreme.</desc>
+<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#BCD5EE"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1F3B5C" stroke-width="1.5"/></pattern><pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#FFE6A8"/><circle cx="5" cy="5" r="1.6" fill="#7A5200"/></pattern><pattern id="cross" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#D3ECD3"/><path d="M0 5H10M5 0V10" stroke="#1E5E24" stroke-width="1"/></pattern><pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#F6CACA"/><path d="M0 5H10" stroke="#8B0000" stroke-width="1"/></pattern><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker></defs>
+<text x="480" y="60" text-anchor="middle" font-size="22" fill="#111111" font-weight="bold">Where responses sit on precision and recall (illustrative)</text>
+<line x1="150" y1="440" x2="860" y2="440" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="150" y1="440" x2="150" y2="110" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="150.0" y1="440" x2="150.0" y2="446" stroke="#222222" stroke-width="1.5"/>
+<text x="150.0" y="466" text-anchor="middle" font-size="15" fill="#111111">0.00</text>
+<line x1="150" y1="440.0" x2="144" y2="440.0" stroke="#222222" stroke-width="1.5"/>
+<text x="138" y="446.0" text-anchor="end" font-size="15" fill="#111111">0.00</text>
+<line x1="309.75" y1="440" x2="309.75" y2="446" stroke="#222222" stroke-width="1.5"/>
+<text x="309.75" y="466" text-anchor="middle" font-size="15" fill="#111111">0.25</text>
+<line x1="150" y1="365.75" x2="144" y2="365.75" stroke="#222222" stroke-width="1.5"/>
+<text x="138" y="371.75" text-anchor="end" font-size="15" fill="#111111">0.25</text>
+<line x1="469.5" y1="440" x2="469.5" y2="446" stroke="#222222" stroke-width="1.5"/>
+<text x="469.5" y="466" text-anchor="middle" font-size="15" fill="#111111">0.50</text>
+<line x1="150" y1="291.5" x2="144" y2="291.5" stroke="#222222" stroke-width="1.5"/>
+<text x="138" y="297.5" text-anchor="end" font-size="15" fill="#111111">0.50</text>
+<line x1="629.25" y1="440" x2="629.25" y2="446" stroke="#222222" stroke-width="1.5"/>
+<text x="629.25" y="466" text-anchor="middle" font-size="15" fill="#111111">0.75</text>
+<line x1="150" y1="217.25" x2="144" y2="217.25" stroke="#222222" stroke-width="1.5"/>
+<text x="138" y="223.25" text-anchor="end" font-size="15" fill="#111111">0.75</text>
+<line x1="789.0" y1="440" x2="789.0" y2="446" stroke="#222222" stroke-width="1.5"/>
+<text x="789.0" y="466" text-anchor="middle" font-size="15" fill="#111111">1.00</text>
+<line x1="150" y1="143.0" x2="144" y2="143.0" stroke="#222222" stroke-width="1.5"/>
+<text x="138" y="149.0" text-anchor="end" font-size="15" fill="#111111">1.00</text>
+<text x="505" y="498" text-anchor="middle" font-size="18" fill="#111111" font-weight="bold">Precision</text>
+<text x="70" y="275.0" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111" transform="rotate(-90 70 275.0)">Recall</text>
+<circle cx="757.05" cy="336.05" r="9" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<text x="739.05" y="330.05" text-anchor="end" font-size="16" fill="#111111">Terse extract (illustrative)</text>
+<circle cx="744.27" cy="252.89" r="9" fill="#BCD5EE" stroke="#111111" stroke-width="1.5"/>
+<text x="726.27" y="246.89" text-anchor="end" font-size="16" fill="#111111" font-weight="bold">Version A (illustrative)</text>
+<circle cx="642.03" cy="160.82" r="9" fill="#BCD5EE" stroke="#111111" stroke-width="1.5"/>
+<text x="660.03" y="154.82" text-anchor="start" font-size="16" fill="#111111" font-weight="bold">Version B (illustrative)</text>
+<circle cx="501.45000000000005" cy="151.91000000000003" r="9" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<text x="483.45000000000005" y="145.91000000000003" text-anchor="end" font-size="16" fill="#111111">Verbose response (illustrative)</text>
+<text x="480" y="515" text-anchor="middle" font-size="14" fill="#333333" font-style="italic">Positions are illustrative and show trade-offs, not measured results.</text>
+</svg>

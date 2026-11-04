@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Hash-chained audit trail entries</title>
+  <desc>Schematic of four audit entries, each holding a hash of the previous entry. Altering entry 2 changes its hash and breaks the link to entry 3. Schematic only; not a specific implementation.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+    <pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#F6CACA"/><path d="M0 5H10" stroke="#8B0000" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <text x="40" y="50" font-size="22" fill="#111111" font-weight="bold">Each entry carries the fingerprint of the one before</text>
+  <text x="40" y="78" font-size="15" fill="#111111">Schematic. Altering an earlier entry breaks every later link.</text>
+
+  <rect x="40" y="130" width="200" height="190" fill="#FFFFFF" stroke="#1F3B5C" stroke-width="2.5"/>
+  <text x="56" y="162" font-size="17" fill="#111111" font-weight="bold">Entry 1</text>
+  <text x="56" y="192" font-size="14" fill="#111111">Prompt v3.2</text>
+  <text x="56" y="214" font-size="14" fill="#111111">Output and decision</text>
+  <text x="56" y="236" font-size="14" fill="#111111">Previous hash: none</text>
+  <text x="56" y="274" font-size="14" fill="#111111">Own hash: A7</text>
+
+  <rect x="280" y="130" width="200" height="190" fill="#FFFFFF" stroke="#1F3B5C" stroke-width="2.5"/>
+  <text x="296" y="162" font-size="17" fill="#111111" font-weight="bold">Entry 2</text>
+  <text x="296" y="192" font-size="14" fill="#111111">Edit by reviewer</text>
+  <text x="296" y="214" font-size="14" fill="#111111">Timestamp 10:14</text>
+  <text x="296" y="236" font-size="14" fill="#111111">Previous hash: A7</text>
+  <text x="296" y="274" font-size="14" fill="#111111">Own hash: C3</text>
+
+  <rect x="520" y="130" width="200" height="190" fill="#FFFFFF" stroke="#1F3B5C" stroke-width="2.5"/>
+  <text x="536" y="162" font-size="17" fill="#111111" font-weight="bold">Entry 3</text>
+  <text x="536" y="192" font-size="14" fill="#111111">Release to customer</text>
+  <text x="536" y="214" font-size="14" fill="#111111">Timestamp 10:20</text>
+  <text x="536" y="236" font-size="14" fill="#111111">Previous hash: C3</text>
+  <text x="536" y="274" font-size="14" fill="#111111">Own hash: 9F</text>
+
+  <rect x="740" y="130" width="180" height="190" fill="#FFFFFF" stroke="#1F3B5C" stroke-width="2.5"/>
+  <text x="756" y="162" font-size="17" fill="#111111" font-weight="bold">Entry 4</text>
+  <text x="756" y="192" font-size="14" fill="#111111">Complaint logged</text>
+  <text x="756" y="214" font-size="14" fill="#111111">Timestamp 14:02</text>
+  <text x="756" y="236" font-size="14" fill="#111111">Previous hash: 9F</text>
+  <text x="756" y="274" font-size="14" fill="#111111">Own hash: 2B</text>
+
+  <line x1="240" y1="225" x2="278" y2="225" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="480" y1="225" x2="518" y2="225" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="720" y1="225" x2="738" y2="225" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="280" y="350" width="200" height="110" fill="url(#lines)" stroke="#8B0000" stroke-width="2" stroke-dasharray="4 3"/>
+  <rect x="290" y="372" width="180" height="62" fill="#FFFFFF"/>
+  <text x="300" y="396" font-size="14" fill="#111111">Altered after the event</text>
+  <text x="300" y="418" font-size="14" fill="#111111">Hash no longer matches</text>
+  <line x1="380" y1="350" x2="380" y2="322" stroke="#8B0000" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <text x="40" y="492" font-size="14" fill="#111111">Verification walks the chain from the first entry; a mismatch at entry 2 shows a change made after entry 2 was written.</text>
+  <text x="40" y="516" font-size="13" fill="#111111">Hash values are shown as short labels for illustration only.</text>
+</svg>

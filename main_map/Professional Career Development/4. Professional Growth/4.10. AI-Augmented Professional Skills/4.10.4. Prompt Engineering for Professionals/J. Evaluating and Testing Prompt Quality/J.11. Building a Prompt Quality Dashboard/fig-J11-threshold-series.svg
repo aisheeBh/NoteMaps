@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Weekly series against an agreed threshold and a band of variation</title>
+<desc>A weekly line of a quality measure against a dashed agreed threshold, with a shaded band of measured variation around the baseline; one point crosses the threshold outside the band. Schematic.</desc>
+<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#BCD5EE"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1F3B5C" stroke-width="1.5"/></pattern><pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#FFE6A8"/><circle cx="5" cy="5" r="1.6" fill="#7A5200"/></pattern><pattern id="cross" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#D3ECD3"/><path d="M0 5H10M5 0V10" stroke="#1E5E24" stroke-width="1"/></pattern><pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#F6CACA"/><path d="M0 5H10" stroke="#8B0000" stroke-width="1"/></pattern><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker></defs>
+<text x="480" y="56" text-anchor="middle" font-size="21" fill="#111111" font-weight="bold">A weekly series against an agreed threshold (schematic)</text>
+<line x1="130" y1="440" x2="860" y2="440" stroke="#222222" stroke-width="2"/>
+<line x1="130" y1="440" x2="130" y2="110" stroke="#222222" stroke-width="2"/>
+<rect x="140" y="156.2" width="710" height="39.6" fill="url(#cross)" fill-opacity="0.5" stroke="none"/>
+<line x1="140" y1="228.8" x2="850" y2="228.8" stroke="#8B0000" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="850" y="218.80000000000004" text-anchor="end" font-size="16" fill="#8B0000" font-weight="bold">Agreed threshold</text>
+<text x="850" y="148.2" text-anchor="end" font-size="15" fill="#111111">Band of measured variation</text>
+<polyline points="170.0,169.4 229.1,176.0 288.2,162.8 347.3,182.6 406.4,169.4 465.5,176.0 524.5,189.2 583.6,169.4 642.7,176.0 701.8,215.6 760.9,255.2 820.0,242.0" fill="none" stroke="#111111" stroke-width="3"/>
+<circle cx="170.0" cy="169.39999999999998" r="6" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<circle cx="229.0909090909091" cy="176.0" r="6" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<circle cx="288.1818181818182" cy="162.79999999999995" r="6" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<circle cx="347.27272727272725" cy="182.59999999999997" r="6" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<circle cx="406.3636363636364" cy="169.39999999999998" r="6" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<circle cx="465.45454545454544" cy="176.0" r="6" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<circle cx="524.5454545454545" cy="189.2" r="6" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<circle cx="583.6363636363636" cy="169.39999999999998" r="6" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<circle cx="642.7272727272727" cy="176.0" r="6" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<circle cx="701.8181818181819" cy="215.60000000000002" r="6" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<circle cx="760.9090909090909" cy="255.2" r="6" fill="#F6CACA" stroke="#111111" stroke-width="1.5"/>
+<circle cx="820.0" cy="241.99999999999997" r="6" fill="#F6CACA" stroke="#111111" stroke-width="1.5"/>
+<text x="170.0" y="466" text-anchor="middle" font-size="14" fill="#111111">W1</text>
+<text x="288.1818181818182" y="466" text-anchor="middle" font-size="14" fill="#111111">W3</text>
+<text x="406.3636363636364" y="466" text-anchor="middle" font-size="14" fill="#111111">W5</text>
+<text x="524.5454545454545" y="466" text-anchor="middle" font-size="14" fill="#111111">W7</text>
+<text x="642.7272727272727" y="466" text-anchor="middle" font-size="14" fill="#111111">W9</text>
+<text x="760.9090909090909" y="466" text-anchor="middle" font-size="14" fill="#111111">W11</text>
+<text x="116" y="182.0" text-anchor="end" font-size="15" fill="#111111">0.9</text>
+<text x="116" y="380.0" text-anchor="end" font-size="15" fill="#111111">0.6</text>
+<text x="480" y="486" text-anchor="middle" font-size="16" fill="#111111">Week 10 leaves the band of variation; weeks 11 and 12 fall below the threshold.</text>
+<text x="480" y="514" text-anchor="middle" font-size="14" fill="#333333" font-style="italic">Schematic series; not plotted from a single dataset.</text>
+</svg>

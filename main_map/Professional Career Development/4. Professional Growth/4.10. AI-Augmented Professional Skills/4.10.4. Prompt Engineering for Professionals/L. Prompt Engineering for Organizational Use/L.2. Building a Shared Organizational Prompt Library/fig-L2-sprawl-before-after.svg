@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>One prompt before and after its copies are brought into a managed library</title>
+  <desc>Left, four unmanaged copies of one prompt with different file names; right, one library entry with a named owner and a status; an arrow shows the consolidation.</desc>
+  <defs>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#F2F2F2"/><line x1="0" y1="0" x2="0" y2="8" stroke="#999999" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="22" fill="#111111">One prompt before and after it is brought into a managed library</text>
+
+  <rect x="40" y="90" width="420" height="380" rx="6" fill="url(#hatch)" stroke="#555555" stroke-width="1.5"/>
+  <rect x="60" y="112" width="380" height="36" fill="#FFFFFF"/>
+  <text x="250" y="137" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Before: four unmanaged copies</text>
+
+  <g fill="#FFFFFF" stroke="#333333" stroke-width="1.5" stroke-dasharray="4 3">
+    <rect x="70" y="170" width="170" height="110" rx="4"/>
+    <rect x="270" y="170" width="170" height="110" rx="4"/>
+    <rect x="70" y="310" width="170" height="110" rx="4"/>
+    <rect x="270" y="310" width="170" height="110" rx="4"/>
+  </g>
+  <g font-size="14" fill="#111111" text-anchor="middle">
+    <text x="155" y="215">final_v3_USE_THIS</text>
+    <text x="155" y="240">one author's notes</text>
+    <text x="355" y="215">Bid summary FINAL 2</text>
+    <text x="355" y="240">shared drive</text>
+    <text x="155" y="355">Summary draft</text>
+    <text x="155" y="380">old chat thread</text>
+    <text x="355" y="355">Copy from region B</text>
+    <text x="355" y="380">no owner, no test</text>
+  </g>
+
+  <line x1="480" y1="280" x2="530" y2="280" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="505" y="265" text-anchor="middle" font-size="14" fill="#111111">merge</text>
+
+  <rect x="540" y="90" width="380" height="380" rx="6" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="730" y="137" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">After: one library entry</text>
+
+  <rect x="570" y="170" width="320" height="230" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="4"/>
+  <text x="730" y="215" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Summarise client requirements</text>
+  <text x="730" y="255" text-anchor="middle" font-size="16" fill="#111111">Owner: contracts steward</text>
+  <text x="730" y="285" text-anchor="middle" font-size="16" fill="#111111">Test cases: twelve, dated</text>
+  <text x="730" y="315" text-anchor="middle" font-size="16" fill="#111111">Status: in use</text>
+  <text x="730" y="365" text-anchor="middle" font-size="14" fill="#111111">Old copies archived with a pointer</text>
+
+  <text x="480" y="505" text-anchor="middle" font-size="14" fill="#111111">Schematic: invented file names and entry, illustrating consolidation.</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Change process after a provider notice</title>
+<desc>Six stages in sequence after a provider notice: identify affected prompts, re-run the governed test set, compare with baseline, release in stages, monitor, and keep a route back until confirmed.</desc>
+<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#BCD5EE"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1F3B5C" stroke-width="1.5"/></pattern><pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#FFE6A8"/><circle cx="5" cy="5" r="1.6" fill="#7A5200"/></pattern><pattern id="cross" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#D3ECD3"/><path d="M0 5H10M5 0V10" stroke="#1E5E24" stroke-width="1"/></pattern><pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#F6CACA"/><path d="M0 5H10" stroke="#8B0000" stroke-width="1"/></pattern><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker></defs>
+<text x="480" y="56" text-anchor="middle" font-size="22" fill="#111111" font-weight="bold">Change process after a provider notice</text>
+<rect x="40" y="110" width="280" height="140" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="180.0" y="164.8" text-anchor="middle" font-size="16" fill="#111111" font-weight="bold">1. Identify</text>
+<text x="180.0" y="185.6" text-anchor="middle" font-size="16" fill="#111111">Match the notice to</text>
+<text x="180.0" y="206.4" text-anchor="middle" font-size="16" fill="#111111">prompts and tiers</text>
+<rect x="340" y="110" width="280" height="140" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="480.0" y="164.8" text-anchor="middle" font-size="16" fill="#111111" font-weight="bold">2. Re-run</text>
+<text x="480.0" y="185.6" text-anchor="middle" font-size="16" fill="#111111">Run the governed</text>
+<text x="480.0" y="206.4" text-anchor="middle" font-size="16" fill="#111111">test set on the replacement</text>
+<rect x="640" y="110" width="280" height="140" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="780.0" y="164.8" text-anchor="middle" font-size="16" fill="#111111" font-weight="bold">3. Compare</text>
+<text x="780.0" y="185.6" text-anchor="middle" font-size="16" fill="#111111">Check results against</text>
+<text x="780.0" y="206.4" text-anchor="middle" font-size="16" fill="#111111">the recorded baseline</text>
+<rect x="40" y="300" width="280" height="140" rx="8" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="180.0" y="354.8" text-anchor="middle" font-size="16" fill="#111111" font-weight="bold">4. Release</text>
+<text x="180.0" y="375.6" text-anchor="middle" font-size="16" fill="#111111">Move affected prompts</text>
+<text x="180.0" y="396.4" text-anchor="middle" font-size="16" fill="#111111">in stages, lower tiers first</text>
+<rect x="340" y="300" width="280" height="140" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="480.0" y="354.8" text-anchor="middle" font-size="16" fill="#111111" font-weight="bold">5. Monitor</text>
+<text x="480.0" y="375.6" text-anchor="middle" font-size="16" fill="#111111">Sample outputs and</text>
+<text x="480.0" y="396.4" text-anchor="middle" font-size="16" fill="#111111">watch the dashboard</text>
+<rect x="640" y="300" width="280" height="140" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="780.0" y="354.8" text-anchor="middle" font-size="16" fill="#111111" font-weight="bold">6. Confirm</text>
+<text x="780.0" y="375.6" text-anchor="middle" font-size="16" fill="#111111">Retire the old version</text>
+<text x="780.0" y="396.4" text-anchor="middle" font-size="16" fill="#111111">only when confirmed</text>
+<line x1="320" y1="180" x2="340" y2="180" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="620" y1="180" x2="640" y2="180" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="780" y1="250" x2="780" y2="275" stroke="#222222" stroke-width="3"/>
+<line x1="780" y1="275" x2="180" y2="275" stroke="#222222" stroke-width="3"/>
+<line x1="180" y1="275" x2="180" y2="300" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="320" y1="370" x2="340" y2="370" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="620" y1="370" x2="640" y2="370" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="480" y="500" text-anchor="middle" font-size="14" fill="#333333" font-style="italic">Staging and retirement timings are set by each organisation; the sequence is the point.</text>
+</svg>

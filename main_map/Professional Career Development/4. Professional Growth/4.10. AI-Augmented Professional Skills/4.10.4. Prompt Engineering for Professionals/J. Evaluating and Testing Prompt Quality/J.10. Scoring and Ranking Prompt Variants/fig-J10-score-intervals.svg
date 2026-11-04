@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Scores with intervals for six variants</title>
+<desc>Six variants shown as points with vertical intervals; the top three intervals overlap, so their ordering is not established. Illustrative figures.</desc>
+<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#BCD5EE"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1F3B5C" stroke-width="1.5"/></pattern><pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#FFE6A8"/><circle cx="5" cy="5" r="1.6" fill="#7A5200"/></pattern><pattern id="cross" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#D3ECD3"/><path d="M0 5H10M5 0V10" stroke="#1E5E24" stroke-width="1"/></pattern><pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#F6CACA"/><path d="M0 5H10" stroke="#8B0000" stroke-width="1"/></pattern><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker></defs>
+<text x="480" y="56" text-anchor="middle" font-size="22" fill="#111111" font-weight="bold">Scores with intervals for six variants (illustrative)</text>
+<line x1="130" y1="430" x2="860" y2="430" stroke="#222222" stroke-width="2"/>
+<line x1="130" y1="430" x2="130" y2="110" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="124" y1="430.0" x2="130" y2="430.0" stroke="#222222" stroke-width="1.5"/>
+<text x="118" y="436.0" text-anchor="end" font-size="15" fill="#111111">0.6</text>
+<line x1="124" y1="323.33333333333337" x2="130" y2="323.33333333333337" stroke="#222222" stroke-width="1.5"/>
+<text x="118" y="329.33333333333337" text-anchor="end" font-size="15" fill="#111111">0.7</text>
+<line x1="124" y1="216.66666666666663" x2="130" y2="216.66666666666663" stroke="#222222" stroke-width="1.5"/>
+<text x="118" y="222.66666666666663" text-anchor="end" font-size="15" fill="#111111">0.8</text>
+<line x1="124" y1="110.0" x2="130" y2="110.0" stroke="#222222" stroke-width="1.5"/>
+<text x="118" y="116.0" text-anchor="end" font-size="15" fill="#111111">0.9</text>
+<text x="70" y="270.0" text-anchor="middle" font-size="17" fill="#111111" transform="rotate(-90 70 270.0)">Weighted score</text>
+<line x1="220" y1="259.33333333333337" x2="220" y2="110.00000000000011" stroke="#222222" stroke-width="3"/>
+<line x1="210" y1="259.33333333333337" x2="230" y2="259.33333333333337" stroke="#222222" stroke-width="3"/>
+<line x1="210" y1="110.00000000000011" x2="230" y2="110.00000000000011" stroke="#222222" stroke-width="3"/>
+<circle cx="220" cy="184.6666666666667" r="7" fill="#BCD5EE" stroke="#111111" stroke-width="1.5"/>
+<text x="220" y="460" text-anchor="middle" font-size="18" fill="#111111" font-weight="bold">V3</text>
+<line x1="335" y1="259.33333333333337" x2="335" y2="131.33333333333348" stroke="#222222" stroke-width="3"/>
+<line x1="325" y1="259.33333333333337" x2="345" y2="259.33333333333337" stroke="#222222" stroke-width="3"/>
+<line x1="325" y1="131.33333333333348" x2="345" y2="131.33333333333348" stroke="#222222" stroke-width="3"/>
+<circle cx="335" cy="195.33333333333337" r="7" fill="#BCD5EE" stroke="#111111" stroke-width="1.5"/>
+<text x="335" y="460" text-anchor="middle" font-size="18" fill="#111111" font-weight="bold">V5</text>
+<line x1="450" y1="291.33333333333326" x2="450" y2="120.66666666666669" stroke="#222222" stroke-width="3"/>
+<line x1="440" y1="291.33333333333326" x2="460" y2="291.33333333333326" stroke="#222222" stroke-width="3"/>
+<line x1="440" y1="120.66666666666669" x2="460" y2="120.66666666666669" stroke="#222222" stroke-width="3"/>
+<circle cx="450" cy="205.99999999999994" r="7" fill="#BCD5EE" stroke="#111111" stroke-width="1.5"/>
+<text x="450" y="460" text-anchor="middle" font-size="18" fill="#111111" font-weight="bold">V6</text>
+<line x1="565" y1="312.6666666666667" x2="565" y2="205.99999999999994" stroke="#222222" stroke-width="3"/>
+<line x1="555" y1="312.6666666666667" x2="575" y2="312.6666666666667" stroke="#222222" stroke-width="3"/>
+<line x1="555" y1="205.99999999999994" x2="575" y2="205.99999999999994" stroke="#222222" stroke-width="3"/>
+<circle cx="565" cy="259.33333333333337" r="7" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<text x="565" y="460" text-anchor="middle" font-size="18" fill="#111111" font-weight="bold">V1</text>
+<line x1="680" y1="366.00000000000006" x2="680" y2="237.99999999999997" stroke="#222222" stroke-width="3"/>
+<line x1="670" y1="366.00000000000006" x2="690" y2="366.00000000000006" stroke="#222222" stroke-width="3"/>
+<line x1="670" y1="237.99999999999997" x2="690" y2="237.99999999999997" stroke="#222222" stroke-width="3"/>
+<circle cx="680" cy="302.0" r="7" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<text x="680" y="460" text-anchor="middle" font-size="18" fill="#111111" font-weight="bold">V8</text>
+<line x1="795" y1="419.3333333333333" x2="795" y2="312.6666666666666" stroke="#222222" stroke-width="3"/>
+<line x1="785" y1="419.3333333333333" x2="805" y2="419.3333333333333" stroke="#222222" stroke-width="3"/>
+<line x1="785" y1="312.6666666666666" x2="805" y2="312.6666666666666" stroke="#222222" stroke-width="3"/>
+<circle cx="795" cy="365.99999999999994" r="7" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<text x="795" y="460" text-anchor="middle" font-size="18" fill="#111111" font-weight="bold">V2</text>
+<text x="480" y="486" text-anchor="middle" font-size="16" fill="#111111">Intervals from resampling the test set. Overlap means the order is not established.</text>
+<text x="480" y="514" text-anchor="middle" font-size="14" fill="#333333" font-style="italic">Illustrative figures, not measured results.</text>
+</svg>

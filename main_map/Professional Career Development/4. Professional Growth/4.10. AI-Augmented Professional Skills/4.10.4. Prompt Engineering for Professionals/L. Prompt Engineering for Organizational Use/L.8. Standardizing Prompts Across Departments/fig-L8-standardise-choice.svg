@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Choosing how far to standardise an element</title>
+  <desc>Two-by-two schematic. The horizontal axis is how far the element is shared across departments. The vertical axis is the consequence of inconsistency. Each quadrant gives the recommended treatment. Schematic guidance, not a measured classification.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#FFE6A8"/><circle cx="5" cy="5" r="1.6" fill="#7A5200"/>
+    </pattern>
+  </defs>
+  <text x="40" y="50" font-size="22" fill="#111111" font-weight="bold">How far to standardise an element</text>
+  <text x="40" y="78" font-size="15" fill="#111111">Schematic guidance for judgement, not a measured classification.</text>
+
+  <rect x="190" y="110" width="330" height="170" fill="#FFFFFF" stroke="#222222" stroke-width="1.5"/>
+  <rect x="520" y="110" width="330" height="170" fill="#F2F2F2" stroke="#222222" stroke-width="1.5"/>
+  <rect x="190" y="280" width="330" height="170" fill="#F2F2F2" stroke="#222222" stroke-width="1.5"/>
+  <rect x="520" y="280" width="330" height="170" fill="url(#dots)" stroke="#7A5200" stroke-width="2.5" stroke-dasharray="8 4"/>
+
+  <rect x="200" y="120" width="310" height="60" fill="#FFFFFF" fill-opacity="0.9"/>
+  <text x="210" y="144" font-size="15" fill="#111111" font-weight="bold">Define locally, record the reason</text>
+  <text x="210" y="166" font-size="14" fill="#111111">Few departments depend on it</text>
+
+  <rect x="530" y="120" width="310" height="60" fill="#FFFFFF" fill-opacity="0.9"/>
+  <text x="540" y="144" font-size="15" fill="#111111" font-weight="bold">Standard core, tested together</text>
+  <text x="540" y="166" font-size="14" fill="#111111">Shared, and inconsistency is costly</text>
+
+  <rect x="200" y="290" width="310" height="60" fill="#FFFFFF" fill-opacity="0.9"/>
+  <text x="210" y="314" font-size="15" fill="#111111" font-weight="bold">Keep local, review periodically</text>
+  <text x="210" y="336" font-size="14" fill="#111111">Little shared use, little harm</text>
+
+  <rect x="530" y="290" width="310" height="60" fill="#FFFFFF" fill-opacity="0.9"/>
+  <text x="540" y="314" font-size="15" fill="#111111" font-weight="bold">Shared definition, local criteria</text>
+  <text x="540" y="336" font-size="14" fill="#111111">Shared words, local thresholds</text>
+
+  <line x1="170" y1="460" x2="880" y2="460" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="170" y1="460" x2="170" y2="100" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="520" y="492" font-size="16" fill="#111111" text-anchor="middle">How far the element is shared across departments</text>
+  <text x="90" y="290" font-size="16" fill="#111111" text-anchor="middle" transform="rotate(-90 90 290)">Consequence of inconsistency</text>
+  <text x="180" y="500" font-size="13" fill="#111111">Low</text>
+  <text x="866" y="500" font-size="13" fill="#111111">High</text>
+  <text x="122" y="470" font-size="13" fill="#111111">Low</text>
+  <text x="122" y="118" font-size="13" fill="#111111">High</text>
+</svg>

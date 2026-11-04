@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Which tools may receive which classes of data</title>
+  <desc>A grid pairing four data classes with three kinds of tool, showing an illustrative permission in each cell. Illustrative policy, not a recommendation for any real organisation.</desc>
+  <defs>
+    <pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#F6CACA"/><path d="M0 5H10" stroke="#8B0000" stroke-width="1"/>
+    </pattern>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#FFE6A8"/><circle cx="5" cy="5" r="1.6" fill="#7A5200"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="48" text-anchor="middle" font-size="22" fill="#111111">Data class against tool type (illustrative policy)</text>
+
+  <rect x="230" y="80" width="230" height="64" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="345" y="110" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">Consumer chat</text>
+  <text x="345" y="132" text-anchor="middle" font-size="14" fill="#FFFFFF">personal accounts</text>
+  <rect x="465" y="80" width="230" height="64" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="580" y="110" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">Business tool</text>
+  <text x="580" y="132" text-anchor="middle" font-size="14" fill="#FFFFFF">contract and data terms</text>
+  <rect x="700" y="80" width="220" height="64" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="810" y="110" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">Internal deployment</text>
+  <text x="810" y="132" text-anchor="middle" font-size="14" fill="#FFFFFF">within the organisation</text>
+
+  <rect x="40" y="150" width="190" height="78" fill="#E6E6E6" stroke="#666666" stroke-width="1.5"/>
+  <text x="135" y="184" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Public</text>
+  <text x="135" y="208" text-anchor="middle" font-size="14" fill="#111111">already published</text>
+  <rect x="230" y="150" width="230" height="78" fill="#FFFFFF" stroke="#1E5E24" stroke-width="2.5"/>
+  <text x="345" y="196" text-anchor="middle" font-size="16" fill="#111111">Allowed</text>
+  <rect x="465" y="150" width="230" height="78" fill="#FFFFFF" stroke="#1E5E24" stroke-width="2.5"/>
+  <text x="580" y="196" text-anchor="middle" font-size="16" fill="#111111">Allowed</text>
+  <rect x="700" y="150" width="220" height="78" fill="#FFFFFF" stroke="#1E5E24" stroke-width="2.5"/>
+  <text x="810" y="196" text-anchor="middle" font-size="16" fill="#111111">Allowed</text>
+
+  <rect x="40" y="238" width="190" height="78" fill="#E6E6E6" stroke="#666666" stroke-width="1.5"/>
+  <text x="135" y="272" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Internal</text>
+  <text x="135" y="296" text-anchor="middle" font-size="14" fill="#111111">not for publication</text>
+  <rect x="230" y="238" width="230" height="78" fill="url(#lines)" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3"/>
+  <rect x="242" y="250" width="206" height="54" fill="#FFFFFF"/>
+  <text x="345" y="282" text-anchor="middle" font-size="16" fill="#111111">Not allowed</text>
+  <rect x="465" y="238" width="230" height="78" fill="#FFFFFF" stroke="#1E5E24" stroke-width="2.5"/>
+  <text x="580" y="284" text-anchor="middle" font-size="16" fill="#111111">Allowed</text>
+  <rect x="700" y="238" width="220" height="78" fill="#FFFFFF" stroke="#1E5E24" stroke-width="2.5"/>
+  <text x="810" y="284" text-anchor="middle" font-size="16" fill="#111111">Allowed</text>
+
+  <rect x="40" y="326" width="190" height="78" fill="#E6E6E6" stroke="#666666" stroke-width="1.5"/>
+  <text x="135" y="360" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Personal</text>
+  <text x="135" y="384" text-anchor="middle" font-size="14" fill="#111111">identifies a person</text>
+  <rect x="230" y="326" width="230" height="78" fill="url(#lines)" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3"/>
+  <rect x="242" y="338" width="206" height="54" fill="#FFFFFF"/>
+  <text x="345" y="370" text-anchor="middle" font-size="16" fill="#111111">Not allowed</text>
+  <rect x="465" y="326" width="230" height="78" fill="url(#dots)" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <rect x="477" y="338" width="206" height="54" fill="#FFFFFF"/>
+  <text x="580" y="362" text-anchor="middle" font-size="15" fill="#111111">Only if masked and</text>
+  <text x="580" y="382" text-anchor="middle" font-size="15" fill="#111111">logged</text>
+  <rect x="700" y="326" width="220" height="78" fill="#FFFFFF" stroke="#1E5E24" stroke-width="2.5"/>
+  <text x="810" y="372" text-anchor="middle" font-size="16" fill="#111111">Allowed</text>
+
+  <rect x="40" y="414" width="190" height="78" fill="#E6E6E6" stroke="#666666" stroke-width="1.5"/>
+  <text x="135" y="448" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Restricted</text>
+  <text x="135" y="472" text-anchor="middle" font-size="14" fill="#111111">legal, health, finance</text>
+  <rect x="230" y="414" width="230" height="78" fill="url(#lines)" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3"/>
+  <rect x="242" y="426" width="206" height="54" fill="#FFFFFF"/>
+  <text x="345" y="458" text-anchor="middle" font-size="16" fill="#111111">Not allowed</text>
+  <rect x="465" y="414" width="230" height="78" fill="url(#dots)" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <rect x="477" y="426" width="206" height="54" fill="#FFFFFF"/>
+  <text x="580" y="450" text-anchor="middle" font-size="15" fill="#111111">Only if approved for</text>
+  <text x="580" y="470" text-anchor="middle" font-size="15" fill="#111111">that data class</text>
+  <rect x="700" y="414" width="220" height="78" fill="url(#dots)" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <rect x="712" y="426" width="196" height="54" fill="#FFFFFF"/>
+  <text x="810" y="450" text-anchor="middle" font-size="15" fill="#111111">Only if approved for</text>
+  <text x="810" y="470" text-anchor="middle" font-size="15" fill="#111111">that data class</text>
+</svg>

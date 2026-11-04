@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Required items and statements made, with regions named</title>
+<desc>Two overlapping circles: required items and statements made. The overlap is correct coverage; the parts outside the overlap are omitted items and unsupported statements.</desc>
+<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#BCD5EE"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1F3B5C" stroke-width="1.5"/></pattern><pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#FFE6A8"/><circle cx="5" cy="5" r="1.6" fill="#7A5200"/></pattern><pattern id="cross" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#D3ECD3"/><path d="M0 5H10M5 0V10" stroke="#1E5E24" stroke-width="1"/></pattern><pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#F6CACA"/><path d="M0 5H10" stroke="#8B0000" stroke-width="1"/></pattern><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker></defs>
+<text x="480" y="60" text-anchor="middle" font-size="22" fill="#111111" font-weight="bold">Required items and statements made</text>
+<circle cx="370" cy="290" r="170" fill="#D9E8F7" fill-opacity="0.6" stroke="#1F3B5C" stroke-width="3"/>
+<circle cx="590" cy="290" r="170" fill="#F6CACA" fill-opacity="0.45" stroke="#8B0000" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="280" y="150" text-anchor="middle" font-size="20" fill="#111111" font-weight="bold">Required items</text>
+<text x="680" y="150" text-anchor="middle" font-size="20" fill="#111111" font-weight="bold">Statements made</text>
+<text x="250" y="300" text-anchor="middle" font-size="18" fill="#111111">Omitted</text>
+<text x="250" y="326" text-anchor="middle" font-size="18" fill="#111111">required items</text>
+<text x="480" y="280" text-anchor="middle" font-size="18" fill="#111111" font-weight="bold">Correct</text>
+<text x="480" y="306" text-anchor="middle" font-size="18" fill="#111111" font-weight="bold">coverage</text>
+<text x="710" y="300" text-anchor="middle" font-size="18" fill="#111111">Unsupported</text>
+<text x="710" y="326" text-anchor="middle" font-size="18" fill="#111111">statements</text>
+<text x="480" y="478" text-anchor="middle" font-size="17" fill="#111111">Recall uses the left circle; precision uses the right circle.</text>
+<text x="480" y="504" text-anchor="middle" font-size="17" fill="#111111">The overlap is the only part that counts in both measures.</text>
+<text x="480" y="530" text-anchor="middle" font-size="14" fill="#333333" font-style="italic">Schematic; the areas are not drawn to scale.</text>
+</svg>

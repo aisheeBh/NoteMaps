@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Dated milestones in the evaluation of AI outputs</title>
+<desc>A vertical timeline listing dated milestones from 1947 to 2024 in statistics, ranking, overlap metrics, documentation, standards, legal cases and evaluation studies.</desc>
+<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#BCD5EE"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1F3B5C" stroke-width="1.5"/></pattern><pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#FFE6A8"/><circle cx="5" cy="5" r="1.6" fill="#7A5200"/></pattern><pattern id="cross" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#D3ECD3"/><path d="M0 5H10M5 0V10" stroke="#1E5E24" stroke-width="1"/></pattern><pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#F6CACA"/><path d="M0 5H10" stroke="#8B0000" stroke-width="1"/></pattern><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker></defs>
+<text x="480" y="56" text-anchor="middle" font-size="22" fill="#111111" font-weight="bold">Dated milestones in evaluating AI outputs</text>
+<line x1="250" y1="90" x2="250" y2="470" stroke="#222222" stroke-width="3"/>
+<circle cx="250" cy="110" r="7" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<text x="226" y="116" text-anchor="end" font-size="17" fill="#111111" font-weight="bold">1947</text>
+<text x="274" y="116" text-anchor="start" font-size="17" fill="#111111">McNemar test for paired proportions (statistics)</text>
+<circle cx="250" cy="148" r="7" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<text x="226" y="154" text-anchor="end" font-size="17" fill="#111111" font-weight="bold">1952</text>
+<text x="274" y="154" text-anchor="start" font-size="17" fill="#111111">Bradley-Terry model of paired comparisons (ranking)</text>
+<circle cx="250" cy="186" r="7" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<text x="226" y="192" text-anchor="end" font-size="17" fill="#111111" font-weight="bold">2002</text>
+<text x="274" y="192" text-anchor="start" font-size="17" fill="#111111">BLEU for machine translation (overlap metric)</text>
+<circle cx="250" cy="224" r="7" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<text x="226" y="230" text-anchor="end" font-size="17" fill="#111111" font-weight="bold">2004</text>
+<text x="274" y="230" text-anchor="start" font-size="17" fill="#111111">ROUGE for summaries (overlap metric)</text>
+<circle cx="250" cy="262" r="7" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<text x="226" y="268" text-anchor="end" font-size="17" fill="#111111" font-weight="bold">2019</text>
+<text x="274" y="268" text-anchor="start" font-size="17" fill="#111111">Model cards for model reporting (documentation)</text>
+<circle cx="250" cy="300" r="7" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<text x="226" y="306" text-anchor="end" font-size="17" fill="#111111" font-weight="bold">Jan 2023</text>
+<text x="274" y="306" text-anchor="start" font-size="17" fill="#111111">NIST AI Risk Management Framework 1.0 released</text>
+<circle cx="250" cy="338" r="7" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<text x="226" y="344" text-anchor="end" font-size="17" fill="#111111" font-weight="bold">Jun 2023</text>
+<text x="274" y="344" text-anchor="start" font-size="17" fill="#111111">Sanctions over invented cases in a New York court filing</text>
+<circle cx="250" cy="376" r="7" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<text x="226" y="382" text-anchor="end" font-size="17" fill="#111111" font-weight="bold">Dec 2023</text>
+<text x="274" y="382" text-anchor="start" font-size="17" fill="#111111">ISO/IEC 42001:2023 AI management system published</text>
+<circle cx="250" cy="414" r="7" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<text x="226" y="420" text-anchor="end" font-size="17" fill="#111111" font-weight="bold">Feb 2024</text>
+<text x="274" y="420" text-anchor="start" font-size="17" fill="#111111">Air Canada chatbot ruling by a Canadian tribunal</text>
+<circle cx="250" cy="452" r="7" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+<text x="226" y="458" text-anchor="end" font-size="17" fill="#111111" font-weight="bold">Jul 2024</text>
+<text x="274" y="458" text-anchor="start" font-size="17" fill="#111111">NIST AI 600-1 Generative AI Profile published</text>
+<text x="480" y="500" text-anchor="middle" font-size="15" fill="#111111">Selected dates from verified sources; the list is not exhaustive.</text>
+<text x="480" y="526" text-anchor="middle" font-size="14" fill="#333333" font-style="italic">Dates are those of publication, decision or adoption.</text>
+</svg>

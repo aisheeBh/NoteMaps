@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Quality of a summary decomposed into checkable dimensions</title>
+<desc>A root box for quality of a summary connects by a bus line to six dimensions, each with an example of a checkable criterion.</desc>
+<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#BCD5EE"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1F3B5C" stroke-width="1.5"/></pattern><pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#FFE6A8"/><circle cx="5" cy="5" r="1.6" fill="#7A5200"/></pattern><pattern id="cross" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#D3ECD3"/><path d="M0 5H10M5 0V10" stroke="#1E5E24" stroke-width="1"/></pattern><pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#F6CACA"/><path d="M0 5H10" stroke="#8B0000" stroke-width="1"/></pattern><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker></defs>
+<text x="480" y="60" text-anchor="middle" font-size="22" fill="#111111" font-weight="bold">From a general idea of quality to checkable parts</text>
+<rect x="300" y="90" width="360" height="56" rx="8" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+<text x="480.0" y="125.0" text-anchor="middle" font-size="20" fill="#FFFFFF">Quality of a summary</text>
+<line x1="480" y1="146" x2="480" y2="190" stroke="#222222" stroke-width="2"/>
+<line x1="100.0" y1="190" x2="860.0" y2="190" stroke="#222222" stroke-width="2"/>
+<line x1="100.0" y1="190" x2="100.0" y2="220" stroke="#222222" stroke-width="2"/>
+<rect x="29.0" y="220" width="142" height="170" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="100.0" y="290.8" text-anchor="middle" font-size="15" fill="#111111" font-weight="bold">Correctness</text>
+<text x="100.0" y="310.2" text-anchor="middle" font-size="15" fill="#111111">Every figure</text>
+<text x="100.0" y="329.8" text-anchor="middle" font-size="15" fill="#111111">matches the source</text>
+<line x1="252.0" y1="190" x2="252.0" y2="220" stroke="#222222" stroke-width="2"/>
+<rect x="181.0" y="220" width="142" height="170" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="252.0" y="290.8" text-anchor="middle" font-size="15" fill="#111111" font-weight="bold">Completeness</text>
+<text x="252.0" y="310.2" text-anchor="middle" font-size="15" fill="#111111">Four named fields</text>
+<text x="252.0" y="329.8" text-anchor="middle" font-size="15" fill="#111111">are present</text>
+<line x1="404.0" y1="190" x2="404.0" y2="220" stroke="#222222" stroke-width="2"/>
+<rect x="333.0" y="220" width="142" height="170" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="404.0" y="290.8" text-anchor="middle" font-size="15" fill="#111111" font-weight="bold">Relevance</text>
+<text x="404.0" y="310.2" text-anchor="middle" font-size="15" fill="#111111">Answers the</text>
+<text x="404.0" y="329.8" text-anchor="middle" font-size="15" fill="#111111">question asked</text>
+<line x1="556.0" y1="190" x2="556.0" y2="220" stroke="#222222" stroke-width="2"/>
+<rect x="485.0" y="220" width="142" height="170" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="556.0" y="290.8" text-anchor="middle" font-size="15" fill="#111111" font-weight="bold">Format</text>
+<text x="556.0" y="310.2" text-anchor="middle" font-size="15" fill="#111111">Fields appear</text>
+<text x="556.0" y="329.8" text-anchor="middle" font-size="15" fill="#111111">in the fixed order</text>
+<line x1="708.0" y1="190" x2="708.0" y2="220" stroke="#222222" stroke-width="2"/>
+<rect x="637.0" y="220" width="142" height="170" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="708.0" y="290.8" text-anchor="middle" font-size="15" fill="#111111" font-weight="bold">Audience fit</text>
+<text x="708.0" y="310.2" text-anchor="middle" font-size="15" fill="#111111">Plain language,</text>
+<text x="708.0" y="329.8" text-anchor="middle" font-size="15" fill="#111111">under 250 words</text>
+<line x1="860.0" y1="190" x2="860.0" y2="220" stroke="#222222" stroke-width="2"/>
+<rect x="789.0" y="220" width="142" height="170" rx="8" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="860.0" y="290.8" text-anchor="middle" font-size="15" fill="#111111" font-weight="bold">Policy compliance</text>
+<text x="860.0" y="310.2" text-anchor="middle" font-size="15" fill="#111111">No prohibited</text>
+<text x="860.0" y="329.8" text-anchor="middle" font-size="15" fill="#111111">claims in the text</text>
+<text x="480" y="430" text-anchor="middle" font-size="17" fill="#111111">Each dimension must be turned into a criterion that a reviewer can apply.</text>
+<text x="480" y="515" text-anchor="middle" font-size="14" fill="#333333" font-style="italic">Example criteria are illustrative.</text>
+</svg>

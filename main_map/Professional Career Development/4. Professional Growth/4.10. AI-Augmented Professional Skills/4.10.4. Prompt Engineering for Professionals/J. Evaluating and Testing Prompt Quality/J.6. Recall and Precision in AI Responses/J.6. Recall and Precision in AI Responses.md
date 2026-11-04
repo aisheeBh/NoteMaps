@@ -1,0 +1,286 @@
+# J.6. Recall and Precision in AI Responses
+
+A payroll bureau asks a model to summarise a new national rule on holiday pay for its clients. The summary is clear and runs to four paragraphs. Checked against the rule, nearly every sentence is accurate, and the bureau's reviewer approves it. Two weeks later a client points out that the summary omits the rule for workers with irregular hours, which is the group the change mostly affects.
+
+Every statement in the summary was correct, and the summary was still badly incomplete. Accuracy of what is said and completeness of what is covered are different properties, and a response can score well on one while failing on the other. Precision and recall are the two measures that keep them apart.
+
+> **Definition — Precision of a response:** the proportion of the statements a response makes that are supported by the source or by reliable knowledge.
+
+> **Definition — Recall of a response:** the proportion of the required items, facts or points that the response actually covers.
+
+**Why it matters**
+
+- **Each measure catches a different failure.** Precision catches invented or wrong statements. Recall catches omission, which is harder to see because nothing in the text looks wrong.
+- **Reviewers notice errors more easily than omissions.** A reviewer reads what is there. Missing content must be checked against a list of what should be there.
+- **The right balance depends on the task.** A legal citation list must be precise, because one invented citation is costly. A safety screen must be sensitive, because a missed case is costly. Choosing which measure to weight is a decision about the task.
+- **A single accuracy score hides the trade-off.** Two responses with the same overall score can differ greatly in how they fail.
+
+---
+
+## The Two Measures
+
+Both measures are simple to state. Their difficulty lies in deciding what counts as a unit to be counted, and what counts as the set of things that should be present.
+
+- **Precision** = supported statements ÷ all statements made.
+- **Recall** = required items covered ÷ all required items.
+- **F1 score** = the harmonic mean of precision and recall, 2 × precision × recall ÷ (precision + recall). It is a single number that is high only when both are high.
+
+> **Formula — Precision, recall and F1:** P = supported statements ÷ statements made; R = required items covered ÷ required items; F1 = 2PR ÷ (P + R).
+
+> **Example (illustrative):** a summary makes 14 statements, 13 of which are supported by the rule. The rule contains 16 required points, and the summary covers 10 of them. Precision is 13 ÷ 14 = 0.93. Recall is 10 ÷ 16 = 0.63. F1 is 2 × 0.93 × 0.63 ÷ (0.93 + 0.63) = 0.75.
+
+The F1 score is useful for ranking versions but hides which measure is weak. Two versions with identical F1 scores can differ in whether they are precise or complete, and the difference matters for the decision.
+
+---
+
+## Defining the Units
+
+A precision figure depends on what is counted as a statement. A paragraph with three clauses might contain one statement or three. The counting rule must be written before counting begins, and it must be applied the same way to every version.
+
+**Table 1.** Counting decisions that change precision and recall, and the consequence of each.
+
+| Decision | Option | Effect on the measure |
+|---|---|---|
+| Granularity of a statement | Whole sentence or single fact | A sentence with two facts counts once, or twice; a fact-level count is stricter |
+| Hedged statements | Counted as claims, or excluded | Excluding hedges raises precision for responses that hedge heavily |
+| Inferences | Counted if they go beyond the source, or accepted if the source supports them | Strict counting penalises sensible summaries that combine facts |
+| Required items | Taken from the task specification, or from an expert answer | An expert answer can include items the specification never asked for |
+| Paraphrase of a required item | Covered, or not covered unless the same wording appears | Strict wording matching understates recall |
+
+> **Watch out:** a rule that counts each sentence as one statement will make long sentences look more reliable than they are. Counting facts, not sentences, is usually the more honest unit for professional content.
+
+### Atomic facts as a unit
+
+A published method for long-form text takes the same approach at a finer grain. The FActScore method, introduced by Min and colleagues at EMNLP 2023, breaks a generated text into short atomic facts and reports the share of those facts that a reliable knowledge source supports. It was designed to evaluate biographies, where the facts are about a person, and its authors reported that a commercial chatbot's biographies were supported at a notably low rate when judged by people.
+
+**Study card — Min and colleagues (2023), "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation" (EMNLP 2023)**
+
+- **Design:** biographies generated by several language models were broken into atomic facts, and each fact was judged against a knowledge source, with people providing the reference judgements and an automated estimator being developed.
+- **Finding:** the authors reported that, on their human evaluation, one commercial chatbot's biographies were supported at a rate of only about 58 per cent, and that an automated estimator could approximate the human judgement closely.
+- **Significance:** atomic facts give a graded measure of precision that a binary "correct or incorrect" judgement does not. A long answer with a few wrong facts can be distinguished from one that is mostly wrong.
+- **Caveat:** the authors stated that the metric measures precision and not recall. A model that abstains or writes fewer facts can score higher on it, so it cannot be used alone.
+
+> **Watch out:** a precision measure that rewards saying little can be gamed by omission. Precision must be read together with recall.
+
+---
+
+## Measuring Recall
+
+Recall requires a list of what should be in the answer. For a closed task, such as extracting the required clauses from a contract or listing the steps of a procedure, the list can come from the specification or from the source. For an open task, the list is harder to settle.
+
+- **From the specification** — the task names the items it requires. "The summary must state the eligibility conditions, the notice period and the exclusions" defines three required items.
+- **From the source** — the reviewer marks the points in the source that a competent answer must cover. This requires expertise, and two experts may mark different points.
+- **From an expert answer** — a reference answer written by an expert contains the required points. Its own omissions and any idiosyncratic points become part of the measure.
+
+Each list should be recorded with its version and the reason each item is on it. A recall figure without its required-item list is not interpretable.
+
+> **Key point:** recall is only as good as its list of required items. Most disagreements about recall are disagreements about the list, not about the response.
+
+---
+
+## The Trade-off Between Precision and Recall
+
+A prompt can usually be pushed towards more precision or more recall. Instructions that ask for brevity, strict sourcing or explicit uncertainty tend to raise precision and lower coverage. Instructions that ask for completeness, every item, or a full list tend to raise recall and admit more doubtful statements.
+
+**Figure 1.** Two responses and two extremes, plotted on precision and recall (illustrative positions).
+
+![Figure 1. Two responses and two extremes, plotted on precision and recall (illustrative positions)](fig-J6-precision-recall-plane.svg)
+
+- A terse response that quotes only the most certain points may be highly precise and poorly complete.
+- A long response that touches every possible point may be complete and full of doubtful statements.
+- The useful region depends on the task's costs. A balanced F1 is a convenient summary, not a rule about what the task requires.
+
+**Figure 2.** The overlap between required items and statements made, with each region named.
+
+![Figure 2. The overlap between required items and statements made, with each region named](fig-J6-overlap-regions.svg)
+
+**Figure 3.** Deciding what counts as a statement for scoring.
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
+flowchart TD
+    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
+    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
+    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
+    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
+    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
+    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
+
+    S["A sentence in the response"]
+    Q1{"Does it assert something<br/>that can be true or false?"}
+    Q2{"Is it a single fact,<br/>or several joined by and?"}
+    Q3{"Is it supported by the source<br/>or reliable knowledge?"}
+    SPLIT["Split into single facts<br/>and score each one"]
+    NOT["Not scored: framing,<br/>instruction or transition"]
+    OK["Supported statement"]
+    BAD["Unsupported statement<br/>counted against precision"]
+
+    S ==> Q1
+    Q1 -- "no" --> NOT
+    Q1 -- "yes" --> Q2
+    Q2 -- "yes" --> SPLIT
+    Q2 -- "no" --> Q3
+    SPLIT ==> Q3
+    Q3 -- "yes" --> OK
+    Q3 -- "no" --> BAD
+
+    class S core
+    class Q1,Q2,Q3 key
+    class SPLIT accent
+    class NOT detail
+    class OK good
+    class BAD caution
+```
+
+**Figure 4.** Choosing which measure to weight, and where a gate is needed.
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
+flowchart TD
+    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
+    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
+    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
+    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
+    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
+    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
+
+    T["Task and its users"]
+    Q1{"Is one unsupported statement<br/>costly in its own right?"}
+    Q2{"Is one missed required item<br/>costly in its own right?"}
+    P["Precision gate on the<br/>costly statement types"]
+    R["Recall gate on the<br/>required-item list"]
+    B["Report precision and recall<br/>side by side, with F1 as a summary"]
+    OUT["Decision recorded with<br/>the weighting and its reason"]
+
+    T ==> Q1
+    Q1 -- "yes" --> P
+    Q1 -- "no" --> Q2
+    P ==> Q2
+    Q2 -- "yes" --> R
+    Q2 -- "no" --> B
+    R ==> B
+    B ==> OUT
+
+    class T core
+    class Q1,Q2 key
+    class P caution
+    class R accent
+    class B detail
+    class OUT good
+```
+
+---
+
+## Worked Example (illustrative): Two Versions of a Summary Prompt
+
+The bureau compares two versions of its holiday-pay summary prompt on the same source rule, which has 16 required points.
+
+- **Version A** asks for a short summary with only facts stated in the source.
+- **Version B** asks for a complete summary covering every point, with the source cited for each.
+
+**Table 2.** Precision, recall and F1 for two versions of a summary prompt (illustrative counts).
+
+| Version | Statements made | Supported | Required points covered | Precision | Recall | F1 |
+|---|---|---|---|---|---|---|
+| A | 14 | 13 | 10 of 16 | 0.93 | 0.63 | 0.75 |
+| B | 22 | 17 | 15 of 16 | 0.77 | 0.94 | 0.85 |
+
+**Figure 5.** Precision, recall and F1 for the two versions (illustrative counts from Table 2).
+
+![Figure 5. Precision, recall and F1 for the two versions (illustrative counts)](fig-J6-version-scores.svg)
+
+- **Reading the table:** version A is more precise and omits a third of the rule. Version B covers almost every point, but five of its statements are unsupported, some of them in the section on irregular hours.
+- **Decision:** the bureau must decide which failure is worse for clients. Omitting the irregular-hours rule is serious, and so is an unsupported statement about pay. The team chose version B, but added a precision check on every statement about pay, which is a targeted gate rather than a change to the overall score.
+
+> **Example:** the F1 scores favour version B, but the decision depended on which kind of error the rule could tolerate in each section. The table alone cannot make that decision.
+
+---
+
+## Case Study (illustrative): A Compliance Summary at a Payroll Bureau
+
+- **Situation:** the payroll bureau, which serves about four hundred small employers, uses a prompt to summarise changes in statutory rules for clients.
+- **Problem:** the reviewer approved summaries that read well, but a client discovered an omission that affected a group of workers. The reviewer had checked statements, not coverage.
+- **Diagnosis:**
+  - the review asked whether each statement was accurate, which measured precision only;
+  - no list of required points existed, so omissions were invisible;
+  - the reviewer had not been told which kinds of error were most costly.
+- **Actions:**
+  1. The bureau wrote a list of required points for each rule, drawn from the source and reviewed by a senior adviser.
+  2. Counting rules were written: statements were single facts; hedges counted; inferences counted only if the source did not state them.
+  3. Each version was scored for precision and recall on a set of twenty rules, including rules with irregular-hours provisions.
+  4. Pay statements were given a separate precision gate, and coverage of the required list became a gate for each rule.
+- **Result (illustrative):** the coverage gate caught omissions in three of the twenty rules in the first version, and the precision gate caught unsupported pay figures in another two. The second version passed both gates on all twenty.
+- **Side effects / caveats:** writing required-point lists took about a week for the first twenty rules, and the lists needed updating when rules changed.
+- **Lesson:** the review had been measuring the wrong property. Precision and recall, with their lists and counting rules written down, made the trade-off visible and gave the decision an explicit basis.
+
+---
+
+## Open Questions
+
+- **How should required-point lists be built for open-ended tasks?**
+  - Expert lists differ, and a list that is complete for one purpose may not be for another. Methods for agreeing lists are not well established.
+- **How should precision and recall be weighted for a given task?**
+  - Weighting depends on the costs of each kind of error, which many organisations have not estimated.
+- **Are atomic-fact methods reliable outside biographies?**
+  - The method was developed on biographies. Its behaviour on other domains depends on the knowledge source available and on how facts are split.
+
+---
+
+## Summary
+
+- **Precision** is the share of statements that are supported; **recall** is the share of required items that are covered.
+- **F1** combines the two into one number, but it hides which measure is weak.
+- A measure depends on its **units**: how a statement is counted, and what the required items are.
+- **Atomic facts** give a graded precision measure, as in the FActScore method, which its authors state does not measure recall.
+- Recall is only as good as its **list of required items**, which should be recorded with its reason.
+- Instructions move a prompt along a **trade-off** between precision and recall, and the right balance depends on the costs of each error.
+- Precision catches invented or wrong statements; recall catches omissions that a reviewer may not notice.
+- A **gate** on a critical measure, such as precision for payment figures, can be more useful than a change to a combined score.
+
+---
+
+## Self-Check
+
+1. Define precision and recall of a response in your own words, and give one example of each failure they detect.
+2. A response makes 20 statements, 18 of which are supported, and covers 12 of 15 required points. Compute precision, recall and F1.
+3. Why can two responses with the same F1 score differ in a way that matters?
+4. Give two counting decisions that change precision, and explain how each changes the result.
+5. What does the FActScore method measure, and what must be done to compensate for what it does not measure?
+6. How can a precision measure be gamed, and what prevents it?
+7. Name three ways of building the list of required items, and one weakness of each.
+8. Why do most disagreements about recall tend to be disagreements about the list?
+9. A legal citation tool and a safety screen both need a quality measure. Which measure should each weight more heavily, and why?
+10. A prompt change raises recall but lowers precision for payment figures. What is the appropriate response?
+11. Why is it useful to record counting rules before scoring, rather than afterwards?
+12. A reviewer approves every summary because each statement is accurate. What is the most likely failure the review misses, and what measure would reveal it?
+
+### Answer Key
+
+1. Precision is the share of statements a response makes that are supported. Recall is the share of required items the response covers. Precision detects an invented claim, such as a clause the source does not contain. Recall detects an omission, such as a missing exclusion that the source requires the summary to state.
+2. Precision is 18 ÷ 20 = 0.90. Recall is 12 ÷ 15 = 0.80. F1 is 2 × 0.90 × 0.80 ÷ (0.90 + 0.80) = 1.44 ÷ 1.70 = 0.85.
+3. F1 combines both measures, so two responses can have the same value with different strengths. One may be precise and incomplete, the other complete and error-prone. The decision depends on which error is more costly.
+4. Granularity: counting whole sentences or single facts changes the total number of statements. Hedging: excluding hedged statements raises precision for responses that hedge heavily. Either decision must be written and applied consistently.
+5. FActScore breaks a text into atomic facts and reports the share supported by a knowledge source, measuring factual precision. It does not measure recall, so it must be paired with a coverage measure to avoid rewarding responses that say little.
+6. A response can raise precision by making few statements, so the measure can be gamed by omission. It is prevented by reading precision together with recall, and by requiring coverage of the required list.
+7. From the specification, which is objective but may miss items; from the source, marked by an expert, which depends on expertise and may differ between experts; from an expert reference answer, which includes that expert's idiosyncratic points.
+8. Once the list is fixed, recall is a mechanical count. Disagreements arise over which items belong on the list, because the list encodes judgements about what the task requires.
+9. A citation tool should weight precision more heavily, because an invented citation is costly and a missing citation can be found by a later check. A safety screen should weight recall more heavily, because a missed case is costly and a false flag costs only review time.
+10. The response is to introduce a targeted precision gate for payment figures, and to keep the recall gain, rather than adopting or rejecting the change on the combined score. The gate makes the trade-off explicit for the category where it matters most.
+11. Counting rules written afterwards can be adjusted to favour a preferred version. Writing them before scoring fixes the basis of comparison and makes the results reproducible by someone else.
+12. The review measures precision only, so omissions go unnoticed. A recall measure against a list of required points would reveal them.
+
+---
+
+## Glossary
+
+| Term | Meaning |
+|---|---|
+| Atomic fact | A single, checkable statement extracted from a longer text. |
+| Counting rule | A written decision about what counts as a statement or a required item, applied consistently. |
+| F1 score | The harmonic mean of precision and recall, high only when both are high. |
+| FActScore | A method that reports the share of atomic facts in a text supported by a knowledge source. |
+| Omission | A required item that a response fails to cover. |
+| Precision | The proportion of statements made that are supported. |
+| Recall | The proportion of required items that are covered. |
+| Required-item list | The list of points a complete response must cover, recorded with its source and reason. |
+| Unsupported statement | A statement that the source and reliable knowledge do not support. |
