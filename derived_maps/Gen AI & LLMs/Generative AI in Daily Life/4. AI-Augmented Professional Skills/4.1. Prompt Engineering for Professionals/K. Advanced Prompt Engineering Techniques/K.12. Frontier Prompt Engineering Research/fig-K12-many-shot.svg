@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Schematic trend of accuracy as the number of in-context examples grows</title>
+  <desc>A rising curve on a logarithmic axis of example counts from one to over one thousand, with accuracy on the vertical axis. A shaded band marks the many-shot range from hundreds to thousands of examples.</desc>
+
+  <text x="480" y="50" text-anchor="middle" font-size="22" fill="#111111">Accuracy as the number of examples grows</text>
+
+  <rect x="574" y="110" width="296" height="310" fill="#F2F2F2"/>
+  <text x="660" y="128" text-anchor="middle" font-size="16" fill="#111111" font-weight="bold">Many-shot range</text>
+  <text x="660" y="148" text-anchor="middle" font-size="15" fill="#111111">hundreds to thousands</text>
+
+  <line x1="130" y1="110" x2="130" y2="420" stroke="#222222" stroke-width="2"/>
+  <line x1="130" y1="420" x2="870" y2="420" stroke="#222222" stroke-width="2"/>
+
+  <text x="118" y="425" text-anchor="end" font-size="15" fill="#111111">low</text>
+  <text x="118" y="115" text-anchor="end" font-size="15" fill="#111111">high</text>
+
+  <text x="130" y="444" text-anchor="middle" font-size="15" fill="#111111">1</text>
+  <text x="278" y="444" text-anchor="middle" font-size="15" fill="#111111">4</text>
+  <text x="426" y="444" text-anchor="middle" font-size="15" fill="#111111">16</text>
+  <text x="574" y="444" text-anchor="middle" font-size="15" fill="#111111">64</text>
+  <text x="722" y="444" text-anchor="middle" font-size="15" fill="#111111">256</text>
+  <text x="870" y="444" text-anchor="middle" font-size="15" fill="#111111">1,024</text>
+
+  <text x="500" y="480" text-anchor="middle" font-size="16" fill="#111111">Number of in-context examples (logarithmic scale)</text>
+  <text transform="translate(60 265) rotate(-90)" text-anchor="middle" font-size="16" fill="#111111">Accuracy on a held-out task</text>
+
+  <polyline points="130,311 278,259 426,215 574,184 722,163 870,153" fill="none" stroke="#111111" stroke-width="3.5"/>
+  <circle cx="130" cy="311" r="5" fill="#111111"/>
+  <circle cx="278" cy="259" r="5" fill="#111111"/>
+  <circle cx="426" cy="215" r="5" fill="#111111"/>
+  <circle cx="574" cy="184" r="5" fill="#111111"/>
+  <circle cx="722" cy="163" r="5" fill="#111111"/>
+  <circle cx="870" cy="153" r="5" fill="#111111"/>
+
+  <text x="600" y="262" font-size="16" fill="#111111">Accuracy as examples increase</text>
+
+  <text x="130" y="505" font-size="15" fill="#111111">Schematic; not plotted from a single dataset</text>
+</svg>

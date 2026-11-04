@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>A ladder of five questions for a late-payment rule</title>
+  <desc>Five boxes step down and to the right, each holding one question, from a definition question at the top to a revised claim at the bottom.</desc>
+
+  <text x="30" y="45" font-size="22" font-weight="bold" fill="#111111">A ladder of questions for a late-payment rule (illustrative)</text>
+
+  <rect x="40" y="100" width="520" height="66" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="60" y="126" font-size="16" font-weight="bold" fill="#111111">1. Definition</text>
+  <text x="60" y="150" font-size="15" fill="#111111">What does late mean here: after the due date?</text>
+
+  <rect x="100" y="182" width="520" height="66" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="120" y="208" font-size="16" font-weight="bold" fill="#111111">2. Premise</text>
+  <text x="120" y="232" font-size="15" fill="#111111">Which assumption does the cap depend on?</text>
+
+  <rect x="160" y="264" width="520" height="66" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="180" y="290" font-size="16" font-weight="bold" fill="#111111">3. Consequence</text>
+  <text x="180" y="314" font-size="15" fill="#111111">What does the rule produce for annual payers?</text>
+
+  <rect x="220" y="346" width="520" height="66" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="240" y="372" font-size="16" font-weight="bold" fill="#111111">4. Counterexample</text>
+  <text x="240" y="396" font-size="15" fill="#111111">Is there a customer for whom the rule is unfair?</text>
+
+  <rect x="280" y="428" width="520" height="66" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="300" y="454" font-size="16" font-weight="bold" fill="#111111">5. Revised claim</text>
+  <text x="300" y="478" font-size="15" fill="#111111">What rule would hold for every case discussed?</text>
+</svg>

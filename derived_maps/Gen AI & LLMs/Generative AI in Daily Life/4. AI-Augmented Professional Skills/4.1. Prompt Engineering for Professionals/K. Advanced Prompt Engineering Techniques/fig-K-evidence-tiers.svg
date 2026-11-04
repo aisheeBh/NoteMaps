@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Tiers of evidence for a prompting technique</title>
+  <desc>Five stacked tiers from a single observed output at the top to monitored use at the bottom, with a label for each tier and a short statement of what that tier can and cannot show about a technique.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="52" text-anchor="middle" font-size="22" fill="#111111">Tiers of evidence for a prompting technique</text>
+  <text x="480" y="82" text-anchor="middle" font-size="16" fill="#111111">Lower tiers suggest; higher tiers support a claim about reliability</text>
+
+  <rect x="60" y="104" width="840" height="62" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="84" y="132" font-size="18" font-weight="bold" fill="#111111">1. One output</text>
+  <text x="84" y="156" font-size="15" fill="#111111">Shows the technique can work once. Says nothing about how often.</text>
+
+  <rect x="60" y="180" width="840" height="62" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <text x="84" y="208" font-size="18" font-weight="bold" fill="#111111">2. Repeated runs of one prompt</text>
+  <text x="84" y="232" font-size="15" fill="#111111">Shows the spread of results for the same input. Says nothing about other inputs.</text>
+
+  <rect x="60" y="256" width="840" height="62" fill="#F2F2F2" stroke="#333333" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="84" y="284" font-size="18" font-weight="bold" fill="#111111">3. Fixed test set with written criteria</text>
+  <text x="84" y="308" font-size="15" fill="#111111">Compares variants on the same inputs. Can be overfitted if the same set is reused.</text>
+
+  <rect x="60" y="332" width="840" height="62" fill="#FFFFFF" stroke="#111111" stroke-width="2.5"/>
+  <text x="84" y="360" font-size="18" font-weight="bold" fill="#111111">4. New inputs and adaptive attacks</text>
+  <text x="84" y="384" font-size="15" fill="#111111">Tests whether gains hold on unseen cases and against a search for failures.</text>
+
+  <rect x="60" y="408" width="840" height="62" fill="#D9D9D9" stroke="#111111" stroke-width="3"/>
+  <text x="84" y="436" font-size="18" font-weight="bold" fill="#111111">5. Monitored use over time</text>
+  <text x="84" y="460" font-size="15" fill="#111111">Samples real outputs over time, as inputs and models change. Finds drift late.</text>
+
+  <text x="60" y="500" font-size="14" fill="#111111">Schematic ordering of kinds of evidence; not a measured scale.</text>
+</svg>

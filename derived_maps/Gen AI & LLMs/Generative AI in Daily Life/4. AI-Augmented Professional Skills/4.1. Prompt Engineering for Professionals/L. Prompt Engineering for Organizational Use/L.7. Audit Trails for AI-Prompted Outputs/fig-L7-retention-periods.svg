@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Retention periods for records of AI-prompted outputs</title>
+  <desc>Schematic timeline from output creation to the end of retention. A shaded band marks a six-month minimum that applies to deployers of high-risk systems under the EU AI Act. Other periods are set by law, contract and policy. Illustrative periods; not to scale.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#BCD5EE"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1F3B5C" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <text x="40" y="50" font-size="22" fill="#111111" font-weight="bold">Keeping the record for as long as it may be needed</text>
+  <text x="40" y="78" font-size="15" fill="#111111">Schematic; illustrative periods, not to scale.</text>
+  <line x1="80" y1="260" x2="900" y2="260" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="80" y="300" font-size="14" fill="#111111">Output created</text>
+  <circle cx="110" cy="260" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="250" cy="260" r="9" fill="#FFFFFF" stroke="#222222" stroke-width="2"/>
+  <text x="200" y="300" font-size="14" fill="#111111">Released</text>
+  <circle cx="420" cy="260" r="9" fill="#FFFFFF" stroke="#222222" stroke-width="2"/>
+  <text x="360" y="300" font-size="14" fill="#111111">Complaint window</text>
+  <circle cx="680" cy="260" r="9" fill="#FFFFFF" stroke="#222222" stroke-width="2"/>
+  <text x="620" y="300" font-size="14" fill="#111111">Minimum period ends</text>
+  <rect x="110" y="170" width="570" height="46" fill="url(#hatch)" stroke="#1F3B5C" stroke-width="1.5"/>
+  <rect x="110" y="176" width="250" height="34" fill="#FFFFFF" fill-opacity="0.85"/>
+  <text x="120" y="198" font-size="15" fill="#111111">Six-month minimum (high-risk logs)</text>
+  <rect x="110" y="330" width="790" height="46" fill="#F2F2F2" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="120" y="358" font-size="15" fill="#111111">Longer periods where law, contract or policy requires them</text>
+  <rect x="110" y="410" width="150" height="46" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="122" y="438" font-size="14" fill="#111111">Full capture</text>
+  <rect x="290" y="410" width="170" height="46" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="302" y="438" font-size="14" fill="#111111">Reference capture</text>
+  <rect x="490" y="410" width="170" height="46" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="502" y="438" font-size="14" fill="#111111">Summary capture</text>
+  <text x="680" y="438" font-size="14" fill="#111111">Each class has its own period</text>
+  <text x="40" y="500" font-size="13" fill="#111111">Schematic only. The six-month figure is a legal floor for certain deployers; it is not a default for every prompt.</text>
+</svg>

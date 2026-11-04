@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Stated confidence against observed accuracy</title>
+  <desc>A plot with stated confidence on the horizontal axis and observed proportion correct on the vertical axis, showing a dashed line of good calibration and a solid curve lying below it for an overconfident pattern.</desc>
+
+  <text x="30" y="45" font-size="22" font-weight="bold" fill="#111111">Stated confidence against observed accuracy</text>
+
+  <!-- Axes -->
+  <line x1="120" y1="460" x2="720" y2="460" stroke="#111111" stroke-width="1.5"/>
+  <line x1="120" y1="460" x2="120" y2="100" stroke="#111111" stroke-width="1.5"/>
+
+  <!-- X ticks and labels -->
+  <line x1="120" y1="460" x2="120" y2="466" stroke="#111111" stroke-width="1.5"/>
+  <line x1="270" y1="460" x2="270" y2="466" stroke="#111111" stroke-width="1.5"/>
+  <line x1="420" y1="460" x2="420" y2="466" stroke="#111111" stroke-width="1.5"/>
+  <line x1="570" y1="460" x2="570" y2="466" stroke="#111111" stroke-width="1.5"/>
+  <line x1="720" y1="460" x2="720" y2="466" stroke="#111111" stroke-width="1.5"/>
+  <text x="120" y="484" font-size="14" text-anchor="middle" fill="#111111">0</text>
+  <text x="270" y="484" font-size="14" text-anchor="middle" fill="#111111">25</text>
+  <text x="420" y="484" font-size="14" text-anchor="middle" fill="#111111">50</text>
+  <text x="570" y="484" font-size="14" text-anchor="middle" fill="#111111">75</text>
+  <text x="720" y="484" font-size="14" text-anchor="middle" fill="#111111">100</text>
+  <text x="420" y="502" font-size="16" text-anchor="middle" fill="#111111">Stated confidence (per cent)</text>
+
+  <!-- Y ticks and labels -->
+  <line x1="114" y1="460" x2="120" y2="460" stroke="#111111" stroke-width="1.5"/>
+  <line x1="114" y1="370" x2="120" y2="370" stroke="#111111" stroke-width="1.5"/>
+  <line x1="114" y1="280" x2="120" y2="280" stroke="#111111" stroke-width="1.5"/>
+  <line x1="114" y1="190" x2="120" y2="190" stroke="#111111" stroke-width="1.5"/>
+  <line x1="114" y1="100" x2="120" y2="100" stroke="#111111" stroke-width="1.5"/>
+  <text x="106" y="465" font-size="14" text-anchor="end" fill="#111111">0</text>
+  <text x="106" y="375" font-size="14" text-anchor="end" fill="#111111">25</text>
+  <text x="106" y="285" font-size="14" text-anchor="end" fill="#111111">50</text>
+  <text x="106" y="195" font-size="14" text-anchor="end" fill="#111111">75</text>
+  <text x="106" y="105" font-size="14" text-anchor="end" fill="#111111">100</text>
+  <text transform="rotate(-90 40 280)" x="40" y="280" font-size="16" text-anchor="middle" fill="#111111">Observed proportion correct (per cent)</text>
+
+  <!-- Line of good calibration (dashed) -->
+  <line x1="120" y1="460" x2="720" y2="100" stroke="#111111" stroke-width="2" stroke-dasharray="10 6"/>
+  <text x="150" y="132" font-size="15" fill="#111111">Well calibrated: stated equals observed</text>
+
+  <!-- Overconfident pattern (solid) -->
+  <polyline points="180,431 300,388 420,341 540,287 660,244 720,226" fill="none" stroke="#111111" stroke-width="3"/>
+  <text x="560" y="362" font-size="15" fill="#111111">Overconfident pattern: observed</text>
+  <text x="560" y="382" font-size="15" fill="#111111">accuracy sits below stated level</text>
+
+  <text x="30" y="528" font-size="14" fill="#111111">Schematic; not plotted from a single dataset</text>
+</svg>

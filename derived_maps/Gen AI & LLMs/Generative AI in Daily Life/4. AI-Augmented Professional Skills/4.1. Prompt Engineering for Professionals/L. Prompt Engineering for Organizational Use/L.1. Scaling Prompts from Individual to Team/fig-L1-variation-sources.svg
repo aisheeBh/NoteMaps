@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Where variation enters a shared prompt</title>
+  <desc>Four sources of variation between users (inputs, checking, interpretation, tools and settings) feed one shared prompt text, and the output varies between users.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+    <pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#F6CACA"/><path d="M0 5H10" stroke="#8B0000" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="48" text-anchor="middle" font-size="22" fill="#111111">Where variation enters a shared prompt</text>
+
+  <g>
+    <rect x="40" y="90" width="320" height="80" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+    <text x="200" y="122" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Different inputs</text>
+    <text x="200" y="148" text-anchor="middle" font-size="14" fill="#111111">which material is pasted and how it is cut</text>
+
+    <rect x="40" y="200" width="320" height="80" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+    <text x="200" y="232" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Different checking</text>
+    <text x="200" y="258" text-anchor="middle" font-size="14" fill="#111111">how closely each output is read</text>
+
+    <rect x="40" y="310" width="320" height="80" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+    <text x="200" y="342" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Different interpretation</text>
+    <text x="200" y="368" text-anchor="middle" font-size="14" fill="#111111">what a vague term such as material risk means</text>
+
+    <rect x="40" y="420" width="320" height="80" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+    <text x="200" y="452" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Different tools and settings</text>
+    <text x="200" y="478" text-anchor="middle" font-size="14" fill="#111111">model version, tool and sampling options</text>
+  </g>
+
+  <g stroke="#222222" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <path d="M362 130 L440 220"/>
+    <path d="M362 240 L440 255"/>
+    <path d="M362 350 L440 290"/>
+    <path d="M362 460 L440 325"/>
+  </g>
+
+  <rect x="440" y="200" width="200" height="180" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="540" y="250" text-anchor="middle" font-size="18" font-weight="bold" fill="#FFFFFF">Shared prompt</text>
+  <text x="540" y="278" text-anchor="middle" font-size="16" fill="#FFFFFF">the same words</text>
+  <text x="540" y="302" text-anchor="middle" font-size="16" fill="#FFFFFF">for every user</text>
+
+  <line x1="640" y1="290" x2="700" y2="290" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="700" y="200" width="220" height="180" rx="6" fill="url(#lines)" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <rect x="712" y="250" width="196" height="80" fill="#FFFFFF" opacity="0.92"/>
+  <text x="810" y="282" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Output</text>
+  <text x="810" y="308" text-anchor="middle" font-size="15" fill="#111111">varies between users</text>
+
+  <text x="480" y="525" text-anchor="middle" font-size="14" fill="#111111">Schematic: shows where differences enter, not how large each one is.</text>
+</svg>

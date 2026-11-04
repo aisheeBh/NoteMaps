@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Choosing between upskilling and specialist support</title>
+  <desc>Two-by-two matrix. The horizontal axis shows how much specialist technique the work needs, and the vertical axis shows how much prompt work there is. Each quadrant names a staffing response. Schematic, with positions that are illustrative rather than measured.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+
+  <text x="40" y="44" font-size="22" font-weight="bold" fill="#111111">Choosing a staffing response to prompt work</text>
+
+  <!-- quadrants -->
+  <rect x="150" y="110" width="340" height="165" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+  <rect x="490" y="110" width="340" height="165" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="150" y="275" width="340" height="165" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="490" y="275" width="340" height="165" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+
+  <!-- quadrant labels -->
+  <g font-size="16" fill="#111111" text-anchor="middle">
+    <text x="320" y="182">Upskill many staff</text>
+    <text x="320" y="204">with a shared method</text>
+    <text x="660" y="182">Build a dedicated team</text>
+    <text x="660" y="204">and a shared centre</text>
+    <text x="320" y="352">Share written guidance</text>
+    <text x="320" y="374">no new role needed</text>
+    <text x="660" y="352">Keep a small specialist pool</text>
+    <text x="660" y="374">or arrange external support</text>
+  </g>
+
+  <!-- axes -->
+  <line x1="150" y1="440" x2="850" y2="440" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="150" y1="440" x2="150" y2="100" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g font-size="14" fill="#111111">
+    <text x="150" y="462">Low</text>
+    <text x="830" y="462" text-anchor="end">High</text>
+    <text x="138" y="116" text-anchor="end">High</text>
+    <text x="138" y="444" text-anchor="end">Low</text>
+  </g>
+  <text x="490" y="494" font-size="16" fill="#111111" text-anchor="middle">Specialist technique needed</text>
+  <text transform="translate(62,275) rotate(-90)" font-size="16" fill="#111111" text-anchor="middle">Volume of prompt work</text>
+
+  <text x="150" y="522" font-size="14" fill="#111111">Schematic; positions are illustrative, not measured.</text>
+</svg>

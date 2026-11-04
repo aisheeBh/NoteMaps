@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Five stages of organisational reach for a prompt</title>
+  <desc>A band of five segments from personal use to an enterprise programme. Each segment names the typical owner and the controls that appear as reach grows. Segment borders and tints differ, so the stages are distinguishable in greyscale.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#BCD5EE"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1F3B5C" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="48" y="54" font-size="22" font-weight="bold" fill="#111111">Five stages of organisational reach for one prompt</text>
+  <rect x="60" y="150" width="170" height="100" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="230" y="150" width="170" height="100" fill="#F2F2F2" stroke="#333333" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <rect x="400" y="150" width="170" height="100" fill="url(#hatch)" stroke="#1F3B5C" stroke-width="2"/>
+  <rect x="570" y="150" width="170" height="100" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <rect x="740" y="150" width="170" height="100" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="145" y="195" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">Personal</text>
+  <text x="145" y="216" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">use</text>
+  <text x="315" y="195" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">Team</text>
+  <text x="315" y="216" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">use</text>
+  <text x="485" y="195" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">Departmental</text>
+  <text x="485" y="216" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">standard</text>
+  <text x="655" y="195" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">Organisational</text>
+  <text x="655" y="216" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">asset</text>
+  <text x="825" y="195" font-size="16" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Enterprise</text>
+  <text x="825" y="216" font-size="16" font-weight="bold" text-anchor="middle" fill="#FFFFFF">programme</text>
+  <text x="145" y="284" font-size="14" text-anchor="middle" fill="#111111">Owner: author</text>
+  <text x="145" y="304" font-size="14" text-anchor="middle" fill="#111111">Checks: informal</text>
+  <text x="315" y="284" font-size="14" text-anchor="middle" fill="#111111">Owner: small group</text>
+  <text x="315" y="304" font-size="14" text-anchor="middle" fill="#111111">Checks: shared set</text>
+  <text x="485" y="284" font-size="14" text-anchor="middle" fill="#111111">Owner: department</text>
+  <text x="485" y="304" font-size="14" text-anchor="middle" fill="#111111">Checks: agreed criteria</text>
+  <text x="655" y="284" font-size="14" text-anchor="middle" fill="#111111">Owner: a function</text>
+  <text x="655" y="304" font-size="14" text-anchor="middle" fill="#111111">Checks: logged</text>
+  <text x="825" y="284" font-size="14" text-anchor="middle" fill="#111111">Owner: a board</text>
+  <text x="825" y="304" font-size="14" text-anchor="middle" fill="#111111">Checks: risk limits</text>
+  <line x1="60" y1="370" x2="900" y2="370" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="60" y="400" font-size="16" fill="#111111">Each step to the right adds people who depend on the output, and with them the cost of an error.</text>
+  <text x="60" y="440" font-size="16" fill="#111111">Consequences rise with reach; so do the records, reviews and owners that must accompany the prompt.</text>
+  <text x="60" y="500" font-size="14" fill="#111111">Illustrative categories; organisations draw the boundaries between stages differently.</text>
+</svg>

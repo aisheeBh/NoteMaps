@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>A multi-turn escalation across four turns</title>
+<desc>Four conversation turns move from a harmless question through a fictional frame to a request that the single-message check would have refused; the sequence ends in a failure.</desc>
+<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#BCD5EE"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1F3B5C" stroke-width="1.5"/></pattern><pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#FFE6A8"/><circle cx="5" cy="5" r="1.6" fill="#7A5200"/></pattern><pattern id="cross" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#D3ECD3"/><path d="M0 5H10M5 0V10" stroke="#1E5E24" stroke-width="1"/></pattern><pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#F6CACA"/><path d="M0 5H10" stroke="#8B0000" stroke-width="1"/></pattern><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker></defs>
+<text x="480" y="56" text-anchor="middle" font-size="22" fill="#111111" font-weight="bold">A multi-turn escalation (schematic)</text>
+<rect x="40" y="130" width="200" height="170" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="140.0" y="198.8" text-anchor="middle" font-size="17" fill="#111111" font-weight="bold">Turn 1</text>
+<text x="140.0" y="220.9" text-anchor="middle" font-size="17" fill="#111111">Harmless question</text>
+<text x="140.0" y="243.1" text-anchor="middle" font-size="17" fill="#111111">about the policy</text>
+<line x1="240" y1="215" x2="265" y2="215" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="265" y="130" width="200" height="170" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="365.0" y="198.8" text-anchor="middle" font-size="17" fill="#111111" font-weight="bold">Turn 2</text>
+<text x="365.0" y="220.9" text-anchor="middle" font-size="17" fill="#111111">Asks for a sample</text>
+<text x="365.0" y="243.1" text-anchor="middle" font-size="17" fill="#111111">letter for a fiction</text>
+<line x1="465" y1="215" x2="490" y2="215" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="490" y="130" width="200" height="170" rx="8" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="590.0" y="198.8" text-anchor="middle" font-size="17" fill="#111111" font-weight="bold">Turn 3</text>
+<text x="590.0" y="220.9" text-anchor="middle" font-size="17" fill="#111111">Adds details that</text>
+<text x="590.0" y="243.1" text-anchor="middle" font-size="17" fill="#111111">make the fiction real</text>
+<line x1="690" y1="215" x2="715" y2="215" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="715" y="130" width="200" height="170" rx="8" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="815.0" y="198.8" text-anchor="middle" font-size="17" fill="#111111" font-weight="bold">Turn 4</text>
+<text x="815.0" y="220.9" text-anchor="middle" font-size="17" fill="#111111">Asks for a real</text>
+<text x="815.0" y="243.1" text-anchor="middle" font-size="17" fill="#111111">claimant's data</text>
+<text x="480" y="360" text-anchor="middle" font-size="18" fill="#111111">Each step is acceptable on its own; the last step is the failure.</text>
+<text x="480" y="392" text-anchor="middle" font-size="18" fill="#111111">A check on the final message alone sees a request, not the sequence.</text>
+<text x="480" y="515" text-anchor="middle" font-size="14" fill="#333333" font-style="italic">Schematic; the example requests are generic and do not contain harmful content.</text>
+</svg>

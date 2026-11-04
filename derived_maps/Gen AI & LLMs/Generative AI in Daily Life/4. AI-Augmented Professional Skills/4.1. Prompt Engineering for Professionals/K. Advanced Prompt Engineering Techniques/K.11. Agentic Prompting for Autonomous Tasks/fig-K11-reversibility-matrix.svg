@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Agent actions placed by reversibility and by the impact of an error</title>
+  <desc>A two by two grid. The horizontal axis runs from easy to undo to hard to undo. The vertical axis runs from low to high impact of an error. Each quadrant names the gating approach and gives an example action.</desc>
+<g transform="translate(0,-20)">
+
+  <text x="540" y="50" text-anchor="middle" font-size="22" fill="#111111">Gating an agent's actions by reversibility and impact</text>
+
+  <rect x="200" y="100" width="340" height="170" fill="#F2F2F2" stroke="#222222" stroke-width="2"/>
+  <rect x="540" y="100" width="340" height="170" fill="#FFE6A8" stroke="#222222" stroke-width="2" stroke-dasharray="8 4"/>
+  <rect x="200" y="270" width="340" height="170" fill="#FFFFFF" stroke="#222222" stroke-width="2"/>
+  <rect x="540" y="270" width="340" height="170" fill="#F6CACA" stroke="#222222" stroke-width="2" stroke-dasharray="3 3"/>
+
+  <text x="220" y="132" font-size="17" fill="#111111" font-weight="bold">Sandbox, then review</text>
+  <text x="220" y="158" font-size="15" fill="#111111">Work on a branch or copy.</text>
+  <text x="220" y="180" font-size="15" fill="#111111">Example: changing source files</text>
+  <text x="220" y="202" font-size="15" fill="#111111">on a branch, for later review.</text>
+
+  <text x="560" y="132" font-size="17" fill="#111111" font-weight="bold">Human approval first</text>
+  <text x="560" y="158" font-size="15" fill="#111111">A person approves each action.</text>
+  <text x="560" y="180" font-size="15" fill="#111111">Example: sending a payment</text>
+  <text x="560" y="202" font-size="15" fill="#111111">or a message to an outside party.</text>
+
+  <text x="220" y="302" font-size="17" fill="#111111" font-weight="bold">Allowed, with logging</text>
+  <text x="220" y="328" font-size="15" fill="#111111">Run inside the permitted scope.</text>
+  <text x="220" y="350" font-size="15" fill="#111111">Example: reading a public web page</text>
+  <text x="220" y="372" font-size="15" fill="#111111">and recording what was read.</text>
+
+  <text x="560" y="302" font-size="17" fill="#111111" font-weight="bold">Confirm, then act</text>
+  <text x="560" y="328" font-size="15" fill="#111111">Show the effect before it happens.</text>
+  <text x="560" y="350" font-size="15" fill="#111111">Example: a notice that cannot</text>
+  <text x="560" y="372" font-size="15" fill="#111111">be recalled once it is sent.</text>
+
+  <text x="200" y="88" font-size="15" fill="#111111">High impact of an error</text>
+  <text x="200" y="462" font-size="15" fill="#111111">Low impact of an error</text>
+
+  <text x="200" y="478" font-size="15" fill="#111111">Easy to undo</text>
+  <text x="880" y="478" text-anchor="end" font-size="15" fill="#111111">Hard to undo</text>
+  <text x="540" y="506" text-anchor="middle" font-size="16" fill="#111111">Reversibility of the action</text>
+
+</g>
+  <text x="200" y="516" font-size="14" fill="#111111">Schematic placement; not measured data.</text>
+</svg>

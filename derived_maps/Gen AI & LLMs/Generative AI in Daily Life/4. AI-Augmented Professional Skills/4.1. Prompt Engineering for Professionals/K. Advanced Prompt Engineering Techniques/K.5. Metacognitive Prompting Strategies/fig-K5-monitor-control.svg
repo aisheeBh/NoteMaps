@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Monitoring and control as a loop</title>
+  <desc>Four linked stages form a loop: a task underway is monitored, the monitoring leads to control, control shapes the result, and the result feeds the next check.</desc>
+
+  <text x="30" y="45" font-size="22" font-weight="bold" fill="#111111">Monitoring and control as a loop</text>
+
+  <!-- Task underway (top) -->
+  <rect x="350" y="95" width="260" height="76" rx="8" fill="#FFFFFF" stroke="#222222" stroke-width="2"/>
+  <text x="480" y="129" font-size="18" font-weight="bold" text-anchor="middle" fill="#111111">Task underway</text>
+  <text x="480" y="153" font-size="14" text-anchor="middle" fill="#111111">a question, draft or calculation</text>
+
+  <!-- Monitor (right) -->
+  <rect x="640" y="245" width="260" height="76" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2.5"/>
+  <text x="770" y="279" font-size="18" font-weight="bold" text-anchor="middle" fill="#111111">Monitor</text>
+  <text x="770" y="303" font-size="14" text-anchor="middle" fill="#111111">notice a gap, misfit or doubt</text>
+
+  <!-- Control (bottom) -->
+  <rect x="350" y="395" width="260" height="76" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2.5"/>
+  <text x="480" y="429" font-size="18" font-weight="bold" text-anchor="middle" fill="#111111">Control</text>
+  <text x="480" y="453" font-size="14" text-anchor="middle" fill="#111111">reread, change method or check</text>
+
+  <!-- Feedback (left) -->
+  <rect x="60" y="245" width="260" height="76" rx="8" fill="#FFFFFF" stroke="#222222" stroke-width="2"/>
+  <text x="190" y="279" font-size="18" font-weight="bold" text-anchor="middle" fill="#111111">Feedback</text>
+  <text x="190" y="303" font-size="14" text-anchor="middle" fill="#111111">the result shapes the next check</text>
+
+  <path d="M610 133 Q770 133 770 243" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M770 323 Q770 433 612 433" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M348 433 Q190 433 190 323" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M190 243 Q190 133 348 133" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Participation in a community of practice</title>
+  <desc>Concentric rings showing three groups in a community of practice inside a centre: a core group at the centre, active members in the middle band and peripheral members in the outer band. Schematic; the group sizes are illustrative.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+
+  <text x="40" y="44" font-size="22" font-weight="bold" fill="#111111">Participation in a community of practice</text>
+
+  <!-- rings -->
+  <circle cx="330" cy="290" r="210" fill="#FFFFFF" stroke="#555555" stroke-width="2" stroke-dasharray="6 5"/>
+  <circle cx="330" cy="290" r="140" fill="#F2F2F2" stroke="#333333" stroke-width="2"/>
+  <circle cx="330" cy="290" r="70" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+
+  <!-- leader lines -->
+  <line x1="396" y1="266" x2="570" y2="236" stroke="#222222" stroke-width="1.5"/>
+  <line x1="435" y1="300" x2="570" y2="316" stroke="#222222" stroke-width="1.5"/>
+  <line x1="489" y1="364" x2="570" y2="396" stroke="#222222" stroke-width="1.5"/>
+  <circle cx="396" cy="266" r="4" fill="#222222"/>
+  <circle cx="435" cy="300" r="4" fill="#222222"/>
+  <circle cx="489" cy="364" r="4" fill="#222222"/>
+
+  <!-- labels -->
+  <text x="580" y="232" font-size="18" font-weight="bold" fill="#111111">Core group</text>
+  <text x="580" y="256" font-size="16" fill="#111111">runs the centre and sets standards</text>
+  <text x="580" y="312" font-size="18" font-weight="bold" fill="#111111">Active members</text>
+  <text x="580" y="336" font-size="16" fill="#111111">contribute cases, reviews and test sets</text>
+  <text x="580" y="392" font-size="18" font-weight="bold" fill="#111111">Peripheral members</text>
+  <text x="580" y="416" font-size="16" fill="#111111">read, borrow and ask questions</text>
+
+  <text x="580" y="490" font-size="14" fill="#111111">Schematic; the group sizes are illustrative.</text>
+</svg>

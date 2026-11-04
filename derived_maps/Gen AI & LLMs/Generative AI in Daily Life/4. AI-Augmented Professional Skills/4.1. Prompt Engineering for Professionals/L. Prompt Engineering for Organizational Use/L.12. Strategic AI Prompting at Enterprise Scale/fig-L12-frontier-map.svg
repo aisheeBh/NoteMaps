@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Mapping tasks by reliability and human involvement</title>
+  <desc>A horizontal band divided into three segments: inside the reliable range, a boundary where each case needs testing, and outside the range where human judgement leads. Five illustrative tasks are placed as labelled markers. Illustrative classification; each organisation must map its own tasks by testing.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+
+  <text x="40" y="44" font-size="22" font-weight="bold" fill="#111111">Mapping tasks by reliability and human involvement</text>
+
+  <!-- band segments -->
+  <rect x="120" y="240" width="220" height="60" fill="#FFFFFF" stroke="#222222" stroke-width="2"/>
+  <rect x="340" y="240" width="220" height="60" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <rect x="560" y="240" width="280" height="60" fill="#F6CACA" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3"/>
+
+  <!-- leaders -->
+  <line x1="230" y1="263" x2="230" y2="222" stroke="#222222" stroke-width="1.5"/>
+  <line x1="230" y1="277" x2="230" y2="322" stroke="#222222" stroke-width="1.5"/>
+  <line x1="450" y1="263" x2="450" y2="222" stroke="#222222" stroke-width="1.5"/>
+  <line x1="640" y1="277" x2="640" y2="322" stroke="#222222" stroke-width="1.5"/>
+  <line x1="780" y1="263" x2="780" y2="222" stroke="#222222" stroke-width="1.5"/>
+
+  <!-- markers -->
+  <circle cx="230" cy="270" r="7" fill="#1F3B5C"/>
+  <circle cx="450" cy="270" r="7" fill="#1F3B5C"/>
+  <circle cx="640" cy="270" r="7" fill="#1F3B5C"/>
+  <circle cx="780" cy="270" r="7" fill="#1F3B5C"/>
+
+  <!-- task labels -->
+  <g font-size="15" fill="#111111" text-anchor="middle">
+    <text x="230" y="212">Reformat meeting notes</text>
+    <text x="230" y="340">Summarise standard policy wording</text>
+    <text x="450" y="212">Interpret a new regulation</text>
+    <text x="640" y="340">Calculate a reserve estimate</text>
+    <text x="780" y="212">Advise on a legal exception</text>
+  </g>
+
+  <!-- segment captions -->
+  <g fill="#111111" text-anchor="middle">
+    <text x="230" y="392" font-size="16" font-weight="bold">Inside the reliable range</text>
+    <text x="230" y="414" font-size="14">Light review may suffice</text>
+    <text x="450" y="392" font-size="16" font-weight="bold">Boundary: test each case</text>
+    <text x="450" y="414" font-size="14">Each case needs its own check</text>
+    <text x="700" y="392" font-size="16" font-weight="bold">Outside: keep human-led</text>
+    <text x="700" y="414" font-size="14">Human judgement leads</text>
+  </g>
+
+  <!-- axis -->
+  <line x1="120" y1="462" x2="840" y2="462" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="120" y="484" font-size="14" fill="#111111">More reliable</text>
+  <text x="840" y="484" font-size="14" fill="#111111" text-anchor="end">Less reliable</text>
+  <text x="480" y="484" font-size="14" fill="#111111" text-anchor="middle">Position reflects reliability found by testing</text>
+
+  <text x="120" y="516" font-size="14" fill="#111111">Illustrative classification; each organisation must map its own tasks by testing.</text>
+</svg>

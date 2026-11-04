@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>When to assess team prompt training</title>
+  <desc>A timeline with three assessment points after a training session, each with the evidence it can give. Schematic; the timing is a design choice, not a fixed rule.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#FFE6A8"/><circle cx="5" cy="5" r="1.6" fill="#7A5200"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="48" text-anchor="middle" font-size="22" fill="#111111">Assessment points after a training session</text>
+
+  <line x1="80" y1="170" x2="880" y2="170" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="880" y="150" text-anchor="end" font-size="14" fill="#111111">time after training</text>
+
+  <circle cx="180" cy="170" r="11" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="480" cy="170" r="11" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="780" cy="170" r="11" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+
+  <text x="180" y="208" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Immediately</text>
+  <text x="480" y="208" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Weeks later</text>
+  <text x="780" y="208" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Months later</text>
+
+  <rect x="90" y="240" width="180" height="170" fill="#FFFFFF" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="180" y="270" text-anchor="middle" font-size="15" fill="#111111">Shows mostly</text>
+  <text x="180" y="292" text-anchor="middle" font-size="15" fill="#111111">recent practice</text>
+  <text x="180" y="326" text-anchor="middle" font-size="15" fill="#111111">and session</text>
+  <text x="180" y="348" text-anchor="middle" font-size="15" fill="#111111">familiarity</text>
+
+  <rect x="390" y="240" width="180" height="170" fill="#FFFFFF" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="270" text-anchor="middle" font-size="15" fill="#111111">Shows whether</text>
+  <text x="480" y="292" text-anchor="middle" font-size="15" fill="#111111">unaided practice</text>
+  <text x="480" y="326" text-anchor="middle" font-size="15" fill="#111111">persists on real</text>
+  <text x="480" y="348" text-anchor="middle" font-size="15" fill="#111111">tasks</text>
+
+  <rect x="690" y="240" width="180" height="170" fill="url(#dots)" stroke="#1E5E24" stroke-width="3"/>
+  <rect x="705" y="255" width="150" height="140" fill="#FFFFFF"/>
+  <text x="780" y="290" text-anchor="middle" font-size="15" fill="#111111">Shows whether</text>
+  <text x="780" y="312" text-anchor="middle" font-size="15" fill="#111111">practice has become</text>
+  <text x="780" y="334" text-anchor="middle" font-size="15" fill="#111111">a team norm and</text>
+  <text x="780" y="356" text-anchor="middle" font-size="15" fill="#111111">shows up in results</text>
+
+  <text x="60" y="470" font-size="14" fill="#111111">Schematic. A session that is only judged immediately can look successful while the later points show no change.</text>
+</svg>

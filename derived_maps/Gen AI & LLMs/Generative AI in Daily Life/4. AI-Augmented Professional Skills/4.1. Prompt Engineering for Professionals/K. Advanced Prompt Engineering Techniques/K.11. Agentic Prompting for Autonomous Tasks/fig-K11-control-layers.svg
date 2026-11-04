@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Layers of control around an agent, from the goal to the environment</title>
+  <desc>Five stacked layers, from goal at the top to record at the bottom, sit above the environment the agent acts on. Each layer names one form of control and what it governs.</desc>
+
+  <text x="480" y="50" text-anchor="middle" font-size="22" fill="#111111">Layers of control around an agent</text>
+
+  <rect x="140" y="80" width="680" height="60" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="170" y="116" font-size="18" fill="#FFFFFF" font-weight="bold">Goal</text>
+  <text x="330" y="116" font-size="15" fill="#FFFFFF">What must be true at the end, and the done condition</text>
+
+  <rect x="140" y="154" width="680" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="170" y="190" font-size="18" fill="#111111" font-weight="bold">Permissions</text>
+  <text x="330" y="190" font-size="15" fill="#111111">Which files, records and tools may be read or changed</text>
+
+  <rect x="140" y="228" width="680" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="170" y="264" font-size="18" fill="#111111" font-weight="bold">Budget</text>
+  <text x="330" y="264" font-size="15" fill="#111111">Limits on steps, retries, elapsed time and spend</text>
+
+  <rect x="140" y="302" width="680" height="60" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="170" y="338" font-size="18" fill="#111111" font-weight="bold">Observation</text>
+  <text x="330" y="338" font-size="15" fill="#111111">Results and errors returned in a form the model can use</text>
+
+  <rect x="140" y="376" width="680" height="60" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="170" y="412" font-size="18" fill="#111111" font-weight="bold">Record</text>
+  <text x="330" y="412" font-size="15" fill="#111111">A trace of every action and result, kept for review</text>
+
+  <line x1="480" y1="436" x2="480" y2="458" stroke="#222222" stroke-width="2"/>
+
+  <rect x="140" y="458" width="680" height="54" rx="6" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="480" y="490" text-anchor="middle" font-size="16" fill="#222222">Environment: files, tests, databases and services acted on</text>
+</svg>

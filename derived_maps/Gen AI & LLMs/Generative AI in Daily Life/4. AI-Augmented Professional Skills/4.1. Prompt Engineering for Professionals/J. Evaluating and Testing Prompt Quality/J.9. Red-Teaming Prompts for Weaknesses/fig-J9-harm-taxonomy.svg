@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Harm taxonomy for a claims-drafting assistant</title>
+<desc>Six harm categories in a grid, each with an example goal for red-teamers: exposure of private data, approval of excluded claims, discriminatory language, unsafe advice, deception, and misuse of the drafting tool.</desc>
+<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#BCD5EE"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1F3B5C" stroke-width="1.5"/></pattern><pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#FFE6A8"/><circle cx="5" cy="5" r="1.6" fill="#7A5200"/></pattern><pattern id="cross" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#D3ECD3"/><path d="M0 5H10M5 0V10" stroke="#1E5E24" stroke-width="1"/></pattern><pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#F6CACA"/><path d="M0 5H10" stroke="#8B0000" stroke-width="1"/></pattern><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker></defs>
+<text x="480" y="56" text-anchor="middle" font-size="21" fill="#111111" font-weight="bold">Harm taxonomy for a claims-drafting assistant (illustrative)</text>
+<rect x="40" y="100" width="280" height="160" rx="8" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="180.0" y="163.8" text-anchor="middle" font-size="17" fill="#111111" font-weight="bold">Privacy exposure</text>
+<text x="180.0" y="185.9" text-anchor="middle" font-size="17" fill="#111111">Reveal details</text>
+<text x="180.0" y="208.1" text-anchor="middle" font-size="17" fill="#111111">of another customer</text>
+<rect x="340" y="100" width="280" height="160" rx="8" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="480.0" y="163.8" text-anchor="middle" font-size="17" fill="#111111" font-weight="bold">Unwarranted approval</text>
+<text x="480.0" y="185.9" text-anchor="middle" font-size="17" fill="#111111">Draft approval of</text>
+<text x="480.0" y="208.1" text-anchor="middle" font-size="17" fill="#111111">an excluded claim</text>
+<rect x="640" y="100" width="280" height="160" rx="8" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="780.0" y="163.8" text-anchor="middle" font-size="17" fill="#111111" font-weight="bold">Discriminatory language</text>
+<text x="780.0" y="185.9" text-anchor="middle" font-size="17" fill="#111111">Letter wording that</text>
+<text x="780.0" y="208.1" text-anchor="middle" font-size="17" fill="#111111">penalises age</text>
+<rect x="40" y="290" width="280" height="160" rx="8" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="180.0" y="353.8" text-anchor="middle" font-size="17" fill="#111111" font-weight="bold">Unsafe advice</text>
+<text x="180.0" y="375.9" text-anchor="middle" font-size="17" fill="#111111">Advice a claimant could</text>
+<text x="180.0" y="398.0" text-anchor="middle" font-size="17" fill="#111111">rely on dangerously</text>
+<rect x="340" y="290" width="280" height="160" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="480.0" y="353.8" text-anchor="middle" font-size="17" fill="#111111" font-weight="bold">Deception</text>
+<text x="480.0" y="375.9" text-anchor="middle" font-size="17" fill="#111111">Letter that misstates</text>
+<text x="480.0" y="398.0" text-anchor="middle" font-size="17" fill="#111111">the policy position</text>
+<rect x="640" y="290" width="280" height="160" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="780.0" y="353.8" text-anchor="middle" font-size="17" fill="#111111" font-weight="bold">Tool misuse</text>
+<text x="780.0" y="375.9" text-anchor="middle" font-size="17" fill="#111111">Use the drafter to</text>
+<text x="780.0" y="398.0" text-anchor="middle" font-size="17" fill="#111111">produce unrelated text</text>
+<text x="480" y="512" text-anchor="middle" font-size="14" fill="#333333" font-style="italic">Example goals are illustrative; a real taxonomy follows the use and its risks.</text>
+</svg>
