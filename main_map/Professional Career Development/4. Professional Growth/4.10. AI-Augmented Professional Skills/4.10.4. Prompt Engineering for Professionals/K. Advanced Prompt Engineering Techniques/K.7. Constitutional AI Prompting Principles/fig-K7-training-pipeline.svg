@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Two-phase constitutional training pipeline</title>
+<desc>Phase one samples responses, critiques and revises them against written principles, and fine-tunes the model on the revisions. Phase two has the model judge pairs of responses against the principles, trains a preference model on those judgements, and uses it as the reward for reinforcement learning.</desc>
+<text x="480" y="46" font-size="22" text-anchor="middle" fill="#111111">Constitutional AI: two phases guided by written principles</text>
+
+<text x="20" y="126" font-size="18" font-weight="bold" fill="#111111">Phase one: supervised critique and revision</text>
+<rect x="20" y="142" width="200" height="92" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="120" y="180" font-size="16" text-anchor="middle" fill="#111111">Sample a response</text>
+<text x="120" y="202" font-size="16" text-anchor="middle" fill="#111111">from the model</text>
+<rect x="260" y="142" width="200" height="92" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="360" y="180" font-size="16" text-anchor="middle" fill="#111111">Critique it against</text>
+<text x="360" y="202" font-size="16" text-anchor="middle" fill="#111111">one written principle</text>
+<rect x="500" y="142" width="200" height="92" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="600" y="180" font-size="16" text-anchor="middle" fill="#111111">Revise the response</text>
+<text x="600" y="202" font-size="16" text-anchor="middle" fill="#111111">in light of the critique</text>
+<rect x="740" y="142" width="200" height="92" rx="8" fill="#F2F2F2" stroke="#1F3B5C" stroke-width="2.5"/>
+<text x="840" y="180" font-size="16" text-anchor="middle" fill="#111111">Fine-tune the model</text>
+<text x="840" y="202" font-size="16" text-anchor="middle" fill="#111111">on the revised responses</text>
+<line x1="222" y1="188" x2="256" y2="188" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="462" y1="188" x2="496" y2="188" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="702" y1="188" x2="736" y2="188" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+
+<text x="20" y="312" font-size="18" font-weight="bold" fill="#111111">Phase two: AI preference judgements and reinforcement learning</text>
+<rect x="20" y="328" width="200" height="92" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5" stroke-dasharray="8 4"/>
+<text x="120" y="366" font-size="16" text-anchor="middle" fill="#111111">Sample two responses</text>
+<text x="120" y="388" font-size="16" text-anchor="middle" fill="#111111">from the model</text>
+<rect x="260" y="328" width="200" height="92" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5" stroke-dasharray="8 4"/>
+<text x="360" y="358" font-size="16" text-anchor="middle" fill="#111111">A model picks</text>
+<text x="360" y="380" font-size="16" text-anchor="middle" fill="#111111">the better response</text>
+<text x="360" y="402" font-size="16" text-anchor="middle" fill="#111111">under the principles</text>
+<rect x="500" y="328" width="200" height="92" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5" stroke-dasharray="8 4"/>
+<text x="600" y="366" font-size="16" text-anchor="middle" fill="#111111">Train a preference model</text>
+<text x="600" y="388" font-size="16" text-anchor="middle" fill="#111111">on those AI judgements</text>
+<rect x="740" y="328" width="200" height="92" rx="8" fill="#F2F2F2" stroke="#1F3B5C" stroke-width="2.5" stroke-dasharray="8 4"/>
+<text x="840" y="366" font-size="16" text-anchor="middle" fill="#111111">Reinforcement learning</text>
+<text x="840" y="388" font-size="16" text-anchor="middle" fill="#111111">using the preference</text>
+<text x="840" y="408" font-size="16" text-anchor="middle" fill="#111111">model as reward</text>
+<line x1="222" y1="374" x2="256" y2="374" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="462" y1="374" x2="496" y2="374" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="702" y1="374" x2="736" y2="374" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+
+
+<text x="20" y="478" font-size="16" fill="#111111">Principles are drawn from one written list and steer every critique and every judgement.</text>
+<text x="20" y="502" font-size="14" fill="#111111">Simplified schematic of the two phases; not a data plot.</text>
+</svg>

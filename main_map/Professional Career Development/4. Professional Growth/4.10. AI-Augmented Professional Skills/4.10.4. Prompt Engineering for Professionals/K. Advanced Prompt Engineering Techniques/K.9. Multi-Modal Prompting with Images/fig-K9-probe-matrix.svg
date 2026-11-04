@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<defs>
+<pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#F6CACA"/><path d="M0 5H10" stroke="#8B0000" stroke-width="1.2"/></pattern>
+<pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#FFE6A8"/><circle cx="5" cy="5" r="1.8" fill="#7A5200"/></pattern>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Four outcomes of a yes-or-no question about an object in an image</title>
+<desc>A two-by-two grid. Rows are whether the object is present or absent in the image. Columns are whether the model answers yes or no. The cells are labelled correct detection, miss, false alarm and correct rejection. Each cell has its own pattern and border as well as its label.</desc>
+<text x="480" y="44" font-size="22" text-anchor="middle" fill="#111111">Four outcomes of a yes-or-no probe about one object</text>
+
+<text x="400" y="116" font-size="18" font-weight="bold" text-anchor="middle" fill="#111111">Model answers yes</text>
+<text x="710" y="116" font-size="18" font-weight="bold" text-anchor="middle" fill="#111111">Model answers no</text>
+
+<text x="230" y="250" font-size="18" font-weight="bold" text-anchor="end" fill="#111111">Object is</text>
+<text x="230" y="276" font-size="18" font-weight="bold" text-anchor="end" fill="#111111">present</text>
+<text x="230" y="400" font-size="18" font-weight="bold" text-anchor="end" fill="#111111">Object is</text>
+<text x="230" y="426" font-size="18" font-weight="bold" text-anchor="end" fill="#111111">absent</text>
+
+<rect x="250" y="140" width="300" height="230" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="400" y="222" font-size="19" font-weight="bold" text-anchor="middle" fill="#111111">Correct detection</text>
+<text x="400" y="250" font-size="16" text-anchor="middle" fill="#111111">The object is present</text>
+<text x="400" y="274" font-size="16" text-anchor="middle" fill="#111111">and the model says so</text>
+
+<rect x="560" y="140" width="300" height="230" fill="url(#lines)" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<rect x="600" y="196" width="220" height="70" fill="#FFFFFF"/>
+<text x="710" y="222" font-size="19" font-weight="bold" text-anchor="middle" fill="#111111">Miss</text>
+<text x="710" y="248" font-size="16" text-anchor="middle" fill="#111111">The object is there</text>
+
+<rect x="250" y="380" width="300" height="100" fill="url(#dots)" stroke="#7A5200" stroke-width="2.5" stroke-dasharray="8 4"/>
+<rect x="268" y="400" width="264" height="58" fill="#FFFFFF"/>
+<text x="400" y="424" font-size="19" font-weight="bold" text-anchor="middle" fill="#111111">False alarm</text>
+<text x="400" y="448" font-size="16" text-anchor="middle" fill="#111111">Hallucinated object</text>
+
+<rect x="560" y="380" width="300" height="100" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="710" y="424" font-size="19" font-weight="bold" text-anchor="middle" fill="#111111">Correct rejection</text>
+<text x="710" y="448" font-size="16" text-anchor="middle" fill="#111111">The object is absent</text>
+
+<text x="20" y="508" font-size="14" fill="#111111">Balanced probes use equal numbers of present and absent objects.</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Socratic strategies arranged around the claim they test</title>
+  <desc>A central claim under review is surrounded by six boxes, each naming a Socratic strategy and the question it asks of the claim.</desc>
+
+  <text x="30" y="45" font-size="22" font-weight="bold" fill="#111111">Socratic questions as instruments for testing a claim</text>
+
+  <!-- Connectors -->
+  <line x1="480" y1="240" x2="165" y2="176" stroke="#333333" stroke-width="1.5"/>
+  <line x1="480" y1="240" x2="480" y2="176" stroke="#333333" stroke-width="1.5"/>
+  <line x1="480" y1="240" x2="795" y2="176" stroke="#333333" stroke-width="1.5"/>
+  <line x1="480" y1="340" x2="165" y2="404" stroke="#333333" stroke-width="1.5"/>
+  <line x1="480" y1="340" x2="480" y2="404" stroke="#333333" stroke-width="1.5"/>
+  <line x1="480" y1="340" x2="795" y2="404" stroke="#333333" stroke-width="1.5"/>
+
+  <!-- Centre claim -->
+  <rect x="350" y="240" width="260" height="100" rx="8" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="279" font-size="18" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Claim under review</text>
+  <text x="480" y="305" font-size="14" text-anchor="middle" fill="#FFFFFF">a proposal, answer or plan</text>
+
+  <!-- Top row -->
+  <rect x="50" y="96" width="230" height="80" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="165" y="122" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">Definition</text>
+  <text x="165" y="146" font-size="14" text-anchor="middle" fill="#111111">What does the term mean</text>
+  <text x="165" y="164" font-size="14" text-anchor="middle" fill="#111111">in this claim?</text>
+
+  <rect x="365" y="96" width="230" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="122" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">Elenchus</text>
+  <text x="480" y="146" font-size="14" text-anchor="middle" fill="#111111">What follows from it, and</text>
+  <text x="480" y="164" font-size="14" text-anchor="middle" fill="#111111">does it contradict itself?</text>
+
+  <rect x="680" y="96" width="230" height="80" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="795" y="122" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">Counterfactual</text>
+  <text x="795" y="146" font-size="14" text-anchor="middle" fill="#111111">What would change</text>
+  <text x="795" y="164" font-size="14" text-anchor="middle" fill="#111111">the conclusion?</text>
+
+  <!-- Bottom row -->
+  <rect x="50" y="404" width="230" height="80" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="165" y="430" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">Dialectic</text>
+  <text x="165" y="454" font-size="14" text-anchor="middle" fill="#111111">What is the strongest</text>
+  <text x="165" y="472" font-size="14" text-anchor="middle" fill="#111111">opposing view?</text>
+
+  <rect x="365" y="404" width="230" height="80" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="480" y="430" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">Generalisation</text>
+  <text x="480" y="454" font-size="14" text-anchor="middle" fill="#111111">Does it hold for other</text>
+  <text x="480" y="472" font-size="14" text-anchor="middle" fill="#111111">cases of the same kind?</text>
+
+  <rect x="680" y="404" width="230" height="80" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="795" y="430" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">Maieutics</text>
+  <text x="795" y="454" font-size="14" text-anchor="middle" fill="#111111">What does the answer already</text>
+  <text x="795" y="472" font-size="14" text-anchor="middle" fill="#111111">imply but not yet say?</text>
+</svg>

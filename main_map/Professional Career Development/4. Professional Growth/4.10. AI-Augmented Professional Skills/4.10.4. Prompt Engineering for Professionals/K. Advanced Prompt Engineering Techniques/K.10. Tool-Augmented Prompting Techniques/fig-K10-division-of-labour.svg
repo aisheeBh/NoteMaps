@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Division of labour between a language model, an application runtime and an external system</title>
+  <desc>Three boxes in a row. The model requests a tool call, the runtime executes it against an external system, and the result returns through the runtime to the model. Numbered arrows match the key below the diagram.</desc>
+
+  <text x="480" y="52" text-anchor="middle" font-size="22" fill="#111111">The model requests, the application executes</text>
+
+  <rect x="40" y="120" width="240" height="140" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="160" y="164" text-anchor="middle" font-size="18" fill="#FFFFFF">Language model</text>
+  <text x="160" y="192" text-anchor="middle" font-size="15" fill="#FFFFFF">Chooses the tool</text>
+  <text x="160" y="212" text-anchor="middle" font-size="15" fill="#FFFFFF">and writes arguments</text>
+  <text x="160" y="236" text-anchor="middle" font-size="15" fill="#FFFFFF">Writes the final answer</text>
+
+  <rect x="360" y="120" width="240" height="140" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="164" text-anchor="middle" font-size="18" fill="#111111">Application runtime</text>
+  <text x="480" y="192" text-anchor="middle" font-size="15" fill="#111111">Checks, executes</text>
+  <text x="480" y="212" text-anchor="middle" font-size="15" fill="#111111">and logs every call</text>
+
+  <rect x="680" y="120" width="240" height="140" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="800" y="164" text-anchor="middle" font-size="18" fill="#111111">External system</text>
+  <text x="800" y="192" text-anchor="middle" font-size="15" fill="#111111">Calculator, search,</text>
+  <text x="800" y="212" text-anchor="middle" font-size="15" fill="#111111">database or API</text>
+
+  <line x1="280" y1="165" x2="354" y2="165" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="600" y1="165" x2="674" y2="165" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="674" y1="225" x2="600" y2="225" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="354" y1="225" x2="280" y2="225" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <circle cx="317" cy="138" r="13" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+  <text x="317" y="143" text-anchor="middle" font-size="15" fill="#111111">1</text>
+  <circle cx="637" cy="138" r="13" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+  <text x="637" y="143" text-anchor="middle" font-size="15" fill="#111111">2</text>
+  <circle cx="637" cy="252" r="13" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+  <text x="637" y="257" text-anchor="middle" font-size="15" fill="#111111">3</text>
+  <circle cx="317" cy="252" r="13" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+  <text x="317" y="257" text-anchor="middle" font-size="15" fill="#111111">4</text>
+
+  <text x="60" y="318" font-size="17" fill="#111111" font-weight="bold">Key</text>
+  <text x="60" y="348" font-size="17" fill="#111111">1   The model emits a tool call naming the tool and its arguments.</text>
+  <text x="60" y="378" font-size="17" fill="#111111">2   The runtime validates the call and runs it against the external system.</text>
+  <text x="60" y="408" font-size="17" fill="#111111">3   The system returns data, a computed value or an error.</text>
+  <text x="60" y="438" font-size="17" fill="#111111">4   The runtime returns the result to the model as text, and the model answers.</text>
+
+  <text x="60" y="492" font-size="15" fill="#111111">Only the runtime holds credentials and performs the action. The model sees text in and text out.</text>
+</svg>
