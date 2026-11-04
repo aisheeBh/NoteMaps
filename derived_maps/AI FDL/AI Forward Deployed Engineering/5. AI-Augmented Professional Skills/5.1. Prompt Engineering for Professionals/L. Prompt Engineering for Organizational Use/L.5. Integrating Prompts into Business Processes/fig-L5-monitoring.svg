@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Monitoring a prompt step after release</title>
+  <desc>A schematic weekly measure of validation failures for a prompt step, with an alert threshold and two annotated changes. Schematic; not plotted from a single dataset.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="48" text-anchor="middle" font-size="22" fill="#111111">Watching a prompt step after release</text>
+
+  <line x1="120" y1="440" x2="880" y2="440" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="120" y1="440" x2="120" y2="100" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="500" y="478" text-anchor="middle" font-size="15" fill="#111111">Weeks since release</text>
+  <text x="62" y="270" text-anchor="middle" font-size="15" fill="#111111" transform="rotate(-90 62 270)">Validation failures</text>
+
+  <line x1="120" y1="260" x2="880" y2="260" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="10 6"/>
+  <text x="130" y="250" text-anchor="start" font-size="14" fill="#111111">Alert threshold</text>
+
+  <polyline points="160,380 240,372 320,384 400,376 480,368 560,300 640,236 720,228 800,240 870,232" fill="none" stroke="#1F3B5C" stroke-width="3"/>
+  <circle cx="160" cy="380" r="5" fill="#1F3B5C"/>
+  <circle cx="320" cy="384" r="5" fill="#1F3B5C"/>
+  <circle cx="480" cy="368" r="5" fill="#1F3B5C"/>
+  <circle cx="640" cy="236" r="5" fill="#1F3B5C"/>
+  <circle cx="800" cy="240" r="5" fill="#1F3B5C"/>
+
+  <line x1="560" y1="130" x2="560" y2="440" stroke="#7A5200" stroke-width="2" stroke-dasharray="4 4"/>
+  <rect x="440" y="104" width="240" height="46" fill="#FFFFFF" stroke="#7A5200" stroke-width="1.5"/>
+  <text x="560" y="124" text-anchor="middle" font-size="14" fill="#111111">Upstream date format changed</text>
+  <text x="560" y="142" text-anchor="middle" font-size="14" fill="#111111">in the source system</text>
+
+  <line x1="720" y1="170" x2="720" y2="440" stroke="#7A5200" stroke-width="2" stroke-dasharray="4 4"/>
+  <rect x="730" y="150" width="170" height="46" fill="#FFFFFF" stroke="#7A5200" stroke-width="1.5"/>
+  <text x="815" y="170" text-anchor="middle" font-size="14" fill="#111111">New prompt version</text>
+  <text x="815" y="188" text-anchor="middle" font-size="14" fill="#111111">released</text>
+
+  <text x="60" y="520" font-size="14" fill="#111111">Schematic. A change upstream can raise failures before anyone reads an output.</text>
+</svg>

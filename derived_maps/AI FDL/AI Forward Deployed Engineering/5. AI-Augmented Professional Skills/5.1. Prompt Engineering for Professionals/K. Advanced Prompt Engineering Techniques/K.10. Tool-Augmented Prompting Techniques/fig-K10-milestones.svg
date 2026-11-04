@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Dated milestones in tool-augmented prompting research and standards</title>
+  <desc>A horizontal timeline from late 2022 to mid 2023 marking preprints of program-aided, self-taught tool use, API-calling and large tool-library studies.</desc>
+
+  <text x="480" y="52" text-anchor="middle" font-size="22" fill="#111111">Dated milestones in tool-augmented prompting</text>
+
+  <line x1="60" y1="300" x2="900" y2="300" stroke="#333333" stroke-width="2"/>
+
+  <line x1="120" y1="262" x2="120" y2="292" stroke="#333333" stroke-width="1.5"/>
+  <circle cx="120" cy="300" r="8" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="120" y="216" text-anchor="middle" font-size="16" fill="#111111" font-weight="bold">Nov 2022</text>
+  <text x="120" y="238" text-anchor="middle" font-size="15" fill="#111111">PAL preprint</text>
+  <text x="120" y="258" text-anchor="middle" font-size="15" fill="#111111">program-aided prompting</text>
+
+  <line x1="280" y1="262" x2="280" y2="292" stroke="#333333" stroke-width="1.5"/>
+  <circle cx="280" cy="300" r="8" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="280" y="216" text-anchor="middle" font-size="16" fill="#111111" font-weight="bold">Feb 2023</text>
+  <text x="280" y="238" text-anchor="middle" font-size="15" fill="#111111">Toolformer preprint</text>
+  <text x="280" y="258" text-anchor="middle" font-size="15" fill="#111111">self-taught tool use</text>
+
+  <line x1="440" y1="262" x2="440" y2="292" stroke="#333333" stroke-width="1.5"/>
+  <circle cx="440" cy="300" r="8" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="440" y="216" text-anchor="middle" font-size="16" fill="#111111" font-weight="bold">May 2023</text>
+  <text x="440" y="238" text-anchor="middle" font-size="15" fill="#111111">Gorilla preprint</text>
+  <text x="440" y="258" text-anchor="middle" font-size="15" fill="#111111">accurate API calls</text>
+
+  <line x1="600" y1="262" x2="600" y2="292" stroke="#333333" stroke-width="1.5"/>
+  <circle cx="600" cy="300" r="8" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="600" y="216" text-anchor="middle" font-size="16" fill="#111111" font-weight="bold">Jul 2023</text>
+  <text x="600" y="238" text-anchor="middle" font-size="15" fill="#111111">ToolLLM preprint</text>
+  <text x="600" y="258" text-anchor="middle" font-size="15" fill="#111111">16,000-plus REST APIs</text>
+
+
+  <text x="60" y="380" font-size="16" fill="#111111">Venue publication followed the preprints: PAL at ICML 2023 and Toolformer at NeurIPS 2023.</text>
+</svg>

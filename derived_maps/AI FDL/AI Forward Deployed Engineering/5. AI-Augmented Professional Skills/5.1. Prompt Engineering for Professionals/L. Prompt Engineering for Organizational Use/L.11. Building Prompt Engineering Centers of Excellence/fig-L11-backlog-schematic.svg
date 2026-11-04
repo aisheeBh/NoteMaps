@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Open review requests under two operating models</title>
+  <desc>Schematic line chart of open review requests over the first year after launch. A solid line shows a centralised model where requests accumulate. A dashed line shows a hub-and-spoke model where requests are cleared. Schematic; not plotted from a single dataset.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+
+  <text x="40" y="44" font-size="22" font-weight="bold" fill="#111111">Open review requests under two operating models</text>
+
+  <!-- axes -->
+  <line x1="130" y1="430" x2="870" y2="430" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="130" y1="430" x2="130" y2="100" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <text x="130" y="452" font-size="14" fill="#111111">Launch</text>
+  <text x="860" y="452" font-size="14" fill="#111111" text-anchor="end">Month 12</text>
+  <text x="500" y="474" font-size="16" fill="#111111" text-anchor="middle">Months after launch</text>
+  <text transform="translate(62,265) rotate(-90)" font-size="16" fill="#111111" text-anchor="middle">Open review requests</text>
+
+  <!-- centralised model: solid line, rising -->
+  <polyline points="130,430 260,400 390,350 520,290 650,222 760,162 860,122" fill="none" stroke="#1F3B5C" stroke-width="4" stroke-linejoin="round"/>
+  <!-- hub-and-spoke model: dashed line, low -->
+  <polyline points="130,430 260,418 390,410 520,404 650,400 760,398 860,396" fill="none" stroke="#333333" stroke-width="3" stroke-dasharray="10 6" stroke-linejoin="round"/>
+
+  <!-- direct labels -->
+  <text x="560" y="320" font-size="16" fill="#111111">Centralised model: requests queue up</text>
+  <text x="560" y="380" font-size="16" fill="#111111">Hub-and-spoke model: requests cleared</text>
+
+  <text x="130" y="500" font-size="14" fill="#111111">Schematic; not plotted from a single dataset.</text>
+</svg>

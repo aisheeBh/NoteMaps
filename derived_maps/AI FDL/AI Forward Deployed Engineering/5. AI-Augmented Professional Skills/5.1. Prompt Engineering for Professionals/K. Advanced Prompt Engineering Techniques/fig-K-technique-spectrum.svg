@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Five families of advanced prompting, ordered by what they add</title>
+  <desc>Five boxes from left to right: single instruction, reasoning scaffold, sampling and voting, tool use, agent loop. Each box states what it adds, what limits it and how the answer is checked. An arrow above runs from left to right and is labelled with the rising amount of model work and control needed.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="52" text-anchor="middle" font-size="22" fill="#111111">Five families of advanced prompting, ordered by what they add</text>
+  <line x1="40" y1="112" x2="920" y2="112" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="480" y="98" text-anchor="middle" font-size="16" fill="#111111">More model work per answer, and more control needed</text>
+
+  <g>
+    <rect x="40" y="150" width="160" height="170" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+    <text x="120" y="178" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Single</text>
+    <text x="120" y="198" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">instruction</text>
+    <text x="52" y="240" font-size="14" fill="#111111">Adds: a clear task</text>
+    <text x="52" y="262" font-size="14" fill="#111111">Limits: wording</text>
+    <text x="52" y="284" font-size="14" fill="#111111">Checks: by a person</text>
+  </g>
+  <g>
+    <rect x="220" y="150" width="160" height="170" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+    <text x="300" y="178" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Reasoning</text>
+    <text x="300" y="198" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">scaffold</text>
+    <text x="232" y="240" font-size="14" fill="#111111">Adds: written steps</text>
+    <text x="232" y="262" font-size="14" fill="#111111">Limits: may mislead</text>
+    <text x="232" y="284" font-size="14" fill="#111111">Checks: the answer</text>
+  </g>
+  <g>
+    <rect x="400" y="150" width="160" height="170" fill="#F2F2F2" stroke="#333333" stroke-width="1.5"/>
+    <text x="480" y="178" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Sampling and</text>
+    <text x="480" y="198" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">voting</text>
+    <text x="412" y="240" font-size="14" fill="#111111">Adds: several paths</text>
+    <text x="412" y="262" font-size="14" fill="#111111">Limits: sample size</text>
+    <text x="412" y="284" font-size="14" fill="#111111">Checks: agreement</text>
+  </g>
+  <g>
+    <rect x="580" y="150" width="160" height="170" fill="#FFFFFF" stroke="#333333" stroke-width="2.5" stroke-dasharray="8 4"/>
+    <text x="660" y="178" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Tool</text>
+    <text x="660" y="198" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">use</text>
+    <text x="592" y="240" font-size="14" fill="#111111">Adds: exact results</text>
+    <text x="592" y="262" font-size="14" fill="#111111">Limits: call schema</text>
+    <text x="592" y="284" font-size="14" fill="#111111">Checks: tool output</text>
+  </g>
+  <g>
+    <rect x="760" y="150" width="160" height="170" fill="#D9D9D9" stroke="#111111" stroke-width="3"/>
+    <text x="840" y="178" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Agent</text>
+    <text x="840" y="198" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">loop</text>
+    <text x="772" y="240" font-size="14" fill="#111111">Adds: repeated acts</text>
+    <text x="772" y="262" font-size="14" fill="#111111">Limits: budgets</text>
+    <text x="772" y="284" font-size="14" fill="#111111">Checks: each step</text>
+  </g>
+
+  <text x="40" y="380" font-size="15" fill="#111111">Each family keeps the one before it. Moving right, an error can travel further</text>
+  <text x="40" y="404" font-size="15" fill="#111111">before a person sees it, so checks must sit closer to each step.</text>
+  <text x="40" y="450" font-size="14" fill="#111111">Schematic; not plotted from a single dataset. Ordering reflects design</text>
+  <text x="40" y="472" font-size="14" fill="#111111">complexity and oversight needs, not measured performance.</text>
+</svg>

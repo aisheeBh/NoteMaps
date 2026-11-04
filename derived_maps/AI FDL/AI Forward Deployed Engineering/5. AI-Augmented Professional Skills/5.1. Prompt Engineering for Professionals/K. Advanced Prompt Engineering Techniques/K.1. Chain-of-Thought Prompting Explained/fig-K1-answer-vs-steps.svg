@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Answer only compared with steps followed by an answer for an invoice total</title>
+<desc>Left panel shows a bare answer with no working. Right panel shows four numbered steps that lead to the same net total, each checkable on its own.</desc>
+<text x="480" y="44" font-size="22" font-weight="bold" fill="#111111" text-anchor="middle">Answer only compared with steps then answer</text>
+<rect x="40" y="80" width="390" height="400" fill="#FFFFFF" stroke="#222222" stroke-width="2"/>
+<text x="235" y="118" font-size="20" font-weight="bold" fill="#111111" text-anchor="middle">Answer only</text>
+<text x="66" y="165" font-size="16" fill="#111111">Prompt: What is the net invoice total?</text>
+<text x="66" y="230" font-size="20" font-weight="bold" fill="#111111">Reply (illustrative): £52,000</text>
+<text x="66" y="290" font-size="15" fill="#111111">No working is shown, so the reader must</text>
+<text x="66" y="312" font-size="15" fill="#111111">re-run the whole problem to test the answer.</text>
+<rect x="530" y="80" width="390" height="400" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="725" y="118" font-size="20" font-weight="bold" fill="#111111" text-anchor="middle">Steps, then answer</text>
+<text x="556" y="170" font-size="16" fill="#111111">1. 6 × 7.5 × 14 = 630 hours</text>
+<text x="556" y="210" font-size="16" fill="#111111">2. 630 × £85 = £53,550</text>
+<text x="556" y="250" font-size="16" fill="#111111">3. Discount: 12% of £53,550 = £6,426</text>
+<text x="556" y="290" font-size="16" fill="#111111">4. £53,550 − £6,426 = £47,124</text>
+<text x="556" y="350" font-size="16" font-weight="bold" fill="#111111">Each line can be checked on its own.</text>
+<text x="556" y="378" font-size="15" fill="#111111">A slip shows at the step where it occurs.</text>
+<text x="40" y="510" font-size="14" fill="#111111">Illustrative figures; the reply on the left is an invented wrong answer.</text>
+</svg>

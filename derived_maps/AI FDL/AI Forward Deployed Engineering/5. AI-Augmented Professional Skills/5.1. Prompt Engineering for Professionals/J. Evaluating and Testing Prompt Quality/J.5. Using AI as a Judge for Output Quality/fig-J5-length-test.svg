@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Length preference in a padding test</title>
+<desc>Bars show the share of padded-versus-plain pairs in which the judge preferred the padded answer, for three judge settings, with illustrative figures.</desc>
+<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#BCD5EE"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1F3B5C" stroke-width="1.5"/></pattern><pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#FFE6A8"/><circle cx="5" cy="5" r="1.6" fill="#7A5200"/></pattern><pattern id="cross" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#D3ECD3"/><path d="M0 5H10M5 0V10" stroke="#1E5E24" stroke-width="1"/></pattern><pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#F6CACA"/><path d="M0 5H10" stroke="#8B0000" stroke-width="1"/></pattern><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker></defs>
+<text x="480" y="60" text-anchor="middle" font-size="22" fill="#111111" font-weight="bold">How often the judge preferred the padded answer</text>
+<text x="480" y="92" text-anchor="middle" font-size="16" fill="#111111">Padded answers add no content. Illustrative figures.</text>
+<line x1="300.0" y1="120" x2="300.0" y2="420" stroke="#888888" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="300.0" y="442" text-anchor="middle" font-size="15" fill="#111111">0%</text>
+<line x1="437.5" y1="120" x2="437.5" y2="420" stroke="#888888" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="437.5" y="442" text-anchor="middle" font-size="15" fill="#111111">25%</text>
+<line x1="575.0" y1="120" x2="575.0" y2="420" stroke="#888888" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="575.0" y="442" text-anchor="middle" font-size="15" fill="#111111">50%</text>
+<line x1="712.5" y1="120" x2="712.5" y2="420" stroke="#888888" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="712.5" y="442" text-anchor="middle" font-size="15" fill="#111111">75%</text>
+<line x1="850.0" y1="120" x2="850.0" y2="420" stroke="#888888" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="850.0" y="442" text-anchor="middle" font-size="15" fill="#111111">100%</text>
+<text x="40" y="182" text-anchor="start" font-size="18" fill="#111111" font-weight="bold">Judge setting 1</text>
+<rect x="300" y="150" width="390.5" height="50" fill="url(#hatch)" stroke="#111111" stroke-width="2"/>
+<text x="700.5" y="182" text-anchor="start" font-size="18" fill="#111111" font-weight="bold">71%</text>
+<text x="40" y="272" text-anchor="start" font-size="18" fill="#111111" font-weight="bold">Judge setting 2</text>
+<rect x="300" y="240" width="319.0" height="50" fill="url(#dots)" stroke="#111111" stroke-width="2"/>
+<text x="629.0" y="272" text-anchor="start" font-size="18" fill="#111111" font-weight="bold">58%</text>
+<text x="40" y="362" text-anchor="start" font-size="18" fill="#111111" font-weight="bold">Judge setting 3</text>
+<rect x="300" y="330" width="286.0" height="50" fill="url(#cross)" stroke="#111111" stroke-width="2"/>
+<text x="596.0" y="362" text-anchor="start" font-size="18" fill="#111111" font-weight="bold">52%</text>
+<text x="480" y="486" text-anchor="middle" font-size="16" fill="#111111">A rate near 50 per cent would mean no length preference in this test.</text>
+<text x="480" y="514" text-anchor="middle" font-size="14" fill="#333333" font-style="italic">Illustrative figures, not measured results.</text>
+</svg>

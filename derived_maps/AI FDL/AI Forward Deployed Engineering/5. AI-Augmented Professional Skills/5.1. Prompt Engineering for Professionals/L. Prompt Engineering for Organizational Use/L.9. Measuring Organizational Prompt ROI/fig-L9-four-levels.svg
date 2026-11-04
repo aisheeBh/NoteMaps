@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Four levels of evaluation applied to prompt programmes</title>
+  <desc>Four stacked steps from reaction at the base to results at the top, with typical prompt-programme measures beside each level. The upper levels are harder to measure. Schematic; the examples are typical measures, not data.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="40" y="50" font-size="22" fill="#111111" font-weight="bold">Evaluating prompt programmes at four levels</text>
+  <text x="40" y="78" font-size="15" fill="#111111">Schematic; the measures listed are typical examples, not data.</text>
+
+  <rect x="500" y="430" width="400" height="60" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="515" y="455" font-size="16" fill="#111111" font-weight="bold">1. Reaction</text>
+  <text x="515" y="478" font-size="14" fill="#111111">Satisfaction, perceived relevance</text>
+
+  <rect x="450" y="350" width="450" height="60" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="465" y="375" font-size="16" fill="#111111" font-weight="bold">2. Learning</text>
+  <text x="465" y="398" font-size="14" fill="#111111">Tests of prompt technique, practice scores</text>
+
+  <rect x="400" y="270" width="500" height="60" fill="#FFFFFF" stroke="#1F3B5C" stroke-width="2.5"/>
+  <text x="415" y="295" font-size="16" fill="#111111" font-weight="bold">3. Behaviour</text>
+  <text x="415" y="318" font-size="14" fill="#111111">Use of approved prompts, checks applied on the job</text>
+
+  <rect x="350" y="190" width="550" height="60" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="365" y="215" font-size="16" fill="#111111" font-weight="bold">4. Results</text>
+  <text x="365" y="238" font-size="14" fill="#111111">Cost per case, error rate on released work, complaints</text>
+
+  <line x1="330" y1="470" x2="330" y2="200" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="330" y="500" font-size="15" fill="#111111" text-anchor="middle">Harder to measure</text>
+  <text x="60" y="260" font-size="15" fill="#111111">Where most</text>
+  <text x="60" y="282" font-size="15" fill="#111111">programmes stop</text>
+  <line x1="60" y1="300" x2="180" y2="300" stroke="#8B0000" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="60" y="330" font-size="14" fill="#111111">Levels 1 and 2</text>
+  <text x="60" y="352" font-size="14" fill="#111111">are the usual stopping points</text>
+  <text x="40" y="520" font-size="13" fill="#111111">Levels follow Kirkpatrick's sequence; the measures are typical examples only.</text>
+</svg>

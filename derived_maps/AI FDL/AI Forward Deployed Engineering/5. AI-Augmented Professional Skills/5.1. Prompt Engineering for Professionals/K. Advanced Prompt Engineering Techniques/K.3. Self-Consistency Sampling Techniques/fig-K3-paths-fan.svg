@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>One greedy reasoning chain compared with several sampled chains and a vote</title>
+<desc>Left panel: a question followed by one chain of most likely steps and a single answer. Right panel: the same question sampled into three reasoning paths with two giving the same answer, which is selected by majority vote. Illustrative answers.</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker>
+</defs>
+<text x="480" y="44" font-size="22" font-weight="bold" fill="#111111" text-anchor="middle">One greedy chain compared with sampled chains</text>
+<rect x="40" y="80" width="400" height="400" fill="#FFFFFF" stroke="#222222" stroke-width="2"/>
+<text x="240" y="118" font-size="20" font-weight="bold" fill="#111111" text-anchor="middle">Single greedy chain</text>
+<rect x="90" y="150" width="300" height="50" fill="#F2F2F2" stroke="#222222" stroke-width="2"/>
+<text x="240" y="181" font-size="16" fill="#111111" text-anchor="middle">Question</text>
+<line x1="240" y1="200" x2="240" y2="236" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="90" y="236" width="300" height="50" fill="#F2F2F2" stroke="#222222" stroke-width="2"/>
+<text x="240" y="267" font-size="16" fill="#111111" text-anchor="middle">Most likely step at each point</text>
+<line x1="240" y1="286" x2="240" y2="322" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="90" y="322" width="300" height="50" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="240" y="353" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Answer: 412</text>
+<rect x="480" y="80" width="440" height="400" fill="#FFFFFF" stroke="#222222" stroke-width="2"/>
+<text x="700" y="118" font-size="20" font-weight="bold" fill="#111111" text-anchor="middle">Sampled chains and a vote</text>
+<rect x="600" y="140" width="200" height="44" fill="#F2F2F2" stroke="#222222" stroke-width="2"/>
+<text x="700" y="167" font-size="16" fill="#111111" text-anchor="middle">Question</text>
+<line x1="640" y1="184" x2="562" y2="240" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="700" y1="184" x2="700" y2="240" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="760" y1="184" x2="838" y2="240" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="497" y="240" width="130" height="60" fill="#FFFFFF" stroke="#222222" stroke-width="2"/>
+<text x="562" y="266" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Path 1</text>
+<text x="562" y="289" font-size="15" fill="#111111" text-anchor="middle">Answer 412</text>
+<rect x="635" y="240" width="130" height="60" fill="#FFFFFF" stroke="#222222" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="700" y="266" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Path 2</text>
+<text x="700" y="289" font-size="15" fill="#111111" text-anchor="middle">Answer 421</text>
+<rect x="773" y="240" width="130" height="60" fill="#FFFFFF" stroke="#222222" stroke-width="2"/>
+<text x="838" y="266" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Path 3</text>
+<text x="838" y="289" font-size="15" fill="#111111" text-anchor="middle">Answer 412</text>
+<line x1="562" y1="300" x2="640" y2="356" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="700" y1="300" x2="700" y2="356" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="838" y1="300" x2="760" y2="356" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="580" y="356" width="240" height="50" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="3"/>
+<text x="700" y="387" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Majority vote: 412</text>
+<text x="40" y="510" font-size="14" fill="#111111">Illustrative: three sampled paths are shown and their answers are invented for the figure.</text>
+</svg>

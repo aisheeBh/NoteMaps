@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Staggered rollout with baseline and comparison periods</title>
+  <desc>Schematic timeline for three groups of staff. All groups record a baseline for four weeks. Group A adopts in week five, group B in week nine and group C in week thirteen. At every week, some group still works without the prompts, which gives a comparison. Schematic layout; not data.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#FFFFFF"/><line x1="0" y1="0" x2="0" y2="8" stroke="#666666" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <text x="40" y="50" font-size="22" fill="#111111" font-weight="bold">A staggered rollout creates comparison groups</text>
+  <text x="40" y="78" font-size="15" fill="#111111">Schematic layout; not data.</text>
+
+  <text x="40" y="150" font-size="15" fill="#111111">Group A</text>
+  <text x="40" y="250" font-size="15" fill="#111111">Group B</text>
+  <text x="40" y="350" font-size="15" fill="#111111">Group C</text>
+
+  <rect x="150" y="128" width="200" height="40" fill="url(#hatch)" stroke="#333333" stroke-width="1.5"/>
+  <rect x="350" y="128" width="500" height="40" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <rect x="161" y="137" width="163" height="24" fill="#FFFFFF" fill-opacity="0.9"/>
+  <text x="165" y="154" font-size="14" fill="#111111">Baseline weeks 1 to 4</text>
+  <text x="520" y="154" font-size="14" fill="#111111">Prompts in use from week 5</text>
+
+  <rect x="150" y="228" width="320" height="40" fill="url(#hatch)" stroke="#333333" stroke-width="1.5"/>
+  <rect x="470" y="228" width="380" height="40" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <rect x="161" y="237" width="163" height="24" fill="#FFFFFF" fill-opacity="0.9"/>
+  <text x="165" y="254" font-size="14" fill="#111111">Baseline weeks 1 to 8</text>
+  <text x="560" y="254" font-size="14" fill="#111111">Prompts in use from week 9</text>
+
+  <rect x="150" y="328" width="440" height="40" fill="url(#hatch)" stroke="#333333" stroke-width="1.5"/>
+  <rect x="590" y="328" width="260" height="40" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <rect x="161" y="337" width="171" height="24" fill="#FFFFFF" fill-opacity="0.9"/>
+  <text x="165" y="354" font-size="14" fill="#111111">Baseline weeks 1 to 12</text>
+  <text x="640" y="354" font-size="14" fill="#111111">Prompts from week 13</text>
+
+  <line x1="150" y1="400" x2="850" y2="400" stroke="#222222" stroke-width="2.5"/>
+  <text x="150" y="428" font-size="14" fill="#111111">Week 1</text>
+  <text x="350" y="428" font-size="14" fill="#111111">Week 5</text>
+  <text x="470" y="428" font-size="14" fill="#111111">Week 9</text>
+  <text x="590" y="428" font-size="14" fill="#111111">Week 13</text>
+
+  <line x1="350" y1="110" x2="350" y2="400" stroke="#222222" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="356" y="104" font-size="14" fill="#111111">Week 5: group A starts</text>
+  <text x="40" y="478" font-size="14" fill="#111111">At week 6, group A can be compared with groups B and C, which still work without the prompts.</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Instruction priority ordering for a language model</title>
+<desc>Three tiers of text ranked by priority. System and developer instructions are at the top, user requests are in the middle, and third-party content such as web pages, emails, documents and tool outputs is at the bottom and is treated as data. Arrows show that each higher tier takes precedence over the tier below.</desc>
+<text x="480" y="44" font-size="22" text-anchor="middle" fill="#111111">Instruction priority: which text may direct the model</text>
+
+<rect x="160" y="80" width="520" height="92" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+<text x="420" y="118" font-size="20" font-weight="bold" text-anchor="middle" fill="#FFFFFF">System and developer instructions</text>
+<text x="420" y="146" font-size="16" text-anchor="middle" fill="#FFFFFF">Set by the application owner; highest priority</text>
+
+<line x1="420" y1="232" x2="420" y2="180" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="436" y="210" font-size="16" fill="#111111">takes precedence</text>
+
+<rect x="160" y="236" width="520" height="92" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="420" y="274" font-size="20" font-weight="bold" text-anchor="middle" fill="#111111">User request</text>
+<text x="420" y="302" font-size="16" text-anchor="middle" fill="#111111">Followed within the limits the system sets</text>
+
+<line x1="420" y1="388" x2="420" y2="336" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="436" y="366" font-size="16" fill="#111111">takes precedence</text>
+
+<rect x="160" y="392" width="520" height="92" rx="6" fill="#FFFFFF" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="8 4"/>
+<text x="420" y="430" font-size="20" font-weight="bold" text-anchor="middle" fill="#111111">Third-party content</text>
+<text x="420" y="458" font-size="16" text-anchor="middle" fill="#111111">Web pages, emails, documents, tool outputs: read as data</text>
+
+<text x="20" y="508" font-size="14" fill="#111111">Schematic of a priority order that a model is trained to respect; not a data plot.</text>
+</svg>
