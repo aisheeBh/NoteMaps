@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Delegation spectrum for a single workflow step</title>
+  <desc>Four positions from human performance to AI action with human audit, showing how human attention per step decreases as delegation increases.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="55" y="60" font-size="24" font-weight="bold" fill="#111111">Delegation spectrum for a single workflow step</text>
+
+  <!-- Stage 1 -->
+  <rect x="55" y="120" width="190" height="170" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="150" y="160" font-size="18" font-weight="bold" fill="#111111" text-anchor="middle">Human performs</text>
+  <text x="150" y="195" font-size="15" fill="#111111" text-anchor="middle">Person carries out</text>
+  <text x="150" y="216" font-size="15" fill="#111111" text-anchor="middle">every action; AI</text>
+  <text x="150" y="237" font-size="15" fill="#111111" text-anchor="middle">is not involved</text>
+
+  <!-- Stage 2 -->
+  <rect x="275" y="120" width="190" height="170" rx="6" fill="#F2F2F2" stroke="#333333" stroke-width="2" stroke-dasharray="10 6"/>
+  <text x="370" y="160" font-size="18" font-weight="bold" fill="#111111" text-anchor="middle">AI suggests</text>
+  <text x="370" y="195" font-size="15" fill="#111111" text-anchor="middle">AI offers options;</text>
+  <text x="370" y="216" font-size="15" fill="#111111" text-anchor="middle">person decides and</text>
+  <text x="370" y="237" font-size="15" fill="#111111" text-anchor="middle">performs the action</text>
+
+  <!-- Stage 3 -->
+  <rect x="495" y="120" width="190" height="170" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2.5"/>
+  <text x="590" y="160" font-size="18" font-weight="bold" fill="#111111" text-anchor="middle">AI drafts</text>
+  <text x="590" y="195" font-size="15" fill="#111111" text-anchor="middle">AI produces output;</text>
+  <text x="590" y="216" font-size="15" fill="#111111" text-anchor="middle">person verifies it</text>
+  <text x="590" y="237" font-size="15" fill="#111111" text-anchor="middle">before any use</text>
+
+  <!-- Stage 4 -->
+  <rect x="715" y="120" width="190" height="170" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3" stroke-dasharray="2 4"/>
+  <text x="810" y="160" font-size="18" font-weight="bold" fill="#111111" text-anchor="middle">AI acts</text>
+  <text x="810" y="195" font-size="15" fill="#111111" text-anchor="middle">AI performs the step;</text>
+  <text x="810" y="216" font-size="15" fill="#111111" text-anchor="middle">person audits results</text>
+  <text x="810" y="237" font-size="15" fill="#111111" text-anchor="middle">and gates risky actions</text>
+
+  <!-- Direction arrow -->
+  <line x1="55" y1="345" x2="905" y2="345" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="55" y="325" font-size="16" fill="#111111">Increasing delegation to the system</text>
+  <text x="55" y="380" font-size="16" fill="#111111">Human attention per step falls; reliance on checks rises</text>
+
+  <text x="55" y="455" font-size="14" fill="#111111">Schematic. Positions illustrate a conceptual spectrum for one step and are not measured levels.</text>
+</svg>
