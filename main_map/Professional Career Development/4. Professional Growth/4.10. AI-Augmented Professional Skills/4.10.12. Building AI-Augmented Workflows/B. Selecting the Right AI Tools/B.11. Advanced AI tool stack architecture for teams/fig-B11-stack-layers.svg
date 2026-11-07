@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#FFE6A8"/><circle cx="5" cy="5" r="1.6" fill="#7A5200"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Layers of a team AI tool stack</title>
+  <desc>Schematic layered architecture showing dependencies between layers. The arrangement shows dependency, not a product or a vendor.</desc>
+
+  <!-- layer 0: human review -->
+  <rect x="140" y="100" width="600" height="60" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="160" y="137" font-size="18" fill="#111111">Human review and decision rights</text>
+
+  <!-- layer 1: workflows -->
+  <rect x="140" y="168" width="600" height="60" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="160" y="205" font-size="18" fill="#111111">Workflows and orchestration</text>
+
+  <!-- layer 2: tools -->
+  <rect x="140" y="236" width="600" height="60" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="160" y="273" font-size="18" fill="#111111">Tools and integrations through open protocols</text>
+
+  <!-- layer 3: retrieval -->
+  <rect x="140" y="304" width="600" height="60" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="160" y="341" font-size="18" fill="#111111">Context and retrieval with permission checks</text>
+
+  <!-- layer 4: gateway (core) -->
+  <rect x="140" y="372" width="600" height="60" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="160" y="409" font-size="18" fill="#FFFFFF">Model access through one gateway</text>
+
+  <!-- layer 5: base -->
+  <rect x="140" y="440" width="600" height="60" fill="#FFFFFF" stroke="#333333" stroke-width="1.5" stroke-dasharray="8 4"/>
+  <text x="160" y="477" font-size="18" fill="#111111">Identity, data governance and cost controls</text>
+
+  <!-- cross-cutting bar -->
+  <rect x="760" y="100" width="110" height="400" fill="url(#dots)" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <rect x="788" y="140" width="40" height="320" fill="#FFFFFF"/>
+  <text x="0" y="0" font-size="18" text-anchor="middle" fill="#111111" transform="translate(815 300) rotate(-90)">Evaluation, logging and monitoring</text>
+
+  <text x="140" y="526" font-size="14" fill="#111111">Schematic. Each layer relies on the layers beneath it; the evaluation bar spans all layers.</text>
+</svg>
