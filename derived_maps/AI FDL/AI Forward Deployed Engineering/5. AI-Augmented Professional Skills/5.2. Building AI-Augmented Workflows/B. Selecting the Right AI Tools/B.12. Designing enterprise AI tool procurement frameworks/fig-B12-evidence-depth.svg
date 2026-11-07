@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Kinds of evidence a buyer can collect, from supplier statements to observed behaviour</title>
+  <desc>Schematic stack of five kinds of evidence, from supplier statements at the base to monitored results in use at the top. Bands show kinds of evidence, not scores or measured quality.</desc>
+
+  <!-- top: monitored results -->
+  <rect x="230" y="110" width="500" height="70" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="480" y="152" font-size="16" text-anchor="middle" fill="#111111">Monitored results in use, reviewed over time</text>
+
+  <!-- buyer's own evaluation -->
+  <rect x="190" y="188" width="580" height="70" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="230" font-size="16" text-anchor="middle" fill="#111111">Buyer's own evaluation on comparable work</text>
+
+  <!-- independent certificate or audit -->
+  <rect x="150" y="266" width="660" height="70" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="480" y="308" font-size="16" text-anchor="middle" fill="#111111">Independent certificate or audit, with a stated scope</text>
+
+  <!-- supplier documentation -->
+  <rect x="110" y="344" width="740" height="70" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480" y="386" font-size="16" text-anchor="middle" fill="#111111">Supplier documentation of models, data and terms</text>
+
+  <!-- base: supplier statements -->
+  <rect x="70" y="422" width="820" height="70" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="480" y="464" font-size="16" text-anchor="middle" fill="#111111">Supplier statements and questionnaire answers</text>
+
+  <!-- direction arrow -->
+  <line x1="925" y1="490" x2="925" y2="120" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="0" y="0" font-size="16" text-anchor="middle" fill="#111111" transform="translate(955 306) rotate(-90)">From what the supplier says to what is observed</text>
+
+  <text x="70" y="520" font-size="14" fill="#111111">Schematic. Bands show kinds of evidence, not scores or measured quality.</text>
+</svg>
