@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#BCD5EE"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1F3B5C" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#FFE6A8"/><circle cx="5" cy="5" r="1.6" fill="#7A5200"/>
+    </pattern>
+    <pattern id="cross" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#D3ECD3"/><path d="M0 5H10M5 0V10" stroke="#1E5E24" stroke-width="1"/>
+    </pattern>
+    <pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#F6CACA"/><path d="M0 5H10" stroke="#8B0000" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Roadmap items placed by written commitment and delivery evidence</title>
+  <desc>Schematic two-by-two matrix. Horizontal axis: commitment in writing. Vertical axis: delivery evidence. Placements are illustrative judgements, not measured data.</desc>
+
+  <!-- quadrants -->
+  <rect x="140" y="90" width="370" height="175" fill="url(#hatch)"/>
+  <rect x="510" y="90" width="370" height="175" fill="url(#cross)"/>
+  <rect x="140" y="265" width="370" height="175" fill="url(#lines)"/>
+  <rect x="510" y="265" width="370" height="175" fill="url(#dots)"/>
+  <rect x="140" y="90" width="740" height="350" fill="none" stroke="#333333" stroke-width="2"/>
+  <line x1="510" y1="90" x2="510" y2="440" stroke="#333333" stroke-width="1.5"/>
+  <line x1="140" y1="265" x2="880" y2="265" stroke="#333333" stroke-width="1.5"/>
+
+  <!-- quadrant labels on white backing -->
+  <rect x="150" y="100" width="300" height="56" fill="#FFFFFF"/>
+  <text x="158" y="124" font-size="18" font-weight="bold" fill="#111111">Demonstrated, not contracted</text>
+  <text x="158" y="146" font-size="16" fill="#111111">Seek a written commitment</text>
+
+  <rect x="520" y="100" width="300" height="56" fill="#FFFFFF"/>
+  <text x="528" y="124" font-size="18" font-weight="bold" fill="#111111">Contracted and demonstrated</text>
+  <text x="528" y="146" font-size="16" fill="#111111">Rely on it; keep checking</text>
+
+  <rect x="150" y="275" width="330" height="56" fill="#FFFFFF"/>
+  <text x="158" y="299" font-size="18" font-weight="bold" fill="#111111">Neither contracted nor demonstrated</text>
+  <text x="158" y="321" font-size="16" fill="#111111">Treat as intention only</text>
+
+  <rect x="520" y="275" width="330" height="56" fill="#FFFFFF"/>
+  <text x="528" y="299" font-size="18" font-weight="bold" fill="#111111">Contracted, not yet demonstrated</text>
+  <text x="528" y="321" font-size="16" fill="#111111">Check milestones and remedies</text>
+
+  <!-- illustrative items -->
+  <circle cx="720" cy="170" r="9" fill="#111111"/>
+  <rect x="598" y="184" width="244" height="24" fill="#FFFFFF"/>
+  <text x="720" y="202" font-size="16" text-anchor="middle" fill="#111111">Data export in a standard format</text>
+
+  <circle cx="300" cy="215" r="9" fill="#111111"/>
+  <rect x="180" y="229" width="240" height="24" fill="#FFFFFF"/>
+  <text x="300" y="247" font-size="16" text-anchor="middle" fill="#111111">Calendar integration in use</text>
+
+  <circle cx="300" cy="375" r="9" fill="#111111"/>
+  <rect x="172" y="389" width="256" height="24" fill="#FFFFFF"/>
+  <text x="300" y="407" font-size="16" text-anchor="middle" fill="#111111">Brand-voice feature (promised)</text>
+
+  <circle cx="740" cy="375" r="9" fill="#111111"/>
+  <rect x="640" y="389" width="200" height="24" fill="#FFFFFF"/>
+  <text x="740" y="407" font-size="16" text-anchor="middle" fill="#111111">Audit log export (contracted)</text>
+
+  <!-- axes labels -->
+  <text x="510" y="478" font-size="18" text-anchor="middle" fill="#111111">Commitment in writing: none (left) to contractual (right)</text>
+  <text x="0" y="0" font-size="18" text-anchor="middle" fill="#111111" transform="translate(64 265) rotate(-90)">Delivery evidence: unproven (bottom) to demonstrated (top)</text>
+  <text x="140" y="516" font-size="14" fill="#111111">Schematic. Placements are illustrative judgements, not measured data.</text>
+</svg>
