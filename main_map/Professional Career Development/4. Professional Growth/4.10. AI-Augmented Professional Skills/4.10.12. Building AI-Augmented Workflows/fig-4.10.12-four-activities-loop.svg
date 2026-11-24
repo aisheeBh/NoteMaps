@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The four activities of an AI-augmented workflow as a repeating loop</title>
+  <desc>Four boxes in a loop: decompose the work, allocate each step, verify at defined gates, and learn from caught and missed errors. Learning feeds back to decomposition and, through updated prompts, rules and training, to allocation.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Decompose (core) -->
+  <rect x="340" y="60" width="280" height="110" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="108" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Decompose</text>
+  <text x="480" y="134" font-size="15" fill="#FFFFFF" text-anchor="middle">the work into steps</text>
+
+  <!-- Allocate (key) -->
+  <rect x="680" y="215" width="240" height="110" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="800" y="254" font-size="18" font-weight="bold" fill="#111111" text-anchor="middle">Allocate</text>
+  <text x="800" y="276" font-size="15" fill="#111111" text-anchor="middle">each step to a person</text>
+  <text x="800" y="298" font-size="15" fill="#111111" text-anchor="middle">or system</text>
+
+  <!-- Verify (good) -->
+  <rect x="340" y="370" width="280" height="110" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="480" y="418" font-size="18" font-weight="bold" fill="#111111" text-anchor="middle">Verify</text>
+  <text x="480" y="444" font-size="15" fill="#111111" text-anchor="middle">at defined gates</text>
+
+  <!-- Learn (accent) -->
+  <rect x="40" y="215" width="240" height="110" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="160" y="254" font-size="18" font-weight="bold" fill="#111111" text-anchor="middle">Learn</text>
+  <text x="160" y="276" font-size="15" fill="#111111" text-anchor="middle">from caught and</text>
+  <text x="160" y="298" font-size="15" fill="#111111" text-anchor="middle">missed errors</text>
+
+  <!-- Main path (thick, solid) -->
+  <path d="M620 115 C720 115 800 150 800 213" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M800 327 C800 380 720 425 622 425" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M338 425 C250 425 160 380 160 327" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Feedback from learning to decomposition (dashed) -->
+  <path d="M160 213 C160 160 250 115 338 115" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arrow)"/>
+
+  <!-- Learning feeds back to allocation (dashed, labelled) -->
+  <line x1="280" y1="270" x2="678" y2="270" stroke="#222222" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arrow)"/>
+  <text x="480" y="256" font-size="15" fill="#111111" text-anchor="middle">updates prompts, rules and training</text>
+</svg>
