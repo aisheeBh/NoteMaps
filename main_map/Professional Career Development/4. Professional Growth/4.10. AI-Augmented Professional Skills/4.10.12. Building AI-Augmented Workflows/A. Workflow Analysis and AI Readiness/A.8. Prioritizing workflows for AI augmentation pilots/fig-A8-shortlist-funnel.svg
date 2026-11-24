@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>From a long list of workflows to a pilot portfolio</title>
+  <desc>A long list of candidate workflows is checked against minimum gates: measurable value, data access, and reversibility if it fails. Workflows that fail are set aside or revisited after prerequisites. Those that pass are scored independently by doers, checkers and sponsors, ranked by an agreed method with disagreements examined, and shortened to a list with stated reasons. The list is checked for a balanced portfolio of quick wins, bets and learning; if balanced, the result is a pilot portfolio of two or three pilots.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <g fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)">
+    <line x1="300" y1="100" x2="300" y2="130"/>
+    <line x1="300" y1="200" x2="300" y2="230"/>
+    <line x1="300" y1="280" x2="300" y2="310"/>
+    <line x1="300" y1="360" x2="300" y2="390"/>
+    <line x1="300" y1="440" x2="300" y2="470"/>
+    <line x1="450" y1="495" x2="530" y2="495"/>
+  </g>
+  <g fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)">
+    <line x1="450" y1="165" x2="530" y2="165"/>
+    <path d="M150 495 H120 V415 H150"/>
+  </g>
+  <text x="310" y="218" font-size="14" fill="#111111">yes</text>
+  <text x="490" y="158" text-anchor="middle" font-size="14" fill="#111111">no</text>
+  <text x="490" y="486" text-anchor="middle" font-size="14" fill="#111111">yes</text>
+  <text x="112" y="452" text-anchor="end" font-size="14" fill="#111111">no</text>
+
+  <rect x="150" y="50" width="300" height="50" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="300" y="80" text-anchor="middle" font-size="15" fill="#111111">Long list of candidate workflows</text>
+
+  <rect x="150" y="130" width="300" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="300" y="150" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Pass minimum gates?</text>
+  <text x="300" y="170" text-anchor="middle" font-size="15" fill="#111111">measurable value, data access,</text>
+  <text x="300" y="190" text-anchor="middle" font-size="15" fill="#111111">reversible if it fails</text>
+
+  <rect x="530" y="130" width="280" height="70" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="670" y="160" text-anchor="middle" font-size="15" fill="#111111">Set aside or revisit</text>
+  <text x="670" y="180" text-anchor="middle" font-size="15" fill="#111111">after prerequisites</text>
+
+  <rect x="150" y="230" width="300" height="50" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="300" y="250" text-anchor="middle" font-size="15" fill="#FFFFFF">Score independently by</text>
+  <text x="300" y="270" text-anchor="middle" font-size="15" fill="#FFFFFF">doers, checkers and sponsors</text>
+
+  <rect x="150" y="310" width="300" height="50" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="300" y="330" text-anchor="middle" font-size="15" fill="#FFFFFF">Rank by agreed method</text>
+  <text x="300" y="350" text-anchor="middle" font-size="15" fill="#FFFFFF">and examine disagreements</text>
+
+  <rect x="150" y="390" width="300" height="50" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="300" y="410" text-anchor="middle" font-size="15" fill="#111111">Short list with stated</text>
+  <text x="300" y="430" text-anchor="middle" font-size="15" fill="#111111">reasons for each choice</text>
+
+  <rect x="150" y="470" width="300" height="50" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="300" y="490" text-anchor="middle" font-size="15" fill="#111111">Portfolio balanced?</text>
+  <text x="300" y="510" text-anchor="middle" font-size="15" fill="#111111">quick wins, bets and learning</text>
+
+  <rect x="530" y="470" width="290" height="50" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="675" y="500" text-anchor="middle" font-size="15" fill="#111111">Pilot portfolio of two or three</text>
+</svg>

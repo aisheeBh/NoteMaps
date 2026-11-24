@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Groups to consider when gathering a workflow's pain points</title>
+  <desc>At the centre is the workflow and its outcomes. Doers carry out the steps and feed the workflow; receivers use its output. Checkers and approvers, managers and sponsors, specialists in security, legal, quality and IT, and external parties such as clients, suppliers and regulators all shape it from outside. Silent stakeholders, who have little voice in design, are also linked to the workflow.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <g fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)">
+    <line x1="270" y1="270" x2="340" y2="270"/>
+    <line x1="620" y1="270" x2="690" y2="270"/>
+  </g>
+  <g fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arrow)">
+    <line x1="150" y1="110" x2="340" y2="222"/>
+    <line x1="480" y1="110" x2="480" y2="220"/>
+    <line x1="810" y1="110" x2="620" y2="222"/>
+    <line x1="270" y1="430" x2="340" y2="318"/>
+    <line x1="690" y1="430" x2="620" y2="318"/>
+  </g>
+
+  <rect x="340" y="220" width="280" height="100" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="265" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">The workflow</text>
+  <text x="480" y="285" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">and its outcomes</text>
+
+  <rect x="30" y="50" width="240" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="150" y="75" text-anchor="middle" font-size="15" fill="#111111">Checkers and approvers</text>
+  <text x="150" y="95" text-anchor="middle" font-size="15" fill="#111111">review and sign off</text>
+
+  <rect x="340" y="50" width="280" height="60" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480" y="75" text-anchor="middle" font-size="15" fill="#111111">Managers and sponsors</text>
+  <text x="480" y="95" text-anchor="middle" font-size="15" fill="#111111">set targets and fund change</text>
+
+  <rect x="690" y="50" width="240" height="60" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="810" y="75" text-anchor="middle" font-size="15" fill="#111111">Specialists</text>
+  <text x="810" y="95" text-anchor="middle" font-size="15" fill="#111111">security, legal, quality, IT</text>
+
+  <rect x="30" y="240" width="240" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="150" y="265" text-anchor="middle" font-size="15" fill="#111111">Doers</text>
+  <text x="150" y="285" text-anchor="middle" font-size="15" fill="#111111">carry out the steps</text>
+
+  <rect x="690" y="240" width="240" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="810" y="265" text-anchor="middle" font-size="15" fill="#111111">Receivers</text>
+  <text x="810" y="285" text-anchor="middle" font-size="15" fill="#111111">use the output</text>
+
+  <rect x="30" y="430" width="240" height="60" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="150" y="455" text-anchor="middle" font-size="15" fill="#111111">External parties</text>
+  <text x="150" y="475" text-anchor="middle" font-size="15" fill="#111111">clients, suppliers, regulators</text>
+
+  <rect x="690" y="430" width="240" height="60" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="810" y="455" text-anchor="middle" font-size="15" fill="#111111">Silent stakeholders</text>
+  <text x="810" y="475" text-anchor="middle" font-size="15" fill="#111111">little voice in design</text>
+</svg>

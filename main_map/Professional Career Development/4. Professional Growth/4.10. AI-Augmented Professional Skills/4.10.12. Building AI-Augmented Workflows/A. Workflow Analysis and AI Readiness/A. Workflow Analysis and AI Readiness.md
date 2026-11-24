@@ -58,31 +58,7 @@ These terms appear in the diagram below, which shows the parts of a single run o
 
 **Figure 1.** The parts of one run of a workflow, from trigger to output, with the feedback that returns errors to an earlier step.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-    T["Trigger (request, event or deadline)"] ==> IN["Inputs (documents, data, context)"]
-    IN ==> ST["Transformation (draft, sort, calculate)"]
-    ST ==> DP("Decision point (who decides and on what criteria)")
-    DP ==> HO["Handoff (to the next person or system)"]
-    HO ==> QC("Check (who tests the output and against what)")
-    QC ==> OUT["Output (product, record or decision)"]
-    QC -.-> FB["Errors returned to an earlier step"]
-    FB -.-> ST
-    class T,IN key
-    class ST core
-    class DP,QC accent
-    class HO detail
-    class OUT good
-    class FB muted
-```
+![Figure 1. The parts of one run of a workflow, from trigger to output, with the feedback that returns errors to an earlier step.](fig-A-workflow-run-anatomy.svg)
 
 A common mistake is to describe a workflow only by its transformations, the parts that appear on a productivity slide. The decisions, handoffs and checks are where most of the risk sits and where most of the waiting is hidden. An analysis that omits them will recommend changes to the most visible step, which is rarely the most valuable one.
 
@@ -128,30 +104,7 @@ The diagram below turns this finding into a decision flow for a single task. The
 
 **Figure 2.** A decision flow for a single task, showing why the frontier must be located before assistance is assumed to help.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-    A["A task that looks ordinary to a person"] ==> B("Is the task inside what the tool reliably does?")
-    B ==> C["Inside: assistance can improve speed and quality, if checked"]
-    B -.-> D["Outside: assistance can lower accuracy while sounding fluent"]
-    C ==> E("Can someone able to judge the output check it?")
-    D ==> F["Keep the task with a person, or use another method"]
-    E ==> G["Use, with a recorded check"]
-    E -.-> F
-    class A key
-    class B,E accent
-    class C detail
-    class D caution
-    class F muted
-    class G good
-```
+![Figure 2. A decision flow for a single task, showing why the frontier must be located before assistance is assumed to help.](fig-A-frontier-decision-flow.svg)
 
 > **Watch out:** the frontier is not visible in the output. A fluent wrong answer looks the same as a fluent right one. This is why the check, not the appearance of the output, determines whether a task is safe to hand over.
 
@@ -182,31 +135,7 @@ The layers are not compensatory. A workflow with excellent capability and willin
 
 **Figure 3.** The readiness layers for one workflow, and the gates that stop progress regardless of the other scores.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-    CAP["Capability (skill to do and to judge the work)"] ==> WIL["Willingness (desire to change and matched trust)"]
-    WIL ==> CON["Conditions (data, access, tools, policy, time)"]
-    CON ==> CHC["Change capacity (ability to absorb disruption)"]
-    G1("Gate: an owner accepts the output") ==> CHC
-    G2("Gate: no unmanaged regulatory or safety risk") ==> CHC
-    CHC ==> OUTR["Readiness judgement for one named workflow"]
-    G1 -.-> STOP["Stop: close the gate first"]
-    G2 -.-> STOP
-    class CAP key
-    class WIL,CON detail
-    class CHC accent
-    class G1,G2 caution
-    class OUTR good
-    class STOP muted
-```
+![Figure 3. The readiness layers for one workflow, and the gates that stop progress regardless of the other scores.](fig-A-readiness-layers-gates.svg)
 
 ### Evidence grades and measurement
 
@@ -216,26 +145,7 @@ The fifth framework concerns how strongly a claim about the work has been establ
 
 **Figure 4.** The evidence grades for a claim about a workflow, from assertion to independent verification.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-    AS["Asserted (someone says it is so)"] ==> DO["Documented (written down with a date)"]
-    DO ==> OB["Observed (seen in the work as it happens)"]
-    OB ==> ME["Measured (counted against a baseline)"]
-    ME ==> VE("Verified (checked independently and repeatable)")
-    class AS muted
-    class DO detail
-    class OB key
-    class ME accent
-    class VE good
-```
+![Figure 4. The evidence grades for a claim about a workflow, from assertion to independent verification.](fig-A-evidence-grades.svg)
 
 Measurement itself has a history of misuse. When a number becomes the thing people are judged by, their behaviour tends to bend towards the number and away from the purpose it was meant to serve. The point applies directly to workflow metrics.
 
@@ -253,33 +163,7 @@ Only then is it sensible to choose a candidate and test it, judged against the b
 
 **Figure 5.** The analytical loop by which an observation of the work becomes a tested change and a revised picture of the work.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-    O["Observe the work as it is done"] ==> B["Record a dated baseline"]
-    B ==> D["Trace dependencies and loops"]
-    D ==> C["Judge complexity and cascade risk"]
-    C ==> R["Assess readiness, gate by gate"]
-    R ==> P("Choose and test one candidate change")
-    P ==> M["Measure against the baseline"]
-    M -.-> O
-    M ==> V["Revise the picture of the work"]
-    V -.-> B
-    class O key
-    class B core
-    class D,C detail
-    class R accent
-    class P accent
-    class M good
-    class V muted
-```
+![Figure 5. The analytical loop by which an observation of the work becomes a tested change and a revised picture of the work.](fig-A-analytical-loop.svg)
 
 Several interactions deserve particular attention because they are where analyses most often go wrong.
 
@@ -382,26 +266,7 @@ Experienced practitioners tend to follow a few principles, whatever the tool.
 
 **Figure 6.** The four functions of the NIST AI Risk Management Framework, with GOVERN applying across the other three. The functions are not a strict sequence of stages.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-    GOV["GOVERN (policies, roles and accountability across all functions)"] -.-> MAP
-    GOV -.-> MEA["MEASURE (analyse and track the identified risks)"]
-    GOV -.-> MAN["MANAGE (allocate resources to mapped and measured risks)"]
-    MAP["MAP (context and risks of one specific AI system)"] ==> MEA
-    MEA ==> MAN
-    MAN -.-> MAP
-    class GOV core
-    class MAP key
-    class MEA,MAN detail
-```
+![Figure 6. The four functions of the NIST AI Risk Management Framework, with GOVERN applying across the other three. The functions are not a strict sequence of stages.](fig-A-nist-ai-rmf-functions.svg)
 
 - The framework is voluntary. It is a structure for thinking about risk and does not certify that any workflow is ready.
 - **EU AI Act, Article 4**, on AI literacy has applied since 2 February 2025. It requires providers and deployers of AI systems to take measures to ensure a sufficient level of AI literacy among their staff and others operating systems on their behalf. It does not guarantee any specific level for any individual, and what counts as sufficient depends on role and exposure.

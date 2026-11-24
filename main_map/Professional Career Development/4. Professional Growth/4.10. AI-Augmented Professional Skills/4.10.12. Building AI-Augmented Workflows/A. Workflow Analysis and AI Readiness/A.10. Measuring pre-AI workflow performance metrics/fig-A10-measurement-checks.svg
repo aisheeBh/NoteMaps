@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Checks that reveal measurement error before a baseline is accepted</title>
+  <desc>Raw timestamps from the system pass through three checks in order. Do start and stop events exist for every case? Do reopened cases keep their original identifier? Do hand-timed samples agree with the log? A no at any check sends the case to fix or exclude, and the rule is recorded; the fixed data return to the raw timestamps. If all three checks pass, the measurement is accepted for the baseline.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Raw data -->
+  <rect x="24" y="220" width="120" height="60" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="84" y="246" text-anchor="middle" font-size="15" fill="#111111">Raw timestamps</text>
+  <text x="84" y="268" text-anchor="middle" font-size="15" fill="#111111">from the system</text>
+  <line x1="144" y1="250" x2="190" y2="250" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+
+  <!-- Check 1 -->
+  <polygon points="212,205 332,205 352,250 332,295 212,295 192,250" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="272" y="236" text-anchor="middle" font-size="15" fill="#111111">Do start and stop</text>
+  <text x="272" y="254" text-anchor="middle" font-size="15" fill="#111111">events exist for</text>
+  <text x="272" y="272" text-anchor="middle" font-size="15" fill="#111111">every case?</text>
+  <line x1="352" y1="250" x2="398" y2="250" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <text x="375" y="242" text-anchor="middle" font-size="15" fill="#111111">yes</text>
+
+  <!-- Check 2 -->
+  <polygon points="420,205 540,205 560,250 540,295 420,295 400,250" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="480" y="236" text-anchor="middle" font-size="15" fill="#111111">Do reopened cases</text>
+  <text x="480" y="254" text-anchor="middle" font-size="15" fill="#111111">keep their original</text>
+  <text x="480" y="272" text-anchor="middle" font-size="15" fill="#111111">identifier?</text>
+  <line x1="560" y1="250" x2="606" y2="250" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <text x="583" y="242" text-anchor="middle" font-size="15" fill="#111111">yes</text>
+
+  <!-- Check 3 -->
+  <polygon points="628,205 748,205 768,250 748,295 628,295 608,250" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="688" y="236" text-anchor="middle" font-size="15" fill="#111111">Do hand-timed</text>
+  <text x="688" y="254" text-anchor="middle" font-size="15" fill="#111111">samples agree</text>
+  <text x="688" y="272" text-anchor="middle" font-size="15" fill="#111111">with the log?</text>
+  <line x1="768" y1="250" x2="814" y2="250" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <text x="791" y="242" text-anchor="middle" font-size="15" fill="#111111">yes</text>
+
+  <!-- Accepted -->
+  <rect x="816" y="220" width="120" height="60" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="876" y="244" text-anchor="middle" font-size="15" fill="#111111">Accepted</text>
+  <text x="876" y="266" text-anchor="middle" font-size="15" fill="#111111">for the baseline</text>
+
+  <!-- No paths to fix -->
+  <line x1="272" y1="295" x2="272" y2="335" stroke="#222222" stroke-width="1.5"/>
+  <text x="286" y="322" font-size="15" fill="#111111">no</text>
+  <line x1="480" y1="295" x2="480" y2="335" stroke="#222222" stroke-width="1.5"/>
+  <text x="494" y="322" font-size="15" fill="#111111">no</text>
+  <line x1="688" y1="295" x2="688" y2="335" stroke="#222222" stroke-width="1.5"/>
+  <text x="702" y="322" font-size="15" fill="#111111">no</text>
+  <line x1="272" y1="335" x2="688" y2="335" stroke="#222222" stroke-width="1.5"/>
+  <line x1="480" y1="335" x2="480" y2="366" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <rect x="380" y="368" width="200" height="56" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="480" y="392" text-anchor="middle" font-size="15" fill="#111111">Fix or exclude,</text>
+  <text x="480" y="414" text-anchor="middle" font-size="15" fill="#111111">and record the rule</text>
+
+  <!-- Fixed data return to raw timestamps -->
+  <polyline points="380,396 84,396 84,282" fill="none" stroke="#222222" stroke-width="1.5" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+</svg>

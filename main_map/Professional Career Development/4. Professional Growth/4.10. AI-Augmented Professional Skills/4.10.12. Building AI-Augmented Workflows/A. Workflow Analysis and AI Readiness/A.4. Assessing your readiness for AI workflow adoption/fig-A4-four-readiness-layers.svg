@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Four layers that together determine readiness for one AI workflow</title>
+<desc>Four layer groups sit side by side beneath a central box, Readiness for one AI workflow, and each sends a thick arrow up to it. Layer 1, capability, holds frame instructions and verify output. Layer 2, willingness, holds sees a concrete benefit and calibrated trust. Layer 3, conditions, holds approved tool and permitted data and time to learn. Layer 4, change capacity, holds workload headroom and named owner and support.</desc>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker>
+</defs>
+
+<!-- Central box -->
+<rect x="280" y="80" width="400" height="70" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+<text x="480" y="121" text-anchor="middle" font-size="20" font-weight="bold" fill="#FFFFFF">Readiness for one AI workflow</text>
+
+<!-- Layer 1: capability -->
+<rect x="50" y="200" width="200" height="216" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="150" y="228" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Layer 1</text>
+<text x="150" y="248" text-anchor="middle" font-size="15" fill="#111111">capability</text>
+<rect x="65" y="268" width="170" height="50" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="150" y="298" text-anchor="middle" font-size="15" fill="#111111">Frame instructions</text>
+<line x1="150" y1="318" x2="150" y2="346" stroke="#333333" stroke-width="1.5"/>
+<rect x="65" y="346" width="170" height="50" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="150" y="376" text-anchor="middle" font-size="15" fill="#111111">Verify output</text>
+
+<!-- Layer 2: willingness -->
+<rect x="270" y="200" width="200" height="216" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="370" y="228" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Layer 2</text>
+<text x="370" y="248" text-anchor="middle" font-size="15" fill="#111111">willingness</text>
+<rect x="285" y="268" width="170" height="50" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="370" y="289" text-anchor="middle" font-size="15" fill="#111111">Sees a concrete</text>
+<text x="370" y="309" text-anchor="middle" font-size="15" fill="#111111">benefit</text>
+<line x1="370" y1="318" x2="370" y2="346" stroke="#333333" stroke-width="1.5"/>
+<rect x="285" y="346" width="170" height="50" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="370" y="376" text-anchor="middle" font-size="15" fill="#111111">Calibrated trust</text>
+
+<!-- Layer 3: conditions -->
+<rect x="490" y="200" width="200" height="216" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="590" y="228" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Layer 3</text>
+<text x="590" y="248" text-anchor="middle" font-size="15" fill="#111111">conditions</text>
+<rect x="505" y="268" width="170" height="50" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="590" y="289" text-anchor="middle" font-size="15" fill="#111111">Approved tool and</text>
+<text x="590" y="309" text-anchor="middle" font-size="15" fill="#111111">permitted data</text>
+<line x1="590" y1="318" x2="590" y2="346" stroke="#333333" stroke-width="1.5"/>
+<rect x="505" y="346" width="170" height="50" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="590" y="376" text-anchor="middle" font-size="15" fill="#111111">Time to learn</text>
+
+<!-- Layer 4: change capacity -->
+<rect x="710" y="200" width="200" height="216" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="810" y="228" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Layer 4</text>
+<text x="810" y="248" text-anchor="middle" font-size="15" fill="#111111">change capacity</text>
+<rect x="725" y="268" width="170" height="50" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="810" y="298" text-anchor="middle" font-size="15" fill="#111111">Workload headroom</text>
+<line x1="810" y1="318" x2="810" y2="346" stroke="#333333" stroke-width="1.5"/>
+<rect x="725" y="346" width="170" height="50" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="810" y="366" text-anchor="middle" font-size="15" fill="#111111">Named owner and</text>
+<text x="810" y="386" text-anchor="middle" font-size="15" fill="#111111">support</text>
+
+<!-- Arrows from layers up to the central box -->
+<line x1="150" y1="200" x2="330" y2="152" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="370" y1="200" x2="430" y2="152" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="590" y1="200" x2="530" y2="152" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="810" y1="200" x2="630" y2="152" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Choosing automation or augmentation for one task</title>
+  <desc>A task with a verified output test can be handled by automation, where AI performs and a person audits a sample, or by augmentation, where the person decides and AI extends their work. Automation carries the risk of undetected error at scale; augmentation carries the risk of overreliance and skill erosion. Both are measured against unaided work as the enhancement outcome.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <g fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)">
+    <path d="M210 260 H250 V170 H290"/>
+    <path d="M210 260 H250 V350 H290"/>
+    <path d="M380 125 V95 H845 V220"/>
+    <path d="M380 395 V455 H845 V300"/>
+  </g>
+  <g fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arrow)">
+    <line x1="470" y1="170" x2="530" y2="170"/>
+    <line x1="470" y1="350" x2="530" y2="350"/>
+  </g>
+
+  <rect x="30" y="220" width="180" height="80" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="120" y="255" text-anchor="middle" font-size="15" fill="#FFFFFF">Task with a verified</text>
+  <text x="120" y="275" text-anchor="middle" font-size="15" fill="#FFFFFF">output test</text>
+
+  <rect x="290" y="125" width="180" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="380" y="155" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">AUTOMATION</text>
+  <text x="380" y="175" text-anchor="middle" font-size="15" fill="#111111">AI performs; person</text>
+  <text x="380" y="195" text-anchor="middle" font-size="15" fill="#111111">audits a sample</text>
+
+  <rect x="290" y="305" width="180" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="380" y="335" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">AUGMENTATION</text>
+  <text x="380" y="355" text-anchor="middle" font-size="15" fill="#111111">person decides; AI</text>
+  <text x="380" y="375" text-anchor="middle" font-size="15" fill="#111111">extends their work</text>
+
+  <rect x="530" y="140" width="200" height="60" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="630" y="165" text-anchor="middle" font-size="15" fill="#111111">Risk: undetected</text>
+  <text x="630" y="185" text-anchor="middle" font-size="15" fill="#111111">error at scale</text>
+
+  <rect x="530" y="320" width="200" height="60" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="630" y="345" text-anchor="middle" font-size="15" fill="#111111">Risk: overreliance</text>
+  <text x="630" y="365" text-anchor="middle" font-size="15" fill="#111111">and skill erosion</text>
+
+  <rect x="760" y="220" width="170" height="80" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="845" y="255" text-anchor="middle" font-size="15" fill="#111111">Enhancement measured</text>
+  <text x="845" y="275" text-anchor="middle" font-size="15" fill="#111111">against unaided work</text>
+</svg>

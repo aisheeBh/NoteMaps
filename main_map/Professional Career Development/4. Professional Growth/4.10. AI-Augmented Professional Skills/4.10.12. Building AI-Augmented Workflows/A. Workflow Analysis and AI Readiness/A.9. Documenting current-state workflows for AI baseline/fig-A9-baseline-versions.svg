@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>A baseline version as the fixed reference for later comparisons</title>
+  <desc>Baseline version 1.0 is signed and dated. An AI pilot is measured against version 1.0. If the workflow changes through policy, staffing or system change, a baseline version 1.1 is issued with conditions recorded anew. The report cites the version and the conditions used.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Version 1.0 -->
+  <rect x="40" y="225" width="210" height="60" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="145" y="251" text-anchor="middle" font-size="15" fill="#111111">Baseline version 1.0</text>
+  <text x="145" y="273" text-anchor="middle" font-size="15" fill="#111111">signed and dated</text>
+
+  <!-- Pilot -->
+  <line x1="250" y1="245" x2="338" y2="165" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <rect x="340" y="120" width="220" height="60" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="450" y="146" text-anchor="middle" font-size="15" fill="#111111">AI pilot measured</text>
+  <text x="450" y="168" text-anchor="middle" font-size="15" fill="#111111">against version 1.0</text>
+
+  <!-- Report -->
+  <line x1="560" y1="150" x2="638" y2="150" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <rect x="640" y="110" width="280" height="80" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="780" y="143" text-anchor="middle" font-size="15" fill="#111111">Report cites the version</text>
+  <text x="780" y="165" text-anchor="middle" font-size="15" fill="#111111">and the conditions used</text>
+
+  <!-- Workflow change -->
+  <line x1="250" y1="275" x2="338" y2="395" stroke="#222222" stroke-width="1.5" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+  <text x="285" y="340" text-anchor="end" font-size="15" fill="#111111">work changes</text>
+  <rect x="340" y="365" width="220" height="60" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="450" y="391" text-anchor="middle" font-size="15" fill="#111111">Workflow change</text>
+  <text x="450" y="413" text-anchor="middle" font-size="15" fill="#111111">policy, staffing or system</text>
+
+  <!-- Version 1.1 -->
+  <line x1="560" y1="395" x2="638" y2="395" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <rect x="640" y="355" width="280" height="80" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="780" y="388" text-anchor="middle" font-size="15" fill="#111111">Baseline version 1.1</text>
+  <text x="780" y="410" text-anchor="middle" font-size="15" fill="#111111">conditions recorded anew</text>
+</svg>

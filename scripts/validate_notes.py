@@ -189,14 +189,8 @@ def check_file(path, args):
     n_svg = len(IMG_RE.findall(prose))
     if not blocks and not n_svg:
         warns.append("no diagrams or figures")
-    for i, b in enumerate(blocks, 1):
-        first = b.strip().splitlines()[0] if b.strip() else ""
-        if not first.startswith("%%{init:"):
-            errs.append(f"Mermaid block {i}: first line must be the %%{{init ...}}%% header")
-        elif "'theme':'base'" not in first.replace(" ", "") and '"theme":"base"' not in first.replace(" ", ""):
-            errs.append(f"Mermaid block {i}: init must set theme base")
-        if re.search(r"^\s*pie\b", b, re.M):
-            errs.append(f"Mermaid block {i}: pie charts are not print-safe")
+    if blocks:
+        errs.append(f"{len(blocks)} Mermaid block(s): Mermaid is not allowed; every diagram must be a hand-drawn fig-*.svg")
 
     if re.search(r"https?://|www\.", prose):
         errs.append("contains a URL")
@@ -239,8 +233,6 @@ def check_file(path, args):
     if us:
         warns.append(f"American spellings: {', '.join(us[:12])}")
 
-    if args.mmdc and blocks:
-        run_mmdc(args.mmdc, blocks, errs)
     return kind, errs, warns
 
 

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The contextual inquiry cycle for pain points</title>
+  <desc>Observe real work in progress and ask about what happens. Interpret with a team by retelling the observation and recording individual insights. Confirm the reading with other people and with process data. Revise the working model and the pain-point statement, which can return to observation or lead to a shared understanding of the work.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <g fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)">
+    <line x1="380" y1="170" x2="580" y2="170"/>
+    <line x1="720" y1="220" x2="720" y2="300"/>
+    <line x1="580" y1="350" x2="380" y2="350"/>
+    <line x1="240" y1="400" x2="240" y2="440"/>
+  </g>
+  <line x1="240" y1="300" x2="240" y2="220" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+
+  <rect x="100" y="120" width="280" height="100" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="240" y="155" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">OBSERVE</text>
+  <text x="240" y="175" text-anchor="middle" font-size="15" fill="#111111">watch real work in progress</text>
+  <text x="240" y="195" text-anchor="middle" font-size="15" fill="#111111">and ask about what happens</text>
+
+  <rect x="580" y="120" width="280" height="100" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="720" y="155" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">INTERPRET</text>
+  <text x="720" y="175" text-anchor="middle" font-size="15" fill="#111111">team retells the observation</text>
+  <text x="720" y="195" text-anchor="middle" font-size="15" fill="#111111">and records individual insights</text>
+
+  <rect x="580" y="300" width="280" height="100" rx="6" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="720" y="335" text-anchor="middle" font-size="15" font-weight="bold" fill="#222222">CONFIRM</text>
+  <text x="720" y="355" text-anchor="middle" font-size="15" fill="#222222">check the reading with other</text>
+  <text x="720" y="375" text-anchor="middle" font-size="15" fill="#222222">people and with process data</text>
+
+  <rect x="100" y="300" width="280" height="100" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="240" y="335" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">REVISE</text>
+  <text x="240" y="355" text-anchor="middle" font-size="15" fill="#FFFFFF">change the working model</text>
+  <text x="240" y="375" text-anchor="middle" font-size="15" fill="#FFFFFF">and the pain-point statement</text>
+
+  <rect x="100" y="440" width="280" height="50" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="240" y="470" text-anchor="middle" font-size="15" fill="#111111">Shared understanding of the work</text>
+</svg>

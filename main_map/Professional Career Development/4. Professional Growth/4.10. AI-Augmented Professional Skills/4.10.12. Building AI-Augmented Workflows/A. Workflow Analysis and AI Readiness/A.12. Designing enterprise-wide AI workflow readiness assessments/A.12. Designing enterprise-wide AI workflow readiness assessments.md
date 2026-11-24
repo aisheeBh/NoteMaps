@@ -68,36 +68,7 @@ Each layer constrains the next. A workflow in an organisation without data gover
 
 **Figure 1.** The three layers of an enterprise assessment and what each contributes.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    subgraph ORG["Organisation layer: can the enterprise support AI?"]
-        O1["Governance and decision rights"]
-        O2["Data foundations"]
-        O3["Skills and capacity"]
-    end
-    subgraph PORT["Portfolio layer: where are the candidates?"]
-        P1["Workflow inventory"]
-        P2["Comparable profiles and triage"]
-    end
-    subgraph WF["Workflow layer: is this one ready?"]
-        W1["Baseline and metrics"]
-        W2["Complexity and risk profile"]
-        W3["Readiness score and gates"]
-    end
-    OUT["Decision for a specific AI role"]
-
-    ORG ==> PORT ==> WF ==> OUT
-
-    class O1,O2,O3,P1,P2,W1,W2 detail
-    class W3 key
-    class OUT good
-```
+![Figure 1. The three layers of an enterprise assessment and what each contributes.](fig-A12-assessment-layers.svg)
 
 ### Roles
 
@@ -163,33 +134,7 @@ Criteria are combined in two ways. A **weighted score** averages the criteria ac
 
 **Figure 2.** The stages of an enterprise assessment, from scope to decision.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    S1["Name the decisions<br/>and the sponsor"]
-    S2["Define scope, unit<br/>and sampling plan"]
-    S3["Build inventory<br/>and triage workflows"]
-    S4["Collect graded evidence<br/>for each criterion"]
-    S5["Calibrate assessors<br/>on shared workflows"]
-    S6["Score with anchored rubric<br/>and apply gates"]
-    S7["Independent challenge<br/>of scores"]
-    S8["Decision recorded<br/>with its evidence"]
-
-    S1 ==> S2 ==> S3 ==> S4 ==> S5 ==> S6 ==> S7 ==> S8
-
-    class S1 core
-    class S2,S3 key
-    class S4,S5,S6 detail
-    class S7 accent
-    class S8 good
-```
+![Figure 2. The stages of an enterprise assessment, from scope to decision.](fig-A12-assessment-stages.svg)
 
 ---
 
@@ -210,39 +155,7 @@ The challenge function reviews the scores with the evidence grades beside them. 
 
 **Figure 3.** How a score passes through challenge before a decision is recorded.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    C1["Score and evidence grade<br/>submitted"]
-    C2{"Is evidence at least observed<br/>for scores above the midpoint?"}
-    C3{"Is the workflow high-risk<br/>or subject to a gate?"}
-    R1["Return score with a<br/>request for evidence"]
-    C4["Specialist review<br/>required"]
-    C5["Challenge panel reviews<br/>and records reasons"]
-    D["Decision recorded<br/>with challenge notes"]
-
-    C1 ==> C2
-    C2 -- "no" --> R1
-    C2 == "yes" ==> C3
-    C3 -- "yes" --> C4
-    C3 -- "no" --> C5
-    R1 -.-> C1
-    C4 ==> D
-    C5 ==> D
-
-    class C1 key
-    class C2,C3 accent
-    class R1 caution
-    class C4,C5 detail
-    class D good
-```
+![Figure 3. How a score passes through challenge before a decision is recorded.](fig-A12-challenge-flow.svg)
 
 ---
 
@@ -258,37 +171,7 @@ The assessment must be run as a governed process, with records that can be inspe
 
 **Figure 4.** Portfolio decision flow from scored workflows to pilot, remediation or deferral.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    G{"Any gate failed?"}
-    W{"Weighted score and<br/>evidence grade adequate?"}
-    B{"Dominant weakness<br/>remediable in one cycle?"}
-    P["Pilot with guardrails<br/>and named owner"]
-    R["Remediate the weakest<br/>criterion, then re-assess"]
-    D["Defer, and record<br/>the reason"]
-    X["Stop or redesign;<br/>escalate to sponsor"]
-
-    G -- "yes" --> X
-    G -- "no" --> W
-    W -- "yes" --> P
-    W -- "no" --> B
-    B -- "yes" --> R
-    B -- "no" --> D
-
-    class G,W,B key
-    class P good
-    class R accent
-    class D detail
-    class X caution
-```
+![Figure 4. Portfolio decision flow from scored workflows to pilot, remediation or deferral.](fig-A12-portfolio-decisions.svg)
 
 ---
 
@@ -332,37 +215,7 @@ The assessment's central claim is that high scores predict successful pilots and
 
 **Figure 5.** Back-testing the assessment against pilot outcomes.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    P["Scores and predicted<br/>outcomes recorded"]
-    O["Pilot run against<br/>agreed baseline"]
-    C{"Did high scores predict<br/>better outcomes?"}
-    K["Rubric anchors<br/>are validated"]
-    V["Revise anchors or<br/>weights, with reasons"]
-    N["Next assessment cycle<br/>uses revised rubric"]
-
-    P ==> O ==> C
-    C == "yes" ==> K
-    C -- "no" --> V
-    K ==> N
-    V ==> N
-    N -.-> P
-
-    class P key
-    class O detail
-    class C accent
-    class K good
-    class V caution
-    class N core
-```
+![Figure 5. Back-testing the assessment against pilot outcomes.](fig-A12-back-test.svg)
 
 ---
 

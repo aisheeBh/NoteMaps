@@ -80,38 +80,7 @@ Each method has a trade-off between simplicity and fidelity to the decision.
 
 **Figure 1.** From the full list of candidate workflows to a short list of pilots.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    L["Long list of candidate workflows"]
-    G1{"Pass minimum gates?<br/>measurable value, data access,<br/>reversible if it fails"}
-    X1["Set aside or revisit<br/>after prerequisites"]
-    S["Score independently by<br/>doers, checkers and sponsors"]
-    R["Rank by agreed method<br/>and examine disagreements"]
-    P["Short list with stated<br/>reasons for each choice"]
-    Q{"Portfolio balanced?<br/>quick wins, bets and learning"}
-    F["Pilot portfolio of two or three"]
-
-    L ==> G1
-    G1 == "yes" ==> S
-    G1 -- "no" --> X1
-    S ==> R ==> P ==> Q
-    Q == "yes" ==> F
-    Q -- "no" --> P
-
-    class L detail
-    class G1,Q key
-    class S,R core
-    class P good
-    class F good
-    class X1 caution
-```
+![Figure 1. From the full list of candidate workflows to a short list of pilots.](fig-A8-shortlist-funnel.svg)
 
 ---
 
@@ -164,21 +133,7 @@ A team scores four candidates with the RICE formula. Reach is measured as cases 
 
 **Figure 2.** The four candidates placed by value and ease of verification (schematic placement; illustrative).
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-quadrantChart
-    title Candidates by expected value and feasibility
-    x-axis Hard to pilot --> Easy to pilot
-    y-axis Low expected value --> High expected value
-    quadrant-1 Pilot first
-    quadrant-2 Estimate or bound before piloting
-    quadrant-3 Defer
-    quadrant-4 Pilot as a cheap test
-    Invoice matching: [0.82, 0.58]
-    Client call summaries: [0.42, 0.74]
-    Board commentary: [0.20, 0.86]
-    Policy updates: [0.78, 0.22]
-```
+![Figure 2. The four candidates placed by value and ease of verification (schematic placement; illustrative).](fig-A8-value-feasibility-quadrant.svg)
 
 ---
 
@@ -197,40 +152,7 @@ A pilot is a small experiment in a real workflow. Its design determines whether 
 
 **Figure 3.** The stages of a pilot, with decision points that allow it to stop, extend or scale.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    B["Baseline measured<br/>before any change"]
-    T["Trial with bounded scope<br/>and checked outputs"]
-    D1{"Checkpoint:<br/>kill criterion met?"}
-    E["Evaluate against<br/>success criteria"]
-    D2{"Success criteria<br/>met after the period?"}
-    SC["Scale in stages<br/>with monitoring"]
-    EX["Extend or redesign<br/>for a second trial"]
-    ST["Stop and record<br/>what was learned"]
-
-    B ==> T ==> D1
-    D1 -- "no" --> E
-    D1 -- "yes" --> ST
-    E ==> D2
-    D2 == "yes" ==> SC
-    D2 -- "partly" --> EX
-    D2 -- "no" --> ST
-
-    class B key
-    class T core
-    class D1,D2 accent
-    class E key
-    class SC good
-    class EX accent
-    class ST caution
-```
+![Figure 3. The stages of a pilot, with decision points that allow it to stop, extend or scale.](fig-A8-pilot-stages.svg)
 
 > **Key point:** a pilot that cannot be stopped is not a pilot. Agree the stopping rule before the trial starts, and honour it.
 
@@ -249,34 +171,7 @@ A successful pilot does not guarantee a successful rollout. The conditions of th
 
 **Figure 4.** The conditions of a pilot compared with the conditions of a full rollout.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    subgraph PIL["Pilot conditions"]
-        P1["Motivated, selected team"]
-        P2["Close attention<br/>from the project"]
-        P3["Bounded scope<br/>and clean data"]
-    end
-    subgraph ROLL["Full rollout conditions"]
-        R1["Whole workforce,<br/>including sceptics"]
-        R2["Routine attention<br/>and competing priorities"]
-        R3["Legacy systems,<br/>mixed data, other teams"]
-        R4["Permanent owner<br/>and budget needed"]
-    end
-    P1 -.-> R1
-    P2 -.-> R2
-    P3 -.-> R3
-    P3 -.-> R4
-
-    class P1,P2,P3 key
-    class R1,R2 detail
-    class R3,R4 caution
-```
+![Figure 4. The conditions of a pilot compared with the conditions of a full rollout.](fig-A8-pilot-vs-rollout.svg)
 
 > **Caution (contested):** a 2025 report attributed to MIT researchers, as described in secondary coverage, claimed that most enterprise generative-AI pilots produced no measurable return. Its method and sample have been questioned, so treat the claim as unverified.
 
@@ -299,42 +194,7 @@ A portfolio made only of quick wins teaches little about difficult workflows. A 
 
 **Figure 5.** The three types of pilot in a portfolio, with the return each offers and the risk each carries.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    PF["Pilot portfolio<br/>two or three pilots"]
-    QW["Quick win<br/>low effort, short time<br/>to a result"]
-    SB["Strategic bet<br/>high effort, large possible value"]
-    LP["Learning pilot<br/>chosen for what it teaches"]
-    RQ["Return: confidence and<br/>proof of feasibility"]
-    RS["Return: potentially large<br/>change in how work runs"]
-    RL["Return: method and skills<br/>for later pilots"]
-    RK1["Risk: teaches little<br/>about hard workflows"]
-    RK2["Risk: expensive failure<br/>with no visible gain"]
-    RK3["Risk: result is modest<br/>and must be used"]
-
-    PF ==> QW
-    PF ==> SB
-    PF ==> LP
-    QW -.-> RQ
-    SB -.-> RS
-    LP -.-> RL
-    QW -.-> RK1
-    SB -.-> RK2
-    LP -.-> RK3
-
-    class PF core
-    class QW,SB,LP key
-    class RQ,RL good
-    class RS accent
-    class RK1,RK2,RK3 caution
-```
+![Figure 5. The three types of pilot in a portfolio, with the return each offers and the risk each carries.](fig-A8-pilot-portfolio.svg)
 
 ---
 

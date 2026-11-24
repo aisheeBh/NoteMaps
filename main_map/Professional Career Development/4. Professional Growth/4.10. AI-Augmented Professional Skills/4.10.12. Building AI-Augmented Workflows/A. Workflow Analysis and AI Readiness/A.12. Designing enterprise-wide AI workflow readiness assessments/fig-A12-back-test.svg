@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Back-testing the assessment against pilot outcomes</title>
+  <desc>Scores and predicted outcomes are recorded, then a pilot is run against the agreed baseline. The question: did high scores predict better outcomes? If yes, the rubric anchors are validated. If no, the anchors or weights are revised, with reasons. Either route leads to the next assessment cycle, which uses the revised rubric and returns to the recording step.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Recorded predictions -->
+  <rect x="20" y="230" width="160" height="80" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="100" y="262" text-anchor="middle" font-size="15" fill="#111111">Scores and predicted</text>
+  <text x="100" y="284" text-anchor="middle" font-size="15" fill="#111111">outcomes recorded</text>
+  <line x1="180" y1="270" x2="218" y2="270" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+
+  <!-- Pilot -->
+  <rect x="220" y="240" width="150" height="60" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="295" y="266" text-anchor="middle" font-size="15" fill="#111111">Pilot run against</text>
+  <text x="295" y="288" text-anchor="middle" font-size="15" fill="#111111">agreed baseline</text>
+  <line x1="370" y1="270" x2="408" y2="270" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+
+  <!-- Question -->
+  <polygon points="520,200 630,270 520,340 410,270" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="520" y="262" text-anchor="middle" font-size="15" fill="#111111">Did high scores predict</text>
+  <text x="520" y="284" text-anchor="middle" font-size="15" fill="#111111">better outcomes?</text>
+
+  <!-- Yes: validated -->
+  <polyline points="520,200 520,110 638,110" fill="none" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <text x="532" y="160" font-size="15" fill="#111111">yes</text>
+  <rect x="640" y="80" width="200" height="60" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="740" y="106" text-anchor="middle" font-size="15" fill="#111111">Rubric anchors</text>
+  <text x="740" y="128" text-anchor="middle" font-size="15" fill="#111111">are validated</text>
+
+  <!-- No: revise -->
+  <polyline points="520,340 520,410 638,410" fill="none" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="532" y="380" font-size="15" fill="#111111">no</text>
+  <rect x="640" y="380" width="200" height="60" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="740" y="406" text-anchor="middle" font-size="15" fill="#111111">Revise anchors or</text>
+  <text x="740" y="428" text-anchor="middle" font-size="15" fill="#111111">weights, with reasons</text>
+
+  <!-- Next cycle -->
+  <line x1="740" y1="140" x2="740" y2="238" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="740" y1="380" x2="740" y2="302" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <rect x="640" y="240" width="200" height="60" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="740" y="266" text-anchor="middle" font-size="15" fill="#111111">Next assessment cycle</text>
+  <text x="740" y="288" text-anchor="middle" font-size="15" fill="#111111">uses revised rubric</text>
+
+  <!-- Repeat loop back to recording -->
+  <polyline points="840,270 870,270 870,490 100,490 100,312" fill="none" stroke="#222222" stroke-width="1.5" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+</svg>

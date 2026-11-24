@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>From raw observations to rated pain points</title>
+  <desc>Six steps in order. Capture observations with their source; cluster similar observations; name who, when, what and the effect; rate frequency, severity, reach and cost; test against data and a second observer; retain rare but severe pains. The steps run left to right on the first row and right to left on the second row.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <g fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)">
+    <line x1="290" y1="190" x2="360" y2="190"/>
+    <line x1="600" y1="190" x2="670" y2="190"/>
+    <line x1="790" y1="230" x2="790" y2="350"/>
+    <line x1="670" y1="390" x2="600" y2="390"/>
+    <line x1="360" y1="390" x2="290" y2="390"/>
+  </g>
+
+  <rect x="50" y="150" width="240" height="80" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="170" y="185" text-anchor="middle" font-size="15" fill="#111111">1. Capture</text>
+  <text x="170" y="205" text-anchor="middle" font-size="15" fill="#111111">observations with source</text>
+
+  <rect x="360" y="150" width="240" height="80" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480" y="185" text-anchor="middle" font-size="15" fill="#111111">2. Cluster</text>
+  <text x="480" y="205" text-anchor="middle" font-size="15" fill="#111111">similar observations</text>
+
+  <rect x="670" y="150" width="240" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="790" y="185" text-anchor="middle" font-size="15" fill="#111111">3. Name</text>
+  <text x="790" y="205" text-anchor="middle" font-size="15" fill="#111111">who, when, what, effect</text>
+
+  <rect x="670" y="350" width="240" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="790" y="375" text-anchor="middle" font-size="15" fill="#111111">4. Rate</text>
+  <text x="790" y="395" text-anchor="middle" font-size="15" fill="#111111">frequency, severity,</text>
+  <text x="790" y="415" text-anchor="middle" font-size="15" fill="#111111">reach, cost</text>
+
+  <rect x="360" y="350" width="240" height="80" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="480" y="375" text-anchor="middle" font-size="15" fill="#111111">5. Test</text>
+  <text x="480" y="395" text-anchor="middle" font-size="15" fill="#111111">against data and a</text>
+  <text x="480" y="415" text-anchor="middle" font-size="15" fill="#111111">second observer</text>
+
+  <rect x="50" y="350" width="240" height="80" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="170" y="380" text-anchor="middle" font-size="15" fill="#111111">6. Retain</text>
+  <text x="170" y="400" text-anchor="middle" font-size="15" fill="#111111">rare but severe pains</text>
+</svg>

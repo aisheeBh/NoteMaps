@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>From a complaint to a changeable cause</title>
+  <desc>A symptom, approvals take forever, leads to asking what the person does or waits for next, and then what that waiting is for. The cause may be a rule, system, skill or missing information. The cause is observed in several typical cases, and the confirmed and rated pain point follows. A wish for a tool to approve faster is a claim to test before adopting it, linked to the waiting step and to the observation.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <g fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)">
+    <line x1="210" y1="150" x2="265" y2="150"/>
+    <line x1="435" y1="150" x2="490" y2="150"/>
+    <line x1="660" y1="150" x2="740" y2="150"/>
+    <line x1="825" y1="190" x2="825" y2="300"/>
+    <line x1="825" y1="360" x2="825" y2="430"/>
+  </g>
+  <g fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arrow)">
+    <line x1="575" y1="295" x2="575" y2="190"/>
+    <line x1="660" y1="318" x2="740" y2="318"/>
+  </g>
+  <text x="700" y="340" text-anchor="middle" font-size="14" fill="#111111">test before</text>
+  <text x="700" y="356" text-anchor="middle" font-size="14" fill="#111111">adopting</text>
+
+  <rect x="40" y="110" width="170" height="80" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="125" y="135" text-anchor="middle" font-size="14" fill="#111111">Symptom</text>
+  <text x="125" y="155" text-anchor="middle" font-size="14" fill="#111111">approvals take</text>
+  <text x="125" y="175" text-anchor="middle" font-size="14" fill="#111111">forever</text>
+
+  <rect x="265" y="110" width="170" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="350" y="145" text-anchor="middle" font-size="14" fill="#111111">What does the person</text>
+  <text x="350" y="165" text-anchor="middle" font-size="14" fill="#111111">do or wait for next?</text>
+
+  <rect x="490" y="110" width="170" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="575" y="145" text-anchor="middle" font-size="14" fill="#111111">What is that</text>
+  <text x="575" y="165" text-anchor="middle" font-size="14" fill="#111111">waiting for?</text>
+
+  <rect x="740" y="110" width="170" height="80" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="825" y="135" text-anchor="middle" font-size="14" fill="#FFFFFF">Cause</text>
+  <text x="825" y="155" text-anchor="middle" font-size="14" fill="#FFFFFF">a rule, system, skill</text>
+  <text x="825" y="175" text-anchor="middle" font-size="14" fill="#FFFFFF">or missing information</text>
+
+  <rect x="490" y="295" width="170" height="70" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="575" y="315" text-anchor="middle" font-size="14" fill="#111111">Wish</text>
+  <text x="575" y="335" text-anchor="middle" font-size="14" fill="#111111">a tool to approve</text>
+  <text x="575" y="355" text-anchor="middle" font-size="14" fill="#111111">faster</text>
+
+  <rect x="740" y="300" width="170" height="60" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="825" y="325" text-anchor="middle" font-size="14" fill="#111111">Observed in several</text>
+  <text x="825" y="345" text-anchor="middle" font-size="14" fill="#111111">typical cases</text>
+
+  <rect x="740" y="430" width="170" height="60" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="825" y="455" text-anchor="middle" font-size="14" fill="#111111">Pain point</text>
+  <text x="825" y="475" text-anchor="middle" font-size="14" fill="#111111">confirmed and rated</text>
+</svg>

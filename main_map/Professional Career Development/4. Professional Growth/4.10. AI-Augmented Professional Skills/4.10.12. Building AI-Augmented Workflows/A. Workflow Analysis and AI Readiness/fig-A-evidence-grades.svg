@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Evidence grades for a claim about a workflow, from assertion to verification</title>
+  <desc>Five grades in a single top-to-bottom sequence: Asserted, Documented, Observed, Measured and Verified. Each grade is stronger than the one above it, from someone saying it is so to a repeatable independent check.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <text x="40" y="92" text-anchor="start" font-size="14" fill="#111111">Weaker evidence</text>
+  <text x="40" y="470" text-anchor="start" font-size="14" fill="#111111">Stronger evidence</text>
+
+  <!-- Grade 1: Asserted -->
+  <rect x="270" y="56" width="420" height="62" rx="6" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="480" y="82" text-anchor="middle" font-size="16" font-weight="bold" fill="#222222">Asserted</text>
+  <text x="480" y="102" text-anchor="middle" font-size="14" fill="#222222">(someone says it is so)</text>
+
+  <!-- Grade 2: Documented -->
+  <rect x="270" y="148" width="420" height="62" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480" y="174" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Documented</text>
+  <text x="480" y="194" text-anchor="middle" font-size="14" fill="#111111">(written down with a date)</text>
+
+  <!-- Grade 3: Observed -->
+  <rect x="270" y="240" width="420" height="62" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="266" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Observed</text>
+  <text x="480" y="286" text-anchor="middle" font-size="14" fill="#111111">(seen in the work as it happens)</text>
+
+  <!-- Grade 4: Measured -->
+  <rect x="270" y="332" width="420" height="62" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="480" y="358" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Measured</text>
+  <text x="480" y="378" text-anchor="middle" font-size="14" fill="#111111">(counted against a baseline)</text>
+
+  <!-- Grade 5: Verified -->
+  <rect x="270" y="424" width="420" height="62" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="480" y="450" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Verified</text>
+  <text x="480" y="470" text-anchor="middle" font-size="14" fill="#111111">(checked independently and repeatable)</text>
+
+  <!-- Main path -->
+  <line x1="480" y1="118" x2="480" y2="148" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="480" y1="210" x2="480" y2="240" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="480" y1="302" x2="480" y2="332" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="480" y1="394" x2="480" y2="424" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+</svg>

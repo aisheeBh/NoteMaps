@@ -98,6 +98,8 @@ or *"… fill in the Working Memory subtopic"*.
    (`fig-*.svg`) inside the folder of the note that uses them.
 7. **Never run a clean rebuild of `main_map/`** — notes have content.
    `python scripts/build_tree_map.py` on its own is additive and safe.
+8. **No Mermaid, anywhere.** Every diagram is a hand-drawn SVG `fig-*.svg` in
+   the note's own folder (§8). Never write a ```mermaid block.
 
 ---
 
@@ -119,7 +121,7 @@ What to copy from them:
   Glossary.
 - Boxes, study cards, mnemonics, worked examples and case studies in the forms
   shown in §6.
-- 5–8 numbered figures, mixing Mermaid diagrams and SVG figures.
+- 5–8 numbered figures, all hand-drawn SVG (no Mermaid anywhere).
 - Closing sections: Summary → Self-Check → Answer Key → Glossary.
 
 ---
@@ -135,8 +137,8 @@ NoteMaps/
 │     <node>/<child>/...              child nodes
 ├── research_archive/           <- earlier drafts and verified findings: reuse facts, never the style
 ├── scripts/find_node.py        <- locate nodes, see siblings/children/status, list empty notes
-├── scripts/validate_notes.py   <- check written notes (--render also draws every Mermaid diagram)
-├── tools/                      <- Mermaid CLI + headless browser (run `npm install` here once)
+├── scripts/validate_notes.py   <- check written notes (flags any Mermaid as an error)
+├── tools/                      <- SVG preview tool (run `npm install` here once)
 │     svg_preview.mjs                 render an SVG to PNG (optionally greyscale) for inspection
 └── skills/notemap-content/     <- this file
 ```
@@ -322,7 +324,7 @@ with the Glossary last.
   Organization).
 - Examples from everyday life **and** professional work (software, data,
   consulting, management, finance, healthcare, sales, law, design).
-- No emoji. No HTML except `<br/>` inside Mermaid labels. No `<details>`.
+- No emoji. No HTML. No `<details>`.
 - One H1 (the real title); then H2 and H3; never skip a level.
 
 ---
@@ -344,50 +346,38 @@ a numbered caption about its **content** directly above it:
   lines mean…", "readable in black and white"). The conventions below are
   instructions for you; design so the meaning is clear from the labels.
 
-### 8.1 Mermaid — print-safe palette
+### 8.1 Print-safe palette for every diagram
 
-Every diagram must stay readable when printed in black and white: meaning is
-carried by **labels, shape, border style and position**; colour only
-reinforces. Start every diagram with this exact init line and the classes it
-uses:
+Every diagram is a hand-drawn SVG. **Mermaid is not used anywhere** (no
+`mermaid` code blocks, in any note, in any map). Every diagram must stay
+readable when printed in black and white: meaning is carried by **labels,
+shape, border style and position**; colour only reinforces. Use these fills
+and strokes in every SVG (the same palette as before, now as SVG attributes):
 
-````markdown
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-```
-````
+| Role | Fill | Stroke | Text | Grey-scale signature | Typical use |
+|---|---|---|---|---|---|
+| `core` | `#1F3B5C` | `#000000`, 3px solid | `#FFFFFF` | dark fill, thick border | the central concept |
+| `key` | `#BCD5EE` | `#1F3B5C`, 2px solid | `#000000` | light-mid fill, solid border | main components |
+| `detail` | `#FFFFFF` | `#333333`, 1.5px solid | `#000000` | white, thin border | details, examples |
+| `accent` | `#FFE6A8` | `#7A5200`, 2px, dash `8 4` | `#000000` | very light, long dash | techniques, highlights |
+| `good` | `#D3ECD3` | `#1E5E24`, 3px solid | `#000000` | very light, thick solid border | outcomes, correct practice |
+| `caution` | `#F6CACA` | `#8B0000`, 2.5px, dash `3 3` | `#000000` | light, dotted border | risks, errors (say so in the label) |
+| `muted` | `#E6E6E6` | `#666666`, 1px, dash `2 4` | `#222222` | grey, sparse dots | background, optional |
 
-| Class | Grey-scale signature | Typical use |
-|---|---|---|
-| `core` | dark fill, white text, thick border | the central concept |
-| `key` | light-mid fill, solid border | main components |
-| `detail` | white, thin border | details, examples |
-| `accent` | very light, long-dash border | techniques, highlights |
-| `good` | very light, thick solid border | outcomes, correct practice |
-| `caution` | light, dotted border | risks, errors (say so in the label) |
-| `muted` | grey, sparse dots | background, optional |
-
-- **Edges:** `==>` main path; `-->` leads to; `-.->` influence or feedback;
-  label non-obvious edges (`A -- "causes" --> B`).
-- **Layout:** ≤ 15 nodes; prefer `flowchart TD`; labels ≤ ~6 words per line
-  (`<br/>` to break); `subgraph`s with titles for groups.
-- **Allowed types:** `flowchart`, `sequenceDiagram`, `stateDiagram-v2`,
-  `quadrantChart` (alternate `#FFFFFF`/`#F2F2F2` quadrant fills, black points),
-  `timeline` and `mindmap` (set `cScale0`… to the light tints and
-  `cScaleLabel0`… to `#000000`). **Never `pie`.** Avoid `gitGraph`,
-  `xychart-beta`, `block-beta`.
-- **Syntax safety:** alphanumeric node ids (never `end`, `graph`, `style`,
-  `class`); quote every label `N1["Text (detail)"]`; no `"`, `;`, `{}`, `[]` or
-  raw `<` `>` inside labels; apply classes with `class N1,N2 key`; keep the
-  init on one line.
+- **Connectors:** a solid thick arrow for the main path; a plain arrow for
+  "leads to"; a dashed arrow for influence or feedback. Label every
+  non-obvious connector with real text.
+- **Layout:** no more than about 15 shapes per diagram; labels of about six
+  words per line at most; group related shapes inside a titled box with a
+  visible border.
+- **Diagram kinds:** flowcharts, sequences, state machines, quadrant (2×2)
+  charts, timelines and mind maps are all drawn as SVG. Never `pie`.
+- **Canvas and text:** `viewBox="0 0 960 540"` (or up to `0 0 960 720`),
+  Arial, body text at least 14px, headings 20–24px, fill `#111111`.
+- **Syntax safety in the SVG:** escape `&` as `&amp;`, `<` as `&lt;`; no
+  `<foreignObject>`, `<script>`, external images, fonts or `@import`.
+  Each label is a real `<text>` element, placed deliberately and never
+  overlapping another shape.
 
 ### 8.2 SVG figures
 
@@ -466,16 +456,15 @@ becomes indistinguishable in grey. Re-render after every fix.
 python scripts/validate_notes.py "<note path or folder>" --render
 ```
 
-- `--render` draws every Mermaid diagram with `tools/` (needs the one-time
-  `npm install`); without it only the structural checks run. A custom Mermaid
-  CLI can be passed with `--mmdc <path>`.
+- Any ```mermaid block is an error: every diagram must be a hand-drawn
+  `fig-*.svg`. `--render` is accepted for compatibility and changes nothing.
 - On a folder it checks every **written** note beneath it and skips empty ones.
 - **Errors (must fix):** missing or out-of-order closing sections; H1 not
   starting with the label; note not in its own folder; meta-language (levels,
   ladders, badges, "this note", map talk, print or diagram-convention talk,
   cross-references, look-it-up pointers); URLs, wikilinks, note links;
-  checklists; references/sources/myths sections; `<details>`; emoji; Mermaid
-  without the init header or using `pie`; missing, malformed or non-white SVGs;
+  checklists; references/sources/myths sections; `<details>`; emoji; any
+  Mermaid block; missing, malformed or non-white SVGs;
   non-sequential figure numbers; diagrams that fail to render.
 - **Warnings (fix unless there is a real reason):** paragraphs over 90 words;
   less than 60% structured lines; too many table rows relative to bullets;

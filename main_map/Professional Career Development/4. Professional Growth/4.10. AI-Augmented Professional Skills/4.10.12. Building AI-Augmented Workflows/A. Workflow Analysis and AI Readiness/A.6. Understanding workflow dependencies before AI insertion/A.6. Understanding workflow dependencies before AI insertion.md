@@ -31,33 +31,7 @@ The organisation theorist James D. Thompson (1967) described three forms of inte
 
 **Figure 1.** Three forms of dependency that AI insertion can disturb.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    subgraph POOL["Pooled: shared resource"]
-        D["Shared customer<br/>database"]
-        P1["Analyst A"]
-        P2["Analyst B"]
-        D --- P1
-        D --- P2
-    end
-    subgraph SEQ["Sequential: hand-off chain"]
-        S1["Draft"] ==> S2["Review"] ==> S3["Approve"]
-    end
-    subgraph RECIP["Reciprocal: back and forth"]
-        R1["Designer"] ==> R2["Engineer"]
-        R2 -.-> R1
-    end
-
-    class D core
-    class P1,P2,S1,S2,S3,R1,R2 key
-    class D,R1 accent
-```
+![Figure 1. Three forms of dependency that AI insertion can disturb.](fig-A6-dependency-forms.svg)
 
 ---
 
@@ -118,35 +92,7 @@ An AI step has three kinds of links to the rest of the workflow.
 
 **Figure 2.** Upstream, downstream and feedback links around an AI step.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    U1["Upstream: requests,<br/>data extracts, notes"]
-    AI["AI step<br/>drafts or classifies"]
-    D1["Downstream: approval<br/>by a named authority"]
-    D2["Downstream: import into<br/>a system with fixed format"]
-    D3["Downstream: client<br/>receives the result"]
-    F["Feedback: reviewer corrections<br/>become future prompts"]
-
-    U1 ==> AI
-    AI ==> D1
-    D1 ==> D2
-    D2 ==> D3
-    AI -. "outputs reshape demand" .-> U1
-    D1 -.-> F
-    F -.-> AI
-
-    class AI core
-    class U1,D1,D2 key
-    class D3 good
-    class F caution
-```
+![Figure 2. Upstream, downstream and feedback links around an AI step.](fig-A6-upstream-downstream.svg)
 
 ### Bottlenecks move when a step speeds up
 
@@ -159,29 +105,7 @@ flowchart TD
 
 **Figure 3.** A faster step moves the bottleneck to the step that cannot absorb the extra output.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    subgraph BEFORE["Before AI: drafting is the slow link"]
-        B1["Drafting<br/>5 days"] ==> B2["Pricing approval<br/>3 days"]
-    end
-    subgraph AFTER["After AI: approval becomes the constraint"]
-        A1["Drafting<br/>2 days"] ==> A2["Pricing approval<br/>3 days, unchanged"]
-        A2 -.-> Q["Queue of finished<br/>drafts grows"]
-    end
-
-    class B1 key
-    class B2 core
-    class A1 good
-    class A2 caution
-    class Q muted
-```
+![Figure 3. A faster step moves the bottleneck to the step that cannot absorb the extra output.](fig-A6-bottleneck-shift.svg)
 
 *Illustrative figures.*
 
@@ -257,33 +181,7 @@ Dependencies show up as waiting. Work that sits between two steps is the physica
 
 **Figure 4.** The invoice approval chain, with the proposed AI insertion point.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    R["Receipt of<br/>supplier invoice"]
-    M["Matching to<br/>purchase order"]
-    T["Term checking<br/>against contract"]
-    A["Budget holder<br/>approval"]
-    P["Weekly payment run"]
-    SUP["Supplier:<br/>rejected invoices return"]
-
-    R ==> M ==> T ==> A ==> P
-    A -.-> SUP
-    SUP -.-> R
-    M -. "AI insertion point" .-> AI["AI match with<br/>weekly sample check"]
-
-    class M core
-    class AI accent
-    class R,T,A key
-    class P good
-    class SUP caution
-```
+![Figure 4. The invoice approval chain, with the proposed AI insertion point.](fig-A6-invoice-approval-chain.svg)
 
 ---
 
@@ -360,32 +258,7 @@ The same AI step can be placed at several points in a chain, and each placement 
 
 **Figure 5.** Testing a workflow before insertion: trace, question, mark, measure, decide and agree a rollback.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    S1["1. Trace one real case<br/>from trigger to completion"]
-    S2["2. Ask what breaks at<br/>each missing or late input"]
-    S3["3. Mark reciprocal loops<br/>and feedback paths"]
-    S4{"4. Can the receiving step<br/>absorb the extra output?"}
-    S5["5. Choose an insertion point<br/>with a checkpoint"]
-    S6["6. Agree the rollback trigger<br/>and responsible person"]
-    X["Redesign the receiving step<br/>or the approval rule first"]
-
-    S1 ==> S2 ==> S3 ==> S4
-    S4 == "yes" ==> S5 ==> S6
-    S4 -- "no" --> X
-    X -.-> S4
-
-    class S1,S2,S3 key
-    class S4 core
-    class S5,S6 good
-    class X caution
-```
+![Figure 5. Testing a workflow before insertion: trace, question, mark, measure, decide and agree a rollback.](fig-A6-dependency-test-steps.svg)
 
 ---
 
