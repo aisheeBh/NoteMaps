@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Review loop with logged decisions</title>
+  <desc>Sequence of a requester, an AI tool, a checker and a log. The requester submits input with the agreed task. The tool returns proposed output and cited sources. The checker checks against source and tolerance. If the output is accepted, the checker records acceptance and reviewer in the log and releases the output to the requester. If the output is rejected, the checker records rejection and reason in the log and returns the output to the tool for revision, which goes back to the requester.</desc>
+  <defs>
+    <marker id="b2-f4-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- lifelines -->
+  <g fill="none" stroke="#666666" stroke-width="1" stroke-dasharray="2 4">
+    <path d="M150 76 V690"/>
+    <path d="M360 76 V690"/>
+    <path d="M570 76 V690"/>
+    <path d="M800 76 V690"/>
+  </g>
+
+  <!-- participants (key) -->
+  <rect x="75" y="28" width="150" height="48" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="150" y="58" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">Requester</text>
+  <rect x="285" y="28" width="150" height="48" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="360" y="58" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">AI tool</text>
+  <rect x="495" y="28" width="150" height="48" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="570" y="58" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">Checker</text>
+  <rect x="725" y="28" width="150" height="48" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="800" y="58" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">Log</text>
+
+  <!-- alt frame -->
+  <rect x="40" y="348" width="880" height="330" fill="none" stroke="#333333" stroke-width="1.5"/>
+  <rect x="40" y="348" width="52" height="24" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="66" y="365" font-size="14" font-weight="bold" text-anchor="middle" fill="#111111">alt</text>
+  <text x="165" y="366" font-size="15" fill="#111111">[Output accepted]</text>
+  <line x1="40" y1="490" x2="920" y2="490" stroke="#333333" stroke-width="1"/>
+  <text x="165" y="508" font-size="15" fill="#111111">[Output rejected]</text>
+
+  <!-- messages -->
+  <g fill="none" stroke="#222222" stroke-width="1.5">
+    <path d="M150 140 H360" marker-end="url(#b2-f4-arrow)"/>
+    <path d="M360 220 H570" marker-end="url(#b2-f4-arrow)"/>
+    <path d="M570 290 H615 V320 H570" marker-end="url(#b2-f4-arrow)"/>
+    <path d="M570 420 H800" marker-end="url(#b2-f4-arrow)"/>
+    <path d="M570 460 H150" marker-end="url(#b2-f4-arrow)"/>
+    <path d="M570 540 H800" marker-end="url(#b2-f4-arrow)"/>
+    <path d="M570 630 H360" marker-end="url(#b2-f4-arrow)"/>
+  </g>
+
+  <!-- message labels -->
+  <text x="255" y="118" font-size="15" text-anchor="middle" fill="#111111">Submit input with</text>
+  <text x="255" y="135" font-size="15" text-anchor="middle" fill="#111111">the agreed task</text>
+  <text x="465" y="198" font-size="15" text-anchor="middle" fill="#111111">Return proposed output</text>
+  <text x="465" y="215" font-size="15" text-anchor="middle" fill="#111111">and cited sources</text>
+  <text x="627" y="296" font-size="15" fill="#111111">Check against source</text>
+  <text x="627" y="314" font-size="15" fill="#111111">and tolerance</text>
+  <text x="685" y="412" font-size="14" text-anchor="middle" fill="#111111">Record acceptance and reviewer</text>
+  <text x="465" y="452" font-size="15" text-anchor="middle" fill="#111111">Release output for use</text>
+  <text x="685" y="532" font-size="14" text-anchor="middle" fill="#111111">Record rejection and reason</text>
+  <text x="465" y="603" font-size="15" text-anchor="middle" fill="#111111">Return to requester</text>
+  <text x="465" y="621" font-size="15" text-anchor="middle" fill="#111111">for revision</text>
+</svg>

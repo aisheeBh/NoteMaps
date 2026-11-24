@@ -39,37 +39,7 @@ Every security and compliance review reduces to three questions.
 
 **Figure 1.** Where data enters, moves and can leak in a typical AI tool.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    U["User prompts, files and<br/>connected sources"]
-    P["Model processing and<br/>any tool calls it makes"]
-    R["Retention of prompts,<br/>outputs and logs"]
-    V["Vendor staff and<br/>subcontractors (sub-processors)"]
-    S["Secondary use<br/>e.g. service improvement"]
-    O["Generated output<br/>shared beyond the team"]
-    X1["Leak: confidential text<br/>pasted into a public account"]
-    X2["Leak: connector grants<br/>access beyond the user's rights"]
-
-    U ==> P ==> R
-    P --> O
-    R --> V
-    R -.-> S
-    U -- "no control over" --> X1
-    P -- "over-broad access" --> X2
-
-    class U core
-    class P,R,V key
-    class S detail
-    class O key
-    class X1,X2 caution
-```
+![Figure 1. Where data enters, moves and can leak in a typical AI tool](fig-B5-data-leak-paths.svg)
 
 ---
 
@@ -275,119 +245,19 @@ The decision follows the classification. Figure 2 shows the logic in the order i
 
 **Figure 2.** Deciding which AI tool may receive which data.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    D["Classify the most sensitive data"]
-    Q1{"Public or internal only?"}
-    Q2{"Processor terms and<br/>enterprise account in place?"}
-    Q3{"Current audit report covers<br/>this product and period?"}
-    Q4{"SSO, deprovisioning and<br/>logs verified in a trial?"}
-    A["Approve for the<br/>classes stated"]
-    C["Approve with conditions<br/>and a review date"]
-    R["Reject for this data class"]
-
-    D ==> Q1
-    Q1 -- "yes" --> Q2
-    Q1 -- "no" --> R
-    Q2 -- "yes" --> Q3
-    Q2 -- "no" --> R
-    Q3 -- "yes" --> Q4
-    Q3 -- "no" --> C
-    Q4 -- "yes" --> A
-    Q4 -- "no" --> C
-
-    class D core
-    class Q1,Q2,Q3,Q4 key
-    class A good
-    class C accent
-    class R caution
-```
+![Figure 2. Deciding which AI tool may receive which data](fig-B5-tool-approval-decision.svg)
 
 **Figure 3.** The governance functions that organise AI risk work.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-
-    G["Govern<br/>policies, roles and accountability"]
-    M["Map<br/>context, purpose and impacts"]
-    E["Measure<br/>testing and monitoring"]
-    N["Manage<br/>prioritise, treat and review"]
-    D1["Applies to every tool,<br/>at approval and afterwards"]
-
-    G ==> M ==> E ==> N
-    N -.-> M
-    G -.-> D1
-
-    class G core
-    class M,E,N key
-    class D1 detail
-```
+![Figure 3. The governance functions that organise AI risk work](fig-B5-governance-functions.svg)
 
 **Figure 4.** Identity lifecycle for an AI tool account.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    J["Joiner<br/>account created by SSO"]
-    R["Role assigned<br/>workspaces and connectors"]
-    C["Change of role<br/>rights reviewed"]
-    L["Leaver<br/>account removed promptly"]
-    X["Orphaned account<br/>retains access"]
-
-    J ==> R ==> C ==> L
-    L -. "if removal fails" .-> X
-
-    class J,R,C key
-    class L good
-    class X caution
-```
+![Figure 4. Identity lifecycle for an AI tool account](fig-B5-account-lifecycle.svg)
 
 **Figure 5.** Where the evidence of an AI vendor's controls comes from.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    S["Vendor claim"]
-    Q["Self-attested questionnaire<br/>what the vendor says"]
-    T["Design-only report<br/>design at one point in time"]
-    Y["Operating report<br/>operation over a period"]
-    M["Management-system certificate<br/>within its stated scope"]
-    V["Verified in a trial<br/>with dummy data"]
-
-    S ==> Q
-    Q -.-> T
-    T --> Y
-    Y --> V
-    M --> V
-
-    class S muted
-    class Q detail
-    class T,M key
-    class Y good
-    class V core
-```
+![Figure 5. Where the evidence of an AI vendor's controls comes from](fig-B5-vendor-control-evidence.svg)
 
 ---
 

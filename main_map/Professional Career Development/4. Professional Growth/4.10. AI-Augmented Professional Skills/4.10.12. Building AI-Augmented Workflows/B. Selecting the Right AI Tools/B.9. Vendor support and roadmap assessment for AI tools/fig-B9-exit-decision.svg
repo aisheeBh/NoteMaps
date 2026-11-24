@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Whether an orderly exit is possible, decided before signing</title>
+  <desc>A decision path that starts from a decision to leave a tool. Four yes or no tests cover data export, re-creation of prompts and workflows, an evaluation set, and a tested re-import. Every no answer leads to exit at risk; all four yes answers lead to an orderly exit.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- start -->
+  <rect x="250" y="24" width="260" height="32" rx="8" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="380" y="45" font-size="15" text-anchor="middle" fill="#FFFFFF">Decision to leave a tool</text>
+  <line x1="380" y1="56" x2="380" y2="80" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- decisions -->
+  <polygon points="380,82 570,118 380,154 190,118" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="380" y="115" font-size="15" text-anchor="middle" fill="#111111">Can all data be exported</text>
+  <text x="380" y="132" font-size="15" text-anchor="middle" fill="#111111">in a usable format?</text>
+
+  <polygon points="380,178 570,214 380,250 190,214" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="380" y="211" font-size="15" text-anchor="middle" fill="#111111">Can prompts, templates and</text>
+  <text x="380" y="228" font-size="15" text-anchor="middle" fill="#111111">workflows be re-created?</text>
+
+  <polygon points="380,274 570,310 380,346 190,310" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="380" y="307" font-size="15" text-anchor="middle" fill="#111111">Is there an evaluation set</text>
+  <text x="380" y="324" font-size="15" text-anchor="middle" fill="#111111">to judge a replacement?</text>
+
+  <polygon points="380,370 570,406 380,442 190,406" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="380" y="403" font-size="15" text-anchor="middle" fill="#111111">Has an export been tested</text>
+  <text x="380" y="420" font-size="15" text-anchor="middle" fill="#111111">by re-import elsewhere?</text>
+
+  <!-- yes path -->
+  <line x1="380" y1="154" x2="380" y2="176" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="392" y="171" font-size="15" fill="#111111">yes</text>
+  <line x1="380" y1="250" x2="380" y2="272" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="392" y="267" font-size="15" fill="#111111">yes</text>
+  <line x1="380" y1="346" x2="380" y2="368" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="392" y="363" font-size="15" fill="#111111">yes</text>
+  <line x1="380" y1="442" x2="380" y2="464" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="392" y="459" font-size="15" fill="#111111">yes</text>
+
+  <!-- no paths to a single exit-at-risk box -->
+  <line x1="570" y1="118" x2="610" y2="118" stroke="#222222" stroke-width="2"/>
+  <line x1="570" y1="214" x2="610" y2="214" stroke="#222222" stroke-width="2"/>
+  <line x1="570" y1="310" x2="610" y2="310" stroke="#222222" stroke-width="2"/>
+  <line x1="570" y1="406" x2="610" y2="406" stroke="#222222" stroke-width="2"/>
+  <line x1="610" y1="118" x2="610" y2="406" stroke="#222222" stroke-width="2"/>
+  <line x1="610" y1="262" x2="636" y2="262" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="578" y="111" font-size="15" fill="#111111">no</text>
+  <text x="578" y="207" font-size="15" fill="#111111">no</text>
+  <text x="578" y="303" font-size="15" fill="#111111">no</text>
+  <text x="578" y="399" font-size="15" fill="#111111">no</text>
+
+  <rect x="640" y="222" width="260" height="80" rx="8" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="770" y="256" font-size="15" text-anchor="middle" fill="#111111">Exit at risk</text>
+  <text x="770" y="276" font-size="15" text-anchor="middle" fill="#111111">start remediation now</text>
+
+  <!-- orderly exit -->
+  <rect x="280" y="466" width="200" height="40" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="380" y="491" font-size="15" text-anchor="middle" fill="#111111">Orderly exit possible</text>
+</svg>

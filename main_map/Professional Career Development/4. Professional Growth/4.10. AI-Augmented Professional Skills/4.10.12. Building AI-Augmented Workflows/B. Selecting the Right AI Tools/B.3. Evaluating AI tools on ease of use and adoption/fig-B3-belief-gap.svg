@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Gap between expected, measured and remembered effects</title>
+  <desc>A forecast of being faster before the trial leads by a dashed link to a measured time that was longer with AI allowed. That measurement leads by a dashed link to a belief after the trial that was still faster. The measurement and the belief both lead to a large gap between belief and measurement.</desc>
+  <defs>
+    <marker id="b3f3-arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Forecast (accent: dashed border, pale yellow) -->
+  <rect x="40" y="150" width="230" height="90" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="155" y="190" font-size="14" font-weight="bold" fill="#111111" text-anchor="middle">Forecast before the trial</text>
+  <text x="155" y="212" font-size="14" fill="#111111" text-anchor="middle">expected to be faster</text>
+
+  <!-- Measured time (caution: dotted border, pink) -->
+  <rect x="365" y="150" width="230" height="90" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="480" y="190" font-size="14" font-weight="bold" fill="#111111" text-anchor="middle">Measured time with AI allowed</text>
+  <text x="480" y="212" font-size="14" fill="#111111" text-anchor="middle">longer than without AI</text>
+
+  <!-- Belief after the trial (key) -->
+  <rect x="690" y="150" width="230" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="805" y="190" font-size="14" font-weight="bold" fill="#111111" text-anchor="middle">Belief after the trial</text>
+  <text x="805" y="212" font-size="14" fill="#111111" text-anchor="middle">still expected to be faster</text>
+
+  <!-- Gap (core: dark fill, thick border) -->
+  <rect x="430" y="320" width="420" height="70" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="640" y="350" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Gap between belief and measurement</text>
+  <text x="640" y="372" font-size="14" fill="#FFFFFF" text-anchor="middle">reported as large in this trial</text>
+
+  <!-- Forecast to measured (dashed) -->
+  <path d="M270 195 L365 195" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="6 5" marker-end="url(#b3f3-arrow)"/>
+  <!-- Measured to belief (dashed) -->
+  <path d="M595 195 L690 195" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="6 5" marker-end="url(#b3f3-arrow)"/>
+  <!-- Measured to gap (solid, thick) -->
+  <path d="M480 240 L520 320" fill="none" stroke="#333333" stroke-width="3" marker-end="url(#b3f3-arrow)"/>
+  <!-- Belief to gap (solid, thick) -->
+  <path d="M805 240 L760 320" fill="none" stroke="#333333" stroke-width="3" marker-end="url(#b3f3-arrow)"/>
+</svg>

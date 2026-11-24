@@ -47,35 +47,7 @@ The model is a widely used framework in research on technology acceptance. It tr
 
 **Figure 1.** A schematic of the Technology Acceptance Model: beliefs about usefulness and ease shape attitude, intention and use.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    X["External factors<br/>training, design, organisation"]
-    U["Perceived usefulness"]
-    E["Perceived ease of use"]
-    A["Attitude toward use"]
-    I["Intention to use"]
-    B["Actual use"]
-    X -.-> U
-    X -.-> E
-    E ==> U
-    U ==> A
-    E ==> A
-    A ==> I
-    I ==> B
-    class X muted
-    class U key
-    class E key
-    class A detail
-    class I detail
-    class B good
-```
+![Figure 1. A schematic of the Technology Acceptance Model: beliefs about usefulness and ease shape attitude, intention and use](fig-B3-tam-model.svg)
 
 ---
 
@@ -117,31 +89,7 @@ Each stage has a typical measure. Awareness is measured by recall, trials by fir
 
 **Figure 2.** The stages of adoption, each with the measure that shows whether a team has reached it.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    S1["Awareness<br/>measure: recall of purpose"]
-    S2["First trial<br/>measure: first-use rate"]
-    S3["Repeated use<br/>measure: return rate at weeks two to four"]
-    S4["Routine<br/>measure: share of relevant tasks"]
-    S5["Advocacy<br/>measure: unprompted recommendation"]
-    D["Drop-off<br/>the user stops returning"]
-    S1 ==> S2 ==> S3 ==> S4 ==> S5
-    S2 -- "fails the first task" --> D
-    S3 -- "finds the checking too slow" --> D
-    class S1 detail
-    class S2 key
-    class S3 key
-    class S4 good
-    class S5 good
-    class D caution
-```
+![Figure 2. The stages of adoption, each with the measure that shows whether a team has reached it](fig-B3-adoption-stages.svg)
 
 ---
 
@@ -170,28 +118,7 @@ Adoption depends on what people believe about the tool, and beliefs about produc
 
 **Figure 3.** The gap between expected, measured and remembered effects in the controlled developer trial. Schematic of the direction of the reported effects, not a plot of data.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    F["Forecast before the trial<br/>expected to be faster"]
-    M["Measured time with AI allowed<br/>longer than without AI"]
-    R["Belief after the trial<br/>still expected to be faster"]
-    G["Gap between belief and measurement<br/>reported as large in this trial"]
-    F -.-> M
-    M -.-> R
-    M ==> G
-    R ==> G
-    class F accent
-    class M caution
-    class R key
-    class G core
-```
+![Figure 3. The gap between expected, measured and remembered effects in the controlled developer trial. Schematic of the direction of the reported effects, not a plot of data](fig-B3-belief-gap.svg)
 
 ---
 
@@ -216,40 +143,7 @@ The UTAUT determinants of social influence and facilitating conditions point to 
 
 **Figure 4.** Conditions outside the tool that decide whether a trial becomes routine use.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    T["A trial begins"]
-    P1["Peer use<br/>respected colleagues show the task"]
-    P2["Training on one standard task"]
-    P3["Named support<br/>answers within a day"]
-    P4["Compatible access<br/>no extra logins or copying"]
-    P5["Policy that allows<br/>the tool people need"]
-    R["Routine use<br/>the usual work is done in the tool"]
-    X["Drop-off<br/>the trial ends unused"]
-    T ==> R
-    P1 --> R
-    P2 --> R
-    P3 --> R
-    P4 --> R
-    P5 --> R
-    P4 -.-> X
-    P5 -.-> X
-    class T core
-    class P1 key
-    class P2 key
-    class P3 key
-    class P4 detail
-    class P5 detail
-    class R good
-    class X caution
-```
+![Figure 4. Conditions outside the tool that decide whether a trial becomes routine use](fig-B3-conditions.svg)
 
 ---
 
@@ -269,32 +163,7 @@ flowchart LR
 
 **Figure 5.** The sequence of the illustrative pilot, from a defined task to a decision on wider rollout.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    A["Define a standard task<br/>agree the measures first"]
-    B["Time the task with and<br/>without the tool"]
-    C["Log weekly returns<br/>and short ease surveys"]
-    D["Fix the main friction<br/>template import"]
-    E["Enlist two daily users<br/>to show a standard task"]
-    F["Decide on wider rollout<br/>from measured returns"]
-    A ==> B
-    B ==> C
-    C ==> D
-    D ==> E
-    E ==> F
-    class A key
-    class B key
-    class C detail
-    class D accent
-    class E accent
-    class F good
-```
+![Figure 5. The sequence of the illustrative pilot, from a defined task to a decision on wider rollout](fig-B3-pilot-sequence.svg)
 
 ---
 

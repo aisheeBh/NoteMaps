@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>From the job to a recorded decision</title>
+  <desc>Decision process for choosing an AI tool. The job is defined and criteria are derived from it. Options that fail a gate are excluded. The rest are scored, weighted and checked for a ranking that survives plausible weight changes; if it does not, the disputed weights are tested again.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- left spine -->
+  <rect x="40" y="22" width="220" height="68" rx="8" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="150" y="45" font-size="15" text-anchor="middle" fill="#FFFFFF">Define the job</text>
+  <text x="150" y="63" font-size="15" text-anchor="middle" fill="#FFFFFF">tasks, users, data,</text>
+  <text x="150" y="81" font-size="15" text-anchor="middle" fill="#FFFFFF">consequences</text>
+
+  <rect x="40" y="116" width="220" height="50" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="150" y="146" font-size="15" text-anchor="middle" fill="#111111">Derive criteria from the job</text>
+
+  <polygon points="150,191 280,226 150,261 20,226" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="150" y="231" font-size="15" text-anchor="middle" fill="#111111">Pass every gate?</text>
+
+  <rect x="40" y="286" width="220" height="50" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="150" y="305" font-size="15" text-anchor="middle" fill="#111111">Score each remaining option</text>
+  <text x="150" y="323" font-size="15" text-anchor="middle" fill="#111111">on an anchored scale</text>
+
+  <rect x="40" y="356" width="220" height="50" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="150" y="375" font-size="15" text-anchor="middle" fill="#111111">Weight the criteria</text>
+  <text x="150" y="393" font-size="15" text-anchor="middle" fill="#111111">and compute totals</text>
+
+  <!-- branch to exclusion -->
+  <rect x="560" y="191" width="240" height="70" rx="8" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="680" y="217" font-size="15" text-anchor="middle" fill="#111111">Excluded</text>
+  <text x="680" y="237" font-size="15" text-anchor="middle" fill="#111111">recorded with the reason</text>
+
+  <!-- ranking check -->
+  <polygon points="530,338 700,380 530,422 360,380" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="530" y="376" font-size="15" text-anchor="middle" fill="#111111">Does the ranking survive</text>
+  <text x="530" y="393" font-size="15" text-anchor="middle" fill="#111111">plausible weight changes?</text>
+
+  <rect x="760" y="355" width="160" height="50" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="840" y="375" font-size="15" text-anchor="middle" fill="#111111">Record the decision</text>
+  <text x="840" y="393" font-size="15" text-anchor="middle" fill="#111111">and its assumptions</text>
+
+  <rect x="400" y="460" width="260" height="54" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="530" y="482" font-size="15" text-anchor="middle" fill="#111111">Test the weights again</text>
+  <text x="530" y="502" font-size="15" text-anchor="middle" fill="#111111">and find the disputed criterion</text>
+
+  <!-- connectors -->
+  <line x1="150" y1="90" x2="150" y2="114" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="150" y1="166" x2="150" y2="189" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="150" y1="261" x2="150" y2="284" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="162" y="277" font-size="15" fill="#111111">yes</text>
+  <line x1="150" y1="336" x2="150" y2="354" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="260" y1="381" x2="358" y2="381" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <line x1="280" y1="226" x2="558" y2="226" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="410" y="218" font-size="15" text-anchor="middle" fill="#111111">no</text>
+
+  <line x1="700" y1="380" x2="758" y2="380" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="729" y="372" font-size="15" text-anchor="middle" fill="#111111">yes</text>
+
+  <line x1="530" y1="422" x2="530" y2="458" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="542" y="444" font-size="15" fill="#111111">no</text>
+
+  <polyline points="400,487 150,487 150,408" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+</svg>

@@ -52,40 +52,7 @@ Not every requirement is a trade-off. Some requirements are pass-or-fail: a lega
 
 **Figure 1.** From the job to a recorded decision.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    J["Define the job<br/>tasks, users, data, consequences"]
-    C["Derive criteria<br/>from the job"]
-    G{"Pass every gate?"}
-    X["Excluded<br/>recorded with the reason"]
-    S["Score each remaining option<br/>on an anchored scale"]
-    W["Weight the criteria<br/>and compute totals"]
-    T{"Does the ranking survive<br/>plausible weight changes?"}
-    R["Record the decision<br/>and its assumptions"]
-    F["Test the weights again<br/>and find the disputed criterion"]
-
-    J ==> C ==> G
-    G -- "no" --> X
-    G -- "yes" --> S ==> W ==> T
-    T -- "yes" --> R
-    T -- "no" --> F
-    F -.-> W
-
-    class J core
-    class C,S,W key
-    class G,T accent
-    class X caution
-    class R good
-    class F detail
-```
+![Figure 1. From the job to a recorded decision.](fig-B10-decision-process.svg)
 
 ---
 
@@ -137,31 +104,7 @@ The weights express the buyer's judgement of importance. They are the most conte
 
 **Figure 2.** The steps of a pairwise weighting exercise.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    A["Structure the decision<br/>goal, criteria, options"]
-    B["Compare criteria in pairs<br/>on a numerical scale"]
-    C["Derive priority weights<br/>from the comparisons"]
-    Q{"Consistency check<br/>passed?"}
-    R["Revise the judgements<br/>that conflict"]
-    D["Use the weights<br/>in the weighted total"]
-
-    A ==> B ==> C ==> Q
-    Q -- "no" --> R
-    R -.-> B
-    Q -- "yes" --> D
-
-    class A core
-    class B,C key
-    class Q caution
-    class D good
-```
+![Figure 2. The steps of a pairwise weighting exercise.](fig-B10-pairwise-weighting.svg)
 
 ---
 
@@ -213,31 +156,7 @@ A ranking is only as stable as the weights behind it. The test is to vary the we
 
 **Figure 4.** A comparison against a reference option, as in the Pugh method.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    D["Choose a reference option<br/>the datum, often the current tool"]
-    E["Compare each other option<br/>with the datum on each criterion"]
-    M["Rate each criterion as<br/>better, same or worse"]
-    N["Count the better and<br/>worse ratings per option"]
-    H["Use the counts to guide a<br/>hybrid or a further test"]
-    W["Weighted adaptations are<br/>possible, but counts are not summed"]
-
-    D ==> E ==> M ==> N ==> H
-    N -.-> W
-
-    class D core
-    class E,M key
-    class N detail
-    class H good
-    class W caution
-```
+![Figure 4. A comparison against a reference option, as in the Pugh method.](fig-B10-pugh-comparison.svg)
 
 ---
 
@@ -278,34 +197,7 @@ flowchart TD
 
 **Figure 5.** A staged scoring sequence that limits anchoring and demonstration bias.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    W["Lock the criteria and weights<br/>in writing"]
-    T["Run every option on the<br/>team's own test material"]
-    S["Scorers score separately<br/>one criterion at a time"]
-    P["Reveal price only after<br/>capability scores are recorded"]
-    D{"Do two scorers differ<br/>by two or more points?"}
-    E["Discuss the evidence<br/>and rescore"]
-    R["Record final scores<br/>with the evidence"]
-
-    W ==> T ==> S ==> P ==> D
-    D -- "yes" --> E
-    E -.-> S
-    D -- "no" --> R
-
-    class W core
-    class T,S,P key
-    class D accent
-    class E caution
-    class R good
-```
+![Figure 5. A staged scoring sequence that limits anchoring and demonstration bias.](fig-B10-staged-scoring.svg)
 
 > **In practice:** the matrix is a record of reasoning, not a machine that ends argument. Its value lies in the discussion it forces about the job, the weights and the evidence.
 

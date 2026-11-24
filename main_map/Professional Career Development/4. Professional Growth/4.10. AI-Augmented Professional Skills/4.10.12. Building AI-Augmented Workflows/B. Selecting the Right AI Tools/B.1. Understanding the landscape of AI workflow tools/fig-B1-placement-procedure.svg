@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Placement procedure for an AI workflow tool</title>
+  <desc>A procedure starting with naming the work. Three yes or no questions sort the tool into an assistant category, an assisted automation or an autonomous category. Each route then leads to recording the model, hosting and data path with a date.</desc>
+  <defs>
+    <marker id="b2-arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- connectors -->
+  <g stroke="#222222" fill="none" stroke-width="1.5">
+    <path d="M330 60 V95" marker-end="url(#b2-arrow)"/>
+    <path d="M480 150 H600" marker-end="url(#b2-arrow)"/>
+    <path d="M330 205 V250" marker-end="url(#b2-arrow)"/>
+    <path d="M480 305 H600" marker-end="url(#b2-arrow)"/>
+    <path d="M330 360 V405" marker-end="url(#b2-arrow)"/>
+    <path d="M480 460 H600" marker-end="url(#b2-arrow)"/>
+    <!-- bus from the three answers to the record box -->
+    <path d="M840 150 H890 V576 H480" stroke-width="2" marker-end="url(#b2-arrow)"/>
+    <path d="M840 305 H890"/>
+    <path d="M840 460 H890"/>
+  </g>
+  <text x="342" y="236" font-size="14" fill="#111111">no</text>
+  <text x="342" y="391" font-size="14" fill="#111111">no</text>
+  <text x="540" y="142" font-size="14" fill="#111111" text-anchor="middle">yes</text>
+  <text x="540" y="297" font-size="14" fill="#111111" text-anchor="middle">yes</text>
+  <text x="540" y="452" font-size="14" fill="#111111" text-anchor="middle">yes</text>
+
+  <!-- start -->
+  <rect x="180" y="15" width="300" height="45" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="330" y="43" font-size="16" fill="#111111" text-anchor="middle">Name the work in one sentence</text>
+
+  <!-- decisions -->
+  <polygon points="330,95 480,150 330,205 180,150" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="330" y="144" font-size="14" fill="#111111" text-anchor="middle">Does the output only</text>
+  <text x="330" y="164" font-size="14" fill="#111111" text-anchor="middle">go to a person to read?</text>
+
+  <polygon points="330,250 480,305 330,360 180,305" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="330" y="299" font-size="14" fill="#111111" text-anchor="middle">Does a person approve</text>
+  <text x="330" y="319" font-size="14" fill="#111111" text-anchor="middle">each action?</text>
+
+  <polygon points="330,405 480,460 330,515 180,460" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="330" y="454" font-size="14" fill="#111111" text-anchor="middle">Does it write to other</text>
+  <text x="330" y="474" font-size="14" fill="#111111" text-anchor="middle">systems or send messages?</text>
+
+  <!-- outcomes -->
+  <rect x="600" y="118" width="240" height="64" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="720" y="144" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Assistant category</text>
+  <text x="720" y="166" font-size="14" fill="#111111" text-anchor="middle">review the text before use</text>
+
+  <rect x="600" y="273" width="240" height="64" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="720" y="299" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Assisted automation</text>
+  <text x="720" y="321" font-size="14" fill="#111111" text-anchor="middle">log every action</text>
+
+  <rect x="600" y="428" width="240" height="64" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="720" y="454" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Autonomous category</text>
+  <text x="720" y="476" font-size="14" fill="#111111" text-anchor="middle">restrict permissions and monitor</text>
+
+  <!-- record -->
+  <rect x="180" y="548" width="300" height="56" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="330" y="572" font-size="14" fill="#FFFFFF" text-anchor="middle">Record the model, hosting</text>
+  <text x="330" y="592" font-size="14" fill="#FFFFFF" text-anchor="middle">and data path with a date</text>
+</svg>

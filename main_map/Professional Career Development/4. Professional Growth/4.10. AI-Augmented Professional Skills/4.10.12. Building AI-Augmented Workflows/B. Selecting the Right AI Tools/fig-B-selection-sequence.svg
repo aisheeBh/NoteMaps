@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Sequence of decisions in an AI tool selection</title>
+  <desc>Flow from defining the job and its data, through the data class, capability matching and a gate that can exclude an option, then trial, scoring, weighing, the decision, approval and governance with review.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Row 1 -->
+  <rect x="30" y="82" width="240" height="56" rx="4" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="150" y="106" font-size="14" fill="#FFFFFF" text-anchor="middle">Define the job</text>
+  <text x="150" y="124" font-size="14" fill="#FFFFFF" text-anchor="middle">and its data</text>
+
+  <polygon points="480,50 610,110 480,170 350,110" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="106" font-size="14" fill="#111111" text-anchor="middle">Highest data class</text>
+  <text x="480" y="124" font-size="14" fill="#111111" text-anchor="middle">and risk tier</text>
+
+  <rect x="690" y="82" width="240" height="56" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="810" y="106" font-size="14" fill="#111111" text-anchor="middle">Match capability to</text>
+  <text x="810" y="124" font-size="14" fill="#111111" text-anchor="middle">each workflow step</text>
+
+  <!-- Row 2 -->
+  <rect x="30" y="262" width="240" height="56" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="150" y="286" font-size="14" fill="#111111" text-anchor="middle">Score evidence with</text>
+  <text x="150" y="304" font-size="14" fill="#111111" text-anchor="middle">anchored scales</text>
+
+  <rect x="360" y="262" width="240" height="56" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480" y="286" font-size="14" fill="#111111" text-anchor="middle">Trial on a fixed</text>
+  <text x="480" y="304" font-size="14" fill="#111111" text-anchor="middle">task bank</text>
+
+  <polygon points="810,230 930,290 810,350 690,290" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="810" y="295" font-size="14" fill="#111111" text-anchor="middle">Gates passed?</text>
+
+  <!-- Row 3 -->
+  <rect x="30" y="442" width="240" height="56" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="150" y="466" font-size="14" fill="#111111" text-anchor="middle">Weigh options and</text>
+  <text x="150" y="484" font-size="14" fill="#111111" text-anchor="middle">test sensitivity</text>
+
+  <polygon points="480,410 610,470 480,530 350,470" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="480" y="466" font-size="14" fill="#111111" text-anchor="middle">Stop, adapt, pilot</text>
+  <text x="480" y="484" font-size="14" fill="#111111" text-anchor="middle">or reject</text>
+
+  <rect x="690" y="442" width="240" height="56" rx="4" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="810" y="475" font-size="14" fill="#111111" text-anchor="middle">Exclude the option</text>
+
+  <!-- Row 4 -->
+  <rect x="360" y="622" width="240" height="56" rx="4" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="480" y="646" font-size="14" fill="#111111" text-anchor="middle">Approve, contract</text>
+  <text x="480" y="664" font-size="14" fill="#111111" text-anchor="middle">and govern</text>
+
+  <rect x="30" y="622" width="240" height="56" rx="4" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="150" y="646" font-size="14" fill="#222222" text-anchor="middle">Review, measure</text>
+  <text x="150" y="664" font-size="14" fill="#222222" text-anchor="middle">and plan exit</text>
+
+  <!-- Connectors -->
+  <line x1="270" y1="110" x2="350" y2="110" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="610" y1="110" x2="690" y2="110" stroke="#222222" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="810" y1="138" x2="810" y2="230" stroke="#222222" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="690" y1="290" x2="600" y2="290" stroke="#222222" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <text x="645" y="282" font-size="14" fill="#111111" text-anchor="middle">yes</text>
+  <line x1="810" y1="350" x2="810" y2="442" stroke="#222222" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <text x="826" y="400" font-size="14" fill="#111111" text-anchor="start">no</text>
+  <line x1="360" y1="290" x2="270" y2="290" stroke="#222222" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="150" y1="318" x2="150" y2="442" stroke="#222222" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="270" y1="470" x2="350" y2="470" stroke="#222222" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="480" y1="530" x2="480" y2="622" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="360" y1="650" x2="270" y2="650" stroke="#222222" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+</svg>

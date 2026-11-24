@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Workflow steps by error tolerance and input variability</title>
+  <desc>A two-by-two chart. The horizontal axis runs from low to high input variability and the vertical axis from low to high error tolerance. Top left: assisted with sampling checks, containing reformat a fixed table and calculate a financial total. Top right: human-led with strict review, containing draft a regulated disclosure. Bottom left: automate with logging, containing summarise routine tickets. Bottom right: assisted drafting with editing, containing classify free-text complaints.</desc>
+
+  <text x="480" y="44" font-size="22" font-weight="bold" text-anchor="middle" fill="#111111">Workflow steps by error tolerance and input variability</text>
+
+  <!-- quadrants -->
+  <rect x="140" y="100" width="360" height="180" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <rect x="500" y="100" width="360" height="180" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <rect x="140" y="280" width="360" height="180" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <rect x="500" y="280" width="360" height="180" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+
+  <!-- quadrant titles -->
+  <text x="152" y="124" font-size="16" font-weight="bold" fill="#111111">Assisted with sampling checks</text>
+  <text x="848" y="124" font-size="16" font-weight="bold" text-anchor="end" fill="#111111">Human-led with strict review</text>
+  <text x="152" y="444" font-size="16" font-weight="bold" fill="#111111">Automate with logging</text>
+  <text x="848" y="444" font-size="16" font-weight="bold" text-anchor="end" fill="#111111">Assisted drafting with editing</text>
+
+  <!-- data points -->
+  <circle cx="248" cy="208" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="248" y="236" font-size="14" text-anchor="middle" fill="#111111">Reformat a fixed table</text>
+
+  <circle cx="428" cy="136" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="428" y="165" font-size="14" text-anchor="middle" fill="#111111">Calculate a</text>
+  <text x="428" y="183" font-size="14" text-anchor="middle" fill="#111111">financial total</text>
+
+  <circle cx="716" cy="154" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="716" y="183" font-size="14" text-anchor="middle" fill="#111111">Draft a regulated</text>
+  <text x="716" y="201" font-size="14" text-anchor="middle" fill="#111111">disclosure</text>
+
+  <circle cx="320" cy="370" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="320" y="399" font-size="14" text-anchor="middle" fill="#111111">Summarise routine</text>
+  <text x="320" y="417" font-size="14" text-anchor="middle" fill="#111111">tickets</text>
+
+  <circle cx="680" cy="352" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="680" y="381" font-size="14" text-anchor="middle" fill="#111111">Classify free-text</text>
+  <text x="680" y="399" font-size="14" text-anchor="middle" fill="#111111">complaints</text>
+
+  <!-- axis labels -->
+  <text x="140" y="490" font-size="15" fill="#111111">Low input variability</text>
+  <text x="860" y="490" font-size="15" text-anchor="end" fill="#111111">High input variability</text>
+  <text transform="translate(120 100) rotate(-90)" font-size="15" text-anchor="end" fill="#111111">High error tolerance</text>
+  <text transform="translate(120 440) rotate(-90)" font-size="15" text-anchor="start" fill="#111111">Low error tolerance</text>
+</svg>

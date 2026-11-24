@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Approvals for a Tier 3 purchase, in order</title>
+  <desc>Sequence of approvals for a Tier 3 purchase. The business owner submits the use case and tier to procurement. Procurement obtains approval or conditions from privacy and from security, then sends the pilot results and residual risk to the risk function. The risk function recommends to the named senior approver, who records the decision back to the business owner.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- lifelines -->
+  <g stroke="#666666" stroke-width="1.5" stroke-dasharray="2 4">
+    <line x1="90" y1="80" x2="90" y2="515"/>
+    <line x1="240" y1="80" x2="240" y2="515"/>
+    <line x1="390" y1="80" x2="390" y2="515"/>
+    <line x1="540" y1="80" x2="540" y2="515"/>
+    <line x1="690" y1="80" x2="690" y2="515"/>
+    <line x1="840" y1="80" x2="840" y2="515"/>
+  </g>
+
+  <!-- participants -->
+  <rect x="25" y="24" width="130" height="56" rx="8" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="90" y="57" font-size="15" text-anchor="middle" fill="#FFFFFF">Business owner</text>
+
+  <rect x="175" y="24" width="130" height="56" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="240" y="57" font-size="15" text-anchor="middle" fill="#111111">Procurement</text>
+
+  <rect x="325" y="24" width="130" height="56" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="390" y="57" font-size="15" text-anchor="middle" fill="#111111">Privacy</text>
+
+  <rect x="475" y="24" width="130" height="56" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="540" y="57" font-size="15" text-anchor="middle" fill="#111111">Security</text>
+
+  <rect x="625" y="24" width="130" height="56" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="690" y="57" font-size="15" text-anchor="middle" fill="#111111">Risk function</text>
+
+  <rect x="775" y="24" width="130" height="56" rx="8" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="840" y="47" font-size="15" text-anchor="middle" fill="#111111">Named senior</text>
+  <text x="840" y="65" font-size="15" text-anchor="middle" fill="#111111">approver</text>
+
+  <!-- backing rects so labels read cleanly over lifelines -->
+  <rect x="330" y="264" width="120" height="34" fill="#FFFFFF"/>
+  <rect x="350" y="316" width="80" height="32" fill="#FFFFFF"/>
+
+  <!-- message 1: owner to procurement (solid) -->
+  <line x1="90" y1="150" x2="238" y2="150" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="165" y="128" font-size="15" text-anchor="middle" fill="#111111">Submit use case</text>
+  <text x="165" y="143" font-size="15" text-anchor="middle" fill="#111111">and tier</text>
+
+  <!-- message 2: procurement to privacy (solid) -->
+  <line x1="240" y1="200" x2="388" y2="200" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="315" y="178" font-size="15" text-anchor="middle" fill="#111111">Data flows and</text>
+  <text x="315" y="193" font-size="15" text-anchor="middle" fill="#111111">sub-processors</text>
+
+  <!-- message 3: privacy to procurement (dashed return) -->
+  <line x1="390" y1="250" x2="242" y2="250" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="315" y="228" font-size="15" text-anchor="middle" fill="#111111">Approved or</text>
+  <text x="315" y="243" font-size="15" text-anchor="middle" fill="#111111">conditions</text>
+
+  <!-- message 4: procurement to security (solid) -->
+  <line x1="240" y1="300" x2="538" y2="300" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="390" y="278" font-size="15" text-anchor="middle" fill="#111111">Architecture and</text>
+  <text x="390" y="293" font-size="15" text-anchor="middle" fill="#111111">access model</text>
+
+  <!-- message 5: security to procurement (dashed return) -->
+  <line x1="540" y1="350" x2="242" y2="350" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="390" y="328" font-size="15" text-anchor="middle" fill="#111111">Approved or</text>
+  <text x="390" y="343" font-size="15" text-anchor="middle" fill="#111111">conditions</text>
+
+  <!-- message 6: procurement to risk function (solid) -->
+  <line x1="240" y1="400" x2="688" y2="400" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="465" y="378" font-size="15" text-anchor="middle" fill="#111111">Pilot results and</text>
+  <text x="465" y="393" font-size="15" text-anchor="middle" fill="#111111">residual risk</text>
+
+  <!-- message 7: risk function to approver (dashed return) -->
+  <line x1="690" y1="450" x2="838" y2="450" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="765" y="442" font-size="15" text-anchor="middle" fill="#111111">Recommendation</text>
+
+  <!-- message 8: approver to owner (dashed return) -->
+  <line x1="840" y1="500" x2="92" y2="500" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="465" y="492" font-size="15" text-anchor="middle" fill="#111111">Decision recorded</text>
+</svg>

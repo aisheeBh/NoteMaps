@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Identity lifecycle for an AI tool account</title>
+<desc>An account moves through four stages in order: joiner, where the account is created by SSO; role assigned, with workspaces and connectors; change of role, where rights are reviewed; and leaver, where the account is removed promptly. If removal fails, the account becomes an orphaned account that retains access.</desc>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker>
+</defs>
+<line x1="220" y1="255" x2="273" y2="255" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+<line x1="453" y1="255" x2="506" y2="255" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+<line x1="686" y1="255" x2="739" y2="255" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+<line x1="829" y1="310" x2="829" y2="370" stroke="#222222" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arr)"/>
+<text x="818" y="345" font-size="14" fill="#111111" text-anchor="end">if removal fails</text>
+
+<rect x="40" y="200" width="180" height="110" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="130" y="243" font-size="15" font-weight="bold" fill="#111111" text-anchor="middle">Joiner</text>
+<text x="130" y="262" font-size="15" fill="#111111" text-anchor="middle">account created</text>
+<text x="130" y="281" font-size="15" fill="#111111" text-anchor="middle">by SSO</text>
+
+<rect x="273" y="200" width="180" height="110" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="363" y="243" font-size="15" font-weight="bold" fill="#111111" text-anchor="middle">Role assigned</text>
+<text x="363" y="262" font-size="15" fill="#111111" text-anchor="middle">workspaces and</text>
+<text x="363" y="281" font-size="15" fill="#111111" text-anchor="middle">connectors</text>
+
+<rect x="506" y="200" width="180" height="110" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="596" y="252" font-size="15" font-weight="bold" fill="#111111" text-anchor="middle">Change of role</text>
+<text x="596" y="271" font-size="15" fill="#111111" text-anchor="middle">rights reviewed</text>
+
+<rect x="739" y="200" width="180" height="110" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="829" y="243" font-size="15" font-weight="bold" fill="#111111" text-anchor="middle">Leaver</text>
+<text x="829" y="262" font-size="15" fill="#111111" text-anchor="middle">account removed</text>
+<text x="829" y="281" font-size="15" fill="#111111" text-anchor="middle">promptly</text>
+
+<rect x="739" y="370" width="180" height="70" rx="8" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="829" y="402" font-size="15" font-weight="bold" fill="#111111" text-anchor="middle">Orphaned account</text>
+<text x="829" y="421" font-size="15" fill="#111111" text-anchor="middle">retains access</text>
+</svg>

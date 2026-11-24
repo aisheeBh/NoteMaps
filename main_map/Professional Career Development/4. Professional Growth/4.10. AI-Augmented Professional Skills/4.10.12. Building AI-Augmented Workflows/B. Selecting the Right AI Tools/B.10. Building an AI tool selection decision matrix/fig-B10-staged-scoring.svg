@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>A staged scoring sequence that limits anchoring and demonstration bias</title>
+  <desc>Staged scoring sequence. Criteria and weights are locked in writing, every option is run on the team's own test material, and scorers score separately one criterion at a time. Price is revealed only after capability scores are recorded. If two scorers differ by two or more points, the evidence is discussed, scores are revised, and scoring is repeated; otherwise final scores are recorded with the evidence.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- row 1 -->
+  <rect x="40" y="80" width="220" height="60" rx="8" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="150" y="103" font-size="15" text-anchor="middle" fill="#FFFFFF">Lock the criteria</text>
+  <text x="150" y="121" font-size="15" text-anchor="middle" fill="#FFFFFF">and weights in writing</text>
+
+  <rect x="320" y="80" width="220" height="60" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="430" y="103" font-size="15" text-anchor="middle" fill="#111111">Run every option on the</text>
+  <text x="430" y="121" font-size="15" text-anchor="middle" fill="#111111">team's own test material</text>
+
+  <rect x="600" y="80" width="240" height="60" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="720" y="103" font-size="15" text-anchor="middle" fill="#111111">Scorers score separately</text>
+  <text x="720" y="121" font-size="15" text-anchor="middle" fill="#111111">one criterion at a time</text>
+
+  <!-- row 2 -->
+  <rect x="600" y="230" width="240" height="60" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="720" y="254" font-size="15" text-anchor="middle" fill="#111111">Reveal price only after</text>
+  <text x="720" y="272" font-size="15" text-anchor="middle" fill="#111111">capability scores are recorded</text>
+
+  <polygon points="430,210 555,260 430,310 305,260" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="430" y="255" font-size="15" text-anchor="middle" fill="#111111">Do two scorers differ</text>
+  <text x="430" y="273" font-size="15" text-anchor="middle" fill="#111111">by two or more points?</text>
+
+  <rect x="40" y="230" width="220" height="60" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="150" y="254" font-size="15" text-anchor="middle" fill="#111111">Record final scores</text>
+  <text x="150" y="272" font-size="15" text-anchor="middle" fill="#111111">with the evidence</text>
+
+  <!-- row 3 -->
+  <rect x="330" y="360" width="200" height="60" rx="8" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="430" y="384" font-size="15" text-anchor="middle" fill="#111111">Discuss the evidence</text>
+  <text x="430" y="402" font-size="15" text-anchor="middle" fill="#111111">and rescore</text>
+
+  <!-- connectors -->
+  <line x1="260" y1="110" x2="318" y2="110" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="540" y1="110" x2="598" y2="110" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="720" y1="140" x2="720" y2="228" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="600" y1="260" x2="558" y2="260" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <line x1="305" y1="260" x2="262" y2="260" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="283" y="252" font-size="15" text-anchor="middle" fill="#111111">no</text>
+
+  <line x1="430" y1="310" x2="430" y2="358" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="442" y="340" font-size="15" fill="#111111">yes</text>
+
+  <polyline points="530,390 880,390 880,110 842,110" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+</svg>

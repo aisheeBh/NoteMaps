@@ -51,35 +51,7 @@ Most of a tool's cost is not on the invoice. The table lists the categories, and
 
 **Figure 1.** The cost stack of an AI tool: direct fees are only one layer beneath the time, governance and risk costs that the organisation carries.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    T["Total cost of ownership"]
-    D["Direct fees<br/>on the invoice"]
-    S["Set-up and training<br/>one-off and recurring"]
-    R["Review and correction<br/>staff time after output"]
-    G["Governance<br/>review, agreements, audit"]
-    K["Risk and exit<br/>incidents, migration"]
-    T --> D
-    T --> S
-    T --> R
-    T --> G
-    T --> K
-    D -.-> R
-    R ==> T
-    class T core
-    class D key
-    class S detail
-    class R caution
-    class G accent
-    class K caution
-```
+![Figure 1. The cost stack of an AI tool: direct fees are only one layer beneath the time, governance and risk costs that the organisation carries.](fig-B4-cost-stack.svg)
 
 ### Costs that are easy to miss
 
@@ -145,32 +117,7 @@ Using the same illustrative figures, the break-even number is £2,500 ÷ (1.8 ×
 
 **Figure 2.** Deciding whether a tool's comparison is strong enough to act on, from break-even to sensitivity.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    C["Compute net value per period"]
-    Q1{"Is expected activation<br/>above break-even?"}
-    Q2{"Does the sign of the result<br/>survive the sensitivity tests?"}
-    G["Proceed to a pilot with<br/>the measured assumptions"]
-    M["Measure the largest driver<br/>before deciding"]
-    N["Do not proceed<br/>on current evidence"]
-    C --> Q1
-    Q1 -- "no" --> N
-    Q1 -- "yes" --> Q2
-    Q2 -- "yes" --> G
-    Q2 -- "no" --> M
-    M --> C
-    class C core
-    class G good
-    class M accent
-    class N caution
-```
+![Figure 2. Deciding whether a tool's comparison is strong enough to act on, from break-even to sensitivity.](fig-B4-decision-check.svg)
 
 ---
 
@@ -187,31 +134,7 @@ The cost of a poor choice is not limited to the subscription. Forecasters have p
 
 **Figure 3.** How cost behaves under the two common pricing structures as use grows. Schematic; the arrows show the direction of cost, not measured amounts.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    U["Rising use<br/>more tasks and more people"]
-    P["Per-person pricing<br/>cost steps up with each seat"]
-    V["Usage-based pricing<br/>cost follows every call"]
-    W["Multi-step workflow<br/>several calls per task"]
-    B["Budget cap and alerts<br/>limit the surprise"]
-    U ==> P
-    U ==> V
-    V ==> W
-    W -.-> B
-    V -.-> B
-    class U core
-    class P key
-    class V accent
-    class W caution
-    class B detail
-```
+![Figure 3. How cost behaves under the two common pricing structures as use grows. Schematic; the arrows show the direction of cost, not measured amounts.](fig-B4-pricing-cost.svg)
 
 ---
 
@@ -233,19 +156,7 @@ Two options are compared on the same attributes and the same assumptions. The ne
 
 **Figure 4.** Two purchase shapes placed by how predictable their cost is and how well their value is evidenced. Schematic placement; not measured.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-quadrantChart
-    title Purchase shapes by cost predictability and value evidence
-    x-axis Low cost predictability to High cost predictability
-    y-axis Weak value evidence to Strong value evidence
-    quadrant-1 Predictable and evidenced
-    quadrant-2 Evidenced but variable cost
-    quadrant-3 Variable and unproven
-    quadrant-4 Predictable but unproven
-    Per-person assistant: [0.8, 0.7]
-    Usage-based automation: [0.25, 0.3]
-```
+![Figure 4. Two purchase shapes placed by how predictable their cost is and how well their value is evidenced. Schematic placement; not measured.](fig-B4-purchase-shapes.svg)
 
 > **Example:** the automation tool saves more gross time per user, but its net saving is lower once checking is counted, and its usage will be lower because few people trigger it. The assistant may therefore give the higher net value, even though its features look less impressive.
 
@@ -268,44 +179,7 @@ quadrantChart
 
 **Figure 5.** The decision steps in the illustrative consultancy case, from the agreed formula to a dated decision.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    A["Agree the net value formula<br/>and the value per hour"]
-    B["Estimate active users<br/>from a two-week trial"]
-    C["Time review on sampled outputs"]
-    D["Estimate governance cost<br/>for each option"]
-    E["Run sensitivity tests<br/>on activation and review"]
-    F{"Does one option stay ahead<br/>under the tests?"}
-    G["Buy the writing assistant<br/>with a quarterly review"]
-    H["Pilot the automation<br/>with a budget cap"]
-    M["Measure the largest driver<br/>before deciding"]
-    A ==> B
-    B ==> C
-    C ==> D
-    D ==> E
-    E ==> F
-    F -- "yes" --> G
-    F -- "no" --> M
-    G -.-> H
-    M -.-> B
-    class A key
-    class B key
-    class C detail
-    class D detail
-    class E accent
-    class F accent
-    class G good
-    class H caution
-    class M accent
-```
+![Figure 5. The decision steps in the illustrative consultancy case, from the agreed formula to a dated decision.](fig-B4-consultancy-decision.svg)
 
 ---
 

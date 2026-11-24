@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>The decision gate at the end of a trial</title>
+<desc>Three questions are asked in order. If a stop rule fired for data, safety or quality failure, the trial stops and the reason is recorded. If the planned measures did not reach the threshold, the tool is not adopted for this task class. If the result is not stable across task types and users, the workflow is adapted and re-tested. If it is stable, the tool moves to a pilot with live work and support.</desc>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker>
+</defs>
+<line x1="280" y1="240" x2="340" y2="240" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<text x="296" y="232" font-size="14" fill="#111111">no</text>
+<line x1="590" y1="240" x2="650" y2="240" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<text x="598" y="232" font-size="14" fill="#111111">yes</text>
+<line x1="155" y1="280" x2="155" y2="368" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<text x="166" y="328" font-size="14" fill="#111111">yes</text>
+<line x1="465" y1="280" x2="465" y2="368" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<text x="476" y="328" font-size="14" fill="#111111">no</text>
+<line x1="775" y1="280" x2="775" y2="368" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<text x="786" y="328" font-size="14" fill="#111111">yes</text>
+<line x1="775" y1="200" x2="775" y2="120" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<text x="786" y="166" font-size="14" fill="#111111">no</text>
+
+<polygon points="52,200 258,200 280,240 258,280 52,280 30,240" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="155" y="237" font-size="15" fill="#111111" text-anchor="middle">Did a stop rule fire?</text>
+<text x="155" y="256" font-size="15" fill="#111111" text-anchor="middle">data, safety or quality failure</text>
+
+<polygon points="362,200 568,200 590,240 568,280 362,280 340,240" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="465" y="237" font-size="15" fill="#111111" text-anchor="middle">Did the planned measures</text>
+<text x="465" y="256" font-size="15" fill="#111111" text-anchor="middle">reach the threshold?</text>
+
+<polygon points="672,200 878,200 900,240 878,280 672,280 650,240" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="775" y="237" font-size="15" fill="#111111" text-anchor="middle">Is the result stable across</text>
+<text x="775" y="256" font-size="15" fill="#111111" text-anchor="middle">task types and users?</text>
+
+<rect x="650" y="40" width="250" height="80" rx="8" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="775" y="68" font-size="15" font-weight="bold" fill="#111111" text-anchor="middle">Adapt</text>
+<text x="775" y="87" font-size="15" fill="#111111" text-anchor="middle">change the workflow</text>
+<text x="775" y="106" font-size="15" fill="#111111" text-anchor="middle">and re-test</text>
+
+<rect x="30" y="368" width="250" height="64" rx="8" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="155" y="397" font-size="15" font-weight="bold" fill="#111111" text-anchor="middle">Stop</text>
+<text x="155" y="416" font-size="15" fill="#111111" text-anchor="middle">record the reason</text>
+
+<rect x="340" y="368" width="250" height="64" rx="8" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="465" y="397" font-size="15" font-weight="bold" fill="#111111" text-anchor="middle">Do not adopt</text>
+<text x="465" y="416" font-size="15" fill="#111111" text-anchor="middle">for this task class</text>
+
+<rect x="650" y="368" width="250" height="64" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="775" y="397" font-size="15" font-weight="bold" fill="#111111" text-anchor="middle">Pilot</text>
+<text x="775" y="416" font-size="15" fill="#111111" text-anchor="middle">with live work and support</text>
+</svg>

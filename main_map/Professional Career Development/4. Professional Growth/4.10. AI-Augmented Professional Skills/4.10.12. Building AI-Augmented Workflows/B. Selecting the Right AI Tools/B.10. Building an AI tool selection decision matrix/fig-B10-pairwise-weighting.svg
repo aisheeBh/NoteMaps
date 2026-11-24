@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The steps of a pairwise weighting exercise</title>
+  <desc>Steps of a pairwise weighting exercise. The decision is structured, criteria are compared in pairs on a numerical scale, and priority weights are derived. A consistency check either passes, so the weights are used in the weighted total, or fails, so the conflicting judgements are revised and the comparison is repeated.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- main spine -->
+  <rect x="230" y="40" width="300" height="60" rx="8" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="380" y="65" font-size="15" text-anchor="middle" fill="#FFFFFF">Structure the decision</text>
+  <text x="380" y="83" font-size="15" text-anchor="middle" fill="#FFFFFF">goal, criteria, options</text>
+
+  <rect x="230" y="140" width="300" height="60" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="380" y="165" font-size="15" text-anchor="middle" fill="#111111">Compare criteria in pairs</text>
+  <text x="380" y="183" font-size="15" text-anchor="middle" fill="#111111">on a numerical scale</text>
+
+  <rect x="230" y="240" width="300" height="60" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="380" y="265" font-size="15" text-anchor="middle" fill="#111111">Derive priority weights</text>
+  <text x="380" y="283" font-size="15" text-anchor="middle" fill="#111111">from the comparisons</text>
+
+  <polygon points="380,335 540,380 380,425 220,380" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="380" y="385" font-size="15" text-anchor="middle" fill="#111111">Consistency check passed?</text>
+
+  <!-- yes branch -->
+  <rect x="620" y="350" width="280" height="60" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="760" y="375" font-size="15" text-anchor="middle" fill="#111111">Use the weights</text>
+  <text x="760" y="393" font-size="15" text-anchor="middle" fill="#111111">in the weighted total</text>
+
+  <!-- no branch -->
+  <rect x="20" y="335" width="130" height="90" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="85" y="368" font-size="15" text-anchor="middle" fill="#111111">Revise the</text>
+  <text x="85" y="386" font-size="15" text-anchor="middle" fill="#111111">judgements that</text>
+  <text x="85" y="404" font-size="15" text-anchor="middle" fill="#111111">conflict</text>
+
+  <!-- connectors -->
+  <line x1="380" y1="100" x2="380" y2="138" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="380" y1="200" x2="380" y2="238" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="380" y1="300" x2="380" y2="333" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <line x1="540" y1="380" x2="618" y2="380" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="579" y="372" font-size="15" text-anchor="middle" fill="#111111">yes</text>
+
+  <line x1="220" y1="380" x2="152" y2="380" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="186" y="372" font-size="15" text-anchor="middle" fill="#111111">no</text>
+
+  <polyline points="85,333 85,170 228,170" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+</svg>

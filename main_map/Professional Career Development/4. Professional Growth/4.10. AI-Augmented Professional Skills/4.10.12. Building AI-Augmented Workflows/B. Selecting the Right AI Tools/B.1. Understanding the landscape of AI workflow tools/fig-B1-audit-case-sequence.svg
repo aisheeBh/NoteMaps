@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Audit sequence in the illustrative tool-stack case</title>
+  <desc>Six steps read from left to right along the top row, then right to left along the bottom row: official inventory, staff survey, classification of each tool, removal of duplicates, suspension of unapproved connections, and an approved list of six tools with dated records.</desc>
+  <defs>
+    <marker id="b3-arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- main path: thick solid -->
+  <g stroke="#222222" fill="none" stroke-width="3.5">
+    <path d="M260 175 H370" marker-end="url(#b3-arrow)"/>
+    <path d="M590 175 H700" marker-end="url(#b3-arrow)"/>
+    <path d="M810 220 V340" marker-end="url(#b3-arrow)"/>
+    <path d="M700 385 H590" marker-end="url(#b3-arrow)"/>
+    <path d="M370 385 H260" marker-end="url(#b3-arrow)"/>
+  </g>
+
+  <!-- step 1: detail -->
+  <rect x="40" y="130" width="220" height="90" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="150" y="168" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Official inventory</text>
+  <text x="150" y="192" font-size="14" fill="#111111" text-anchor="middle">four tools listed</text>
+
+  <!-- step 2: key -->
+  <rect x="370" y="130" width="220" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="168" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Staff survey</text>
+  <text x="480" y="192" font-size="14" fill="#111111" text-anchor="middle">seventeen tools found</text>
+
+  <!-- step 3: key -->
+  <rect x="700" y="130" width="220" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="810" y="168" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Classify each tool</text>
+  <text x="810" y="192" font-size="14" fill="#111111" text-anchor="middle">placement questions</text>
+
+  <!-- step 4: key -->
+  <rect x="700" y="340" width="220" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="810" y="378" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Remove duplicates</text>
+  <text x="810" y="402" font-size="14" fill="#111111" text-anchor="middle">six tools doing one job</text>
+
+  <!-- step 5: caution, dotted border -->
+  <rect x="370" y="340" width="220" height="90" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="480" y="378" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Suspend unapproved</text>
+  <text x="480" y="402" font-size="14" fill="#111111" text-anchor="middle">connections and permissions</text>
+
+  <!-- step 6: good, thick solid border -->
+  <rect x="40" y="340" width="220" height="90" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="150" y="378" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Approved list</text>
+  <text x="150" y="402" font-size="14" fill="#111111" text-anchor="middle">six tools with dated records</text>
+</svg>

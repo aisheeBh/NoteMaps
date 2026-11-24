@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Sequence of the illustrative three-month pilot</title>
+  <desc>Six steps read in a snake path: define a standard task, time the task with and without the tool, log weekly returns and ease surveys, fix the main friction, enlist two daily users, then decide on wider rollout from measured returns.</desc>
+  <defs>
+    <marker id="b3f5-arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Row one, left to right -->
+  <rect x="40" y="110" width="250" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="165" y="153" font-size="14" font-weight="bold" fill="#111111" text-anchor="middle">Define a standard task</text>
+  <text x="165" y="172" font-size="14" fill="#111111" text-anchor="middle">agree the measures first</text>
+
+  <rect x="355" y="110" width="250" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="153" font-size="14" font-weight="bold" fill="#111111" text-anchor="middle">Time the task with and</text>
+  <text x="480" y="172" font-size="14" fill="#111111" text-anchor="middle">without the tool</text>
+
+  <rect x="670" y="110" width="250" height="90" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="795" y="153" font-size="14" font-weight="bold" fill="#111111" text-anchor="middle">Log weekly returns</text>
+  <text x="795" y="172" font-size="14" fill="#111111" text-anchor="middle">and short ease surveys</text>
+
+  <!-- Row two, right to left -->
+  <rect x="670" y="320" width="250" height="90" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="795" y="363" font-size="14" font-weight="bold" fill="#111111" text-anchor="middle">Fix the main friction</text>
+  <text x="795" y="382" font-size="14" fill="#111111" text-anchor="middle">template import</text>
+
+  <rect x="355" y="320" width="250" height="90" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="480" y="363" font-size="14" font-weight="bold" fill="#111111" text-anchor="middle">Enlist two daily users</text>
+  <text x="480" y="382" font-size="14" fill="#111111" text-anchor="middle">to show a standard task</text>
+
+  <rect x="40" y="320" width="250" height="90" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="165" y="363" font-size="14" font-weight="bold" fill="#111111" text-anchor="middle">Decide on wider rollout</text>
+  <text x="165" y="382" font-size="14" fill="#111111" text-anchor="middle">from measured returns</text>
+
+  <!-- Main path (solid, thick) -->
+  <path d="M290 155 L355 155" fill="none" stroke="#333333" stroke-width="3" marker-end="url(#b3f5-arrow)"/>
+  <path d="M605 155 L670 155" fill="none" stroke="#333333" stroke-width="3" marker-end="url(#b3f5-arrow)"/>
+  <path d="M795 200 L795 320" fill="none" stroke="#333333" stroke-width="3" marker-end="url(#b3f5-arrow)"/>
+  <path d="M670 365 L605 365" fill="none" stroke="#333333" stroke-width="3" marker-end="url(#b3f5-arrow)"/>
+  <path d="M355 365 L290 365" fill="none" stroke="#333333" stroke-width="3" marker-end="url(#b3f5-arrow)"/>
+</svg>

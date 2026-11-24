@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Questions that place a use in a risk tier</title>
+  <desc>Questions that place a proposed AI use in a risk tier. If its output influences a decision about a person or client, or can reach a customer or regulator without review, the use is Tier 3 (high). If it processes personal or confidential data, or acts in other systems, it is Tier 2 (moderate). Otherwise it is Tier 1 (low).</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- start -->
+  <rect x="110" y="24" width="300" height="40" rx="8" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="260" y="49" font-size="15" text-anchor="middle" fill="#FFFFFF">Proposed AI use</text>
+
+  <!-- questions -->
+  <polygon points="140,96 380,96 410,138 380,180 140,180 110,138" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="260" y="133" font-size="15" text-anchor="middle" fill="#111111">Does its output influence a decision</text>
+  <text x="260" y="151" font-size="15" text-anchor="middle" fill="#111111">about a person or client?</text>
+
+  <polygon points="140,214 380,214 410,256 380,298 140,298 110,256" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="260" y="251" font-size="15" text-anchor="middle" fill="#111111">Can its output reach a customer</text>
+  <text x="260" y="269" font-size="15" text-anchor="middle" fill="#111111">or regulator without review?</text>
+
+  <polygon points="140,332 380,332 410,374 380,416 140,416 110,374" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="260" y="360" font-size="15" text-anchor="middle" fill="#111111">Does it process personal</text>
+  <text x="260" y="378" font-size="15" text-anchor="middle" fill="#111111">or confidential data,</text>
+  <text x="260" y="396" font-size="15" text-anchor="middle" fill="#111111">or act in other systems?</text>
+
+  <!-- outcomes -->
+  <rect x="600" y="216" width="320" height="80" rx="8" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="760" y="250" font-size="15" text-anchor="middle" fill="#111111">Tier 3: high</text>
+  <text x="760" y="270" font-size="15" text-anchor="middle" fill="#111111">full assessment and named approvers</text>
+
+  <rect x="600" y="344" width="320" height="60" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="760" y="368" font-size="15" text-anchor="middle" fill="#111111">Tier 1: low</text>
+  <text x="760" y="388" font-size="15" text-anchor="middle" fill="#111111">standard evidence</text>
+
+  <rect x="110" y="450" width="300" height="60" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="260" y="475" font-size="15" text-anchor="middle" fill="#111111">Tier 2: moderate</text>
+  <text x="260" y="493" font-size="15" text-anchor="middle" fill="#111111">added privacy and security review</text>
+
+  <!-- connectors -->
+  <line x1="260" y1="64" x2="260" y2="94" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <polyline points="410,138 740,138 740,214" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="500" y="131" font-size="15" text-anchor="middle" fill="#111111">yes</text>
+
+  <line x1="260" y1="180" x2="260" y2="212" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="272" y="200" font-size="15" fill="#111111">no</text>
+
+  <line x1="410" y1="256" x2="598" y2="256" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="504" y="249" font-size="15" text-anchor="middle" fill="#111111">yes</text>
+
+  <line x1="260" y1="298" x2="260" y2="330" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="272" y="318" font-size="15" fill="#111111">no</text>
+
+  <line x1="410" y1="374" x2="598" y2="374" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="504" y="366" font-size="15" text-anchor="middle" fill="#111111">no</text>
+
+  <line x1="260" y1="416" x2="260" y2="448" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="272" y="438" font-size="15" fill="#111111">yes</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Cost stack of an AI tool</title>
+<desc>Total cost of ownership sits at the top, with five cost layers beneath it: direct fees, set-up and training, review and correction, governance, and risk and exit. Direct fees lead to review and correction by a dashed arrow. Review and correction feeds back to total cost of ownership by a thick arrow.</desc>
+<defs>
+  <marker id="b4f1-arrow" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="12" refY="6" orient="auto">
+    <path d="M0 0L12 6L0 12z" fill="#222222"/>
+  </marker>
+</defs>
+
+<!-- Connectors first so boxes sit on top -->
+<path d="M476 130 L124 280" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#b4f1-arrow)"/>
+<path d="M476 130 L300 280" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#b4f1-arrow)"/>
+<path d="M476 130 L476 280" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#b4f1-arrow)"/>
+<path d="M476 130 L652 280" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#b4f1-arrow)"/>
+<path d="M476 130 L828 280" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#b4f1-arrow)"/>
+<path d="M124 390 L124 425 L444 425 L444 392" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#b4f1-arrow)"/>
+<path d="M520 390 L520 460 L32 460 L32 100 L326 100" fill="none" stroke="#222222" stroke-width="4" marker-end="url(#b4f1-arrow)"/>
+
+<!-- Total cost of ownership: core -->
+<rect x="326" y="70" width="300" height="60" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+<text x="476" y="106" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Total cost of ownership</text>
+
+<!-- Direct fees: key -->
+<rect x="40" y="280" width="168" height="110" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="124" y="327" font-size="14" font-weight="bold" fill="#111111" text-anchor="middle">Direct fees</text>
+<text x="124" y="349" font-size="14" fill="#111111" text-anchor="middle">on the invoice</text>
+
+<!-- Set-up and training: detail -->
+<rect x="216" y="280" width="168" height="110" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="300" y="327" font-size="14" font-weight="bold" fill="#111111" text-anchor="middle">Set-up and training</text>
+<text x="300" y="349" font-size="14" fill="#111111" text-anchor="middle">one-off and recurring</text>
+
+<!-- Review and correction: caution -->
+<rect x="392" y="280" width="168" height="110" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="476" y="327" font-size="14" font-weight="bold" fill="#111111" text-anchor="middle">Review and correction</text>
+<text x="476" y="349" font-size="14" fill="#111111" text-anchor="middle">staff time after output</text>
+
+<!-- Governance: accent -->
+<rect x="568" y="280" width="168" height="110" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="652" y="327" font-size="14" font-weight="bold" fill="#111111" text-anchor="middle">Governance</text>
+<text x="652" y="349" font-size="14" fill="#111111" text-anchor="middle">review, agreements,</text>
+<text x="652" y="367" font-size="14" fill="#111111" text-anchor="middle">audit</text>
+
+<!-- Risk and exit: caution -->
+<rect x="744" y="280" width="168" height="110" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="828" y="327" font-size="14" font-weight="bold" fill="#111111" text-anchor="middle">Risk and exit</text>
+<text x="828" y="349" font-size="14" fill="#111111" text-anchor="middle">incidents, migration</text>
+</svg>

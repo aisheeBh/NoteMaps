@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The gates a purchase passes through, from intake to exit</title>
+  <desc>Six gates a purchase passes through. Intake records the business need and owner; the risk tier is assigned; due diligence evidence is reviewed; contract terms are agreed; a bounded pilot runs on real data; and production is approved. Use is then monitored and renewal or exit is decided. A refusal at any gate stops the purchase with a recorded reason; an exit returns data and records closure.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- exit -->
+  <rect x="660" y="110" width="230" height="60" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="775" y="136" font-size="15" text-anchor="middle" fill="#111111">Exit with data return</text>
+  <text x="775" y="154" font-size="15" text-anchor="middle" fill="#111111">and recorded closure</text>
+
+  <!-- intake -->
+  <rect x="30" y="30" width="260" height="50" rx="8" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="160" y="52" font-size="15" text-anchor="middle" fill="#FFFFFF">Intake</text>
+  <text x="160" y="70" font-size="15" text-anchor="middle" fill="#FFFFFF">business need and owner</text>
+
+  <!-- gate 1 -->
+  <polygon points="160,115 290,150 160,185 30,150" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="160" y="146" font-size="15" text-anchor="middle" fill="#111111">Gate 1: risk tier</text>
+  <text x="160" y="164" font-size="15" text-anchor="middle" fill="#111111">assigned?</text>
+
+  <!-- gate 2 -->
+  <rect x="30" y="223" width="260" height="50" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="160" y="246" font-size="15" text-anchor="middle" fill="#111111">Gate 2: due diligence</text>
+  <text x="160" y="264" font-size="15" text-anchor="middle" fill="#111111">evidence reviewed</text>
+
+  <!-- gate 3 -->
+  <polygon points="160,305 290,345 160,385 30,345" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="160" y="341" font-size="15" text-anchor="middle" fill="#111111">Gate 3: contract terms</text>
+  <text x="160" y="359" font-size="15" text-anchor="middle" fill="#111111">agreed?</text>
+
+  <!-- gate 4 -->
+  <rect x="30" y="418" width="260" height="50" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="160" y="441" font-size="15" text-anchor="middle" fill="#111111">Gate 4: bounded pilot</text>
+  <text x="160" y="459" font-size="15" text-anchor="middle" fill="#111111">on real data</text>
+
+  <!-- stop -->
+  <rect x="370" y="315" width="200" height="60" rx="8" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="470" y="350" font-size="15" text-anchor="middle" fill="#111111">Stop: recorded reason</text>
+
+  <!-- gate 5 -->
+  <polygon points="470,405 580,445 470,485 360,445" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="470" y="441" font-size="15" text-anchor="middle" fill="#111111">Gate 5: production</text>
+  <text x="470" y="459" font-size="15" text-anchor="middle" fill="#111111">approved?</text>
+
+  <!-- monitor -->
+  <rect x="660" y="415" width="230" height="60" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="775" y="441" font-size="15" text-anchor="middle" fill="#111111">Monitor use, incidents</text>
+  <text x="775" y="459" font-size="15" text-anchor="middle" fill="#111111">and output quality</text>
+
+  <!-- gate 6 -->
+  <polygon points="775,240 890,280 775,320 660,280" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="775" y="276" font-size="15" text-anchor="middle" fill="#111111">Gate 6: renewal</text>
+  <text x="775" y="294" font-size="15" text-anchor="middle" fill="#111111">or exit decided?</text>
+
+  <!-- connectors -->
+  <line x1="160" y1="80" x2="160" y2="113" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="160" y1="185" x2="160" y2="221" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="160" y1="273" x2="160" y2="303" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="160" y1="385" x2="160" y2="416" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="172" y="405" font-size="15" fill="#111111">yes</text>
+
+  <line x1="290" y1="345" x2="368" y2="345" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="329" y="337" font-size="15" text-anchor="middle" fill="#111111">no</text>
+
+  <line x1="290" y1="443" x2="358" y2="443" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <line x1="470" y1="405" x2="470" y2="377" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="482" y="396" font-size="15" fill="#111111">no</text>
+
+  <line x1="580" y1="445" x2="658" y2="445" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="620" y="437" font-size="15" text-anchor="middle" fill="#111111">yes</text>
+
+  <line x1="775" y1="415" x2="775" y2="322" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <line x1="775" y1="240" x2="775" y2="172" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="788" y="210" font-size="15" fill="#111111">exit</text>
+
+  <polyline points="890,280 915,280 915,445 892,445" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="908" y="366" font-size="15" text-anchor="end" fill="#111111">renew</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Working stack for teams using AI tools</title>
+  <desc>Four stacked layers from top to bottom: workflows used by people, a model gateway for access, routing, logging and output checks, retrieval over permitted sources, and a base layer of identity, data governance and cost controls.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Layer 1: workflows used by people -->
+  <rect x="150" y="24" width="660" height="96" rx="4" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="170" y="50" font-size="16" font-weight="bold" fill="#111111" text-anchor="start">Workflows used by people</text>
+  <rect x="200" y="62" width="560" height="44" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480" y="89" font-size="14" fill="#111111" text-anchor="middle">Drafting, review and approval</text>
+
+  <!-- Layer 2: model gateway -->
+  <rect x="150" y="156" width="660" height="96" rx="4" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="170" y="182" font-size="16" font-weight="bold" fill="#111111" text-anchor="start">Model gateway</text>
+  <rect x="200" y="194" width="560" height="44" rx="4" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="480" y="221" font-size="14" fill="#111111" text-anchor="middle">Access, routing, logging and output checks</text>
+
+  <!-- Layer 3: retrieval -->
+  <rect x="150" y="288" width="660" height="96" rx="4" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="170" y="314" font-size="16" font-weight="bold" fill="#111111" text-anchor="start">Retrieval over permitted sources</text>
+  <rect x="200" y="326" width="560" height="44" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="353" font-size="14" fill="#111111" text-anchor="middle">Passages filtered by the requester's rights</text>
+
+  <!-- Layer 4: base layer -->
+  <rect x="150" y="420" width="660" height="96" rx="4" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="170" y="446" font-size="16" font-weight="bold" fill="#111111" text-anchor="start">Base layer</text>
+  <rect x="200" y="458" width="560" height="44" rx="4" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="485" font-size="14" fill="#FFFFFF" text-anchor="middle">Identity, data governance and cost controls</text>
+
+  <!-- Flow connectors -->
+  <line x1="480" y1="120" x2="480" y2="156" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="480" y1="252" x2="480" y2="288" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="480" y1="384" x2="480" y2="420" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+</svg>

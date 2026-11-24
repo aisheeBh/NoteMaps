@@ -15,27 +15,7 @@ Figure 1 shows the chain of decisions a sound selection follows. Any stage can s
 
 **Figure 1.** The sequence from defining the job to a governed, reviewed decision, with gates that can exclude an option before scoring begins.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-    J["Define the job and its data"]:::core ==> D1{"Highest data class and risk tier"}:::key
-    D1 --> M["Match capability to each workflow step"]:::key
-    M --> G1{"Gates passed?"}:::accent
-    G1 -- "no" --> X["Exclude the option"]:::caution
-    G1 -- "yes" --> T["Trial on a fixed task bank"]:::detail
-    T --> S["Score evidence with anchored scales"]:::detail
-    S --> W["Weigh options and test sensitivity"]:::detail
-    W --> DEC{"Stop, adapt, pilot or reject"}:::accent
-    DEC ==> A["Approve, contract and govern"]:::good
-    A -.-> R["Review, measure and plan exit"]:::muted
-```
+![Figure 1. The sequence from defining the job to a governed, reviewed decision, with gates that can exclude an option before scoring begins.](fig-B-selection-sequence.svg)
 
 ## What a selection decides
 
@@ -61,24 +41,7 @@ Figure 2 places a candidate by asking the questions in order. The agentic questi
 
 **Figure 2.** Placement questions for the five categories of AI workflow tool, asked in order.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    Q1{"Does it act on other systems without a person at each step?"}:::accent
-    Q1 -- "yes" --> AG["Agentic tool"]:::caution
-    Q1 -- "no" --> Q2{"Built for one profession or industry?"}:::accent
-    Q2 -- "yes" --> VT["Vertical tool"]:::key
-    Q2 -- "no" --> Q3{"Lives inside software already in use?"}:::accent
-    Q3 -- "yes" --> EA["Embedded assistant"]:::key
-    Q3 -- "no" --> Q4{"Connects applications and triggers steps?"}:::accent
-    Q4 -- "yes" --> WA["Workflow automation"]:::key
-    Q4 -- "no" --> GA["General-purpose assistant"]:::core
-```
+![Figure 2. Placement questions for the five categories of AI workflow tool, asked in order.](fig-B-category-placement.svg)
 
 Two cautions apply. A product may fit more than one category, and the relevant one is how it will be used in this workflow. And marketing often relabels existing software as agentic. Gartner, in a June 2025 release, estimated that only a small minority of the thousands of vendors claiming agentic products offered genuinely agentic technology, a practice it called agent washing.
 ## Matching capability to the work
@@ -188,20 +151,7 @@ Figure 5 shows the sequence and the outcomes a gate can reach.
 
 **Figure 5.** The sequence from demonstration to production, with the outcomes a gate can reach.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    D["Demonstration: provider chooses examples"]:::detail ==> P["Proof-of-concept trial: named decision question"]:::key
-    P ==> PI["Pilot: small scale, live work, real support"]:::key
-    PI ==> PR["Production: approved use on permitted data"]:::good
-    P -- "stop or adapt" --> X1["Stop or rework the workflow"]:::caution
-    PI -- "reject" --> X2["Reject with recorded reasons"]:::caution
-```
+![Figure 5. The sequence from demonstration to production, with the outcomes a gate can reach.](fig-B-demo-to-production.svg)
 
 A proof-of-concept trial needs its decision question, measures, thresholds and stop rules written down before the first task. The question should be specific, for example whether a tool shortens the first usable draft of one kind of report without adding errors found in review.
 
@@ -239,29 +189,7 @@ Figure 6 shows how these concerns sit in a working stack. The layers assign owne
 
 **Figure 6.** A working stack for teams, from the base controls to the workflows that people use.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TB
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    subgraph WF["Workflows used by people"]
-        W1["Drafting, review and approval"]:::detail
-    end
-    subgraph GW["Model gateway"]
-        G2["Access, routing, logging and output checks"]:::accent
-    end
-    subgraph RT["Retrieval over permitted sources"]
-        R2["Passages filtered by the requester's rights"]:::key
-    end
-    subgraph BL["Base layer"]
-        B2["Identity, data governance and cost controls"]:::core
-    end
-    WF --> GW
-    GW --> RT
-    RT --> BL
-```
+![Figure 6. A working stack for teams, from the base controls to the workflows that people use.](fig-B-working-stack.svg)
 
 Retrieval is a common design for professional assistants. Lewis and colleagues, in 2020, set out retrieval-augmented generation, in which a model answers with passages drawn from an external index, and reported gains on open-domain question answering. For selection the consequence is that retrieved text is data, not instruction, and retrieval must respect the permissions of source documents, or the assistant will expose what its user may not see.
 
@@ -312,20 +240,7 @@ Figure 7 shows a typical lifecycle of gates. The names and owners vary by organi
 
 **Figure 7.** The purchase lifecycle for AI tools as a sequence of gates, with re-tiering when a use changes.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    T["Assign risk tier"]:::key ==> DD["Due diligence"]:::detail
-    DD ==> C["Contract"]:::detail
-    C ==> PL["Pilot on permitted data"]:::accent
-    PL ==> PA["Production approval"]:::key
-    PA ==> RE["Renewal or exit"]:::good
-    RE -.-> T
-```
+![Figure 7. The purchase lifecycle for AI tools as a sequence of gates, with re-tiering when a use changes.](fig-B-purchase-lifecycle.svg)
 
 The risk tier sets the evidence, the approvers and the review interval. It is set by a few questions: whether the use involves personal data, influences decisions about people or customers, reaches the public, or takes actions in other systems. The highest answer sets the tier. Tiers must be recalculated when a use changes, since a tool first used for internal drafting may be reused for customer correspondence without anyone deciding that it should be.
 
