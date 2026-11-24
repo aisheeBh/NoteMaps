@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <title>Life of a prompt version from drafting to retirement</title>
+  <desc>Flowchart. A draft is tested and recorded, approved for use, and then in use and monitored. When monitoring finds an issue, a change is needed and a new draft version starts again from the draft stage. When the prompt is no longer needed, it is retired with a reason.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+
+  <!-- connectors -->
+  <line x1="185" y1="185" x2="273" y2="185" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="435" y1="185" x2="523" y2="185" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="685" y1="185" x2="773" y2="185" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="855" y1="220" x2="855" y2="318" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="775" y1="355" x2="687" y2="355" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="692" y="348" font-size="14" fill="#111111">issue found</text>
+  <path d="M525 355 L105 355 L105 222" fill="none" stroke="#222222" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="200" y="347" font-size="14" fill="#111111">new draft version</text>
+  <line x1="855" y1="390" x2="855" y2="438" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="845" y="418" text-anchor="end" font-size="14" fill="#111111">no longer needed</text>
+
+  <!-- nodes -->
+  <rect x="25" y="150" width="160" height="70" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="105" y="190" text-anchor="middle" font-size="16" fill="#111111">Draft</text>
+
+  <rect x="275" y="150" width="160" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="355" y="180" text-anchor="middle" font-size="16" fill="#111111">Tested and</text>
+  <text x="355" y="200" text-anchor="middle" font-size="16" fill="#111111">recorded</text>
+
+  <rect x="525" y="150" width="160" height="70" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="605" y="180" text-anchor="middle" font-size="16" fill="#111111">Approved for</text>
+  <text x="605" y="200" text-anchor="middle" font-size="16" fill="#111111">use</text>
+
+  <rect x="775" y="150" width="160" height="70" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="855" y="190" text-anchor="middle" font-size="16" fill="#FFFFFF">In use</text>
+
+  <rect x="775" y="320" width="160" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="855" y="360" text-anchor="middle" font-size="16" fill="#111111">Monitored</text>
+
+  <rect x="525" y="320" width="160" height="70" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="605" y="360" text-anchor="middle" font-size="16" fill="#111111">Change needed</text>
+
+  <rect x="775" y="440" width="160" height="70" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="855" y="470" text-anchor="middle" font-size="16" fill="#111111">Retired with</text>
+  <text x="855" y="490" text-anchor="middle" font-size="16" fill="#111111">reason</text>
+</svg>

@@ -134,28 +134,7 @@ The same pattern recurs in almost every poor prompt: a gap in the request, a gap
 
 **Figure 2.** Where each mistake enters the work, from the prompt to the use of the output.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    W["Before writing<br/>no purpose, no finish line, undefined terms"]
-    M["Material and context<br/>missing, overloaded or assumed"]
-    I["Instructions and constraints<br/>contradictory, uncertain or without an exit"]
-    U["Use of output<br/>fluency trusted, one run judged, format unusable"]
-    G["Good practice<br/>specified, tested, checked, recorded"]
-
-    W ==> M ==> I ==> U
-    U -. "caught by testing and review" .-> G
-
-    class W,M,I caution
-    class U caution
-    class G good
-```
+![Figure 2. Where each mistake enters the work, from the prompt to the use of the output](fig-A4-mistake-entry.svg)
 
 ---
 
@@ -187,33 +166,7 @@ When an output is poor, work backward through the same sequence.
 
 **Figure 4.** Comparing the original request with its rewrite on each element of the diagnosis.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    A["Original: find the problems"]
-    B["Vague term: problem<br/>undefined"]
-    C["Rewrite defines failure<br/>as more than two days late"]
-    D["Original has no exit<br/>for silence"]
-    E["Rewrite allows not stated<br/>and no failures recorded"]
-    F["Original has no format"]
-    G["Rewrite names four columns"]
-
-    A ==> B
-    B -.-> C
-    A ==> D
-    D -.-> E
-    A ==> F
-    F -.-> G
-
-    class A caution
-    class B,D,F caution
-    class C,E,G good
-```
+![Figure 4. Comparing the original request with its rewrite on each element of the diagnosis](fig-A4-rewrite-comparison.svg)
 
 > **Example:** the rewrite can be tested on a report with known failures, a report with none and a report with missing causes. Each test checks a different mistake.
 
@@ -237,37 +190,7 @@ flowchart LR
 
 **Figure 5.** The repair sequence used by the tender team, from the first draft to the reviewed section.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    D1["First draft<br/>fluent, invented projects"]
-    C1{"Does every claim cite<br/>a listed project number?"}
-    R1["Return to drafting<br/>with the citation rule"]
-    S1["Allow not stated<br/>for missing dates or clients"]
-    R2{"Does a second reviewer<br/>match each citation?"}
-    OK["Section accepted<br/>with the citation record"]
-
-    D1 ==> C1
-    C1 -- "no" --> R1
-    R1 -. "redraft" .-> C1
-    C1 -- "yes" --> S1
-    S1 ==> R2
-    R2 -- "no" --> R1
-    R2 -- "yes" --> OK
-
-    class D1 caution
-    class C1,R2 key
-    class R1 accent
-    class S1 detail
-    class OK good
-```
+![Figure 5. The repair sequence used by the tender team, from the first draft to the reviewed section](fig-A4-repair-sequence.svg)
 
 ---
 

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Deciding whether work is prompt engineering or casual use</title>
+  <desc>A request sent to a language model is checked in three questions. If the output is not meant to be relied on, or the request will not be written, tested and revised, the use is casual. If the material is not permitted for the tool, the material is not sent. If all three answers are yes, the work is prompt engineering: specified, tested and recorded.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+
+  <!-- connectors -->
+  <line x1="300" y1="130" x2="300" y2="170" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+  <line x1="300" y1="220" x2="300" y2="250" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="312" y="240" font-size="14" fill="#111111">yes</text>
+  <line x1="300" y1="300" x2="300" y2="330" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="312" y="320" font-size="14" fill="#111111">yes</text>
+  <line x1="300" y1="380" x2="300" y2="430" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="312" y="410" font-size="14" fill="#111111">yes</text>
+
+  <line x1="410" y1="195" x2="560" y2="195" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="485" y="188" text-anchor="middle" font-size="14" fill="#111111">no</text>
+  <line x1="410" y1="275" x2="560" y2="275" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="485" y="268" text-anchor="middle" font-size="14" fill="#111111">no</text>
+  <line x1="410" y1="355" x2="560" y2="355" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="485" y="348" text-anchor="middle" font-size="14" fill="#111111">no</text>
+
+  <!-- request -->
+  <rect x="170" y="80" width="260" height="50" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="300" y="110" text-anchor="middle" font-size="14" fill="#FFFFFF">A request sent to a language model</text>
+
+  <!-- questions -->
+  <rect x="190" y="170" width="220" height="50" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="300" y="190" text-anchor="middle" font-size="14" fill="#111111">Is the output meant to be</text>
+  <text x="300" y="208" text-anchor="middle" font-size="14" fill="#111111">used or relied on?</text>
+
+  <rect x="190" y="250" width="220" height="50" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="300" y="270" text-anchor="middle" font-size="14" fill="#111111">Will the request be written,</text>
+  <text x="300" y="288" text-anchor="middle" font-size="14" fill="#111111">tested and revised?</text>
+
+  <rect x="190" y="330" width="220" height="50" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="300" y="350" text-anchor="middle" font-size="14" fill="#111111">Is the material permitted</text>
+  <text x="300" y="368" text-anchor="middle" font-size="14" fill="#111111">for this tool?</text>
+
+  <!-- outcomes -->
+  <rect x="170" y="430" width="260" height="70" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="300" y="458" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Prompt engineering</text>
+  <text x="300" y="480" text-anchor="middle" font-size="14" fill="#111111">specified, tested, recorded</text>
+
+  <rect x="560" y="165" width="320" height="140" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="720" y="220" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Casual use</text>
+  <text x="720" y="246" text-anchor="middle" font-size="14" fill="#111111">acceptable for personal exploration</text>
+
+  <rect x="560" y="325" width="320" height="60" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="720" y="350" text-anchor="middle" font-size="14" fill="#111111">Do not send the material</text>
+  <text x="720" y="370" text-anchor="middle" font-size="14" fill="#111111">until the question is settled</text>
+</svg>

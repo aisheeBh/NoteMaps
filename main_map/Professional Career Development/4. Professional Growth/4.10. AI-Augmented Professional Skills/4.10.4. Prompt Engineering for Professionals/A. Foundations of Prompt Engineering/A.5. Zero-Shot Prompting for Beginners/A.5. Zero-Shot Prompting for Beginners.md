@@ -92,41 +92,7 @@ A beginner can write a dependable zero-shot instruction by working through five 
 
 **Figure 1.** A decision path for choosing zero-shot prompting before adding examples.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    T["A task to perform"]
-    Q1{"Is the action clear<br/>and the result defined?"}
-    Q2{"Are the categories or<br/>the format defined?"}
-    Z["Write a zero-shot instruction"]
-    EX["Add a few worked examples"]
-    TEST["Test on a set of inputs"]
-    OK["Keep the zero-shot prompt"]
-
-    T ==> Q1
-    Q1 -- "no" --> Z
-    Z ==> Q2
-    Q1 -- "yes" --> Q2
-    Q2 -- "yes" --> TEST
-    Q2 -- "no" --> EX
-    EX ==> TEST
-    TEST -- "consistent" --> OK
-    TEST -. "inconsistent, revise" .-> Z
-
-    class T core
-    class Q1,Q2 key
-    class Z detail
-    class EX accent
-    class TEST key
-    class OK good
-```
+![Figure 1. A decision path for choosing zero-shot prompting before adding examples.](fig-A5-decision-path.svg)
 
 ---
 
@@ -143,36 +109,7 @@ A zero-shot prompt can also ask for reasoning. Kojima and colleagues showed that
 
 **Figure 2.** The zero-shot reasoning cue, from question to checked answer.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    Q["Question with its material"]
-    C["Add the cue<br/>Let's think step by step"]
-    R["Model writes intermediate steps"]
-    A["Final answer"]
-    V["Check the steps and the answer<br/>against the material"]
-    OK["Use only after checking"]
-    NO["Do not treat fluent steps<br/>as proof"]
-
-    Q ==> C ==> R ==> A ==> V
-    V -- "matches the source" --> OK
-    V -- "does not match" --> NO
-
-    class Q core
-    class C accent
-    class R key
-    class A detail
-    class V key
-    class OK good
-    class NO caution
-```
+![Figure 2. The zero-shot reasoning cue, from question to checked answer.](fig-A5-reasoning-cue.svg)
 
 > **Watch out:** the cue does not turn a zero-shot prompt into a reliable calculator. Written steps can look orderly and still contain an error, so the answer must be checked independently.
 
@@ -209,34 +146,7 @@ A research assistant needs a glossary from a set of definitions that are already
 
 **Figure 5.** How the helpdesk instruction was revised, from the first draft to the tested version.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    D["First draft: reply to password-reset email"]
-    P1["Add the current procedure as material"]
-    P2["Forbid any promise of a resolution time"]
-    P3["Fix the form: greeting, three steps, closing"]
-    T["Test on twenty past emails"]
-    F{"Every reply follows<br/>the procedure?"}
-    OK["Release with the recorded test"]
-
-    D ==> P1 ==> P2 ==> P3 ==> T ==> F
-    F -- "no" --> P1
-    F -- "yes" --> OK
-
-    class D caution
-    class P1,P2,P3 accent
-    class T key
-    class F key
-    class OK good
-```
+![Figure 5. How the helpdesk instruction was revised, from the first draft to the tested version.](fig-A5-helpdesk-revision.svg)
 
 ---
 

@@ -29,34 +29,7 @@ A model receives text. It does not hold the author's intentions, the organisatio
 
 **Figure 1.** The reading habit: a prompt is read as a model reads it, and each gap is treated as a prediction.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    P["Draft prompt"]
-    R["Read it as the model:<br/>only the page is known"]
-    G{"Is there a gap the<br/>model must fill?"}
-    PR["Predict the typical fill<br/>and write it down"]
-    CL["Close the gap in the text<br/>or allow an honest silence"]
-    OK["Prompt ready to test"]
-
-    P ==> R ==> G
-    G -- "yes" --> PR ==> CL ==> OK
-    G -- "no" --> OK
-
-    class P core
-    class R key
-    class G key
-    class PR accent
-    class CL detail
-    class OK good
-```
+![Figure 1. The reading habit: a prompt is read as a model reads it, and each gap is treated as a prediction](fig-A12-reading-gaps.svg)
 
 ---
 
@@ -82,34 +55,7 @@ A prompt that works once has made a claim: that it will work on the inputs it wi
 
 **Figure 2.** The hypothesis cycle: predict, test, compare and revise.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    H["Hypothesis: this prompt<br/>does X on these inputs"]
-    PR["Predict the output<br/>and what would surprise"]
-    T["Run on fixed inputs,<br/>including the breaking case"]
-    C{"Does the result match<br/>the prediction?"}
-    KP["Keep the hypothesis<br/>for wider testing"]
-    RV["Revise the explanation<br/>and change one cause"]
-
-    H ==> PR ==> T ==> C
-    C -- "yes" --> KP
-    C -- "no" --> RV
-    RV -. "new hypothesis" .-> H
-
-    class H core
-    class PR key
-    class T accent
-    class C key
-    class KP good
-    class RV caution
-```
+![Figure 2. The hypothesis cycle: predict, test, compare and revise](fig-A12-hypothesis-cycle.svg)
 
 ---
 
@@ -141,35 +87,7 @@ A prompt rarely stands alone. Its output feeds a reviewer, a system or a decisio
 
 **Figure 4.** The chain that a prompt sits within, from its inputs to the decision it supports.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    IN["Inputs<br/>source, completeness, currency"]
-    PM["Prompt and version<br/>with recorded conditions"]
-    OUT["Output"]
-    RV["Reviewer<br/>checks against the source"]
-    CN["Consumer<br/>system or person"]
-    DC["Decision or action"]
-    RC["Record<br/>prompt, version, date"]
-
-    IN ==> PM ==> OUT ==> RV ==> CN ==> DC
-    PM -.-> RC
-    OUT -.-> RC
-
-    class IN detail
-    class PM core
-    class OUT key
-    class RV key
-    class CN key
-    class DC caution
-    class RC good
-```
+![Figure 4. The chain that a prompt sits within, from its inputs to the decision it supports](fig-A12-output-chain.svg)
 
 ---
 
@@ -202,31 +120,7 @@ A practitioner plans for these by keeping the test set, the record and the revie
 
 **Figure 5.** The sequence of practitioner habits applied in the grants case.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    F1["Fluent output trusted<br/>and forwarded"]
-    H1["Failure defined first:<br/>figures not in the application"]
-    H2["Consumer named:<br/>panel told which parts are checked"]
-    H3["Every figure checked<br/>against its application page"]
-    H4["Monthly re-test on<br/>fixed past applications"]
-    OK["Checked drafts released<br/>with recorded versions"]
-
-    F1 ==> H1 ==> H2 ==> H3 ==> H4 ==> OK
-
-    class F1 caution
-    class H1,H2 key
-    class H3 accent
-    class H4 detail
-    class OK good
-```
+![Figure 5. The sequence of practitioner habits applied in the grants case](fig-A12-grants-habits.svg)
 
 ---
 

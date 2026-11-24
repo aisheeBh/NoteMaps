@@ -55,33 +55,7 @@ Prompt engineering is best understood as a loop with three activities.
 
 **Figure 1.** The prompt engineering loop: specify, test and revise until the output meets the stated standard.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    S["Specify<br/>task, material, audience, standard"]
-    D["Draft<br/>first version of the prompt"]
-    T["Test<br/>run on a fixed set of inputs"]
-    J{"Does each output meet<br/>the written standard?"}
-    R["Revise<br/>change one part"]
-    G["Keep and record<br/>the version and its results"]
-
-    S ==> D ==> T ==> J
-    J -- "no" --> R
-    R -. "test the same inputs again" .-> T
-    J -- "yes" --> G
-
-    class S core
-    class D,T key
-    class J key
-    class R accent
-    class G good
-```
+![Figure 1. The prompt engineering loop: specify, test and revise until the output meets the stated standard](fig-A1-prompt-loop.svg)
 
 > **Key point:** the loop is what makes prompt work improvable. A single successful reply shows that a prompt can work once; repeated testing shows whether it works reliably.
 
@@ -155,54 +129,11 @@ Before 2020, most language-processing systems were built for one task at a time,
 
 **Figure 4.** Deciding whether a piece of work is prompt engineering or ordinary use of a tool.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    W["A request sent to a language model"]
-    Q1{"Is the output meant to be<br/>used or relied on?"}
-    Q2{"Will the request be written,<br/>tested and revised?"}
-    Q3{"Is the material permitted<br/>for this tool?"}
-    PE["Prompt engineering<br/>specified, tested, recorded"]
-    CS["Casual use<br/>acceptable for personal exploration"]
-    NO["Do not send the material<br/>until the question is settled"]
-
-    W ==> Q1
-    Q1 -- "no" --> CS
-    Q1 -- "yes" --> Q2
-    Q2 -- "no" --> CS
-    Q2 -- "yes" --> Q3
-    Q3 -- "no" --> NO
-    Q3 -- "yes" --> PE
-
-    class W core
-    class Q1,Q2,Q3 key
-    class PE good
-    class CS detail
-    class NO caution
-```
+![Figure 4. Deciding whether a piece of work is prompt engineering or ordinary use of a tool](fig-A1-prompt-or-casual.svg)
 
 **Figure 5.** A reliable AI-assisted task passes through a named author, the model, the source and an accountable reviewer.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-sequenceDiagram
-    participant A as Author
-    participant M as Model
-    participant S as Source material
-    participant R as Reviewer
-    A->>S: Selects the permitted material
-    A->>M: Sends prompt with purpose and standard
-    M-->>A: Returns draft output
-    A->>S: Checks each claim against the source
-    A->>R: Passes output with the prompt version
-    R-->>A: Approves or returns with reasons
-```
+![Figure 5. A reliable AI-assisted task passes through a named author, the model, the source and an accountable reviewer](fig-A1-accountable-author-flow.svg)
 
 > **Key point:** the author is accountable for the output. The model produces text; the professional decides whether that text may be relied on.
 

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Sequence of failure and repair in the claims case study</title>
+<desc>A product change creates a new kind of note, which is forced into pending evidence for three weeks. The boundaries are then written into the instruction with reasons, a monthly sample of real notes is reviewed by a handler, a held-out set includes the new note type, and one example is added for the new category. The notes are then routed correctly and drift is caught early.</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker>
+</defs>
+
+<rect x="250" y="30" width="460" height="46" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="480" y="58" text-anchor="middle" font-size="15" fill="#111111">Product change creates a new kind of note</text>
+<line x1="480" y1="76" x2="480" y2="94" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+<rect x="250" y="96" width="460" height="46" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="480" y="124" text-anchor="middle" font-size="15" fill="#111111">Forced into pending evidence for three weeks</text>
+<line x1="480" y1="142" x2="480" y2="160" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+
+<rect x="250" y="162" width="460" height="46" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="480" y="190" text-anchor="middle" font-size="15" fill="#111111">Boundaries written into the instruction with reasons</text>
+<line x1="480" y1="208" x2="480" y2="226" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+<rect x="250" y="228" width="460" height="46" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="480" y="256" text-anchor="middle" font-size="15" fill="#111111">Monthly sample of real notes reviewed by a handler</text>
+<line x1="480" y1="274" x2="480" y2="292" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+<rect x="250" y="294" width="460" height="46" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="480" y="322" text-anchor="middle" font-size="15" fill="#111111">Held-out set includes the new note type</text>
+<line x1="480" y1="340" x2="480" y2="358" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+<rect x="250" y="360" width="460" height="46" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="480" y="388" text-anchor="middle" font-size="15" fill="#111111">One example added for the new category</text>
+<line x1="480" y1="406" x2="480" y2="424" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+<rect x="250" y="426" width="460" height="46" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="480" y="454" text-anchor="middle" font-size="15" fill="#111111">Routed correctly and drift caught early</text>
+</svg>

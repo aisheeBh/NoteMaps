@@ -45,40 +45,7 @@ A few-shot prompt is only as good as its examples. A beginner can work through s
 
 **Figure 1.** The steps for choosing few-shot examples, with checks at the labelling and testing stages.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    S["Sample real inputs<br/>from the task's range"]
-    C{"Does every category appear<br/>in at least one example?"}
-    B["Add one borderline case<br/>with the reason for its label"]
-    L{"Has an expert confirmed<br/>every label?"}
-    O["Choose and record an order"]
-    T["Test with the examples,<br/>and with other orders"]
-    G{"Stable across orders<br/>and inputs?"}
-    OK["Keep the examples<br/>with their version record"]
-
-    S ==> C
-    C -- "no" --> S
-    C -- "yes" --> B
-    B ==> L
-    L -- "no" --> B
-    L -- "yes" --> O
-    O ==> T ==> G
-    G -- "no" --> O
-    G -- "yes" --> OK
-
-    class S,B,O detail
-    class C,L,G key
-    class T accent
-    class OK good
-```
+![Figure 1. The steps for choosing few-shot examples, with checks at the labelling and testing stages.](fig-A6-selection-steps.svg)
 
 ---
 
@@ -165,33 +132,7 @@ Examples are not neutral. Several effects have been studied, and each can be a s
 
 **Figure 4.** Flow for maintaining an example set after its first release.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    R["Release example set<br/>with version number"]
-    M["Monitor a sample<br/>of real inputs"]
-    D{"New category or<br/>new kind of input?"}
-    U["Revise examples<br/>and the instruction together"]
-    T["Re-test on held-out inputs<br/>and several orders"]
-    K["Keep and record"]
-
-    R ==> M ==> D
-    D -- "yes" --> U ==> T ==> K
-    D -- "no" --> K
-    K -. "next review" .-> M
-
-    class R core
-    class M,D key
-    class U accent
-    class T key
-    class K good
-```
+![Figure 4. Flow for maintaining an example set after its first release.](fig-A6-example-maintenance.svg)
 
 **Case study (illustrative): a claims team's example set**
 
@@ -212,33 +153,7 @@ flowchart LR
 
 **Figure 5.** The sequence of failure and repair in the claims case study.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    F1["Product change creates<br/>a new kind of note"]
-    F2["Forced into pending evidence<br/>for three weeks"]
-    R1["Boundaries written into<br/>the instruction with reasons"]
-    R2["Monthly sample of real notes<br/>reviewed by a handler"]
-    R3["Held-out set includes<br/>the new note type"]
-    R4["One example added<br/>for the new category"]
-    OK["Routed correctly<br/>and drift caught early"]
-
-    F1 ==> F2
-    F2 -.-> R1
-    R1 ==> R2 ==> R3 ==> R4 ==> OK
-
-    class F1,F2 caution
-    class R1,R2,R3 key
-    class R4 accent
-    class OK good
-```
+![Figure 5. The sequence of failure and repair in the claims case study.](fig-A6-claims-repair.svg)
 
 ---
 

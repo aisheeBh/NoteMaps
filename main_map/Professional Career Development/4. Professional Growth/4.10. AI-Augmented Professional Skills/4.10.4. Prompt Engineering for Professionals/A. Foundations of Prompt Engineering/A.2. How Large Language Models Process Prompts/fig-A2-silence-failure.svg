@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Where a silent gap fails and where a prompt closes it</title>
+  <desc>The request to list payment terms is checked against the contract text. If the term is stated, it is quoted with its location. If not, a plausible typical term appears without source support, unless the prompt says to write not stated when the text is silent, in which case silence is an acceptable answer. Either route reaches a reviewer who checks the output against the contract.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+
+  <!-- connectors -->
+  <line x1="250" y1="140" x2="330" y2="140" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+  <line x1="560" y1="140" x2="650" y2="140" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="605" y="132" text-anchor="middle" font-size="14" fill="#111111">yes</text>
+  <line x1="445" y1="170" x2="445" y2="250" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="457" y="215" font-size="14" fill="#111111">no</text>
+  <line x1="145" y1="320" x2="145" y2="400" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+  <line x1="250" y1="430" x2="330" y2="430" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+  <line x1="780" y1="170" x2="780" y2="400" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+  <line x1="445" y1="310" x2="445" y2="400" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arr)"/>
+  <text x="457" y="360" font-size="14" fill="#111111">without the added instruction</text>
+
+  <!-- request -->
+  <rect x="40" y="110" width="210" height="60" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="145" y="135" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">Request:</text>
+  <text x="145" y="155" text-anchor="middle" font-size="14" fill="#FFFFFF">list the payment terms</text>
+
+  <!-- decision: stated? -->
+  <rect x="330" y="110" width="230" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="445" y="135" text-anchor="middle" font-size="14" fill="#111111">Is the term stated</text>
+  <text x="445" y="155" text-anchor="middle" font-size="14" fill="#111111">in the contract text?</text>
+
+  <!-- yes branch -->
+  <rect x="650" y="110" width="260" height="60" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="780" y="135" text-anchor="middle" font-size="14" fill="#111111">Quote the stated term</text>
+  <text x="780" y="155" text-anchor="middle" font-size="14" fill="#111111">with its location</text>
+
+  <!-- no branch -->
+  <rect x="330" y="250" width="230" height="60" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="445" y="275" text-anchor="middle" font-size="14" fill="#111111">Plausible typical term</text>
+  <text x="445" y="295" text-anchor="middle" font-size="14" fill="#111111">without source support</text>
+
+  <!-- prompt fix -->
+  <rect x="40" y="250" width="210" height="70" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="145" y="281" text-anchor="middle" font-size="14" fill="#111111">Prompt says: write not stated</text>
+  <text x="145" y="301" text-anchor="middle" font-size="14" fill="#111111">when the text is silent</text>
+
+  <!-- silence accepted -->
+  <rect x="40" y="400" width="210" height="60" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="145" y="425" text-anchor="middle" font-size="14" fill="#111111">Silence is an</text>
+  <text x="145" y="447" text-anchor="middle" font-size="14" fill="#111111">acceptable answer</text>
+
+  <!-- reviewer -->
+  <rect x="330" y="400" width="580" height="60" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="620" y="425" text-anchor="middle" font-size="14" fill="#111111">Reviewer checks the output</text>
+  <text x="620" y="445" text-anchor="middle" font-size="14" fill="#111111">against the contract</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Decision path for a request whose material does not fit the budget</title>
+<desc>A request with material is checked for whether the whole request, with reserved output, fits. If it fits, it is sent. If not, the reader checks whether some material is irrelevant; if so it is trimmed and measured again. Otherwise the task is checked for whether it can be split by section, and if so the sections are processed separately and combined. If not, the question is checked for whether it can be narrowed; if so the narrower question is asked, and if not the material is summarised in stages with a check at each stage.</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker>
+</defs>
+
+<rect x="250" y="16" width="260" height="40" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+<text x="380" y="42" text-anchor="middle" font-size="15" fill="#FFFFFF">Request with material</text>
+<line x1="380" y1="56" x2="380" y2="82" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+<polygon points="380,84 550,120 380,156 210,120" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text text-anchor="middle" font-size="15" fill="#111111"><tspan x="380" y="116">Does the whole request,</tspan><tspan x="380" y="135">with reserved output, fit?</tspan></text>
+<line x1="550" y1="120" x2="718" y2="120" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="630" y="112" text-anchor="middle" font-size="14" fill="#111111">yes</text>
+<rect x="720" y="96" width="210" height="48" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="825" y="125" text-anchor="middle" font-size="15" fill="#111111">Send the request</text>
+<line x1="380" y1="156" x2="380" y2="188" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="392" y="178" font-size="14" fill="#111111">no</text>
+
+<polygon points="380,190 550,226 380,262 210,226" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text text-anchor="middle" font-size="15" fill="#111111"><tspan x="380" y="222">Is some material</tspan><tspan x="380" y="241">irrelevant to the task?</tspan></text>
+<line x1="210" y1="226" x2="182" y2="226" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="196" y="210" text-anchor="middle" font-size="14" fill="#111111">yes</text>
+<rect x="30" y="198" width="150" height="56" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text text-anchor="middle" font-size="15" fill="#111111"><tspan x="105" y="222">Trim the</tspan><tspan x="105" y="241">irrelevant material</tspan></text>
+<path d="M105 198 V120 H208" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+<text x="160" y="112" text-anchor="middle" font-size="14" fill="#111111">measure again</text>
+<line x1="380" y1="262" x2="380" y2="294" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="392" y="284" font-size="14" fill="#111111">no</text>
+
+<polygon points="380,296 550,332 380,368 210,332" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text text-anchor="middle" font-size="15" fill="#111111"><tspan x="380" y="328">Can the task be split</tspan><tspan x="380" y="347">by section?</tspan></text>
+<line x1="550" y1="332" x2="718" y2="332" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="630" y="324" text-anchor="middle" font-size="14" fill="#111111">yes</text>
+<rect x="720" y="304" width="210" height="56" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+<text text-anchor="middle" font-size="15" fill="#111111"><tspan x="825" y="328">Process sections separately,</tspan><tspan x="825" y="347">then combine</tspan></text>
+<line x1="380" y1="368" x2="380" y2="402" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="392" y="392" font-size="14" fill="#111111">no</text>
+
+<polygon points="380,404 550,440 380,476 210,440" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text text-anchor="middle" font-size="15" fill="#111111"><tspan x="380" y="436">Can the question be</tspan><tspan x="380" y="455">narrowed?</tspan></text>
+<line x1="210" y1="440" x2="182" y2="440" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="196" y="424" text-anchor="middle" font-size="14" fill="#111111">yes</text>
+<rect x="30" y="412" width="150" height="56" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text text-anchor="middle" font-size="15" fill="#111111"><tspan x="105" y="436">Ask the narrower</tspan><tspan x="105" y="455">question</tspan></text>
+<line x1="550" y1="440" x2="718" y2="440" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="630" y="432" text-anchor="middle" font-size="14" fill="#111111">no</text>
+<rect x="720" y="412" width="210" height="56" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text text-anchor="middle" font-size="15" fill="#111111"><tspan x="825" y="436">Summarise in stages</tspan><tspan x="825" y="455">and check each stage</tspan></text>
+</svg>

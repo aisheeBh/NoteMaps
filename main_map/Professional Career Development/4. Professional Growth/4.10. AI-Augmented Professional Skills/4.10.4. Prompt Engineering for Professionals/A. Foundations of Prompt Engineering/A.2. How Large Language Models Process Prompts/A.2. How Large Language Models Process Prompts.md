@@ -49,35 +49,7 @@ A paralegal pastes a tenancy agreement into a chat tool and asks for the notice 
 
 **Figure 1.** The generation cycle: the prompt and output so far form the context, and each step adds one token.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    C["Context<br/>prompt plus output so far"]
-    T["Tokenise into units"]
-    P["Compute a probability<br/>for every possible next token"]
-    S["Choose one token<br/>by the sampling setting"]
-    O["Append it to the context"]
-    E{"Stop condition reached?"}
-    R["Return the completed output"]
-
-    C ==> T ==> P ==> S ==> O ==> E
-    E -- "no" --> C
-    E -- "yes" --> R
-
-    class C core
-    class T,P key
-    class S accent
-    class O detail
-    class R good
-    class E key
-```
+![Figure 1. The generation cycle: the prompt and output so far form the context, and each step adds one token](fig-A2-generation-cycle.svg)
 
 ### What the probabilities encode
 
@@ -110,26 +82,7 @@ flowchart TD
 
 **Figure 2.** The three training stages and what each adds to the model's behaviour.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    P1["Pretraining<br/>predict text from large collections"]
-    P2["Instruction tuning<br/>learn to follow requests"]
-    P3["Feedback tuning<br/>prefer responses people rate highly"]
-    B["Model used in a request<br/>conditions on the prompt"]
-
-    P1 ==> P2 ==> P3 ==> B
-
-    class P1 detail
-    class P2 key
-    class P3 key
-    class B good
-```
+![Figure 2. The three training stages and what each adds to the model's behaviour](fig-A2-training-stages.svg)
 
 **Study card — Ouyang and colleagues (2022), "Training Language Models to Follow Instructions with Human Feedback" (NeurIPS 2022)**
 
@@ -211,40 +164,7 @@ flowchart LR
 
 **Figure 5.** Where the failure enters a request, and where a prompt can close it.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    Q["Request: list the payment terms"]
-    F{"Is the term stated<br/>in the contract text?"}
-    A["Quote the stated term<br/>with its location"]
-    N["Plausible typical term<br/>without source support"]
-    P["Prompt says: write not stated<br/>when the text is silent"]
-    OK["Silence is an acceptable answer"]
-    CK["Reviewer checks the output<br/>against the contract"]
-
-    Q ==> F
-    F -- "yes" --> A
-    F -- "no" --> N
-    N -. "without the added instruction" .-> CK
-    P ==> OK
-    OK ==> CK
-    A ==> CK
-
-    class Q core
-    class F key
-    class A good
-    class N caution
-    class P accent
-    class OK detail
-    class CK good
-```
+![Figure 5. Where the failure enters a request, and where a prompt can close it](fig-A2-silence-failure.svg)
 
 ---
 

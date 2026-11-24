@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>The prompt engineering loop</title>
+  <desc>Specify, draft and test a prompt. If an output does not meet the written standard, change one part and test the same inputs again. When the standard is met, keep and record the version and its results.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+
+  <!-- main path -->
+  <line x1="230" y1="160" x2="300" y2="160" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+  <line x1="480" y1="160" x2="550" y2="160" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+  <line x1="640" y1="210" x2="640" y2="255" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+  <line x1="640" y1="405" x2="640" y2="440" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+  <text x="656" y="428" font-size="14" fill="#111111">yes</text>
+
+  <!-- no branch -->
+  <line x1="760" y1="330" x2="800" y2="330" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="780" y="318" text-anchor="middle" font-size="14" fill="#111111">no</text>
+
+  <!-- return loop: influence back to testing -->
+  <path d="M865 295 V160 H730" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arr)"/>
+  <text x="797" y="190" text-anchor="middle" font-size="14" fill="#111111">test the same</text>
+  <text x="797" y="208" text-anchor="middle" font-size="14" fill="#111111">inputs again</text>
+
+  <!-- Specify -->
+  <rect x="50" y="110" width="180" height="100" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="140" y="142" text-anchor="middle" font-size="18" font-weight="bold" fill="#FFFFFF">Specify</text>
+  <text x="140" y="166" text-anchor="middle" font-size="14" fill="#FFFFFF">task, material,</text>
+  <text x="140" y="184" text-anchor="middle" font-size="14" fill="#FFFFFF">audience, standard</text>
+
+  <!-- Draft -->
+  <rect x="300" y="110" width="180" height="100" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="390" y="142" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Draft</text>
+  <text x="390" y="166" text-anchor="middle" font-size="14" fill="#111111">first version</text>
+  <text x="390" y="184" text-anchor="middle" font-size="14" fill="#111111">of the prompt</text>
+
+  <!-- Test -->
+  <rect x="550" y="110" width="180" height="100" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="640" y="142" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Test</text>
+  <text x="640" y="166" text-anchor="middle" font-size="14" fill="#111111">run on a fixed set</text>
+  <text x="640" y="184" text-anchor="middle" font-size="14" fill="#111111">of inputs</text>
+
+  <!-- decision -->
+  <polygon points="640,255 760,330 640,405 520,330" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="640" y="325" text-anchor="middle" font-size="14" fill="#111111">Does each output meet</text>
+  <text x="640" y="343" text-anchor="middle" font-size="14" fill="#111111">the written standard?</text>
+
+  <!-- Revise -->
+  <rect x="800" y="295" width="130" height="70" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="865" y="324" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Revise</text>
+  <text x="865" y="346" text-anchor="middle" font-size="14" fill="#111111">change one part</text>
+
+  <!-- Keep and record -->
+  <rect x="520" y="440" width="240" height="70" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="640" y="470" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Keep and record</text>
+  <text x="640" y="492" text-anchor="middle" font-size="14" fill="#111111">the version and its results</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Choice of starting setting by the cost of variation and the value of variety</title>
+<desc>If there is one correct answer, or the output feeds a downstream step directly, start low and measure the spread. If variety is not the purpose, start moderate and review each output. If variety is the purpose, start higher and select among drafts. In every case, repeat runs on the test set before any setting is adopted.</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker>
+</defs>
+
+<polygon points="300,32 465,80 300,128 135,80" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text text-anchor="middle" font-size="15" fill="#111111"><tspan x="300" y="75">Is there one correct answer</tspan><tspan x="300" y="95">the output must match?</tspan></text>
+<line x1="465" y1="80" x2="578" y2="80" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="515" y="74" text-anchor="middle" font-size="14" fill="#111111">yes</text>
+<line x1="300" y1="128" x2="300" y2="170" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="312" y="153" font-size="14" fill="#111111">no</text>
+
+<polygon points="300,172 465,220 300,268 135,220" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text text-anchor="middle" font-size="15" fill="#111111"><tspan x="300" y="215">Is the output used</tspan><tspan x="300" y="235">by a downstream step?</tspan></text>
+<path d="M465 220 H700 V108" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="480" y="212" font-size="14" fill="#111111">yes</text>
+<line x1="300" y1="268" x2="300" y2="310" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="312" y="293" font-size="14" fill="#111111">no</text>
+
+<polygon points="300,312 465,360 300,408 135,360" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text text-anchor="middle" font-size="15" fill="#111111"><tspan x="300" y="355">Is variety the purpose</tspan><tspan x="300" y="375">of the output?</tspan></text>
+<line x1="465" y1="360" x2="578" y2="360" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="515" y="354" text-anchor="middle" font-size="14" fill="#111111">yes</text>
+<line x1="300" y1="408" x2="300" y2="436" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="312" y="428" font-size="14" fill="#111111">no</text>
+
+<rect x="580" y="54" width="240" height="52" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="700" y="85" text-anchor="middle" font-size="15" fill="#111111">Start low and measure spread</text>
+
+<rect x="580" y="334" width="240" height="52" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+<text text-anchor="middle" font-size="15" fill="#111111"><tspan x="700" y="356">Start higher</tspan><tspan x="700" y="375">and select among drafts</tspan></text>
+<line x1="700" y1="386" x2="700" y2="426" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+<rect x="150" y="438" width="300" height="52" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text text-anchor="middle" font-size="15" fill="#111111"><tspan x="300" y="460">Start moderate</tspan><tspan x="300" y="479">and review each output</tspan></text>
+<line x1="450" y1="464" x2="578" y2="464" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+
+<rect x="580" y="428" width="240" height="72" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text text-anchor="middle" font-size="15" fill="#111111"><tspan x="700" y="450">Repeat runs on the test</tspan><tspan x="700" y="469">set before any setting</tspan><tspan x="700" y="488">is adopted</tspan></text>
+<path d="M820 80 H890 V464 H822" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+</svg>

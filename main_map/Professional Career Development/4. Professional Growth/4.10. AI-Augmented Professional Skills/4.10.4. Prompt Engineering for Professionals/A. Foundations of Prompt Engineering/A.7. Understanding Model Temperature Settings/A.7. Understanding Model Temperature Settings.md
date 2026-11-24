@@ -39,31 +39,7 @@ A marketing executive uses the same prompt to generate product descriptions and 
 
 **Figure 2.** The order in which scores, temperature, top-p and sampling act on each token.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    S["Model scores every<br/>possible next token"]
-    T["Temperature rescales<br/>the scores"]
-    P["Scores become<br/>probabilities"]
-    N["Top-p keeps the<br/>likely group"]
-    C["One token is sampled<br/>from the group"]
-    A["Token appended<br/>and the loop repeats"]
-
-    S ==> T ==> P ==> N ==> C ==> A
-
-    class S detail
-    class T accent
-    class P key
-    class N accent
-    class C core
-    class A good
-```
+![Figure 2. The order in which scores, temperature, top-p and sampling act on each token.](fig-A7-sampling-order.svg)
 
 ---
 
@@ -104,40 +80,7 @@ A beginner can choose a starting point by the kind of output the task requires.
 
 **Figure 3.** The choice of starting setting by the cost of variation and the value of variety (schematic).
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    Q1{"Is there one correct answer<br/>the output must match?"}
-    Q2{"Is the output used directly<br/>by a downstream step?"}
-    Q3{"Is variety the purpose<br/>of the output?"}
-    LO["Start low<br/>and measure spread"]
-    MO["Start moderate<br/>and review each output"]
-    HI["Start higher<br/>and select among drafts"]
-    RS["Repeat runs on the test set<br/>before any setting is adopted"]
-
-    Q1 -- "yes" --> LO
-    Q1 -- "no" --> Q2
-    Q2 -- "yes" --> LO
-    Q2 -- "no" --> Q3
-    Q3 -- "no" --> MO
-    Q3 -- "yes" --> HI
-    LO ==> RS
-    MO ==> RS
-    HI ==> RS
-
-    class Q1,Q2,Q3 key
-    class LO caution
-    class MO detail
-    class HI accent
-    class RS good
-```
+![Figure 3. The choice of starting setting by the cost of variation and the value of variety (schematic).](fig-A7-starting-setting.svg)
 
 ---
 
@@ -186,38 +129,7 @@ The way to learn a setting is to measure it. A simple procedure is enough for a 
 
 **Figure 5.** How the consultancy split one template into two tested prompts.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    M["One template for two tasks<br/>at one setting"]
-    F1["Invented growth rate<br/>and unstable figures"]
-    SP{"Split the template<br/>by task"}
-    EX["Extraction prompt<br/>low setting, not stated allowed"]
-    DR["Drafting prompt<br/>higher setting, reviewer checks figures"]
-    TE["Each prompt tested<br/>on its own set over several runs"]
-    OK["Two recorded versions<br/>with their settings"]
-
-    M ==> F1 ==> SP
-    SP ==> EX
-    SP ==> DR
-    EX ==> TE
-    DR ==> TE
-    TE ==> OK
-
-    class M,F1 caution
-    class SP key
-    class EX accent
-    class DR detail
-    class TE key
-    class OK good
-```
+![Figure 5. How the consultancy split one template into two tested prompts.](fig-A7-consultancy-split.svg)
 
 ---
 

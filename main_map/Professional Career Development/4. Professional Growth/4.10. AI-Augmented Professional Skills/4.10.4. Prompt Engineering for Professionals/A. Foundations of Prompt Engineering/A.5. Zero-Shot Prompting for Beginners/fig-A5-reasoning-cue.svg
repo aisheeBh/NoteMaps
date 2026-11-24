@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Zero-shot reasoning cue from question to checked answer</title>
+<desc>A question with its material receives the cue "Let's think step by step". The model writes intermediate steps and a final answer. The steps and answer are checked against the material. A match allows use after checking; a mismatch means fluent steps are not treated as proof.</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker>
+</defs>
+
+<rect x="60" y="115" width="180" height="70" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+<text text-anchor="middle" font-size="15" fill="#FFFFFF"><tspan x="150" y="144">Question with its</tspan><tspan x="150" y="164">material</tspan></text>
+<line x1="240" y1="150" x2="278" y2="150" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+<rect x="280" y="115" width="180" height="70" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+<text text-anchor="middle" font-size="15" fill="#111111"><tspan x="370" y="144">Add the cue</tspan><tspan x="370" y="164">Let's think step by step</tspan></text>
+<line x1="460" y1="150" x2="498" y2="150" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+<rect x="500" y="115" width="180" height="70" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text text-anchor="middle" font-size="15" fill="#111111"><tspan x="590" y="144">Model writes</tspan><tspan x="590" y="164">intermediate steps</tspan></text>
+<line x1="680" y1="150" x2="718" y2="150" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+<rect x="720" y="115" width="180" height="70" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="810" y="155" text-anchor="middle" font-size="15" fill="#111111">Final answer</text>
+<line x1="810" y1="185" x2="810" y2="258" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+<rect x="720" y="260" width="180" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text text-anchor="middle" font-size="15" fill="#111111"><tspan x="810" y="294">Check the steps and</tspan><tspan x="810" y="314">the answer against</tspan><tspan x="810" y="334">the material</tspan></text>
+
+<line x1="720" y1="305" x2="642" y2="305" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<text text-anchor="middle" font-size="14" fill="#111111"><tspan x="681" y="282">does not</tspan><tspan x="681" y="298">match</tspan></text>
+<rect x="460" y="260" width="180" height="90" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text text-anchor="middle" font-size="15" fill="#111111"><tspan x="550" y="300">Do not treat fluent</tspan><tspan x="550" y="319">steps as proof</tspan></text>
+
+<line x1="810" y1="350" x2="810" y2="398" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="822" y="379" font-size="14" fill="#111111">matches the source</text>
+<rect x="720" y="400" width="180" height="60" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="810" y="436" text-anchor="middle" font-size="15" fill="#111111">Use only after checking</text>
+</svg>

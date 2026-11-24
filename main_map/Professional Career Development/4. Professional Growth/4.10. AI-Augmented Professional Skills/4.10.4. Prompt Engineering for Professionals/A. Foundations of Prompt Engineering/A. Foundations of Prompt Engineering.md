@@ -28,35 +28,7 @@ The mechanism is the reason the rest of the foundations matter. Each foundation 
 
 **Figure 1.** The foundational chain from a request to a reviewed output, and the points where each foundation applies.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    S["Specify purpose, material,<br/>standard and form"]
-    B["Budget the window<br/>for input and output"]
-    M["Model predicts<br/>the continuation"]
-    V["Check the output<br/>against the standard"]
-    T["Test on fixed inputs<br/>and vary the settings"]
-    R["Record the version<br/>and the conditions"]
-    OK["Reliable, reusable work"]
-
-    S ==> B ==> M ==> V ==> T ==> R ==> OK
-    V -. "fails" .-> S
-
-    class S key
-    class B accent
-    class M core
-    class V caution
-    class T key
-    class R detail
-    class OK good
-```
+![Figure 1. The foundational chain from a request to a reviewed output, and the points where each foundation applies.](fig-A-prompt-chain.svg)
 
 > **Key point:** every foundation answers a consequence of prediction. Specification compensates for the model's lack of purpose, checking for its fluency, testing for its variation and recording for the change over time.
 
@@ -131,40 +103,7 @@ A diagnosis works backward through the same sequence. Was the purpose stated? Wa
 
 **Figure 2.** A diagnostic path for a poor output, from the most common cause to the least.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    Q0["Poor output"]
-    Q1{"Was the purpose and<br/>finish line stated?"}
-    Q2{"Was the material present<br/>and sufficient?"}
-    Q3{"Were terms defined<br/>and requirements consistent?"}
-    Q4{"Was an exit for silence<br/>allowed?"}
-    Q5{"Was the result tested<br/>beyond one run?"}
-    FX["Add the missing element<br/>and retest"]
-
-    Q0 ==> Q1
-    Q1 -- "no" --> FX
-    Q1 -- "yes" --> Q2
-    Q2 -- "no" --> FX
-    Q2 -- "yes" --> Q3
-    Q3 -- "no" --> FX
-    Q3 -- "yes" --> Q4
-    Q4 -- "no" --> FX
-    Q4 -- "yes" --> Q5
-    Q5 -- "no" --> FX
-    Q5 -- "yes" --> OK["Cause lies in the<br/>wider process"]
-
-    class Q0 core
-    class Q1,Q2,Q3,Q4,Q5 key
-    class FX good
-    class OK caution
-```
+![Figure 2. A diagnostic path for a poor output, from the most common cause to the least.](fig-A-diagnosis-path.svg)
 
 ---
 
@@ -199,32 +138,7 @@ The path is not a ladder of achievement. A practitioner may need a careful test 
 
 **Figure 4.** The first steps a team takes to move from individual use to a foundational practice.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    I["Individual requests<br/>with no stated standard"]
-    W["Written specification<br/>for each common output"]
-    TS["Fixed test set from<br/>past real examples"]
-    CK["Second-person check<br/>against source records"]
-    RC["Recorded versions<br/>and monthly re-test"]
-    OK["Shared, checkable practice"]
-
-    I ==> W ==> TS ==> CK ==> RC ==> OK
-
-    class I caution
-    class W key
-    class TS accent
-    class CK detail
-    class RC key
-    class OK good
-```
+![Figure 4. The first steps a team takes to move from individual use to a foundational practice.](fig-A-team-practice-steps.svg)
 
 ---
 
