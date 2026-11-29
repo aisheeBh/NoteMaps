@@ -138,48 +138,7 @@ A communications analyst asks an AI model to summarise a quarterly report briefl
 
 **Figure 1.** Classifying an unsatisfactory output by checking for each failure class in turn.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    S["Unsatisfactory output"]
-    Q1{"Contains a claim, figure or source<br/>absent from the material?"}
-    Q2{"Wrong structure, fields,<br/>length or layout?"}
-    Q3{"Wrong register for<br/>the intended reader?"}
-    Q4{"Wrong depth for<br/>the intended reader?"}
-    Q5{"Leaves out an item the<br/>prompt required?"}
-    Q6{"Applies a rule to cases<br/>it should not cover?"}
-    C1["Invented content"]
-    C2["Wrong format"]
-    C3["Wrong tone"]
-    C4["Wrong level of detail"]
-    C5["Omitted"]
-    C6["Over-applied"]
-    C7["Misread: check the object<br/>and scope of the task"]
-
-    S ==> Q1
-    Q1 -- "yes" --> C1
-    Q1 -- "no" --> Q2
-    Q2 -- "yes" --> C2
-    Q2 -- "no" --> Q3
-    Q3 -- "yes" --> C3
-    Q3 -- "no" --> Q4
-    Q4 -- "yes" --> C4
-    Q4 -- "no" --> Q5
-    Q5 -- "yes" --> C5
-    Q5 -- "no" --> Q6
-    Q6 -- "yes" --> C6
-    Q6 -- "no" --> C7
-
-    class S core
-    class Q1,Q2,Q3,Q4,Q5,Q6 key
-    class C1 caution
-    class C2,C3,C4,C5,C6,C7 detail
-```
+![Figure 1. Classifying an unsatisfactory output by checking for each failure class in turn](fig-B11-defect-triage.svg)
 
 ---
 
@@ -203,38 +162,7 @@ flowchart TD
 
 **Figure 3.** Deciding which of three kinds of wording failure lies behind a defect.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    D["A defect in the output"]
-    Q1{"Does any clause govern<br/>this defect at all?"}
-    Q2{"Can a reasonable reader<br/>take that clause two ways?"}
-    Q3{"Does another clause pull<br/>the other way?"}
-    A["Absent wording<br/>the rule was never stated"]
-    B["Ambiguous wording<br/>the clause has two readings"]
-    C["Outranked wording<br/>a conflicting clause wins"]
-    E["Probably not wording<br/>check the material and conditions"]
-
-    D ==> Q1
-    Q1 -- "no" --> A
-    Q1 -- "yes" --> Q2
-    Q2 -- "yes" --> B
-    Q2 -- "no" --> Q3
-    Q3 -- "yes" --> C
-    Q3 -- "no" --> E
-
-    class D core
-    class Q1,Q2,Q3 key
-    class A,B caution
-    class C accent
-    class E detail
-```
+![Figure 3. Deciding which of three kinds of wording failure lies behind a defect](fig-B11-wording-failure-type.svg)
 
 ### Reading the prompt as the model reads it
 

@@ -51,39 +51,7 @@ The request was short, reasonable and unclear. Writing clear prompts is the skil
 
 **Figure 2.** The specification mindset, from purpose to judgement, with testing and revision after the first draft.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    P["Purpose<br/>the decision the output informs"]
-    G["Goal<br/>an end state that can be checked"]
-    C["Context<br/>what the reader cannot know"]
-    W["Wording<br/>one term, one meaning"]
-    B["Bounds<br/>scope, length and units"]
-    F["Format<br/>fields, order and tone"]
-    Q["Sequence<br/>jobs in order of dependency"]
-    T["Test<br/>fixed set of varied inputs"]
-    R["Revise<br/>one change at a time"]
-    J{"Judgement<br/>does the output serve the purpose"}
-    Z["Release with a record<br/>of version and results"]
-
-    P ==> G ==> C ==> W ==> B ==> F ==> Q ==> T ==> J
-    J -- "no" --> R
-    R -. "retest the same set" .-> T
-    J -- "yes" --> Z
-
-    class P,G key
-    class C,W,B,F,Q detail
-    class T,R accent
-    class J key
-    class Z good
-```
+![Figure 2. The specification mindset, from purpose to judgement, with testing and revision after the first draft](fig-B-spec-mindset.svg)
 
 ### Purpose and goal before wording
 
@@ -171,41 +139,7 @@ Four checks find most ambiguity before any output is judged. None of them requir
 
 **Figure 4.** The checks that find ambiguity in a prompt before it is tested.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    S["Read the prompt cold<br/>as a stranger would"]
-    T1{"Do two readers reach<br/>the same verdict?"}
-    T2["Substitute each pronoun<br/>with the noun it stands for"]
-    T3{"Does every term carry one<br/>meaning and a checkable test?"}
-    T4["Test an input that sits<br/>exactly on each threshold"]
-    FX["Repair the failing clause<br/>and state a priority rule"]
-    OK["Clear enough for the purpose"]
-    RT["Run the fixed test set"]
-
-    S ==> T1
-    T1 -- "yes" --> T2
-    T1 -- "no" --> FX
-    T2 ==> T3
-    T3 -- "yes" --> T4
-    T3 -- "no" --> FX
-    T4 ==> OK ==> RT
-    FX -. "read again" .-> S
-
-    class S core
-    class T1,T3 key
-    class T2,T4 detail
-    class FX caution
-    class OK good
-    class RT accent
-```
+![Figure 4. The checks that find ambiguity in a prompt before it is tested](fig-B-stranger-checks.svg)
 
 - **Stranger reading:** read the prompt as someone with no knowledge of the project, the client or the history. Mark every point where that reader would have to stop and ask.
 - **Two-reader test:** give the prompt to two people and ask each to say what output would satisfy it. Different verdicts mean the ambiguity remains.
@@ -232,19 +166,7 @@ Two older ideas explain why these checks are needed.
 
 **Figure 5.** A vague request, the confident reply it invites and the repair that a review prompts.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-sequenceDiagram
-    participant W as Writer
-    participant M as Model
-    participant R as Reviewer
-    W->>M: Vague request with no criteria
-    M-->>W: Confident reply built on guessed scope
-    W->>R: Reply forwarded without a check
-    R->>W: Omitted items and invented figures found
-    W->>M: Revised prompt names scope, sources and a missing-content rule
-    M-->>W: Reply checked against the stated criteria
-```
+![Figure 5. A vague request, the confident reply it invites and the repair that a review prompts](fig-B-review-loop.svg)
 
 - Non-experts tend to try prompts by trial and error and to generalise from single outputs. A study of this behaviour makes the point directly.
 
@@ -340,32 +262,7 @@ Zhou and colleagues (ICLR 2023) reported that ordering sub-problems from easier 
 
 **Figure 6.** How a personal prompt becomes a shared team specification.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    P["Personal draft<br/>written for one task"]
-    O["Named owner<br/>accountable for outputs"]
-    D["Shared definitions<br/>terms with observable tests"]
-    T["Fixed test set<br/>typical and awkward inputs"]
-    V["Reviewed version<br/>changes logged with reasons"]
-    L["Team library entry<br/>used within its stated scope"]
-
-    P ==> O ==> D ==> T ==> V ==> L
-    V -. "failed review" .-> D
-
-    class P detail
-    class O key
-    class D key
-    class T accent
-    class V key
-    class L good
-```
+![Figure 6. How a personal prompt becomes a shared team specification](fig-B-team-standard.svg)
 
 ### Case study (illustrative): From personal prompts to a team standard at a legal publisher
 

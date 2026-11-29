@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0L12 6L0 12z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>How an unstated assumption becomes a confident error</title>
+  <desc>A writer's unstated assumption that the financial year starts in April is omitted from the prompt. The model fills the gap with the most plausible default, and the output reads as correct and confident. If the reviewer knows the assumption, the error is caught at review; if not, wrong figures reach the decision.</desc>
+
+  <!-- main path, row 1 -->
+  <line x1="227" y1="150" x2="262" y2="150" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+  <line x1="462" y1="150" x2="497" y2="150" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+  <line x1="697" y1="150" x2="732" y2="150" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+
+  <!-- descent to the decision -->
+  <line x1="822" y1="195" x2="822" y2="268" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="712" y1="330" x2="679" y2="330" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="695" y="322" text-anchor="middle" font-size="15" fill="#111111">yes</text>
+  <line x1="822" y1="392" x2="822" y2="428" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="834" y="414" font-size="15" fill="#111111">no</text>
+
+  <!-- A: writer's unstated assumption, core -->
+  <rect x="27" y="105" width="200" height="90" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="127" y="138" text-anchor="middle" font-size="15" fill="#FFFFFF">Writer's unstated</text>
+  <text x="127" y="155" text-anchor="middle" font-size="15" fill="#FFFFFF">assumption: the financial</text>
+  <text x="127" y="172" text-anchor="middle" font-size="15" fill="#FFFFFF">year starts in April</text>
+
+  <!-- B: prompt omits, detail -->
+  <rect x="262" y="105" width="200" height="90" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="362" y="146" text-anchor="middle" font-size="15" fill="#111111">Prompt omits the</text>
+  <text x="362" y="164" text-anchor="middle" font-size="15" fill="#111111">assumption</text>
+
+  <!-- C: model fills gap, key -->
+  <rect x="497" y="105" width="200" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="597" y="138" text-anchor="middle" font-size="15" fill="#111111">Model fills the gap</text>
+  <text x="597" y="155" text-anchor="middle" font-size="15" fill="#111111">with the most</text>
+  <text x="597" y="172" text-anchor="middle" font-size="15" fill="#111111">plausible default</text>
+
+  <!-- D: output reads as correct, key -->
+  <rect x="732" y="105" width="200" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="832" y="146" text-anchor="middle" font-size="15" fill="#111111">Output reads as correct</text>
+  <text x="832" y="164" text-anchor="middle" font-size="15" fill="#111111">and confident</text>
+
+  <!-- E: reviewer decision, key (diamond) -->
+  <polygon points="822,270 932,330 822,390 712,330" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="822" y="326" text-anchor="middle" font-size="15" fill="#111111">Does the reviewer</text>
+  <text x="822" y="344" text-anchor="middle" font-size="15" fill="#111111">know the assumption?</text>
+
+  <!-- OK: error caught, good -->
+  <rect x="497" y="295" width="180" height="70" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="587" y="326" text-anchor="middle" font-size="15" fill="#111111">Error caught</text>
+  <text x="587" y="344" text-anchor="middle" font-size="15" fill="#111111">at review</text>
+
+  <!-- BAD: wrong figures, caution -->
+  <rect x="722" y="430" width="200" height="70" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="822" y="461" text-anchor="middle" font-size="15" fill="#000000">Wrong figures</text>
+  <text x="822" y="479" text-anchor="middle" font-size="15" fill="#000000">reach the decision</text>
+</svg>

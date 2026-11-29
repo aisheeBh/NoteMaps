@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 12 12" refX="12" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0L12 6L0 12z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Lifecycle of a task with a written stopping condition</title>
+  <desc>State diagram. A task starts unspecified. When the writer names the goal it becomes goal stated, and when done tests are written it becomes done tests ready. When the model produces output the task is running. A running task is flagged if a required input is missing, which is resolved when the missing input is supplied. A running task is escalated if a choice belongs to a person. A running task is accepted when every done test passes. An escalated task is accepted when the person decides and records the choice.</desc>
+
+  <!-- Start -->
+  <circle cx="45" cy="120" r="9" fill="#111111"/>
+
+  <!-- States -->
+  <rect x="75" y="92" width="150" height="56" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="150" y="126" font-size="15" text-anchor="middle" fill="#111111">Unspecified</text>
+
+  <rect x="325" y="92" width="150" height="56" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="400" y="126" font-size="15" text-anchor="middle" fill="#111111">Goal stated</text>
+
+  <rect x="615" y="92" width="150" height="56" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="690" y="126" font-size="15" text-anchor="middle" fill="#111111">Done tests ready</text>
+
+  <rect x="615" y="252" width="150" height="56" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="690" y="286" font-size="15" text-anchor="middle" fill="#FFFFFF">Running</text>
+
+  <rect x="325" y="252" width="150" height="56" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="400" y="286" font-size="15" text-anchor="middle" fill="#111111">Flagged</text>
+
+  <rect x="325" y="412" width="150" height="56" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="400" y="446" font-size="15" text-anchor="middle" fill="#111111">Escalated</text>
+
+  <rect x="615" y="412" width="150" height="56" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="690" y="446" font-size="15" text-anchor="middle" fill="#111111">Accepted</text>
+
+  <!-- End -->
+  <circle cx="880" cy="440" r="11" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+  <circle cx="880" cy="440" r="6" fill="#111111"/>
+
+  <!-- Connectors -->
+  <g fill="none" stroke="#222222" stroke-linecap="round">
+    <path d="M54 120 L75 120" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M225 120 L325 120" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <path d="M475 120 L615 120" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <path d="M690 148 L690 252" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <path d="M615 268 L475 268" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M475 300 L615 300" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+    <path d="M690 308 L690 412" stroke-width="3" marker-end="url(#arrow)"/>
+    <path d="M640 308 L640 380 L400 380 L400 412" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M475 440 L615 440" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <path d="M765 440 L869 440" stroke-width="2.5" marker-end="url(#arrow)"/>
+  </g>
+
+  <!-- Connector labels -->
+  <text x="275" y="96" font-size="14" text-anchor="middle" fill="#111111">writer names</text>
+  <text x="275" y="112" font-size="14" text-anchor="middle" fill="#111111">the goal</text>
+  <text x="545" y="96" font-size="14" text-anchor="middle" fill="#111111">done tests</text>
+  <text x="545" y="112" font-size="14" text-anchor="middle" fill="#111111">written</text>
+  <text x="704" y="190" font-size="14" text-anchor="start" fill="#111111">model produces</text>
+  <text x="704" y="206" font-size="14" text-anchor="start" fill="#111111">output</text>
+  <text x="545" y="236" font-size="14" text-anchor="middle" fill="#111111">a required input</text>
+  <text x="545" y="252" font-size="14" text-anchor="middle" fill="#111111">is missing</text>
+  <text x="545" y="320" font-size="14" text-anchor="middle" fill="#111111">missing input</text>
+  <text x="545" y="336" font-size="14" text-anchor="middle" fill="#111111">supplied</text>
+  <text x="704" y="350" font-size="14" text-anchor="start" fill="#111111">every done test</text>
+  <text x="704" y="366" font-size="14" text-anchor="start" fill="#111111">passes</text>
+  <text x="388" y="376" font-size="14" text-anchor="end" fill="#111111">a choice belongs to a person</text>
+  <text x="545" y="396" font-size="14" text-anchor="middle" fill="#111111">person decides</text>
+  <text x="545" y="412" font-size="14" text-anchor="middle" fill="#111111">and records</text>
+  <text x="545" y="428" font-size="14" text-anchor="middle" fill="#111111">the choice</text>
+</svg>

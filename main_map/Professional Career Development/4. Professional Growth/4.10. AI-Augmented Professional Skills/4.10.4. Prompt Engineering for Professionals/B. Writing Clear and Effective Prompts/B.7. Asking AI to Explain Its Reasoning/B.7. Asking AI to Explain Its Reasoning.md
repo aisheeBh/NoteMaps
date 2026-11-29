@@ -67,37 +67,7 @@ A request for reasoning is not one thing. It can ask for several distinct parts,
 
 **Figure 1.** The components of a justification request, and the question each answers for the reader.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    R["Justification request<br/>asked together with the task"]
-    C["Claim<br/>the answer itself"]
-    W["Reasons<br/>why the claim seems right"]
-    A["Assumptions<br/>what must be true"]
-    E["Quoted evidence<br/>passages with locators"]
-    L["Alternatives<br/>other answers and why set aside"]
-    K["Conditions<br/>what would change the answer"]
-    U["Expressed uncertainty<br/>how sure, and on what basis"]
-
-    R ==> C
-    C --> W
-    C --> A
-    C --> E
-    C --> L
-    C --> K
-    C --> U
-
-    class R core
-    class C key
-    class W,A,L,K,U detail
-    class E good
-```
+![Figure 1. The components of a justification request, and the question each answers for the reader](fig-B7-justification-parts.svg)
 
 ---
 
@@ -173,25 +143,7 @@ Each component of a justification helps with a particular kind of checking and c
 
 **Figure 3.** Common justification requests placed by how much they reveal and how easily their claims can be checked (schematic placement, a judgement rather than a measurement).
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-quadrantChart
-    title Justification requests by how much they reveal and how easily they are checked
-    x-axis Hard to check --> Easy to check
-    y-axis Reveals little --> Reveals much
-    quadrant-1 Reveals much and easy to check
-    quadrant-2 Reveals much but hard to check
-    quadrant-3 Reveals little and hard to check
-    quadrant-4 Easy to check but reveals little
-    Quoted passages with locators: [0.82, 0.70]
-    Stated assumptions: [0.55, 0.80]
-    Conditions that would change the answer: [0.62, 0.90]
-    Alternatives considered: [0.40, 0.62]
-    Expressed uncertainty: [0.22, 0.45]
-    Bare percentage confidence: [0.12, 0.40]
-    Bare explanation of steps: [0.15, 0.25]
-    Yes or no with no reasons: [0.92, 0.10]
-```
+![Figure 3. Common justification requests placed by how much they reveal and how easily their claims can be checked (schematic placement, a judgement rather than a measurement)](fig-B7-request-quadrant.svg)
 
 ---
 
@@ -248,41 +200,7 @@ A justification is a set of claims about the answer. It is not a record of how t
 
 **Figure 4.** Checking a justified answer before relying on it, with a route for claims that cannot be verified.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    S["Justified answer received"]
-    Q1{"Does every quoted passage<br/>appear in the source?"}
-    Q2{"Do the stated assumptions<br/>hold for this case?"}
-    Q3{"Does changing one input<br/>change the answer as stated?"}
-    Q4{"Is the confidence supported<br/>by the evidence?"}
-    OK["Accept the claim<br/>for its stated purpose"]
-    FX["Verify independently<br/>with a person or record"]
-    RJ["Reject or rewrite<br/>the claim"]
-
-    S ==> Q1
-    Q1 -- "yes" --> Q2
-    Q1 -- "no" --> RJ
-    Q2 -- "yes" --> Q3
-    Q2 -- "no" --> FX
-    Q3 -- "yes" --> Q4
-    Q3 -- "no" --> FX
-    Q4 -- "yes" --> OK
-    Q4 -- "no" --> FX
-    FX -.-> RJ
-
-    class S core
-    class Q1,Q2,Q3,Q4 key
-    class OK good
-    class RJ caution
-    class FX accent
-```
+![Figure 4. Checking a justified answer before relying on it, with a route for claims that cannot be verified](fig-B7-checking-route.svg)
 
 ### Check the quotation first
 

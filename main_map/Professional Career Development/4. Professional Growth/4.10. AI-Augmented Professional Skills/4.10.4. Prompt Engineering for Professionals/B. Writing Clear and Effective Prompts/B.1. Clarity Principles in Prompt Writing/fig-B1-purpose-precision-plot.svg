@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Drafts of one request plotted by precision of wording and statement of purpose</title>
+  <desc>Quadrant chart. The horizontal axis runs from vague wording on the left to precise wording on the right. The vertical axis runs from purpose unstated at the bottom to purpose stated at the top. Four drafts are plotted: first draft in the lower left, better wording in the lower right, purpose added in the upper left, and the final version in the upper right. Schematic placement; the positions are illustrative, not measured.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <text x="480" y="50" font-size="20" font-weight="bold" text-anchor="middle" fill="#111111">Drafts of one request as they are revised</text>
+
+  <!-- plot frame: x 150-810, y 100-440 -->
+  <rect x="150" y="100" width="660" height="340" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <line x1="480" y1="100" x2="480" y2="440" stroke="#333333" stroke-width="1.5"/>
+  <line x1="150" y1="270" x2="810" y2="270" stroke="#333333" stroke-width="1.5"/>
+
+  <!-- quadrant labels -->
+  <text x="162" y="124" font-size="14" fill="#111111">Purposeful but loosely worded</text>
+  <text x="492" y="124" font-size="14" fill="#111111">Precise and purposeful</text>
+  <text x="162" y="294" font-size="14" fill="#111111">Vague and unexplained</text>
+  <text x="492" y="294" font-size="14" fill="#111111">Precise but unexplained</text>
+
+  <!-- points: px = 150 + x*660, py = 440 - y*340 -->
+  <circle cx="229" cy="406" r="9" fill="#F6CACA" stroke="#8B0000" stroke-width="2"/>
+  <text x="243" y="411" font-size="14" fill="#111111">First draft</text>
+
+  <circle cx="625" cy="379" r="9" fill="#FFE6A8" stroke="#7A5200" stroke-width="2"/>
+  <text x="639" y="384" font-size="14" fill="#111111">Better wording</text>
+
+  <circle cx="295" cy="168" r="9" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="309" y="173" font-size="14" fill="#111111">Purpose added</text>
+
+  <circle cx="711" cy="161" r="9" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="711" y="190" font-size="14" text-anchor="middle" fill="#111111">Final version</text>
+
+  <!-- x-axis: vague to precise -->
+  <line x1="150" y1="470" x2="810" y2="470" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="150" y="495" font-size="14" fill="#111111">Vague wording</text>
+  <text x="810" y="495" font-size="14" text-anchor="end" fill="#111111">Precise wording</text>
+
+  <!-- y-axis: unstated at bottom to stated at top -->
+  <line x1="130" y1="440" x2="130" y2="100" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text transform="translate(112 190) rotate(-90)" font-size="14" text-anchor="middle" fill="#111111">Purpose stated</text>
+  <text transform="translate(112 360) rotate(-90)" font-size="14" text-anchor="middle" fill="#111111">Purpose unstated</text>
+</svg>

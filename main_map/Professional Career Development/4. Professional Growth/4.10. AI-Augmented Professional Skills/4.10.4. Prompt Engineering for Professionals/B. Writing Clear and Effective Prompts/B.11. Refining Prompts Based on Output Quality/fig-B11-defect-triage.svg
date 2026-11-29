@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Classifying an unsatisfactory output</title>
+  <desc>An unsatisfactory output is checked for six kinds of failure in turn: invented content, wrong format, wrong tone, wrong level of detail, omitted items and over-applied rules. If none applies, the request is misread and its object and scope are checked.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Start -->
+  <rect x="40" y="16" width="500" height="42" rx="4" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="290" y="42" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Unsatisfactory output</text>
+
+  <!-- Question column -->
+  <rect x="40" y="80" width="500" height="42" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="290" y="106" font-size="14" fill="#111111" text-anchor="middle">Contains a claim, figure or source absent from the material?</text>
+
+  <rect x="40" y="144" width="500" height="42" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="290" y="170" font-size="14" fill="#111111" text-anchor="middle">Wrong structure, fields, length or layout?</text>
+
+  <rect x="40" y="208" width="500" height="42" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="290" y="234" font-size="14" fill="#111111" text-anchor="middle">Wrong register for the intended reader?</text>
+
+  <rect x="40" y="272" width="500" height="42" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="290" y="298" font-size="14" fill="#111111" text-anchor="middle">Wrong depth for the intended reader?</text>
+
+  <rect x="40" y="336" width="500" height="42" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="290" y="362" font-size="14" fill="#111111" text-anchor="middle">Leaves out an item the prompt required?</text>
+
+  <rect x="40" y="400" width="500" height="42" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="290" y="426" font-size="14" fill="#111111" text-anchor="middle">Applies a rule to cases it should not cover?</text>
+
+  <!-- Outcome column -->
+  <rect x="640" y="80" width="280" height="42" rx="4" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="780" y="106" font-size="14" fill="#111111" text-anchor="middle">Invented content</text>
+
+  <rect x="640" y="144" width="280" height="42" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="780" y="170" font-size="14" fill="#111111" text-anchor="middle">Wrong format</text>
+
+  <rect x="640" y="208" width="280" height="42" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="780" y="234" font-size="14" fill="#111111" text-anchor="middle">Wrong tone</text>
+
+  <rect x="640" y="272" width="280" height="42" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="780" y="298" font-size="14" fill="#111111" text-anchor="middle">Wrong level of detail</text>
+
+  <rect x="640" y="336" width="280" height="42" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="780" y="362" font-size="14" fill="#111111" text-anchor="middle">Omitted</text>
+
+  <rect x="640" y="400" width="280" height="42" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="780" y="426" font-size="14" fill="#111111" text-anchor="middle">Over-applied</text>
+
+  <rect x="640" y="460" width="280" height="50" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="780" y="482" font-size="14" fill="#111111" text-anchor="middle">Misread: check the object</text>
+  <text x="780" y="500" font-size="14" fill="#111111" text-anchor="middle">and scope of the task</text>
+
+  <!-- Start to first question -->
+  <line x1="290" y1="58" x2="290" y2="78" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Yes branches -->
+  <line x1="540" y1="101" x2="638" y2="101" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="540" y1="165" x2="638" y2="165" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="540" y1="229" x2="638" y2="229" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="540" y1="293" x2="638" y2="293" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="540" y1="357" x2="638" y2="357" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="540" y1="421" x2="638" y2="421" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- No branches: down the question column -->
+  <line x1="290" y1="122" x2="290" y2="142" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="290" y1="186" x2="290" y2="206" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="290" y1="250" x2="290" y2="270" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="290" y1="314" x2="290" y2="334" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="290" y1="378" x2="290" y2="398" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M290 442 V485 H638" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Connector labels -->
+  <text x="590" y="96" font-size="14" fill="#111111" text-anchor="middle">yes</text>
+  <text x="590" y="160" font-size="14" fill="#111111" text-anchor="middle">yes</text>
+  <text x="590" y="224" font-size="14" fill="#111111" text-anchor="middle">yes</text>
+  <text x="590" y="288" font-size="14" fill="#111111" text-anchor="middle">yes</text>
+  <text x="590" y="352" font-size="14" fill="#111111" text-anchor="middle">yes</text>
+  <text x="590" y="416" font-size="14" fill="#111111" text-anchor="middle">yes</text>
+  <text x="300" y="138" font-size="14" fill="#111111">no</text>
+  <text x="300" y="202" font-size="14" fill="#111111">no</text>
+  <text x="300" y="266" font-size="14" fill="#111111">no</text>
+  <text x="300" y="330" font-size="14" fill="#111111">no</text>
+  <text x="300" y="394" font-size="14" fill="#111111">no</text>
+  <text x="300" y="466" font-size="14" fill="#111111">no</text>
+</svg>

@@ -58,20 +58,7 @@ A capable colleague given the same sentence would usually ask a question before 
 
 **Figure 1.** Repair in a conversation with a colleague, compared with a single prompt sent to a model.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-sequenceDiagram
-    participant W as Writer
-    participant C as Colleague
-    participant M as Model
-    W->>C: Summarise the complaints for the board
-    C-->>W: Which complaints, and what does the board decide?
-    W->>C: Three themes needing a decision this month
-    C-->>W: Understood, and here is the count for each
-    W->>M: Summarise the complaints for the board
-    M-->>W: A general overview of tone, staffing and trends
-    Note over W,M: No question returns, and the gap is hidden inside a finished reply
-```
+![Figure 1. Repair in a conversation with a colleague, compared with a single prompt sent to a model](fig-B1-colleague-vs-model.svg)
 
 Grounding fails quietly when the listener cannot signal back. The writer therefore has to supply the acceptance work in the prompt itself, by stating the decision the reader must support and the subset of the material that matters.
 
@@ -150,39 +137,7 @@ Precision is more demanding than it looks, because professional vocabulary drift
 
 **Figure 3.** Keeping one meaning for each term in a prompt.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    L["List every key term<br/>the task depends on"]
-    Q1{"Does the term carry<br/>more than one meaning?"}
-    D["Define it once in plain words<br/>at its first use"]
-    Q2{"Is a near-synonym<br/>used elsewhere in the prompt?"}
-    R["Replace it with the defined term,<br/>or state that the two are the same"]
-    V["Read each sentence and check<br/>the term keeps its meaning"]
-    G["Term is precise"]
-
-    L ==> Q1
-    Q1 -- "yes" --> D
-    Q1 -- "no" --> Q2
-    D ==> Q2
-    Q2 -- "yes" --> R
-    Q2 -- "no" --> V
-    R ==> V
-    V ==> G
-
-    class L core
-    class Q1,Q2 key
-    class D,V detail
-    class R accent
-    class G good
-```
+![Figure 3. Keeping one meaning for each term in a prompt](fig-B1-term-consistency.svg)
 
 ### Worked example (illustrative): one term in a churn analysis
 
@@ -246,21 +201,7 @@ A prompt that states only what to do leaves the model to guess why. A prompt tha
 
 **Figure 5.** Drafts plotted by how precise their wording is and how clearly their purpose is stated.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-quadrantChart
-    title Drafts of one request as they are revised
-    x-axis Vague wording --> Precise wording
-    y-axis Purpose unstated --> Purpose stated
-    quadrant-1 Precise and purposeful
-    quadrant-2 Purposeful but loosely worded
-    quadrant-3 Vague and unexplained
-    quadrant-4 Precise but unexplained
-    First draft: [0.12, 0.10]
-    Better wording: [0.72, 0.18]
-    Purpose added: [0.22, 0.80]
-    Final version: [0.85, 0.82]
-```
+![Figure 5. Drafts plotted by how precise their wording is and how clearly their purpose is stated](fig-B1-purpose-precision-plot.svg)
 
 > **Key point:** precision and purpose are separate. A prompt can name every term exactly and still fail because nobody said what the output is for.
 
@@ -302,42 +243,7 @@ The most dangerous unclear prompt is the one its author finds clear. The writer 
 
 **Figure 6.** A review pass for clarity, applied to each sentence before a prompt is used.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    S["Take one sentence of the prompt"]
-    P{"Are the key terms precise<br/>and used consistently?"}
-    L{"Is each requirement stated<br/>in literal, concrete words?"}
-    A{"Is the purpose stated<br/>so trade-offs can be made?"}
-    I{"Are the ideas in plain words<br/>that a newcomer would follow?"}
-    N{"Does the sentence rely on<br/>background the reader lacks?"}
-    OK["Sentence is clear"]
-    F["Rewrite the sentence<br/>and review it again"]
-
-    S ==> P
-    P -- "no" --> F
-    P -- "yes" --> L
-    L -- "no" --> F
-    L -- "yes" --> A
-    A -- "no" --> F
-    A -- "yes" --> I
-    I -- "no" --> F
-    I -- "yes" --> N
-    N -- "yes" --> F
-    N -- "no" --> OK
-    F -. "review the rewrite" .-> S
-
-    class S key
-    class P,L,A,I,N key
-    class F caution
-    class OK good
-```
+![Figure 6. A review pass for clarity, applied to each sentence before a prompt is used](fig-B1-clarity-review.svg)
 
 > **Mnemonic — "PLAIN":** Precise terms, Literal and concrete wording, Aim stated, Ideas in plain words, No unstated background. Passing all five is a fair sign that a stranger would read the prompt as intended.
 

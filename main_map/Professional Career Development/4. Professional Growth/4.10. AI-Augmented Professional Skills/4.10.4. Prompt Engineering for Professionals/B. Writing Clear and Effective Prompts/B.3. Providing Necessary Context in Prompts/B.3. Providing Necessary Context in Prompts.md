@@ -27,36 +27,7 @@ The writer of a prompt carries a large store of knowledge that never appears on 
 
 **Figure 1.** Only what is written in the prompt crosses from the writer's knowledge to the model.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    W["Writer's knowledge<br/>norms, purpose, audience, history"]
-    X["Unwritten assumptions<br/>never reach the model"]
-    P["Written prompt<br/>the only channel"]
-    T["General patterns<br/>learned in training"]
-    M["Model<br/>reads the prompt and its patterns"]
-    O["Output<br/>reads as competent"]
-
-    W ==> P
-    W -. "not written down" .-> X
-    P ==> M
-    T --> M
-    M ==> O
-
-    class W core
-    class P key
-    class X caution
-    class T muted
-    class M detail
-    class O good
-```
+![Figure 1. Only what is written in the prompt crosses from the writer's knowledge to the model.](fig-B3-writer-knowledge-gap.svg)
 
 ### Background, situation and constraints
 
@@ -87,35 +58,7 @@ Context can be sorted into a few kinds. Each kind fails in a different way when 
 
 **Figure 3.** How an unstated assumption becomes a confident error.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    A["Writer's unstated assumption<br/>the financial year starts in April"]
-    B["Prompt omits the assumption"]
-    C["Model fills the gap<br/>with the most plausible default"]
-    D["Output reads as correct<br/>and confident"]
-    E{"Does the reviewer<br/>know the assumption?"}
-    OK["Error caught<br/>at review"]
-    BAD["Wrong figures<br/>reach the decision"]
-
-    A ==> B ==> C ==> D ==> E
-    E -- "yes" --> OK
-    E -- "no" --> BAD
-
-    class A core
-    class B detail
-    class C key
-    class D key
-    class E key
-    class OK good
-    class BAD caution
-```
+![Figure 3. How an unstated assumption becomes a confident error.](fig-B3-unstated-assumption-error.svg)
 
 ---
 
@@ -177,31 +120,7 @@ Human conversation solves the gap continually. When a colleague says "the usual 
 
 **Figure 4.** The cycle of presenting a prompt, judging the response and repairing the prompt when the common ground was missing.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    W["Writer presents a prompt<br/>with the context it has"]
-    M["Model responds<br/>from the prompt alone"]
-    J{"Does the response show the<br/>intended understanding?"}
-    A["Accept and log<br/>the prompt version"]
-    R["Repair: write the missing<br/>context into the prompt"]
-
-    W ==> M ==> J
-    J -- "yes" --> A
-    J -- "no" --> R
-    R -. "next attempt" .-> W
-
-    class W core
-    class M key
-    class J key
-    class A good
-    class R accent
-```
+![Figure 4. The cycle of presenting a prompt, judging the response and repairing the prompt when the common ground was missing.](fig-B3-common-ground-repair-cycle.svg)
 
 ---
 
@@ -219,40 +138,7 @@ The following sequence applies the test to each candidate. It keeps the context 
 
 **Figure 5.** A test that decides whether a candidate fact belongs in the prompt.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    C["Candidate fact"]
-    Q1{"Would a capable newcomer get the<br/>output wrong without it?"}
-    Q2{"Is it specific to this organisation,<br/>client or task?"}
-    Q3{"Is it already in the<br/>input material?"}
-    Q4{"Does it change what the output<br/>should contain?"}
-    IN["Include it, stated plainly"]
-    PT["Point to the input<br/>rather than restate it"]
-    SK["Omit it: general knowledge<br/>the model already holds"]
-
-    C ==> Q1
-    Q1 -- "no" --> SK
-    Q1 -- "yes" --> Q2
-    Q2 -- "no" --> Q4
-    Q2 -- "yes" --> Q3
-    Q3 -- "yes" --> PT
-    Q3 -- "no" --> Q4
-    Q4 -- "yes" --> IN
-    Q4 -- "no" --> SK
-
-    class C core
-    class Q1,Q2,Q3,Q4 key
-    class IN good
-    class PT detail
-    class SK muted
-```
+![Figure 5. A test that decides whether a candidate fact belongs in the prompt.](fig-B3-context-necessity-test.svg)
 
 ### Context the model needs versus context it merely enjoys
 

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The parts of a checkable instruction in sequence</title>
+  <desc>Five parts read left to right: a verb names the operation, the object names the material, the scope bounds the material, the output defines the shape, and the check lets a reader verify the result.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Verb: core -->
+  <rect x="40" y="180" width="140" height="150" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="110" y="225" text-anchor="middle" font-size="18" font-weight="bold" fill="#FFFFFF">Verb</text>
+  <text x="110" y="252" text-anchor="middle" font-size="16" fill="#FFFFFF">names the</text>
+  <text x="110" y="274" text-anchor="middle" font-size="16" fill="#FFFFFF">operation</text>
+
+  <!-- Object: key -->
+  <rect x="220" y="180" width="140" height="150" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="290" y="225" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Object</text>
+  <text x="290" y="252" text-anchor="middle" font-size="16" fill="#111111">names the</text>
+  <text x="290" y="274" text-anchor="middle" font-size="16" fill="#111111">material</text>
+
+  <!-- Scope: key -->
+  <rect x="400" y="180" width="140" height="150" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="470" y="225" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Scope</text>
+  <text x="470" y="252" text-anchor="middle" font-size="16" fill="#111111">bounds the</text>
+  <text x="470" y="274" text-anchor="middle" font-size="16" fill="#111111">material</text>
+
+  <!-- Output: key -->
+  <rect x="580" y="180" width="140" height="150" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="650" y="225" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Output</text>
+  <text x="650" y="252" text-anchor="middle" font-size="16" fill="#111111">defines the</text>
+  <text x="650" y="274" text-anchor="middle" font-size="16" fill="#111111">shape</text>
+
+  <!-- Check: good -->
+  <rect x="760" y="180" width="140" height="150" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="830" y="225" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Check</text>
+  <text x="830" y="252" text-anchor="middle" font-size="16" fill="#111111">a reader can</text>
+  <text x="830" y="274" text-anchor="middle" font-size="16" fill="#111111">verify it</text>
+
+  <!-- Main path -->
+  <line x1="184" y1="255" x2="214" y2="255" stroke="#222222" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="364" y1="255" x2="394" y2="255" stroke="#222222" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="544" y1="255" x2="574" y2="255" stroke="#222222" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="724" y1="255" x2="754" y2="255" stroke="#222222" stroke-width="2.5" marker-end="url(#arr)"/>
+</svg>

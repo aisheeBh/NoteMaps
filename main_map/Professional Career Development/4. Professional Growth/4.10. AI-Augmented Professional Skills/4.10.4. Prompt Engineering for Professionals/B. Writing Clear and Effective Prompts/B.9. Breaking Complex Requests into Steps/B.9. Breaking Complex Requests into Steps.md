@@ -62,34 +62,7 @@ The request was not unreasonable. It held three jobs with no order between them,
 
 **Figure 2.** Order set by dependency: two independent extractions feed a comparison, the email draws only on the comparison, and the internal flags stay out of the email.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    A["Extract payment terms<br/>output PAYMENT_TERMS"]
-    B["Extract renewal dates<br/>output RENEWAL_DATES"]
-    C["Compare with last year<br/>output PRICE_CHANGES"]
-    M["Draft supplier email<br/>uses PRICE_CHANGES only"]
-    G["Flag clauses that breach policy<br/>output POLICY_FLAGS"]
-    N["Internal note for the buyer<br/>never quoted in the email"]
-
-    A ==> C
-    B ==> C
-    C ==> M
-    G -.-> N
-
-    class A,B key
-    class C core
-    class M good
-    class G accent
-    class N caution
-```
+![Figure 2. Order set by dependency: two independent extractions feed a comparison, the email draws only on the comparison, and the internal flags stay out of the email](fig-B9-dependency-order.svg)
 
 ### Number what must happen in sequence
 
@@ -210,44 +183,7 @@ The fourth element is the one most often missing. Stating it is what prevents in
 
 **Figure 5.** Deciding whether a request can stay in one prompt, or must be narrowed or re-specified first.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    Q1{"Can the writer state the output<br/>of every job in one sentence?"}
-    Q2{"Do all jobs use the same material<br/>and produce the same kind of output?"}
-    Q3{"Could an early error spoil the rest<br/>with no check in between?"}
-    Q4{"Do the instructions conflict on<br/>length, tone or audience?"}
-    R["Narrow the scope or<br/>specify the unclear job first"]
-    S["Give each job its own<br/>labels and marked material"]
-    N["Name the outputs, add<br/>checkpoints and state handover"]
-    K["Keep in one prompt<br/>as labelled steps"]
-    X["Treat as a design problem<br/>beyond one prompt"]
-
-    Q1 -- "yes" --> Q2
-    Q1 -- "no" --> R
-    Q2 -- "yes" --> Q3
-    Q2 -- "no" --> S
-    S ==> Q3
-    Q3 -- "yes" --> N
-    Q3 -- "no" --> Q4
-    N ==> Q4
-    Q4 -- "yes" --> R
-    Q4 -- "no" --> K
-    R -. "still tangled after narrowing" .-> X
-
-    class Q1,Q2,Q3,Q4 key
-    class R accent
-    class S,N detail
-    class K good
-    class X caution
-```
+![Figure 5. Deciding whether a request can stay in one prompt, or must be narrowed or re-specified first](fig-B9-single-prompt-check.svg)
 
 ### Options before any split
 

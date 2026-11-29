@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Specification mindset from purpose to judgement</title>
+<desc>Flowchart. Purpose, Goal, Context, Wording, Bounds, Format and Sequence lead in order to Test and then Judgement. If the judgement is no, the writer revises one change at a time and retests the same set, returning to Test. If the judgement is yes, the prompt is released with a record of version and results.</desc>
+<defs>
+<marker id="arr" viewBox="0 0 12 12" refX="12" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L12 6L0 12z" fill="#222222"/></marker>
+</defs>
+
+<!-- Row 1: purpose to bounds -->
+<rect x="26" y="110" width="148" height="80" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="100" y="136" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Purpose</text>
+<text x="100" y="156" text-anchor="middle" font-size="14" fill="#111111">the decision the</text>
+<text x="100" y="174" text-anchor="middle" font-size="14" fill="#111111">output informs</text>
+
+<rect x="216" y="110" width="148" height="80" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="290" y="136" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Goal</text>
+<text x="290" y="156" text-anchor="middle" font-size="14" fill="#111111">an end state that</text>
+<text x="290" y="174" text-anchor="middle" font-size="14" fill="#111111">can be checked</text>
+
+<rect x="406" y="110" width="148" height="80" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="480" y="136" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Context</text>
+<text x="480" y="156" text-anchor="middle" font-size="14" fill="#111111">what the reader</text>
+<text x="480" y="174" text-anchor="middle" font-size="14" fill="#111111">cannot know</text>
+
+<rect x="596" y="110" width="148" height="80" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="670" y="136" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Wording</text>
+<text x="670" y="156" text-anchor="middle" font-size="14" fill="#111111">one term,</text>
+<text x="670" y="174" text-anchor="middle" font-size="14" fill="#111111">one meaning</text>
+
+<rect x="786" y="110" width="148" height="80" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="860" y="136" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Bounds</text>
+<text x="860" y="156" text-anchor="middle" font-size="14" fill="#111111">scope, length</text>
+<text x="860" y="174" text-anchor="middle" font-size="14" fill="#111111">and units</text>
+
+<!-- Row 2: format, sequence, test, judgement, release -->
+<rect x="786" y="300" width="148" height="80" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="860" y="326" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Format</text>
+<text x="860" y="346" text-anchor="middle" font-size="14" fill="#111111">fields, order</text>
+<text x="860" y="364" text-anchor="middle" font-size="14" fill="#111111">and tone</text>
+
+<rect x="596" y="300" width="148" height="80" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="670" y="326" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Sequence</text>
+<text x="670" y="346" text-anchor="middle" font-size="14" fill="#111111">jobs in order</text>
+<text x="670" y="364" text-anchor="middle" font-size="14" fill="#111111">of dependency</text>
+
+<rect x="406" y="300" width="148" height="80" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="480" y="326" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Test</text>
+<text x="480" y="346" text-anchor="middle" font-size="14" fill="#111111">fixed set of</text>
+<text x="480" y="364" text-anchor="middle" font-size="14" fill="#111111">varied inputs</text>
+
+<polygon points="238,290 342,290 364,340 342,390 238,390 216,340" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="290" y="332" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Judgement</text>
+<text x="290" y="352" text-anchor="middle" font-size="14" fill="#111111">does it serve</text>
+<text x="290" y="370" text-anchor="middle" font-size="14" fill="#111111">the purpose?</text>
+
+<rect x="26" y="300" width="148" height="80" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="100" y="326" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Release</text>
+<text x="100" y="346" text-anchor="middle" font-size="14" fill="#111111">with a record of</text>
+<text x="100" y="364" text-anchor="middle" font-size="14" fill="#111111">version and results</text>
+
+<rect x="216" y="446" width="148" height="72" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="290" y="474" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Revise</text>
+<text x="290" y="496" text-anchor="middle" font-size="14" fill="#111111">one change at a time</text>
+
+<!-- Main path (thick) -->
+<g stroke="#222222" stroke-width="3" fill="none" marker-end="url(#arr)">
+<line x1="174" y1="150" x2="216" y2="150"/>
+<line x1="364" y1="150" x2="406" y2="150"/>
+<line x1="554" y1="150" x2="596" y2="150"/>
+<line x1="744" y1="150" x2="786" y2="150"/>
+<line x1="860" y1="190" x2="860" y2="300"/>
+<line x1="786" y1="340" x2="744" y2="340"/>
+<line x1="596" y1="340" x2="554" y2="340"/>
+<line x1="406" y1="340" x2="364" y2="340"/>
+</g>
+
+<!-- Judgement branches -->
+<g stroke="#222222" stroke-width="1.5" fill="none" marker-end="url(#arr)">
+<line x1="216" y1="340" x2="174" y2="340"/>
+<line x1="290" y1="390" x2="290" y2="446"/>
+</g>
+<text x="195" y="334" text-anchor="middle" font-size="14" fill="#111111">yes</text>
+<text x="300" y="424" text-anchor="start" font-size="14" fill="#111111">no</text>
+
+<!-- Feedback loop (dashed) -->
+<path d="M364 482 H480 V380" fill="none" stroke="#333333" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arr)"/>
+<text x="372" y="502" text-anchor="start" font-size="14" fill="#111111">retest the same set</text>
+</svg>

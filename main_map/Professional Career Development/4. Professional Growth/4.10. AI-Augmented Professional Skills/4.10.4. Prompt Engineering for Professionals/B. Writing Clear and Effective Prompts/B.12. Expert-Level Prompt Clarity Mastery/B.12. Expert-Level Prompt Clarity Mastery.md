@@ -35,38 +35,7 @@ A legal operations lead has maintained a library of contract-summary prompts for
 
 **Figure 1.** Deciding whether a sentence belongs in a prompt.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    S["Candidate sentence"]
-    Q1{"Would a competent colleague miss<br/>this requirement if it were absent?"}
-    Q2{"Does it constrain the output in a<br/>way that a reviewer could test?"}
-    Q3{"Does it add material the output<br/>does not need?"}
-    K1["Keep, stated in<br/>checkable terms"]
-    K2["Keep as a short constraint"]
-    X["Remove or move to where<br/>it is needed"]
-    C["Remove: padding or<br/>generic exhortation"]
-
-    S ==> Q1
-    Q1 -- "yes" --> K1
-    Q1 -- "no" --> Q2
-    Q2 -- "yes" --> Q3
-    Q2 -- "no" --> C
-    Q3 -- "yes" --> X
-    Q3 -- "no" --> K2
-
-    class S core
-    class Q1,Q2,Q3 key
-    class K1,K2 good
-    class X caution
-    class C detail
-```
+![Figure 1. Deciding whether a sentence belongs in a prompt](fig-B12-sentence-keep-or-cut.svg)
 
 ---
 
@@ -101,40 +70,7 @@ flowchart TD
 
 **Figure 2.** Finding and resolving conflicts between requirements in a prompt.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    L["List each requirement<br/>as an action with a limit"]
-    P["Compare every pair<br/>of requirements"]
-    Q1{"Can both be met on<br/>every plausible input?"}
-    Q2{"Has the accountable owner<br/>already decided the trade-off?"}
-    OK["No conflict: keep both"]
-    D["State the decision<br/>and its reason"]
-    A["Ask the owner which error<br/>is worse, then state it"]
-    W["Warning: the model's own choice<br/>is not a decision"]
-
-    L ==> P ==> Q1
-    Q1 -- "yes" --> OK
-    Q1 -- "no" --> Q2
-    Q2 -- "yes" --> D
-    Q2 -- "no" --> A
-    A ==> D
-    W -. "applies if left unstated" .-> Q1
-
-    class L,P key
-    class Q1,Q2 key
-    class OK good
-    class D good
-    class A accent
-    class W caution
-```
+![Figure 2. Finding and resolving conflicts between requirements in a prompt](fig-B12-conflict-resolution.svg)
 
 > **Watch out:** the writer who spots a contradiction after it has produced a bad output is already late. Read a prompt for conflicts before it is used, and read it again after each revision, because revisions create most of the conflicts.
 
@@ -188,7 +124,7 @@ flowchart TD
 - A prompt is clear to the model it was tested on. A new version may read the same wording differently, because its training, tuning or defaults have changed.
 - Chen, Zaharia and Zou (2023), in a study comparing March and June 2023 versions of GPT-3.5 and GPT-4, reported large changes in behaviour over time. GPT-4's accuracy on identifying prime numbers fell markedly between the two versions, and the authors linked part of the change to a shift in how the model responded to step-by-step prompting. The reported figures differ between versions of their paper, so only the direction and scale of change are relied on here.
 
-**Study card — Chen, Zaharia and Zou (2023), "How Is ChatGPT's Behavior Changing over Time?"**
+**Study card — Chen, Zaharia and Zou (2023), "How Is ChatGPT's Behaviour Changing over Time?"**
 
 - **Design:** the same tasks were run on two dated versions of two models, and performance and behaviour were compared.
 - **Finding:** performance and behaviour changed substantially between versions, including on tasks where the wording stayed fixed.
@@ -231,36 +167,7 @@ flowchart TD
 
 **Figure 5.** The life of a library entry, from drafting through testing, release and retesting after each change to the model or the source.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    D["Drafted with owner,<br/>purpose and approved data class"]
-    T["Tested on a recorded<br/>set with stated criteria"]
-    Q{"Meets the stated criteria<br/>on the recorded set?"}
-    R["Released with model identifier,<br/>version and test date"]
-    U["Used by the team,<br/>with known limits recorded"]
-    C{"Has the model version or<br/>the source material changed?"}
-    X["Retest on the same set;<br/>revise only what fails"]
-
-    D ==> T ==> Q
-    Q -- "no" --> D
-    Q -- "yes" --> R ==> U ==> C
-    C -- "yes" --> X
-    C -- "no" --> U
-    X ==> T
-
-    class D,T key
-    class Q,C key
-    class R good
-    class U detail
-    class X caution
-```
+![Figure 5. The life of a library entry, from drafting through testing, release and retesting after each change to the model or the source](fig-B12-library-entry-lifecycle.svg)
 
 ### Reviewing prompts as specifications
 

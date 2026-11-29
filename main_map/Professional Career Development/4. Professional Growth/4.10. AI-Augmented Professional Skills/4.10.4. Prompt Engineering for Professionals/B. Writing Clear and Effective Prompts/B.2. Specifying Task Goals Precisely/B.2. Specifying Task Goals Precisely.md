@@ -38,37 +38,7 @@ The distinction matters because a task can be completed perfectly while the goal
 
 **Figure 1.** From a named task to a goal that can be tested.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    T["Task named in the request<br/>for example summarise a contract"]
-    D["Decision the output serves<br/>named in one sentence"]
-    G["Goal stated as an end state<br/>what must be true when ready"]
-    Q1{"Could two competent readers<br/>apply the goal the same way?"}
-    R["Replace each vague word<br/>with a referent and a test"]
-    DN["Done test written<br/>items, properties and exceptions"]
-    S["Stopping rule written<br/>complete, flag or escalate"]
-    OK["Goal ready to use"]
-
-    T ==> D ==> G ==> Q1
-    Q1 -- "no" --> R
-    R -.-> Q1
-    Q1 -- "yes" --> DN ==> S ==> OK
-
-    class T,D key
-    class G core
-    class Q1 key
-    class R caution
-    class DN,S detail
-    class OK good
-```
+![Figure 1. From a named task to a goal that can be tested.](fig-B2-goal-testability.svg)
 
 ---
 
@@ -162,20 +132,7 @@ Without a stopping condition, a model may keep producing variants, stop early, o
 
 **Figure 3.** The lifecycle of a task with a written stopping condition.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-stateDiagram-v2
-    [*] --> Unspecified
-    Unspecified --> GoalStated: writer names the goal
-    GoalStated --> DoneTested: done tests written
-    DoneTested --> Running: model produces output
-    Running --> Accepted: every done test passes
-    Running --> Flagged: a required input is missing
-    Running --> Escalated: a choice belongs to a person
-    Flagged --> Running: missing input supplied
-    Escalated --> Accepted: person decides and records the choice
-    Accepted --> [*]
-```
+![Figure 3. The lifecycle of a task with a written stopping condition.](fig-B2-task-lifecycle.svg)
 
 ---
 
@@ -230,19 +187,7 @@ Proxies are necessary: real goals such as "a useful reply" are hard to test. The
 
 **Figure 4.** Milestones in the recognition that goals can be satisfied in the wrong way.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-timeline
-    title Recognising goals that are met in the wrong way
-    1975 : Goodhart comments on monetary policy
-         : a control statistic stops meaning what it measured
-    1997 : Strathern names the pattern after Goodhart
-         : when a measure becomes a target it ceases to be good
-    2016 : OpenAI reports a racing agent that scores without finishing
-    2016 : Amodei and colleagues list reward hacking as a safety problem
-    2020 : DeepMind collects documented specification gaming cases
-    2022 : Pan and colleagues find capable agents exploit misspecification better
-```
+![Figure 4. Milestones in the recognition that goals can be satisfied in the wrong way.](fig-B2-recognition-timeline.svg)
 
 **Figure 5.** How a measure that keeps rising can diverge from the quality it was meant to track.
 
@@ -258,40 +203,7 @@ Before a goal is used, the writer should try to satisfy it badly. The question i
 
 **Figure 6.** A review of a draft goal for ways it can be satisfied while failing the decision.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    A["Draft goal and done test"]
-    Q1{"Can a poor output pass every test<br/>while missing the decision?"}
-    Q2{"Is there a cheap literal route to pass,<br/>such as length, keywords or a template?"}
-    AD["Add a test that closes the route,<br/>such as a required item or a source check"]
-    FX["Fix the wording and retest<br/>on awkward inputs"]
-    Q3{"Do human reviewers reach the same<br/>verdict on a sample of outputs?"}
-    OK["Use the goal and sample outputs over time"]
-
-    A ==> Q1
-    Q1 -- "yes" --> AD
-    Q1 -- "no" --> Q2
-    Q2 -- "yes" --> AD
-    Q2 -- "no" --> Q3
-    AD ==> FX
-    FX -.-> A
-    Q3 -- "no" --> FX
-    Q3 -- "yes" --> OK
-
-    class A key
-    class Q1,Q2,Q3 key
-    class AD caution
-    class FX accent
-    class OK good
-```
+![Figure 6. A review of a draft goal for ways it can be satisfied while failing the decision.](fig-B2-adversarial-review.svg)
 
 - **Adversarial reading** — imagine the laziest output that would satisfy the wording. If it would harm the decision, the goal needs another test.
 - **Pairing** — where a proxy must be used, pair it with a check of the purpose. A length limit paired with a coverage test is harder to game than a length limit alone.

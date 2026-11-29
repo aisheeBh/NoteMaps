@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Choosing how strict a format requirement should be</title>
+  <desc>A format decision asks whether the output feeds a fixed layout that someone else reads. If not, the wording stays free and only the parts and their order are named. If so, the task is judged as reasoning or as judgement. Reasoning takes its natural form before the fixed layout is requested. Judgement fixes every part, count and limit and tests the spread. Both routes end with an example of the shape and a missing-content rule.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Start -->
+  <rect x="25" y="230" width="180" height="60" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="115" y="256" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">Format decision</text>
+  <text x="115" y="276" text-anchor="middle" font-size="15" fill="#FFFFFF">for a task</text>
+
+  <!-- Q1: fixed layout -->
+  <polygon points="400,195 550,260 400,325 250,260" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="400" y="254" text-anchor="middle" font-size="14" fill="#111111">Does the output feed a fixed</text>
+  <text x="400" y="274" text-anchor="middle" font-size="14" fill="#111111">layout that someone else reads?</text>
+
+  <!-- L1: no fixed layout -->
+  <rect x="480" y="80" width="280" height="60" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="620" y="106" text-anchor="middle" font-size="15" fill="#111111">Name the parts and their order,</text>
+  <text x="620" y="126" text-anchor="middle" font-size="15" fill="#111111">keep the wording free</text>
+
+  <!-- Q2: reasoning or judgement -->
+  <polygon points="400,375 550,430 400,485 250,430" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="400" y="424" text-anchor="middle" font-size="14" fill="#111111">Is the task mainly reasoning</text>
+  <text x="400" y="444" text-anchor="middle" font-size="14" fill="#111111">or judgement?</text>
+
+  <!-- L2: reasoning -->
+  <rect x="20" y="380" width="200" height="100" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="120" y="414" text-anchor="middle" font-size="14" fill="#111111">Let the reasoning take</text>
+  <text x="120" y="432" text-anchor="middle" font-size="14" fill="#111111">its natural form, then</text>
+  <text x="120" y="450" text-anchor="middle" font-size="14" fill="#111111">request the fixed layout</text>
+
+  <!-- L3: judgement -->
+  <rect x="580" y="395" width="240" height="70" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="700" y="424" text-anchor="middle" font-size="14" fill="#111111">Fix every part, count and limit,</text>
+  <text x="700" y="444" text-anchor="middle" font-size="14" fill="#111111">and test the spread</text>
+
+  <!-- W: shared end -->
+  <rect x="770" y="215" width="175" height="90" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="857" y="240" text-anchor="middle" font-size="14" fill="#111111">Add an example</text>
+  <text x="857" y="258" text-anchor="middle" font-size="14" fill="#111111">of the shape and</text>
+  <text x="857" y="276" text-anchor="middle" font-size="14" fill="#111111">a missing-content rule</text>
+
+  <!-- Main path -->
+  <line x1="205" y1="260" x2="250" y2="260" stroke="#222222" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="400" y1="325" x2="400" y2="375" stroke="#222222" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="250" y1="430" x2="220" y2="430" stroke="#222222" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="550" y1="430" x2="580" y2="430" stroke="#222222" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Route to the top branch -->
+  <path d="M400 195 V120 H480" fill="none" stroke="#222222" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Convergence on the shared end -->
+  <path d="M760 110 H858 V215" fill="none" stroke="#222222" stroke-width="1.5" marker-end="url(#arr)"/>
+  <path d="M820 430 H840 V305" fill="none" stroke="#222222" stroke-width="1.5" marker-end="url(#arr)"/>
+  <path d="M120 480 V520 H900 V305" fill="none" stroke="#222222" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Branch labels -->
+  <text x="412" y="150" font-size="14" fill="#111111">no</text>
+  <text x="414" y="352" font-size="14" fill="#111111">yes</text>
+  <text x="235" y="420" text-anchor="middle" font-size="14" fill="#111111">yes</text>
+  <text x="565" y="420" text-anchor="middle" font-size="14" fill="#111111">no</text>
+</svg>

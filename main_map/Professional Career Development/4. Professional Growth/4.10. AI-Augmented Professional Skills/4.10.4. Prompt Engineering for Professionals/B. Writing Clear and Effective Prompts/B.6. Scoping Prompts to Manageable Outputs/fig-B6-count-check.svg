@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Checking a bounded output and revising the prompt when a bound is missed</title>
+  <desc>The author sends a prompt with its scope and limits to the model and receives an output. The author sends the output to a checker, which counts items, words and time range. If every bound is met the output is accepted. Otherwise the checker reports the specific failure and the author sends a revised prompt that names that failure.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Lifelines -->
+  <line x1="180" y1="82" x2="180" y2="505" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <line x1="480" y1="82" x2="480" y2="505" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <line x1="780" y1="82" x2="780" y2="505" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+
+  <!-- Participants -->
+  <rect x="95" y="36" width="170" height="46" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="180" y="65" text-anchor="middle" font-size="16" fill="#111111">Author</text>
+  <rect x="395" y="36" width="170" height="46" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="65" text-anchor="middle" font-size="16" fill="#111111">Model</text>
+  <rect x="695" y="36" width="170" height="46" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="780" y="65" text-anchor="middle" font-size="16" fill="#111111">Checker</text>
+
+  <!-- Message 1: prompt -->
+  <line x1="180" y1="160" x2="480" y2="160" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="330" y="152" text-anchor="middle" font-size="15" fill="#111111">Prompt with scope and limits</text>
+
+  <!-- Message 2: output -->
+  <line x1="480" y1="210" x2="180" y2="210" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arr)"/>
+  <text x="330" y="202" text-anchor="middle" font-size="15" fill="#111111">Output</text>
+
+  <!-- Message 3: check -->
+  <line x1="180" y1="270" x2="780" y2="270" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="370" y="249" width="220" height="19" fill="#FFFFFF"/>
+  <text x="480" y="264" text-anchor="middle" font-size="15" fill="#111111">Count items, words and time range</text>
+
+  <!-- Alt frame -->
+  <rect x="150" y="298" width="660" height="180" fill="none" stroke="#333333" stroke-width="1.5"/>
+  <rect x="150" y="298" width="40" height="22" fill="#E6E6E6" stroke="#333333" stroke-width="1.5"/>
+  <text x="170" y="314" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">alt</text>
+  <text x="200" y="314" font-size="14" fill="#111111">[Within every bound]</text>
+
+  <!-- Accept branch -->
+  <line x1="780" y1="350" x2="180" y2="350" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arr)"/>
+  <rect x="420" y="324" width="120" height="19" fill="#FFFFFF"/>
+  <text x="480" y="342" text-anchor="middle" font-size="15" fill="#111111">Accept the output</text>
+
+  <!-- Divider -->
+  <line x1="150" y1="372" x2="810" y2="372" stroke="#333333" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="200" y="392" font-size="14" fill="#111111">[Outside a bound]</text>
+
+  <!-- Report branch -->
+  <line x1="780" y1="420" x2="180" y2="420" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arr)"/>
+  <rect x="390" y="395" width="180" height="19" fill="#FFFFFF"/>
+  <text x="480" y="412" text-anchor="middle" font-size="15" fill="#111111">Report the specific failure</text>
+
+  <!-- Revised prompt -->
+  <line x1="180" y1="456" x2="480" y2="456" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="330" y="448" text-anchor="middle" font-size="15" fill="#111111">Revised prompt naming that failure</text>
+</svg>

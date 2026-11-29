@@ -104,41 +104,7 @@ A checkable instruction usually has three parts, read as one sentence.
 
 **Figure 1.** Turning a vague instruction into a checkable one.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    W["Weak instruction<br/>Look at this supplier contract"]
-    Q1{"Does the verb name<br/>a specific operation?"}
-    Q2{"Is the object named<br/>and bounded?"}
-    Q3{"Is the output form<br/>defined?"}
-    Q4{"Could a second reader<br/>check the result?"}
-    R["Replace the verb<br/>with an operation"]
-    F["Revise the weakest part<br/>and test again"]
-    D["Checkable instruction"]
-
-    W ==> Q1
-    Q1 -- "no" --> R
-    R ==> Q1
-    Q1 -- "yes" --> Q2
-    Q2 -- "no" --> F
-    Q2 -- "yes" --> Q3
-    Q3 -- "no" --> F
-    Q3 -- "yes" --> Q4
-    Q4 -- "no" --> F
-    F -.-> Q2
-    Q4 -- "yes" --> D
-
-    class W caution
-    class Q1,Q2,Q3,Q4 key
-    class R,F accent
-    class D good
-```
+![Figure 1. Turning a vague instruction into a checkable one](fig-B5-checkable-test.svg)
 
 ### Why each part needs its own definition
 
@@ -212,66 +178,11 @@ flowchart TD
 
 **Figure 3.** The three parts of a checkable instruction, read as one sentence.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    V["Verb<br/>names the operation"]
-    O["Object<br/>names the material"]
-    S["Scope<br/>bounds the material"]
-    F["Output<br/>defines the shape"]
-    C["Check<br/>a reader can verify it"]
-
-    V ==> O ==> S ==> F ==> C
-
-    class V core
-    class O,S key
-    class F key
-    class C good
-```
+![Figure 3. The three parts of a checkable instruction, read as one sentence](fig-B5-three-parts.svg)
 
 **Figure 4.** Choosing a verb family by asking what the task does to the material.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    T["Describe in one phrase<br/>what the task does to the material"]
-    Q1{"Does it pick items<br/>out of the source?"}
-    Q2{"Does it put items<br/>into named groups?"}
-    Q3{"Does it order items<br/>by a stated criterion?"}
-    Q4{"Does it set two or more<br/>things side by side?"}
-    Q5{"Does it change the<br/>wording or language?"}
-    E["Select: extract, list or flag"]
-    C1["Sort: classify"]
-    C2["Sort: rank"]
-    K["Relate: compare"]
-    X["Transform: rewrite or translate"]
-    N["Measure: count or test"]
-
-    T ==> Q1
-    Q1 -- "yes" --> E
-    Q1 -- "no" --> Q2
-    Q2 -- "yes" --> C1
-    Q2 -- "no" --> Q3
-    Q3 -- "yes" --> C2
-    Q3 -- "no" --> Q4
-    Q4 -- "yes" --> K
-    Q4 -- "no" --> Q5
-    Q5 -- "yes" --> X
-    Q5 -- "no" --> N
-
-    class T core
-    class Q1,Q2,Q3,Q4,Q5 key
-    class E,C1,C2,K,X,N detail
-```
+![Figure 4. Choosing a verb family by asking what the task does to the material](fig-B5-verb-family.svg)
 
 ---
 
@@ -381,32 +292,7 @@ Examples:
 
 **Figure 6.** Rewriting a prohibition as a positive, testable instruction.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    P["Prohibition<br/>Do not use jargon"]
-    Q{"What should the reader<br/>do instead?"}
-    A["Name the wanted behaviour<br/>Explain each term in plain words"]
-    B{"Is a boundary essential<br/>for safety, law or policy?"}
-    S["State the permitted set<br/>Use only the agreed terms"]
-    G["Positive instruction<br/>ready to test"]
-
-    P ==> Q ==> A
-    A --> B
-    B -- "yes" --> S ==> G
-    B -- "no" --> G
-
-    class P caution
-    class Q,B key
-    class A,S accent
-    class G good
-```
+![Figure 6. Rewriting a prohibition as a positive, testable instruction](fig-B5-prohibition-rewrite.svg)
 
 ---
 

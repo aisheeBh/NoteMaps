@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>A paraphrase test on one input</title>
+  <desc>One fixed request is worded three ways and run on the same input. If the substance of the output changes, the word or phrase that differs is identified, defined in the prompt, and the paraphrases are run again. If it does not change, the output is stable across rewordings.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Original request -->
+  <rect x="40" y="230" width="180" height="60" rx="4" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="130" y="255" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Original request</text>
+  <text x="130" y="275" font-size="14" fill="#FFFFFF" text-anchor="middle">one fixed input</text>
+
+  <!-- Three rewordings -->
+  <rect x="290" y="80" width="180" height="60" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="380" y="105" font-size="14" fill="#111111" text-anchor="middle">Rewording one</text>
+  <text x="380" y="125" font-size="14" fill="#111111" text-anchor="middle">same meaning</text>
+
+  <rect x="290" y="230" width="180" height="60" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="380" y="255" font-size="14" fill="#111111" text-anchor="middle">Rewording two</text>
+  <text x="380" y="275" font-size="14" fill="#111111" text-anchor="middle">same meaning</text>
+
+  <rect x="290" y="380" width="180" height="60" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="380" y="405" font-size="14" fill="#111111" text-anchor="middle">Rewording three</text>
+  <text x="380" y="425" font-size="14" fill="#111111" text-anchor="middle">same meaning</text>
+
+  <!-- Comparison -->
+  <rect x="560" y="230" width="200" height="60" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="660" y="255" font-size="14" fill="#111111" text-anchor="middle">Does the substance of</text>
+  <text x="660" y="275" font-size="14" fill="#111111" text-anchor="middle">the output change?</text>
+
+  <!-- Substance changed -->
+  <rect x="560" y="45" width="180" height="80" rx="4" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="650" y="75" font-size="14" fill="#111111" text-anchor="middle">Identify the word or</text>
+  <text x="650" y="95" font-size="14" fill="#111111" text-anchor="middle">phrase that differs</text>
+  <text x="650" y="115" font-size="14" fill="#111111" text-anchor="middle">between versions</text>
+
+  <rect x="790" y="45" width="140" height="80" rx="4" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="860" y="75" font-size="14" fill="#111111" text-anchor="middle">Define that word in</text>
+  <text x="860" y="95" font-size="14" fill="#111111" text-anchor="middle">the prompt and</text>
+  <text x="860" y="115" font-size="14" fill="#111111" text-anchor="middle">retest</text>
+
+  <!-- Substance stable -->
+  <rect x="560" y="370" width="200" height="60" rx="4" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="660" y="395" font-size="14" fill="#111111" text-anchor="middle">Output is stable</text>
+  <text x="660" y="415" font-size="14" fill="#111111" text-anchor="middle">across rewordings</text>
+
+  <!-- Original to rewordings -->
+  <line x1="222" y1="260" x2="288" y2="110" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="222" y1="260" x2="288" y2="260" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="222" y1="260" x2="288" y2="410" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Rewordings merge into the comparison -->
+  <line x1="472" y1="110" x2="520" y2="110" stroke="#222222" stroke-width="2"/>
+  <line x1="472" y1="260" x2="520" y2="260" stroke="#222222" stroke-width="2"/>
+  <line x1="472" y1="410" x2="520" y2="410" stroke="#222222" stroke-width="2"/>
+  <line x1="520" y1="110" x2="520" y2="410" stroke="#222222" stroke-width="2"/>
+  <line x1="520" y1="260" x2="558" y2="260" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Yes: substance changed -->
+  <line x1="660" y1="230" x2="660" y2="127" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="740" y1="85" x2="788" y2="85" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Feedback: rerun the paraphrases -->
+  <path d="M860 125 V260 H762" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+
+  <!-- No: substance stable -->
+  <line x1="660" y1="290" x2="660" y2="368" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Connector labels -->
+  <text x="668" y="182" font-size="14" fill="#111111">yes</text>
+  <text x="668" y="342" font-size="14" fill="#111111">no</text>
+  <text x="766" y="284" font-size="14" fill="#111111">run the paraphrases again</text>
+</svg>

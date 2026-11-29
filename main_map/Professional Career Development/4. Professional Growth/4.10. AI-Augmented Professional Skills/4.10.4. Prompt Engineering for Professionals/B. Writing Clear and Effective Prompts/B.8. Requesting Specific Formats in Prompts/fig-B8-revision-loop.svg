@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Revising a format request until every output meets its stated rules</title>
+  <desc>The format request is run on a fixed set of inputs. Each output is checked for every required part in order, for counts and limits across the set, and for correct content in the applied layout. A failed check names the missing part, states the limit as a number, or loosens the layout for the reasoning, and the request is run again. A request that passes all three is adopted and logged with its test results.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Start -->
+  <rect x="180" y="30" width="240" height="50" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="300" y="52" text-anchor="middle" font-size="15" fill="#FFFFFF">Run the format request</text>
+  <text x="300" y="71" text-anchor="middle" font-size="15" fill="#FFFFFF">on a fixed set of inputs</text>
+
+  <!-- Q1: every part in order -->
+  <polygon points="300,100 480,150 300,200 120,150" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="300" y="144" text-anchor="middle" font-size="14" fill="#111111">Does every output contain every</text>
+  <text x="300" y="164" text-anchor="middle" font-size="14" fill="#111111">required part in the right order?</text>
+
+  <!-- Q2: counts and limits -->
+  <polygon points="300,230 470,280 300,330 130,280" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="300" y="274" text-anchor="middle" font-size="14" fill="#111111">Do counts and limits hold</text>
+  <text x="300" y="294" text-anchor="middle" font-size="14" fill="#111111">across the whole set?</text>
+
+  <!-- Q3: correct when laid out -->
+  <polygon points="300,360 470,410 300,460 130,410" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="300" y="404" text-anchor="middle" font-size="14" fill="#111111">Is the content still correct</text>
+  <text x="300" y="424" text-anchor="middle" font-size="14" fill="#111111">when the layout is applied?</text>
+
+  <!-- Failure actions -->
+  <rect x="560" y="120" width="340" height="60" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="730" y="146" text-anchor="middle" font-size="15" fill="#111111">Name the missing part exactly</text>
+  <text x="730" y="166" text-anchor="middle" font-size="15" fill="#111111">and state its position</text>
+
+  <rect x="560" y="250" width="340" height="60" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="730" y="276" text-anchor="middle" font-size="15" fill="#111111">State each limit as a number</text>
+  <text x="730" y="296" text-anchor="middle" font-size="15" fill="#111111">and count it in every test</text>
+
+  <rect x="560" y="380" width="340" height="60" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="730" y="406" text-anchor="middle" font-size="15" fill="#111111">Loosen the layout for the reasoning</text>
+  <text x="730" y="426" text-anchor="middle" font-size="15" fill="#111111">and fix it for the final answer</text>
+
+  <!-- Adopted -->
+  <rect x="100" y="486" width="400" height="44" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="300" y="513" text-anchor="middle" font-size="15" fill="#111111">Adopt the version and log it with its test results</text>
+
+  <!-- Main path -->
+  <line x1="300" y1="80" x2="300" y2="100" stroke="#222222" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="300" y1="200" x2="300" y2="230" stroke="#222222" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="300" y1="330" x2="300" y2="360" stroke="#222222" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="300" y1="460" x2="300" y2="486" stroke="#222222" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <!-- Failure branches -->
+  <line x1="480" y1="150" x2="560" y2="150" stroke="#222222" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="470" y1="280" x2="560" y2="280" stroke="#222222" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="470" y1="410" x2="560" y2="410" stroke="#222222" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Feedback from each failure action back to the start -->
+  <path d="M900 150 H925 V55 H420" fill="none" stroke="#222222" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+  <path d="M900 280 H925" fill="none" stroke="#222222" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <path d="M900 410 H925 V150" fill="none" stroke="#222222" stroke-width="1.5" stroke-dasharray="6 4"/>
+
+  <!-- Branch labels -->
+  <text x="520" y="142" text-anchor="middle" font-size="14" fill="#111111">no</text>
+  <text x="314" y="218" font-size="14" fill="#111111">yes</text>
+  <text x="515" y="272" text-anchor="middle" font-size="14" fill="#111111">no</text>
+  <text x="314" y="348" font-size="14" fill="#111111">yes</text>
+  <text x="515" y="402" text-anchor="middle" font-size="14" fill="#111111">no</text>
+  <text x="314" y="478" font-size="14" fill="#111111">yes</text>
+</svg>
