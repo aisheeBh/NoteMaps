@@ -74,41 +74,7 @@ The gateway is the architectural decision with the largest effect on control. It
 
 **Figure 2.** The path of one request through a team's model gateway.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    R["Request from an application<br/>or a user"]
-    I{"Identity and role<br/>permitted?"}
-    P{"Data class allowed<br/>for this model?"}
-    T["Route to a model<br/>by task and budget"]
-    M["Model call"]
-    O{"Output checks<br/>passed?"}
-    L["Log metadata<br/>and decision"]
-    D["Return result<br/>with its provenance"]
-    X["Refuse and record<br/>the reason"]
-
-    R ==> I
-    I -- "no" --> X
-    I -- "yes" --> P
-    P -- "no" --> X
-    P -- "yes" --> T ==> M ==> O
-    O -- "no" --> X
-    O -- "yes" --> L ==> D
-
-    class R core
-    class I,P,O accent
-    class T,M key
-    class L detail
-    class D good
-    class X caution
-```
+![Figure 2. The path of one request through a team's model gateway.](fig-B11-gateway-request.svg)
 
 - **Identity and role** are checked before any model is called.
 - **Data class** decides whether the request's data may go to the chosen model. Routing that ignores data class is the most common reason a gateway becomes a liability.
@@ -159,23 +125,7 @@ flowchart TD
 
 **Figure 3.** One tool call routed through a standard protocol.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-sequenceDiagram
-    participant U as User
-    participant H as Host application
-    participant C as Client in host
-    participant S as Tool server
-    participant R as Internal system
-    U->>H: Asks a question
-    H->>C: Model requests a tool
-    C->>S: Standard request
-    S->>R: Authorised query
-    R-->>S: Result
-    S-->>C: Tool result
-    C-->>H: Context for the model
-    H-->>U: Answer with provenance
-```
+![Figure 3. One tool call routed through a standard protocol.](fig-B11-tool-call-sequence.svg)
 
 ### Why a protocol matters
 
@@ -208,38 +158,7 @@ Portability is the ability to change a component without rebuilding the stack ar
 
 **Figure 4.** Deciding how much of a component to abstract behind an interface.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    S["Component under consideration"]
-    Q1{"Is it a differentiator<br/>for the team's work?"}
-    Q2{"Would replacing it be<br/>costly or slow?"}
-    Q3{"Is it a commodity with<br/>several providers?"}
-    A["Abstract behind<br/>an interface now"]
-    B["Accept the dependency<br/>and document an exit route"]
-    C["Keep it simple<br/>review at each renewal"]
-
-    S ==> Q1
-    Q1 -- "yes" --> Q2
-    Q1 -- "no" --> Q3
-    Q2 -- "yes" --> A
-    Q2 -- "no" --> B
-    Q3 -- "yes" --> A
-    Q3 -- "no" --> C
-
-    class S core
-    class Q1,Q2,Q3 accent
-    class A good
-    class B key
-    class C detail
-```
+![Figure 4. Deciding how much of a component to abstract behind an interface.](fig-B11-abstraction-decision.svg)
 
 ### What to abstract
 
@@ -259,39 +178,7 @@ A stack changes constantly: models are updated, prompts are edited, tools are ad
 
 **Figure 5.** A change to any layer passes through evaluation before and after release.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    P["Change proposed<br/>model, prompt, tool or index"]
-    E["Run the fixed evaluation set<br/>against the baseline"]
-    Q{"No regression on<br/>agreed measures?"}
-    H["Hold the change<br/>and diagnose the cause"]
-    C["Release to a limited group"]
-    M["Monitor the same measures<br/>in production"]
-    Q2{"Quality holds<br/>over the agreed period?"}
-    F["Full release<br/>and record the version"]
-    R["Roll back to<br/>the previous version"]
-
-    P ==> E ==> Q
-    Q -- "no" --> H
-    Q -- "yes" --> C ==> M ==> Q2
-    Q2 -- "yes" --> F
-    Q2 -- "no" --> R
-
-    class P core
-    class E,M key
-    class Q,Q2 accent
-    class H,R caution
-    class C detail
-    class F good
-```
+![Figure 5. A change to any layer passes through evaluation before and after release.](fig-B11-change-evaluation.svg)
 
 ### What the evaluation set must be
 

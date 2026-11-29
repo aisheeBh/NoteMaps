@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <title>Hypothesis cycle: predict, test, compare and revise</title>
+  <desc>Flowchart. A hypothesis that a prompt does a given task on given inputs leads to a prediction of the output and what would surprise. The prompt is run on fixed inputs, including the breaking case, and the result is compared with the prediction. If it matches, the hypothesis is kept for wider testing. If not, the explanation is revised and one cause is changed, giving a new hypothesis.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+
+  <!-- connectors -->
+  <line x1="220" y1="195" x2="268" y2="195" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="460" y1="195" x2="508" y2="195" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="700" y1="195" x2="748" y2="195" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="880" y1="250" x2="880" y2="348" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="888" y="302" font-size="14" fill="#111111">yes</text>
+  <path d="M790 250 L790 300 L605 300 L605 348" fill="none" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="752" y="292" font-size="14" fill="#111111">no</text>
+  <path d="M510 385 L125 385 L125 242" fill="none" stroke="#222222" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="200" y="378" font-size="14" fill="#111111">new hypothesis</text>
+
+  <!-- nodes -->
+  <rect x="30" y="150" width="190" height="90" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="125" y="180" text-anchor="middle" font-size="16" fill="#FFFFFF">Hypothesis: this</text>
+  <text x="125" y="200" text-anchor="middle" font-size="16" fill="#FFFFFF">prompt does X on</text>
+  <text x="125" y="220" text-anchor="middle" font-size="16" fill="#FFFFFF">these inputs</text>
+
+  <rect x="270" y="150" width="190" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="365" y="190" text-anchor="middle" font-size="16" fill="#111111">Predict the output</text>
+  <text x="365" y="210" text-anchor="middle" font-size="16" fill="#111111">and what would surprise</text>
+
+  <rect x="510" y="150" width="190" height="90" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="605" y="180" text-anchor="middle" font-size="16" fill="#111111">Run on fixed inputs,</text>
+  <text x="605" y="200" text-anchor="middle" font-size="16" fill="#111111">including the</text>
+  <text x="605" y="220" text-anchor="middle" font-size="16" fill="#111111">breaking case</text>
+
+  <polygon points="775,140 910,140 935,195 910,250 775,250 750,195" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="842.5" y="180" text-anchor="middle" font-size="16" fill="#111111">Does the result</text>
+  <text x="842.5" y="200" text-anchor="middle" font-size="16" fill="#111111">match the</text>
+  <text x="842.5" y="220" text-anchor="middle" font-size="16" fill="#111111">prediction?</text>
+
+  <rect x="750" y="348" width="185" height="70" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="842.5" y="380" text-anchor="middle" font-size="16" fill="#111111">Keep the hypothesis</text>
+  <text x="842.5" y="400" text-anchor="middle" font-size="16" fill="#111111">for wider testing</text>
+
+  <rect x="510" y="348" width="190" height="70" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="605" y="380" text-anchor="middle" font-size="16" fill="#111111">Revise the explanation</text>
+  <text x="605" y="400" text-anchor="middle" font-size="16" fill="#111111">and change one cause</text>
+</svg>

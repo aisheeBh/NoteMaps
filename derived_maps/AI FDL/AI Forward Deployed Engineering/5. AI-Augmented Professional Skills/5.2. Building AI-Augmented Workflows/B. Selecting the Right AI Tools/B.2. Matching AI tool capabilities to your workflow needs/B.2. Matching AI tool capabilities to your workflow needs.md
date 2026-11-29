@@ -64,34 +64,7 @@ Experiments on AI in knowledge work have shown that capability does not rise eve
 
 **Figure 1.** Schematic of the jagged frontier: the same tool may help strongly on one class of task and mislead on a neighbouring class. Schematic; not plotted from a single dataset.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    T["A task with the tool"]
-    Q{"Does the task sit inside<br/>the tool's reliable range?"}
-    IN["Inside the frontier<br/>speed and quality tend to rise"]
-    OUT["Outside the frontier<br/>fluent output may hide errors"]
-    B["Boundary region<br/>test before relying on it"]
-    V["Human verification<br/>against the source"]
-    T --> Q
-    Q -- "clearly inside" --> IN
-    Q -- "clearly outside" --> OUT
-    Q -- "unclear" --> B
-    IN --> V
-    OUT --> V
-    B --> V
-    class T core
-    class IN good
-    class OUT caution
-    class B accent
-    class V key
-```
+![Figure 1. Schematic of the jagged frontier: the same tool may help strongly on one class of task and mislead on a neighbouring class. Schematic; not plotted from a single dataset.](fig-B2-jagged-frontier.svg)
 
 ---
 
@@ -109,22 +82,7 @@ Once the steps and capability types are known, five questions connect them to a 
 
 **Figure 2.** Placing a workflow step by its error tolerance and by how variable its inputs are. Schematic placement; not measured.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-quadrantChart
-    title Workflow steps by error tolerance and input variability
-    x-axis Low input variability to High input variability
-    y-axis Low error tolerance to High error tolerance
-    quadrant-1 Human-led with strict review
-    quadrant-2 Assisted with sampling checks
-    quadrant-3 Automate with logging
-    quadrant-4 Assisted drafting with editing
-    Summarise routine tickets: [0.25, 0.25]
-    Reformat a fixed table: [0.15, 0.7]
-    Classify free-text complaints: [0.75, 0.3]
-    Draft a regulated disclosure: [0.8, 0.85]
-    Calculate a financial total: [0.4, 0.9]
-```
+![Figure 2. Placing a workflow step by its error tolerance and by how variable its inputs are. Schematic placement; not measured.](fig-B2-workflow-steps-matrix.svg)
 
 ---
 
@@ -142,33 +100,7 @@ Many workflows require answers from the organisation's own documents, such as po
 
 **Figure 3.** A grounded answering pipeline, in which the answer depends on retrieved passages and a person checks the cited text.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    Q["Question from a user"]
-    D["Document store<br/>policies, contracts, tickets"]
-    R["Retrieve<br/>find relevant passages"]
-    G["Generate<br/>answer from supplied passages"]
-    C["Cite<br/>passage identifiers attached"]
-    H["Human check<br/>read the cited passage"]
-    Q ==> R
-    D -.-> R
-    R -- "may pass a wrong or missing passage" --> G
-    G ==> C
-    C ==> H
-    class Q core
-    class D detail
-    class R key
-    class G key
-    class C detail
-    class H good
-```
+![Figure 3. A grounded answering pipeline, in which the answer depends on retrieved passages and a person checks the cited text.](fig-B2-grounded-answering.svg)
 
 ---
 
@@ -192,24 +124,7 @@ A review loop is the sequence in which a tool proposes, a person checks and the 
 
 **Figure 4.** A review loop in which a person can reject an output, and every decision is logged.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-sequenceDiagram
-    participant R as Requester
-    participant T as AI tool
-    participant C as Checker
-    participant L as Log
-    R->>T: Submit input with the agreed task
-    T->>C: Return proposed output and cited sources
-    C->>C: Check against source and tolerance
-    alt Output accepted
-        C->>L: Record acceptance and reviewer
-        C->>R: Release output for use
-    else Output rejected
-        C->>L: Record rejection and reason
-        C->>T: Return to requester for revision
-    end
-```
+![Figure 4. A review loop in which a person can reject an output, and every decision is logged.](fig-B2-review-loop.svg)
 
 Three design rules follow from the loop.
 
@@ -253,33 +168,7 @@ A finance team's monthly pack has five steps. The team scores each step on the M
 
 **Figure 5.** How the steps of the illustrative support workflow were assigned to a tool, a person or both.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    T["Incoming ticket"]
-    S["Summarise<br/>tool with sampled review"]
-    K["Categorise<br/>tool with sampled checks"]
-    D["Draft reply<br/>tool, agent sends after review"]
-    F["Decide refund<br/>person, using the policy clause"]
-    N["Match customer names<br/>pilot abandoned"]
-    T --> S
-    T --> K
-    T --> D
-    T --> F
-    T -.-> N
-    class T core
-    class S good
-    class K good
-    class D key
-    class F accent
-    class N caution
-```
+![Figure 5. How the steps of the illustrative support workflow were assigned to a tool, a person or both.](fig-B2-support-workflow.svg)
 
 ---
 

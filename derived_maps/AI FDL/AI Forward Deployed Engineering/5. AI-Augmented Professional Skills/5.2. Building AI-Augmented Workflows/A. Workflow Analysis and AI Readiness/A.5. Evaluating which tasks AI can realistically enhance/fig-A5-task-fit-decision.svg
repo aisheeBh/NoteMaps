@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Deciding whether a task suits AI enhancement</title>
+  <desc>A single task is tested by four questions. Unclear inputs and outputs, or a weak output test, lead to augmentation only or a candidate needing mandatory review. Unacceptable error cost leads to augmentation only. If the right answer does not depend on tacit context, the task is a strong candidate to test on real cases; if it does, the person keeps the judgement and AI may gather background.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <g fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)">
+    <line x1="440" y1="110" x2="440" y2="140"/>
+    <line x1="440" y1="196" x2="440" y2="226"/>
+    <line x1="440" y1="282" x2="440" y2="312"/>
+    <line x1="440" y1="368" x2="440" y2="398"/>
+  </g>
+  <g fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M300 168 H140 V214"/>
+    <path d="M300 340 H140 V294"/>
+    <line x1="580" y1="254" x2="640" y2="254"/>
+    <line x1="580" y1="426" x2="640" y2="426"/>
+    <line x1="300" y1="426" x2="240" y2="426"/>
+  </g>
+
+  <rect x="300" y="64" width="280" height="46" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="440" y="92" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">A single task, named precisely</text>
+
+  <rect x="300" y="140" width="280" height="56" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="440" y="163" text-anchor="middle" font-size="15" fill="#111111">Are inputs and outputs</text>
+  <text x="440" y="183" text-anchor="middle" font-size="15" fill="#111111">clearly defined?</text>
+
+  <rect x="300" y="226" width="280" height="56" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="440" y="249" text-anchor="middle" font-size="15" fill="#111111">Can the output be checked</text>
+  <text x="440" y="269" text-anchor="middle" font-size="15" fill="#111111">quickly and reliably?</text>
+
+  <rect x="300" y="312" width="280" height="56" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="440" y="335" text-anchor="middle" font-size="15" fill="#111111">Is the cost of an error</text>
+  <text x="440" y="355" text-anchor="middle" font-size="15" fill="#111111">low or controllable?</text>
+
+  <rect x="300" y="398" width="280" height="56" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="440" y="421" text-anchor="middle" font-size="15" fill="#111111">Does the right answer depend</text>
+  <text x="440" y="441" text-anchor="middle" font-size="15" fill="#111111">on tacit or local context?</text>
+
+  <rect x="40" y="214" width="200" height="80" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="140" y="239" text-anchor="middle" font-size="15" fill="#111111">Augment only:</text>
+  <text x="140" y="259" text-anchor="middle" font-size="15" fill="#111111">person keeps the</text>
+  <text x="140" y="279" text-anchor="middle" font-size="15" fill="#111111">judgement</text>
+
+  <rect x="40" y="390" width="200" height="72" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="140" y="411" text-anchor="middle" font-size="15" fill="#111111">Keep with the person;</text>
+  <text x="140" y="431" text-anchor="middle" font-size="15" fill="#111111">AI may gather</text>
+  <text x="140" y="451" text-anchor="middle" font-size="15" fill="#111111">background</text>
+
+  <rect x="640" y="226" width="280" height="56" rx="6" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="780" y="249" text-anchor="middle" font-size="15" fill="#222222">Candidate with a</text>
+  <text x="780" y="269" text-anchor="middle" font-size="15" fill="#222222">mandatory review step</text>
+
+  <rect x="640" y="398" width="280" height="56" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="780" y="421" text-anchor="middle" font-size="15" fill="#111111">Strong candidate:</text>
+  <text x="780" y="441" text-anchor="middle" font-size="15" fill="#111111">test on real cases</text>
+
+  <text x="452" y="216" font-size="14" fill="#111111">yes</text>
+  <text x="452" y="302" font-size="14" fill="#111111">yes</text>
+  <text x="452" y="388" font-size="14" fill="#111111">yes</text>
+  <text x="220" y="160" text-anchor="middle" font-size="14" fill="#111111">no</text>
+  <text x="220" y="332" text-anchor="middle" font-size="14" fill="#111111">no</text>
+  <text x="610" y="246" text-anchor="middle" font-size="14" fill="#111111">no</text>
+  <text x="610" y="418" text-anchor="middle" font-size="14" fill="#111111">no</text>
+  <text x="270" y="418" text-anchor="middle" font-size="14" fill="#111111">yes</text>
+</svg>

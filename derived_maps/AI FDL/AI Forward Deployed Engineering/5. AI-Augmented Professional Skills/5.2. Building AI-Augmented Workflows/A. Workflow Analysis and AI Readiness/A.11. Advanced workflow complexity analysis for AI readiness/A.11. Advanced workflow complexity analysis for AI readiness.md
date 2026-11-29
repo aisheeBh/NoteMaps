@@ -89,31 +89,7 @@ Reading a DSM reveals clusters of tightly interdependent tasks, feedback loops (
 
 **Figure 1.** A reinforcing feedback loop in a workflow, of the kind a dependency matrix can reveal.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    E["Extraction of<br/>invoice fields"]
-    R["Overnight<br/>reconciliation"]
-    C["Manual correction<br/>of mismatches"]
-    Q["Vendor formatting<br/>quirks"]
-
-    E ==> R
-    R ==> C
-    C ==> E
-    Q -. "shapes the input" .-> E
-    R -.-> Q
-
-    class E key
-    class R caution
-    class C accent
-    class Q detail
-```
+![Figure 1. A reinforcing feedback loop in a workflow, of the kind a dependency matrix can reveal.](fig-A11-feedback-loop.svg)
 
 ---
 
@@ -159,32 +135,7 @@ Decisions differ in kind, and the kind matters for AI.
 
 **Figure 2.** Classifying a decision before deciding what AI may do with it.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    D1{"Are the criteria written down<br/>and the inputs stable?"}
-    D2{"Is the outcome fixed by a rule<br/>with no discretion?"}
-    R["Rule-based decision<br/>automate with monitoring"]
-    P["Probabilistic decision<br/>score, with a human threshold"]
-    J["Judgement or tacit decision<br/>assist; a person decides"]
-
-    D1 == "yes" ==> D2
-    D1 -- "no" --> J
-    D2 == "yes" ==> R
-    D2 -- "no" --> P
-
-    class D1,D2 key
-    class R good
-    class P accent
-    class J caution
-```
+![Figure 2. Classifying a decision before deciding what AI may do with it.](fig-A11-decision-type.svg)
 
 ---
 
@@ -203,37 +154,7 @@ The domain vocabulary from Snowden and Boone offers a way to name these patterns
 
 **Figure 3.** Matching a workflow's complexity profile to the form of AI response to consider.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    Q1{"Are rules written down<br/>and inputs stable?"}
-    Q2{"Are there feedback loops<br/>or dense handoffs?"}
-    Q3{"Is the decision mainly<br/>judgement?"}
-    A1["Automate simplest steps<br/>with monitoring and fallback"]
-    A2["Use AI for assistance;<br/>a person decides"]
-    A3["Map effects around the loop;<br/>pilot at the edges"]
-    A4["Stabilise first;<br/>run safe-to-fail probes"]
-
-    Q1 == "yes" ==> Q2
-    Q1 -- "no" --> Q3
-    Q2 -- "no" --> A1
-    Q2 == "yes" ==> A3
-    Q3 == "yes" ==> A2
-    Q3 -- "no" --> A4
-
-    class Q1,Q2,Q3 key
-    class A1 good
-    class A2 accent
-    class A3 detail
-    class A4 caution
-```
+![Figure 3. Matching a workflow's complexity profile to the form of AI response to consider.](fig-A11-profile-response.svg)
 
 ---
 
@@ -252,48 +173,13 @@ Four questions help assess cascade risk before an AI tool is introduced.
 
 **Figure 4.** A cascade check to complete before a changed step is piloted.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    S["Changed step"]
-    Q1{"Do other steps use<br/>its outputs?"}
-    Q2{"Is there a buffer or<br/>independent check?"}
-    Q3{"Does any output return<br/>as an input?"}
-    A["Map downstream owners<br/>and include them in guardrails"]
-    B["Add a check at the<br/>boundary between steps"]
-    L["Monitor beyond the<br/>pilot period"]
-    G["Pilot scope and guardrails set"]
-
-    S ==> Q1
-    Q1 -- "yes" --> A
-    Q1 -- "no" --> Q2
-    A ==> Q2
-    Q2 -- "no" --> B
-    Q2 == "yes" ==> Q3
-    B ==> Q3
-    Q3 -- "yes" --> L
-    Q3 -- "no" --> G
-    L ==> G
-
-    class S core
-    class Q1,Q2,Q3 key
-    class A detail
-    class B,L accent
-    class G good
-```
+![Figure 4. A cascade check to complete before a changed step is piloted.](fig-A11-cascade-check.svg)
 
 > **Watch out:** a pilot measured only within the step it changes will report its own success accurately and the workflow's failure not at all. Evaluate the downstream steps that depend on the changed one.
 
 **Figure 5.** Workflows placed by structural complexity and decisional ambiguity. Schematic positions for illustration only, not measured from real workflows.
 
-![Figure 3. Workflows placed by structural complexity and decisional ambiguity](fig-A11-complexity-map.svg)
+![Figure 5. Workflows placed by structural complexity and decisional ambiguity](fig-A11-complexity-map.svg)
 
 ---
 

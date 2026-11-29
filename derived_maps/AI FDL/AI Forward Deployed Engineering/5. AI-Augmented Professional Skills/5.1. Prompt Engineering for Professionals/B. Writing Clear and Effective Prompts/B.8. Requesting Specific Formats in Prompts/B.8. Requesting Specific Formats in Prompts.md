@@ -22,37 +22,7 @@ A complete format statement covers the parts of the output that a reader would o
 
 **Figure 1.** The parts a format statement can specify, each closing a different gap that a model would otherwise fill by its own choice.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    F["Format requirement<br/>stated in plain words in the prompt"]
-    O["Order of parts<br/>the sequence the reader meets"]
-    H["Headings and labels<br/>exact names for each part"]
-    N["Counts and limits<br/>items, words, sentences"]
-    D["Field names<br/>what each item must contain"]
-    T["Tone and register<br/>voice, audience, jargon"]
-    X["Example of the shape<br/>one worked instance"]
-    M["Missing-content rule<br/>what to write when nothing applies"]
-
-    F ==> O
-    F ==> H
-    F ==> N
-    F ==> D
-    F ==> T
-    F ==> X
-    F ==> M
-
-    class F core
-    class O,H,N,D,T key
-    class X good
-    class M accent
-```
+![Figure 1. The parts a format statement can specify, each closing a different gap that a model would otherwise fill by its own choice](fig-B8-format-parts.svg)
 
 ### Order and headings
 
@@ -192,39 +162,7 @@ The choice of strictness can be set out as a sequence of questions about the tas
 
 **Figure 3.** Choosing how strict a format requirement should be, by who reads the output and what kind of task it is.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    S["Format decision for a task"]
-    Q1{"Does the output feed a fixed<br/>layout that someone else reads?"}
-    Q2{"Is the task mainly reasoning<br/>or judgement?"}
-    L1["Name the parts and their order,<br/>keep the wording free"]
-    L2["Let the reasoning take its natural form,<br/>then request the fixed layout"]
-    L3["Fix every part, count and limit,<br/>and test the spread"]
-    W["Add an example of the shape<br/>and a missing-content rule"]
-
-    S ==> Q1
-    Q1 -- "no" --> L1
-    Q1 -- "yes" --> Q2
-    Q2 -- "yes" --> L2
-    Q2 -- "no" --> L3
-    L1 ==> W
-    L2 ==> W
-    L3 ==> W
-
-    class S core
-    class Q1,Q2 key
-    class L1 detail
-    class L2 accent
-    class L3 good
-    class W good
-```
+![Figure 3. Choosing how strict a format requirement should be, by who reads the output and what kind of task it is](fig-B8-strictness-choice.svg)
 
 - **Is the output read in a fixed layout by someone else?** If not, name the main parts and their order, and leave the wording to the model.
 - **Is the task mainly reasoning or judgement?** If so, let the analysis run in its natural form and request the fixed layout for the final answer.
@@ -275,40 +213,7 @@ A format that looks right in one output may fail across many. The test set shoul
 
 **Figure 5.** Revising a format request after testing, until every output meets the stated parts, counts and content rules.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    S["Run the format request<br/>on a fixed set of inputs"]
-    Q1{"Does every output contain every<br/>required part in the right order?"}
-    Q2{"Do counts and limits hold<br/>across the whole set?"}
-    Q3{"Is the content still correct<br/>when the layout is applied?"}
-    A1["Name the missing part exactly<br/>and state its position"]
-    A2["State each limit as a number<br/>and count it in every test"]
-    A3["Loosen the layout for the reasoning<br/>and fix it for the final answer"]
-    OK["Adopt the version<br/>and log it with its test results"]
-
-    S ==> Q1
-    Q1 -- "no" --> A1
-    Q1 -- "yes" --> Q2
-    Q2 -- "no" --> A2
-    Q2 -- "yes" --> Q3
-    Q3 -- "no" --> A3
-    Q3 -- "yes" --> OK
-    A1 -.-> S
-    A2 -.-> S
-    A3 -.-> S
-
-    class S core
-    class Q1,Q2,Q3 key
-    class A1,A2 accent
-    class A3 accent
-    class OK good
-```
+![Figure 5. Revising a format request after testing, until every output meets the stated parts, counts and content rules](fig-B8-revision-loop.svg)
 
 - Change one part of the requirement at a time, so that any change in results can be traced to it.
 - Keep the test set fixed between versions, so that the outputs can be compared fairly.

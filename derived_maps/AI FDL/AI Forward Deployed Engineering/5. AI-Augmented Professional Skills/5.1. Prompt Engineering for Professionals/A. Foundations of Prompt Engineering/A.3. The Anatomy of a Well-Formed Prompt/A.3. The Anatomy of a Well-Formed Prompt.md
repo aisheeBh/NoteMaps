@@ -91,35 +91,7 @@ The model reads the prompt as one sequence, so order influences how easily the p
 
 **Figure 2.** A readable order for the parts of a prompt, from purpose to the output required.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    R["Role, if used"]
-    C["Context and purpose"]
-    I["Instruction with finish line"]
-    K["Constraints"]
-    M["Input material, clearly marked"]
-    E["Examples, if used"]
-    O["Output specification"]
-    Z["Repeat the one constraint that matters most"]
-
-    R ==> C ==> I ==> K ==> M ==> E ==> O ==> Z
-
-    class R detail
-    class C key
-    class I core
-    class K accent
-    class M key
-    class E detail
-    class O key
-    class Z good
-```
+![Figure 2. A readable order for the parts of a prompt, from purpose to the output required](fig-A3-reading-order.svg)
 
 ### Labels and delimiters
 
@@ -140,39 +112,7 @@ Before a prompt is used, its parts should be read against one another. The check
 
 **Figure 3.** A conflict check to run before a prompt is tested.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    S["Draft prompt complete"]
-    Q1{"Does the length limit conflict<br/>with the coverage demanded?"}
-    Q2{"Do the constraints contradict<br/>the instruction or each other?"}
-    Q3{"Is the output format usable<br/>by the next step?"}
-    Q4{"Is any example wrong or biased?"}
-    OK["Test the prompt"]
-    FX["Resolve the conflict<br/>and re-read the whole prompt"]
-
-    S ==> Q1
-    Q1 -- "yes" --> FX
-    Q1 -- "no" --> Q2
-    Q2 -- "yes" --> FX
-    Q2 -- "no" --> Q3
-    Q3 -- "no" --> FX
-    Q3 -- "yes" --> Q4
-    Q4 -- "yes" --> FX
-    Q4 -- "no" --> OK
-    FX -. "check again" .-> S
-
-    class S core
-    class Q1,Q2,Q3,Q4 key
-    class FX caution
-    class OK good
-```
+![Figure 3. A conflict check to run before a prompt is tested](fig-A3-conflict-check.svg)
 
 - **Length against coverage:** a word limit cannot coexist with a demand for exhaustive detail. Decide which matters more and say so.
 - **Constraints against instruction:** "summarise the attached policy" and "do not use the attached policy" cannot both hold.
@@ -199,29 +139,7 @@ flowchart TD
 
 **Figure 4.** The triage prompt's parts, each traced to the failure it prevents.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    P1["Queue definitions<br/>in context"]
-    F1["Failure: serious injury<br/>routed to fast-track"]
-    P2["Rule for missing facts<br/>in constraints and repeated"]
-    F2["Failure: best case assumed<br/>when facts are absent"]
-    P3["Material marked as data"]
-    F3["Failure: text in the claim<br/>read as instructions"]
-
-    P1 ==> F1
-    P2 ==> F2
-    P3 ==> F3
-
-    class P1,P2,P3 key
-    class F1,F2,F3 caution
-```
+![Figure 4. The triage prompt's parts, each traced to the failure it prevents](fig-A3-triage-parts.svg)
 
 
 **Case study (illustrative): an insurer's claims triage**

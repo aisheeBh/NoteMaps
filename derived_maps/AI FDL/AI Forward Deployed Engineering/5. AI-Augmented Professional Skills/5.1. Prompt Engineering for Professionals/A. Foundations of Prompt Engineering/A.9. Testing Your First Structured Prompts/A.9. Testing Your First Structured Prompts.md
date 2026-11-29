@@ -83,43 +83,7 @@ When a test shows failures, the temptation is to rewrite the whole prompt. A beg
 
 **Figure 3.** The cycle for revising a first structured prompt: one change, one retest, one record.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    V1["Version 1 tested on fixed set"]
-    F["Record failures in words"]
-    P{"Is there a failure pattern<br/>with a likely cause?"}
-    C["Make one change<br/>to one part of the prompt"]
-    T["Retest the same fixed set"]
-    CMP{"Did the target failures<br/>fall without new failures?"}
-    K["Keep the change<br/>as the next version"]
-    B["Undo the change<br/>and try another cause"]
-
-    V1 ==> F ==> P
-    P -- "no clear cause" --> G["Add test items that<br/>isolate the failing case"]
-    G -. "run the set again" .-> F
-    P -- "yes" --> C
-    C ==> T ==> CMP
-    CMP -- "yes" --> K
-    CMP -- "no" --> B
-    B -. "try another change" .-> C
-
-    class V1 core
-    class F detail
-    class P key
-    class C accent
-    class T key
-    class CMP key
-    class K good
-    class B caution
-```
+![Figure 3. The cycle for revising a first structured prompt: one change, one retest, one record](fig-A9-revision-cycle.svg)
 
 - **Single change:** one part of the prompt is edited, such as the field list or the rule for missing values.
 - **Same set:** the retest uses the same items, so any difference is due to the change.
@@ -160,59 +124,11 @@ flowchart TD
 
 **Figure 4.** How the finance team's import check was added to the testing cycle.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    P["Prompt writes field list"]
-    M["Mechanical check against<br/>the import format"]
-    F["Failure recorded with<br/>supplier and layout"]
-    R["Field names, order and allowed<br/>values written as specification"]
-    OK["Import succeeds on the<br/>twenty-invoice set"]
-
-    P ==> M
-    M -- "fails" --> F ==> R ==> P
-    M -- "passes" --> OK
-
-    class P core
-    class M key
-    class F caution
-    class R accent
-    class OK good
-```
+![Figure 4. How the finance team's import check was added to the testing cycle](fig-A9-import-check.svg)
 
 **Figure 5.** Building the test set for the finance team, by supplier and layout.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    S0["Three invoices from one supplier"]
-    S1["Six suppliers in the set"]
-    L["Two unusual layouts included"]
-    N["Twenty invoices fixed<br/>with known field values"]
-    U["Used unchanged for every version"]
-
-    S0 -. "too narrow" .-> S1
-    S1 ==> L ==> N ==> U
-
-    class S0 detail
-    class S1 key
-    class L accent
-    class N core
-    class U good
-```
+![Figure 5. Building the test set for the finance team, by supplier and layout](fig-A9-test-set-build.svg)
 
 ---
 

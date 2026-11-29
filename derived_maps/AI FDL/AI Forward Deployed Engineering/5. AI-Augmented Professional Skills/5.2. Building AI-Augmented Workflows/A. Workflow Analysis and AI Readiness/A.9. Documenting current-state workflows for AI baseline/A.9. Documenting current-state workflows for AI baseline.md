@@ -50,37 +50,7 @@ Three decisions set the boundaries of any baseline before any evidence is collec
 
 **Figure 1.** Deciding how fine each documented step should be.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    Q1{"Would the AI action change<br/>a decision at this step?"}
-    Q2{"Does the step involve judgement<br/>or an exception path?"}
-    K["Keep within a broader stage"]
-    A["Document as its own activity"]
-    D["Mark as a decision point<br/>with the criteria used"]
-    G["Good baseline granularity"]
-
-    Q1 -- "no" --> K
-    Q1 == "yes" ==> Q2
-    Q2 -- "no" --> A
-    Q2 == "yes" ==> D
-    A ==> G
-    D ==> G
-
-    class Q1,Q2 key
-    class K muted
-    class A detail
-    class D accent
-    class G good
-```
+![Figure 1. Deciding how fine each documented step should be.](fig-A9-granularity-test.svg)
 
 ---
 
@@ -162,41 +132,7 @@ Wil van der Aalst's monograph *Process Mining: Discovery, Conformance and Enhanc
 
 **Figure 2.** Reconciling several evidence sources before a step enters the baseline.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    I["Interview account"]
-    O["Observed sequence"]
-    A["Artefact in use"]
-    L["System log entry"]
-    C{"Do at least two sources<br/>agree on this step?"}
-    W["Walkthrough of real cases<br/>to resolve the conflict"]
-    B["Step enters the baseline<br/>with its sources cited"]
-    X["Disagreement recorded<br/>and marked as open"]
-
-    I ==> C
-    O ==> C
-    A ==> C
-    L ==> C
-    C == "yes" ==> B
-    C -- "no" --> W
-    W -.-> C
-    W -- "still unresolved" --> X
-
-    class I,O,A,L detail
-    class C key
-    class B good
-    class W accent
-    class X caution
-```
+![Figure 2. Reconciling several evidence sources before a step enters the baseline.](fig-A9-evidence-reconciliation.svg)
 
 ---
 
@@ -213,35 +149,7 @@ A notation is a convention for drawing a workflow so that others read it the sam
 
 **Figure 3.** Steps for building a current-state baseline.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    S1["Fix scope, unit and<br/>granularity in writing"]
-    S2["Gather evidence from<br/>at least three sources"]
-    S3["Draft the performed<br/>process as swimlanes"]
-    S4["Trace real cases<br/>end to end"]
-    S5{"Does the draft match<br/>what the traces show?"}
-    S6["Record unresolved<br/>disagreements"]
-    S7["Issue dated baseline<br/>version with an owner"]
-
-    S1 ==> S2 ==> S3 ==> S4 ==> S5
-    S5 -- "no: revise" --> S3
-    S5 == "yes" ==> S6 ==> S7
-
-    class S1 key
-    class S2,S3,S4 detail
-    class S5 accent
-    class S6 caution
-    class S7 good
-```
+![Figure 3. Steps for building a current-state baseline.](fig-A9-baseline-steps.svg)
 
 ---
 
@@ -282,66 +190,11 @@ A baseline is a claim about the past, so it must be checked before it is used.
 
 **Figure 4.** Documented, performed and unlogged paths in one workflow.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    R["Request received"]
-    V["Check completeness<br/>in case system"]
-    P["Process standard<br/>case"]
-    C["Chase missing document<br/>by phone or email"]
-    F["Flag suspicious case<br/>to specialist by phone"]
-    D["Decision recorded<br/>in case system"]
-
-    R ==> V
-    V ==> P ==> D
-    V -- "documents missing" --> C
-    C -.-> P
-    V -- "fraud signal" --> F
-    F -. "off-system call,<br/>not logged" .-> D
-
-    class R core
-    class V,P,D key
-    class C accent
-    class F caution
-```
+![Figure 4. Documented, performed and unlogged paths in one workflow.](fig-A9-three-paths.svg)
 
 **Figure 5.** A baseline version as the fixed reference for later comparisons.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    V1["Baseline version 1.0<br/>signed and dated"]
-    P["AI pilot measured<br/>against version 1.0"]
-    C["Workflow change<br/>policy, staffing or system"]
-    V2["Baseline version 1.1<br/>conditions recorded anew"]
-    R["Report cites the version<br/>and the conditions used"]
-
-    V1 ==> P
-    V1 -. "work changes" .-> C
-    C ==> V2
-    P ==> R
-    V2 -.-> R
-
-    class V1 core
-    class P,V2 key
-    class C accent
-    class R good
-```
+![Figure 5. A baseline version as the fixed reference for later comparisons.](fig-A9-baseline-versions.svg)
 
 ---
 

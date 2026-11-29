@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <title>Monthly re-test separating a model change from a prompt change</title>
+  <desc>Flowchart. The fixed set is re-run with the recorded conditions. If the results match the recorded baseline, no change is detected and the date is recorded. If they differ, the check asks whether the model or a setting changed: if so, the model change is recorded and the prompt re-approved; if not, the prompt text has changed and the change log is checked. A change with no recorded edit leads to an investigation of the input data or the test set itself.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+
+  <g transform="translate(70 0)">
+  <!-- connectors -->
+  <line x1="230" y1="275" x2="308" y2="275" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="410" y1="225" x2="410" y2="162" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="418" y="198" font-size="14" fill="#111111">no</text>
+  <line x1="510" y1="275" x2="588" y2="275" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="520" y="268" font-size="14" fill="#111111">yes</text>
+  <line x1="690" y1="225" x2="690" y2="182" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="698" y="206" font-size="14" fill="#111111">yes</text>
+  <line x1="690" y1="325" x2="690" y2="378" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="698" y="354" font-size="14" fill="#111111">no</text>
+  <line x1="590" y1="420" x2="464" y2="420" stroke="#222222" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="527" y="410" text-anchor="middle" font-size="14" fill="#111111">no recorded edit</text>
+
+  <!-- nodes -->
+  <rect x="30" y="235" width="200" height="80" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="130" y="259" text-anchor="middle" font-size="16" fill="#FFFFFF">Re-run the fixed set</text>
+  <text x="130" y="279" text-anchor="middle" font-size="16" fill="#FFFFFF">with recorded</text>
+  <text x="130" y="299" text-anchor="middle" font-size="16" fill="#FFFFFF">conditions</text>
+
+  <polygon points="335,225 485,225 510,275 485,325 335,325 310,275" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="410" y="259" text-anchor="middle" font-size="16" fill="#111111">Do results differ</text>
+  <text x="410" y="279" text-anchor="middle" font-size="16" fill="#111111">from the recorded</text>
+  <text x="410" y="299" text-anchor="middle" font-size="16" fill="#111111">baseline?</text>
+
+  <rect x="310" y="80" width="200" height="80" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="410" y="115" text-anchor="middle" font-size="16" fill="#111111">No change detected</text>
+  <text x="410" y="135" text-anchor="middle" font-size="16" fill="#111111">record the date</text>
+
+  <polygon points="615,225 765,225 790,275 765,325 615,325 590,275" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="690" y="270" text-anchor="middle" font-size="16" fill="#111111">Did the model or a</text>
+  <text x="690" y="290" text-anchor="middle" font-size="16" fill="#111111">setting change?</text>
+
+  <rect x="590" y="80" width="200" height="100" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="690" y="114" text-anchor="middle" font-size="16" fill="#111111">Record the model</text>
+  <text x="690" y="134" text-anchor="middle" font-size="16" fill="#111111">change and re-approve</text>
+  <text x="690" y="154" text-anchor="middle" font-size="16" fill="#111111">the prompt</text>
+
+  <rect x="590" y="380" width="200" height="80" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="690" y="415" text-anchor="middle" font-size="16" fill="#111111">The prompt text changed</text>
+  <text x="690" y="435" text-anchor="middle" font-size="16" fill="#111111">check the change log</text>
+
+  <rect x="260" y="380" width="200" height="80" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="360" y="415" text-anchor="middle" font-size="16" fill="#111111">Investigate: input data</text>
+  <text x="360" y="435" text-anchor="middle" font-size="16" fill="#111111">or the test set itself</text>
+  </g>
+</svg>

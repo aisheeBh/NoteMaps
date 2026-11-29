@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>From exposure to enhancement through checking</title>
+  <desc>A task that could be performed or accelerated produces output quickly. Output then passes through checking by a competent person. If errors are found they are reworked and checking repeats; the result is enhancement. Weak checks let an error pass unnoticed, which is a hidden cost.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <g fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)">
+    <line x1="200" y1="225" x2="260" y2="225"/>
+    <line x1="430" y1="225" x2="490" y2="225"/>
+    <line x1="660" y1="225" x2="720" y2="225"/>
+  </g>
+  <g fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)">
+    <line x1="520" y1="280" x2="520" y2="340"/>
+    <line x1="600" y1="340" x2="600" y2="280" stroke-dasharray="8 5"/>
+    <path d="M645 280 V370 H740" stroke-dasharray="8 5"/>
+  </g>
+
+  <rect x="30" y="170" width="170" height="110" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="115" y="200" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">EXPOSURE</text>
+  <text x="115" y="220" text-anchor="middle" font-size="15" fill="#FFFFFF">the task could be</text>
+  <text x="115" y="240" text-anchor="middle" font-size="15" fill="#FFFFFF">performed or</text>
+  <text x="115" y="260" text-anchor="middle" font-size="15" fill="#FFFFFF">accelerated</text>
+
+  <rect x="260" y="170" width="170" height="110" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="345" y="220" text-anchor="middle" font-size="15" fill="#111111">Output produced</text>
+  <text x="345" y="240" text-anchor="middle" font-size="15" fill="#111111">quickly</text>
+
+  <rect x="490" y="170" width="170" height="110" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="575" y="210" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">CHECKING</text>
+  <text x="575" y="230" text-anchor="middle" font-size="15" fill="#111111">accuracy confirmed</text>
+  <text x="575" y="250" text-anchor="middle" font-size="15" fill="#111111">by a competent person</text>
+
+  <rect x="720" y="170" width="170" height="110" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="805" y="210" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">ENHANCEMENT</text>
+  <text x="805" y="230" text-anchor="middle" font-size="15" fill="#111111">better outcome after</text>
+  <text x="805" y="250" text-anchor="middle" font-size="15" fill="#111111">checking and rework</text>
+
+  <rect x="470" y="340" width="160" height="60" rx="6" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="550" y="365" text-anchor="middle" font-size="15" fill="#222222">Rework</text>
+  <text x="550" y="385" text-anchor="middle" font-size="15" fill="#222222">errors corrected</text>
+
+  <rect x="740" y="335" width="170" height="70" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="825" y="355" text-anchor="middle" font-size="15" fill="#111111">Hidden cost:</text>
+  <text x="825" y="375" text-anchor="middle" font-size="15" fill="#111111">error passes</text>
+  <text x="825" y="395" text-anchor="middle" font-size="15" fill="#111111">unnoticed</text>
+
+  <text x="510" y="315" text-anchor="end" font-size="14" fill="#111111">errors found</text>
+  <text x="648" y="360" font-size="14" fill="#111111">weak checks</text>
+</svg>

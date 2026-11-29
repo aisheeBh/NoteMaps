@@ -111,34 +111,7 @@ Feedback is most informative when it is collected at three points, each with a d
 
 **Figure 1.** Feedback collected at fixed points, each answering a different question.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    B["Before use<br/>expectations and concerns"]
-    M["Midpoint<br/>early workflow and problems"]
-    E["End<br/>considered view and intent to keep"]
-    L["Later check<br/>use without the tool"]
-    Q1["Baseline for change"]
-    Q2["Failure modes before<br/>they become habits"]
-    Q3["Judgement and adoption intent"]
-    Q4["Whether the gain persists"]
-
-    B ==> M ==> E ==> L
-    B -.-> Q1
-    M -.-> Q2
-    E -.-> Q3
-    L -.-> Q4
-
-    class B,M,E key
-    class L good
-    class Q1,Q2,Q3,Q4 detail
-```
+![Figure 1. Feedback collected at fixed points, each answering a different question](fig-B7-feedback-timepoints.svg)
 
 ### Question design
 
@@ -188,38 +161,7 @@ Interviews and observation explain what the numbers cannot.
 
 **Figure 2.** Deciding when qualitative interviews have covered the range of views.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    I["Interview a participant<br/>from one role"]
-    C["Code the account<br/>against the codebook"]
-    N{"Did it raise a<br/>new theme?"}
-    A["Add the theme<br/>and seek contrary views"]
-    S{"Two more participants<br/>with no new theme?"}
-    D["Saturation for this role<br/>record coverage"]
-    G["Report the gaps<br/>for roles not covered"]
-
-    I ==> C ==> N
-    N -- "yes" --> A
-    A -.-> I
-    N -- "no" --> S
-    S -- "no" --> I
-    S -- "yes" --> D
-    D ==> G
-
-    class I key
-    class C detail
-    class N,S accent
-    class A detail
-    class D good
-    class G core
-```
+![Figure 2. Deciding when qualitative interviews have covered the range of views](fig-B7-interview-saturation.svg)
 
 ## Bias in Pilot Feedback
 
@@ -235,36 +177,7 @@ Several biases are common in pilot feedback. Each has a design response.
 
 **Figure 3.** Where the four kinds of evidence should converge, and where disagreement should prompt investigation.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    A["Attitudes<br/>survey scores"]
-    X["Experience<br/>interviews and observation"]
-    Bh["Behaviour<br/>usage logs"]
-    O["Outcome<br/>blind quality review"]
-    C{"Do the four sources<br/>point the same way?"}
-    D["Decision supported<br/>by converging evidence"]
-    I["Investigate the gap<br/>before deciding"]
-
-    A --> C
-    X --> C
-    Bh --> C
-    O --> C
-    C -- "yes" --> D
-    C -- "no" --> I
-
-    class A,X,Bh,O detail
-    class C key
-    class D good
-    class I caution
-```
+![Figure 3. Where the four kinds of evidence should converge, and where disagreement should prompt investigation](fig-B7-evidence-convergence.svg)
 
 ---
 
@@ -281,33 +194,7 @@ Analysis should answer three questions: how many people responded, what the resp
 
 **Figure 4.** From raw responses to findings that state their uncertainty.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    R["Responses and<br/>response rates"]
-    D["Distributions<br/>by role and wave"]
-    S["Segments, including<br/>non-users and leavers"]
-    T["Coded themes<br/>counted by role"]
-    L["Compare with<br/>usage logs and outcomes"]
-    F["Findings with<br/>uncertainty stated"]
-    X["Gaps and small groups<br/>flagged, not hidden"]
-
-    R ==> D ==> S ==> T ==> L ==> F
-    R -.-> X
-    S -.-> X
-
-    class R key
-    class D,S,T detail
-    class L key
-    class F good
-    class X caution
-```
+![Figure 4. From raw responses to findings that state their uncertainty](fig-B7-responses-to-findings.svg)
 
 ## From Feedback to Decision
 
@@ -321,40 +208,7 @@ Feedback should be linked to decisions before the pilot begins.
 
 **Figure 5.** From pilot feedback to a decision.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    F["Collect feedback at<br/>fixed points"]
-    T["Triangulate with<br/>logs and outcomes"]
-    P{"Is the problem<br/>fixable?"}
-    FX["Change prompts,<br/>training or workflow"]
-    FD{"Does the tool meet<br/>the data and quality rules?"}
-    NO["Reject for this use"]
-    GO["Adopt for the<br/>task group that passed"]
-    R["Report back to<br/>participants"]
-
-    F ==> T ==> P
-    P -- "yes" --> FX
-    P -- "no" --> FD
-    FX ==> R
-    FD -- "no" --> NO
-    FD -- "yes" --> GO
-    GO ==> R
-
-    class F core
-    class T key
-    class P,FD accent
-    class FX key
-    class NO caution
-    class GO good
-    class R detail
-```
+![Figure 5. From pilot feedback to a decision](fig-B7-pilot-feedback-decision.svg)
 
 ---
 

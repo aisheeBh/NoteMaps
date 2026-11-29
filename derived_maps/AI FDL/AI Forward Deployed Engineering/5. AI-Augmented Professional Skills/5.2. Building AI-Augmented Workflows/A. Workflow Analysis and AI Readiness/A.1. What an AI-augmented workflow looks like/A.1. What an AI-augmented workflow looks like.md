@@ -77,28 +77,7 @@ These are better understood as a spectrum than as three boxes. The useful questi
 
 **Figure 1.** A workflow before and after AI is placed within it.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    subgraph BEFORE["Before: person-only chain"]
-        B1["Gather data by hand"] --> B2["Draft summary from scratch"] --> B3["Check and format"] --> B4["Send to manager"]
-    end
-    subgraph AFTER["After: augmented chain"]
-        A1["Gather and profile data"] ==> A2["AI drafts commentary<br/>and flags anomalies"] ==> A3["Person verifies each claim<br/>against the source"] ==> A4["Person decides, edits<br/>and owns the output"]
-    end
-
-    class B1,B2,B3,B4 detail
-    class A1 key
-    class A2 key
-    class A3 good
-    class A4 core
-```
+![Figure 1. A workflow before and after AI is placed within it](fig-A1-workflow-before-after.svg)
 
 ---
 
@@ -141,25 +120,7 @@ Research on how professionals actually use AI shows recurring working patterns. 
 
 **Figure 2.** Two working patterns among people who collaborate well with AI.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    subgraph CEN["Centaur: divide the work"]
-        C1["Person chooses a subtask<br/>suited to the AI"] ==> C2["AI completes that subtask"] ==> C3["Person takes back<br/>the next subtask"]
-    end
-    subgraph CYB["Cyborg: interleave the work"]
-        Y1["Person writes a fragment"] --> Y2["AI extends or rewrites it"] --> Y3["Person reshapes<br/>and continues"] -.-> Y1
-    end
-
-    class C1,C3 key
-    class C2 accent
-    class Y1,Y3 key
-    class Y2 accent
-```
+![Figure 2. Two working patterns among people who collaborate well with AI](fig-A1-centaur-cyborg.svg)
 
 - **Centaur** works best when the subtasks separate cleanly, such as "generate ten options" and "choose three and justify them".
 - **Cyborg** works best when the thinking is continuous, such as drafting a proposal where each paragraph shapes the next.
@@ -208,29 +169,7 @@ Every augmented step, however simple, has the same internal structure. The struc
 
 **Figure 3.** The internal structure of one augmented step.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    I["Inputs<br/>source material with known origin"] ==> P["Context pack and instruction<br/>goal, audience, format"]
-    P ==> G["AI generation<br/>draft, analysis or label"]
-    G ==> C{"Checkpoint<br/>matches the source?"}
-    C -- "no" --> R["Correct by hand<br/>or re-instruct"]
-    R -.-> G
-    C -- "yes" --> D["Person decides<br/>accept, edit or reject"]
-    D ==> O["Output and record<br/>who checked what"]
-
-    class I,P key
-    class G key
-    class C caution
-    class R caution
-    class D core
-    class O good
-```
+![Figure 3. The internal structure of one augmented step](fig-A1-augmented-step.svg)
 
 **Worked example (illustrative): a policy summary for a regional team**
 
@@ -245,20 +184,7 @@ flowchart TD
 
 **Figure 4.** The same augmented step as a conversation between the person, the assistant and the source.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-sequenceDiagram
-    participant P as Person
-    participant A as AI assistant
-    participant S as Source material
-    P->>A: Brief with goal, audience and constraints
-    A->>P: Draft with claims and references
-    P->>S: Check each claim against the source
-    S-->>P: Confirmed or contradicted
-    P->>A: Ask for correction of contradicted claims
-    A->>P: Revised draft
-    P->>P: Accept, edit or reject, and record the check
-```
+![Figure 4. The same augmented step as a conversation between the person, the assistant and the source](fig-A1-augmented-step-sequence.svg)
 
 > **Watch out:** a checkpoint that is never performed is not a checkpoint. Build it into the workflow as a named step with a named owner.
 
@@ -318,24 +244,7 @@ A checkpoint is the part of an augmented workflow most likely to be skipped and 
 
 **Figure 5.** How a missing checkpoint can reinforce itself over time.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-
-    R["Outputs read fluently<br/>and mostly look right"] ==> T["Team trusts the output<br/>and checks less"]
-    T ==> E["Fewer people practise<br/>the underlying work"]
-    E -.-> J["Judgement to spot errors<br/>weakens over time"]
-    J -.-> T
-    T ==> X["Errors pass unseen<br/>to clients or decisions"]
-
-    class R key
-    class T,E key
-    class J caution
-    class X core
-```
+![Figure 5. How a missing checkpoint can reinforce itself over time](fig-A1-missing-checkpoint-loop.svg)
 
 > **Watch out:** the most common failure is not a dramatic error but a slow loss of checking, as the team gradually accepts outputs it no longer reads.
 

@@ -32,37 +32,7 @@ Readiness can be broken into four layers. Each layer can be strong or weak indep
 
 **Figure 1.** The four layers that together determine readiness.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    R["Readiness for one<br/>AI workflow"]
-    subgraph L1["Layer 1: capability"]
-        C1["Frame instructions"] --- C2["Verify output"]
-    end
-    subgraph L2["Layer 2: willingness"]
-        W1["Sees a concrete benefit"] --- W2["Calibrated trust"]
-    end
-    subgraph L3["Layer 3: conditions"]
-        D1["Approved tool and permitted data"] --- D2["Time to learn"]
-    end
-    subgraph L4["Layer 4: change capacity"]
-        K1["Workload headroom"] --- K2["Named owner and support"]
-    end
-
-    L1 ==> R
-    L2 ==> R
-    L3 ==> R
-    L4 ==> R
-
-    class R core
-    class L1,L2,L3,L4 detail
-    class C1,C2,W1,W2,D1,D2,K1,K2 key
-```
+![Figure 1. The four layers that together determine readiness.](fig-A4-four-readiness-layers.svg)
 
 ---
 
@@ -114,31 +84,7 @@ A later synthesis combined the main models of technology acceptance into one fra
 
 **Figure 2.** How the unified model's constructs relate to the decision to use.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    PE["Performance expectancy<br/>it will help my work"] ==> BI["Intention to use"]
-    EE["Effort expectancy<br/>it is manageable"] ==> BI
-    SI["Social influence<br/>people I respect expect it"] ==> BI
-    FC["Facilitating conditions<br/>support and infrastructure exist"] ==> U["Actual use"]
-    BI ==> U
-    FC -.-> BI
-
-    MOD["Moderators: age, gender,<br/>experience, voluntariness"] -.-> PE
-    MOD -.-> SI
-
-    class PE,EE,SI key
-    class FC accent
-    class BI core
-    class U good
-    class MOD detail
-```
+![Figure 2. How the unified model's constructs relate to the decision to use.](fig-A4-unified-model.svg)
 
 ---
 
@@ -160,27 +106,7 @@ The framework is best used diagnostically: a block at one building block points 
 
 **Figure 3.** The five building blocks of individual change, with the loops that occur in practice.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    A["Awareness<br/>why it is changing"] ==> D["Desire<br/>willing to take part"]
-    D ==> K["Knowledge<br/>what the new steps are"]
-    K ==> AB["Ability<br/>can do it on real work"]
-    AB ==> R["Reinforcement<br/>sustained over time"]
-    AB -.-> K
-    K -.-> D
-    R -.-> AB
-
-    class A,D key
-    class K key
-    class AB core
-    class R good
-```
+![Figure 3. The five building blocks of individual change, with the loops that occur in practice.](fig-A4-adkar-building-blocks.svg)
 
 ---
 
@@ -267,27 +193,7 @@ A simple self-assessment can organise the evidence. It is not a validated instru
 
 **Figure 4.** The gate logic for deciding whether adoption can proceed.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    S["Choose one workflow"] ==> G1{"Permitted data and<br/>approved tool available?"}
-    G1 -- "no" --> F1["Close this gate first<br/>then re-score"]
-    G1 -- "yes" --> G2{"Verification skill<br/>demonstrated?"}
-    G2 -- "no" --> F2["Practise checking<br/>on real, low-risk work"]
-    G2 -- "yes" --> G3{"Named owner and<br/>time allocated?"}
-    G3 -- "no" --> F3["Agree ownership<br/>and protected time"]
-    G3 -- "yes" --> GO["Proceed with a pilot<br/>and a review date"]
-
-    class S core
-    class G1,G2,G3 key
-    class F1,F2,F3 caution
-    class GO good
-```
+![Figure 4. The gate logic for deciding whether adoption can proceed.](fig-A4-gate-logic.svg)
 
 ---
 
@@ -299,21 +205,7 @@ flowchart TD
 
 **Figure 5.** A team placed by willingness and capability, with conditions still to be scored (illustrative positions).
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111','quadrant1Fill':'#FFFFFF','quadrant2Fill':'#F2F2F2','quadrant3Fill':'#FFFFFF','quadrant4Fill':'#F2F2F2'}}}%%
-quadrantChart
-    title Team members by willingness and capability (illustrative positions)
-    x-axis Cautious --> Willing
-    y-axis Developing --> Capable
-    quadrant-1 Ready to lead a pilot
-    quadrant-2 Capable but cautious
-    quadrant-3 Still building skill
-    quadrant-4 Keen but needs checking support
-    Member A: [0.85, 0.8]
-    Member B: [0.75, 0.35]
-    Member C: [0.2, 0.7]
-    Member D: [0.3, 0.2]
-```
+![Figure 5. A team placed by willingness and capability, with conditions still to be scored (illustrative positions).](fig-A4-team-placement.svg)
 
 ---
 

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Testing whether an instruction is checkable</title>
+  <desc>A weak instruction is tested by four questions about its verb, object, output form and checkability. A failed test sends the instruction back for revision. Passing all four gives a checkable instruction.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Start: weak instruction -->
+  <rect x="35" y="70" width="190" height="80" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="130" y="98" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Weak instruction</text>
+  <text x="130" y="119" text-anchor="middle" font-size="15" fill="#111111">Look at this</text>
+  <text x="130" y="139" text-anchor="middle" font-size="15" fill="#111111">supplier contract</text>
+
+  <!-- Decision 1: verb -->
+  <polygon points="360,45 455,110 360,175 265,110" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="360" y="104" text-anchor="middle" font-size="14" fill="#111111">Does the verb name</text>
+  <text x="360" y="124" text-anchor="middle" font-size="14" fill="#111111">a specific operation?</text>
+
+  <!-- Decision 2: object -->
+  <polygon points="590,45 685,110 590,175 495,110" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="590" y="104" text-anchor="middle" font-size="14" fill="#111111">Is the object named</text>
+  <text x="590" y="124" text-anchor="middle" font-size="14" fill="#111111">and bounded?</text>
+
+  <!-- Decision 3: output form -->
+  <polygon points="820,45 915,110 820,175 725,110" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="820" y="104" text-anchor="middle" font-size="14" fill="#111111">Is the output form</text>
+  <text x="820" y="124" text-anchor="middle" font-size="14" fill="#111111">defined?</text>
+
+  <!-- Decision 4: second reader -->
+  <polygon points="820,235 915,300 820,365 725,300" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="820" y="294" text-anchor="middle" font-size="14" fill="#111111">Could a second reader</text>
+  <text x="820" y="314" text-anchor="middle" font-size="14" fill="#111111">check the result?</text>
+
+  <!-- Replace the verb -->
+  <rect x="265" y="272" width="190" height="56" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="360" y="296" text-anchor="middle" font-size="15" fill="#111111">Replace the verb</text>
+  <text x="360" y="316" text-anchor="middle" font-size="15" fill="#111111">with an operation</text>
+
+  <!-- Revise the weakest part -->
+  <rect x="495" y="272" width="190" height="56" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="590" y="296" text-anchor="middle" font-size="15" fill="#111111">Revise the weakest part</text>
+  <text x="590" y="316" text-anchor="middle" font-size="15" fill="#111111">and test again</text>
+
+  <!-- Result: checkable instruction -->
+  <rect x="725" y="412" width="190" height="56" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="820" y="446" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Checkable instruction</text>
+
+  <!-- Main path -->
+  <line x1="225" y1="110" x2="265" y2="110" stroke="#222222" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="455" y1="110" x2="495" y2="110" stroke="#222222" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="685" y1="110" x2="725" y2="110" stroke="#222222" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="820" y1="175" x2="820" y2="235" stroke="#222222" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="820" y1="365" x2="820" y2="412" stroke="#222222" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="475" y="102" text-anchor="middle" font-size="14" fill="#111111">yes</text>
+  <text x="705" y="102" text-anchor="middle" font-size="14" fill="#111111">yes</text>
+  <text x="834" y="210" font-size="14" fill="#111111">yes</text>
+  <text x="834" y="392" font-size="14" fill="#111111">yes</text>
+
+  <!-- No branches -->
+  <line x1="360" y1="175" x2="360" y2="272" stroke="#222222" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="372" y="226" font-size="14" fill="#111111">no</text>
+  <line x1="590" y1="175" x2="590" y2="272" stroke="#222222" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="602" y="226" font-size="14" fill="#111111">no</text>
+  <line x1="772" y1="142" x2="650" y2="272" stroke="#222222" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="712" y="232" font-size="14" fill="#111111">no</text>
+  <line x1="725" y1="300" x2="685" y2="300" stroke="#222222" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="705" y="292" text-anchor="middle" font-size="14" fill="#111111">no</text>
+
+  <!-- Loop back from replace to decision 1 -->
+  <path d="M265 300 H245 V132 H297" fill="none" stroke="#222222" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Feedback from revise to decision 2 -->
+  <path d="M495 300 H475 V132 H527" fill="none" stroke="#222222" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+</svg>

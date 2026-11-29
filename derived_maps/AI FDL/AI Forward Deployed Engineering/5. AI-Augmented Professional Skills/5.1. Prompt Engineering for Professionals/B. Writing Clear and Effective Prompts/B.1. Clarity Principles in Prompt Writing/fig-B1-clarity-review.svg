@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Review pass for clarity applied to each sentence of a prompt</title>
+  <desc>Flowchart. Take one sentence, then test in order: are key terms precise and consistent; is each requirement stated in literal concrete words; is the purpose stated; are the ideas in plain words; does the sentence rely on background the reader lacks. Any failed test sends the sentence to rewrite and review again, which returns to the start. A sentence that passes all five tests is clear.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- start -->
+  <rect x="160" y="30" width="340" height="40" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="330" y="55" font-size="14" text-anchor="middle" fill="#111111">Take one sentence of the prompt</text>
+  <line x1="330" y1="70" x2="330" y2="98" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- P: precise terms -->
+  <polygon points="330,98 500,138 330,178 160,138" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="330" y="134" font-size="14" text-anchor="middle" fill="#111111">Are the key terms precise</text>
+  <text x="330" y="152" font-size="14" text-anchor="middle" fill="#111111">and used consistently?</text>
+  <line x1="330" y1="178" x2="330" y2="206" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="342" y="196" font-size="14" fill="#111111">yes</text>
+  <line x1="500" y1="138" x2="600" y2="138" stroke="#222222" stroke-width="2"/>
+  <text x="512" y="132" font-size="14" fill="#111111">no</text>
+
+  <!-- L: literal and concrete -->
+  <polygon points="330,206 500,246 330,286 160,246" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="330" y="242" font-size="14" text-anchor="middle" fill="#111111">Is each requirement stated</text>
+  <text x="330" y="260" font-size="14" text-anchor="middle" fill="#111111">in literal, concrete words?</text>
+  <line x1="330" y1="286" x2="330" y2="314" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="342" y="304" font-size="14" fill="#111111">yes</text>
+  <line x1="500" y1="246" x2="600" y2="246" stroke="#222222" stroke-width="2"/>
+  <text x="512" y="240" font-size="14" fill="#111111">no</text>
+
+  <!-- A: purpose stated -->
+  <polygon points="330,314 500,354 330,394 160,354" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="330" y="350" font-size="14" text-anchor="middle" fill="#111111">Is the purpose stated</text>
+  <text x="330" y="368" font-size="14" text-anchor="middle" fill="#111111">so trade-offs can be made?</text>
+  <line x1="330" y1="394" x2="330" y2="422" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="342" y="412" font-size="14" fill="#111111">yes</text>
+  <line x1="500" y1="354" x2="600" y2="354" stroke="#222222" stroke-width="2"/>
+  <text x="512" y="348" font-size="14" fill="#111111">no</text>
+
+  <!-- I: plain words -->
+  <polygon points="330,422 500,462 330,502 160,462" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="330" y="458" font-size="14" text-anchor="middle" fill="#111111">Are the ideas in plain words</text>
+  <text x="330" y="476" font-size="14" text-anchor="middle" fill="#111111">that a newcomer would follow?</text>
+  <line x1="330" y1="502" x2="330" y2="530" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="342" y="520" font-size="14" fill="#111111">yes</text>
+  <line x1="500" y1="462" x2="600" y2="462" stroke="#222222" stroke-width="2"/>
+  <text x="512" y="456" font-size="14" fill="#111111">no</text>
+
+  <!-- N: background the reader lacks -->
+  <polygon points="330,530 500,570 330,610 160,570" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="330" y="566" font-size="14" text-anchor="middle" fill="#111111">Does the sentence rely on</text>
+  <text x="330" y="584" font-size="14" text-anchor="middle" fill="#111111">background the reader lacks?</text>
+  <line x1="330" y1="610" x2="330" y2="638" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="342" y="628" font-size="14" fill="#111111">no</text>
+  <line x1="500" y1="570" x2="600" y2="570" stroke="#222222" stroke-width="2"/>
+  <text x="512" y="564" font-size="14" fill="#111111">yes</text>
+
+  <!-- OK -->
+  <rect x="160" y="638" width="340" height="40" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="330" y="663" font-size="15" text-anchor="middle" fill="#111111">Sentence is clear</text>
+
+  <!-- shared rewrite bus: every "no" and the N "yes" join here -->
+  <line x1="600" y1="138" x2="600" y2="570" stroke="#222222" stroke-width="2"/>
+  <line x1="600" y1="354" x2="656" y2="354" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- F: rewrite -->
+  <rect x="660" y="324" width="240" height="60" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="780" y="350" font-size="14" text-anchor="middle" fill="#111111">Rewrite the sentence</text>
+  <text x="780" y="368" font-size="14" text-anchor="middle" fill="#111111">and review it again</text>
+
+  <!-- review loop back to start -->
+  <polyline points="780,324 780,50 500,50" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="640" y="40" font-size="14" text-anchor="middle" fill="#111111">review the rewrite</text>
+</svg>

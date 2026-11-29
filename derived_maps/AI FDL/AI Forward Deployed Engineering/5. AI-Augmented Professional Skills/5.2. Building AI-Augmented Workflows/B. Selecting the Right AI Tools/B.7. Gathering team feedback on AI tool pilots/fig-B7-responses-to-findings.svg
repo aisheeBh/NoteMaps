@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>From raw responses to findings that state their uncertainty</title>
+<desc>Responses and response rates lead to distributions by role and wave, then to segments that include non-users and leavers, then to coded themes counted by role, then to a comparison with usage logs and outcomes, and finally to findings with uncertainty stated. Responses and segments also lead, as dashed links, to gaps and small groups, which are flagged and not hidden.</desc>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker>
+</defs>
+<line x1="280" y1="240" x2="360" y2="240" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+<line x1="600" y1="240" x2="680" y2="240" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+<line x1="800" y1="280" x2="800" y2="340" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+<line x1="680" y1="380" x2="600" y2="380" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+<line x1="360" y1="380" x2="280" y2="380" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+<path d="M160 200 V95 H360" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arr)"/>
+<path d="M800 200 V95 H600" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arr)"/>
+
+<rect x="360" y="60" width="240" height="70" rx="8" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="480" y="92" font-size="15" fill="#111111" text-anchor="middle">Gaps and small groups</text>
+<text x="480" y="111" font-size="15" fill="#111111" text-anchor="middle">flagged, not hidden</text>
+
+<rect x="40" y="200" width="240" height="80" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="160" y="237" font-size="15" fill="#111111" text-anchor="middle">Responses and</text>
+<text x="160" y="256" font-size="15" fill="#111111" text-anchor="middle">response rates</text>
+
+<rect x="360" y="200" width="240" height="80" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="480" y="237" font-size="15" fill="#111111" text-anchor="middle">Distributions</text>
+<text x="480" y="256" font-size="15" fill="#111111" text-anchor="middle">by role and wave</text>
+
+<rect x="680" y="200" width="240" height="80" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="800" y="237" font-size="15" fill="#111111" text-anchor="middle">Segments, including</text>
+<text x="800" y="256" font-size="15" fill="#111111" text-anchor="middle">non-users and leavers</text>
+
+<rect x="40" y="340" width="240" height="80" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="160" y="377" font-size="15" fill="#111111" text-anchor="middle">Findings with</text>
+<text x="160" y="396" font-size="15" fill="#111111" text-anchor="middle">uncertainty stated</text>
+
+<rect x="360" y="340" width="240" height="80" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="480" y="377" font-size="15" fill="#111111" text-anchor="middle">Compare with</text>
+<text x="480" y="396" font-size="15" fill="#111111" text-anchor="middle">usage logs and outcomes</text>
+
+<rect x="680" y="340" width="240" height="80" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="800" y="377" font-size="15" fill="#111111" text-anchor="middle">Coded themes</text>
+<text x="800" y="396" font-size="15" fill="#111111" text-anchor="middle">counted by role</text>
+</svg>

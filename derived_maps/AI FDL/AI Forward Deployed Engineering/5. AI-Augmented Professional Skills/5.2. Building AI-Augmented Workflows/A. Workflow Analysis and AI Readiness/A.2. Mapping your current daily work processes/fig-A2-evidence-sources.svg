@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Three sources of evidence combined into one validated map</title>
+<desc>Three source boxes on the left, self-report, observation and system traces, each lead into a central draft map. The draft map leads to a validated map on the right, which is checked with the people involved.</desc>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker>
+</defs>
+
+<!-- Source boxes (detail) -->
+<rect x="40" y="130" width="300" height="80" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="190" y="162" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Self-report</text>
+<text x="190" y="189" text-anchor="middle" font-size="16" fill="#111111">intentions and workarounds</text>
+
+<rect x="40" y="270" width="300" height="80" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="190" y="302" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Observation</text>
+<text x="190" y="329" text-anchor="middle" font-size="16" fill="#111111">actual order and waits</text>
+
+<rect x="40" y="410" width="300" height="80" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="190" y="442" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">System traces</text>
+<text x="190" y="469" text-anchor="middle" font-size="16" fill="#111111">timestamps and volumes</text>
+
+<!-- Arrows from sources to draft map -->
+<line x1="340" y1="170" x2="428" y2="296" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="340" y1="310" x2="428" y2="310" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="340" y1="450" x2="428" y2="324" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+<!-- Draft map (key) -->
+<rect x="430" y="265" width="160" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="510" y="316" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Draft map</text>
+
+<!-- Arrow to validated map -->
+<line x1="590" y1="310" x2="658" y2="310" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+<!-- Validated map (good) -->
+<rect x="660" y="250" width="260" height="120" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="790" y="290" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Validated map</text>
+<text x="790" y="317" text-anchor="middle" font-size="16" fill="#111111">checked with the</text>
+<text x="790" y="342" text-anchor="middle" font-size="16" fill="#111111">people involved</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>How an early omission travels through a staged summary to the final answer</title>
+<desc>Clause 14 is omitted from its stage summary, so the combined table has no row for it. The final answer reads as complete and fluent. Without a source check, the omission reaches the reader. A reviewer who compares the table with the source clauses finds the omission and the stage is redone.</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker>
+</defs>
+
+<rect x="310" y="24" width="340" height="46" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="480" y="52" text-anchor="middle" font-size="15" fill="#111111">Clause 14 omitted from its stage summary</text>
+<line x1="480" y1="70" x2="480" y2="112" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+<rect x="310" y="114" width="340" height="46" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="480" y="142" text-anchor="middle" font-size="15" fill="#111111">Combined table has no row for clause 14</text>
+<line x1="480" y1="160" x2="480" y2="202" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+<rect x="310" y="204" width="340" height="46" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="480" y="232" text-anchor="middle" font-size="15" fill="#111111">Final answer reads complete and fluent</text>
+<path d="M310 227 H150 V297" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+<text x="230" y="219" text-anchor="middle" font-size="14" fill="#111111">without a source check</text>
+<line x1="480" y1="250" x2="480" y2="296" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+<rect x="40" y="298" width="220" height="52" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="150" y="329" text-anchor="middle" font-size="15" fill="#111111">Omission reaches the reader</text>
+
+<rect x="310" y="298" width="340" height="52" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text text-anchor="middle" font-size="15" fill="#111111"><tspan x="480" y="320">Reviewer compares the table</tspan><tspan x="480" y="339">with the source clauses</tspan></text>
+<line x1="480" y1="350" x2="480" y2="392" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+<rect x="310" y="394" width="340" height="52" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text text-anchor="middle" font-size="15" fill="#111111"><tspan x="480" y="416">Omission found</tspan><tspan x="480" y="435">and the stage redone</tspan></text>
+</svg>

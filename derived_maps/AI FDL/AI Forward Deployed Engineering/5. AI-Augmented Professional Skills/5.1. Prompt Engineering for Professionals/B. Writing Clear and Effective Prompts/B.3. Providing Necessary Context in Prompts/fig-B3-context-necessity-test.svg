@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0L12 6L0 12z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>A test that decides whether a candidate fact belongs in the prompt</title>
+  <desc>A candidate fact is tested in turn. If a capable newcomer would not get the output wrong without it, it is omitted as general knowledge. If it is specific to the organisation, client or task and not already in the input, it is included, provided it changes what the output should contain; if it is already in the input, the input is pointed to instead.</desc>
+
+  <!-- connectors: start to first question -->
+  <line x1="170" y1="68" x2="170" y2="90" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+
+  <!-- Q1 -->
+  <line x1="170" y1="184" x2="170" y2="212" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="182" y="203" font-size="15" fill="#111111">yes</text>
+  <line x1="280" y1="138" x2="353" y2="138" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="317" y="131" text-anchor="middle" font-size="15" fill="#111111">no</text>
+
+  <!-- Q2 -->
+  <line x1="170" y1="298" x2="170" y2="328" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="182" y="318" font-size="15" fill="#111111">yes</text>
+  <line x1="280" y1="256" x2="329" y2="256" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="305" y="249" text-anchor="middle" font-size="15" fill="#111111">no</text>
+
+  <!-- Q3 -->
+  <line x1="170" y1="402" x2="170" y2="434" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="182" y="423" font-size="15" fill="#111111">yes</text>
+  <path d="M280 366 H440 V300" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="352" y="360" text-anchor="middle" font-size="15" fill="#111111">no</text>
+
+  <!-- Q4 -->
+  <line x1="440" y1="214" x2="440" y2="175" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="452" y="196" font-size="15" fill="#111111">no</text>
+  <line x1="550" y1="256" x2="618" y2="256" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="585" y="249" text-anchor="middle" font-size="15" fill="#111111">yes</text>
+
+  <!-- candidate fact: core -->
+  <rect x="70" y="24" width="200" height="44" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="170" y="51" text-anchor="middle" font-size="15" fill="#FFFFFF">Candidate fact</text>
+
+  <!-- Q1: would a capable newcomer get it wrong (key, hexagon) -->
+  <polygon points="60,138 90,92 250,92 280,138 250,184 90,184" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="170" y="116" text-anchor="middle" font-size="15" fill="#111111">Would a capable</text>
+  <text x="170" y="134" text-anchor="middle" font-size="15" fill="#111111">newcomer get the</text>
+  <text x="170" y="152" text-anchor="middle" font-size="15" fill="#111111">output wrong</text>
+  <text x="170" y="170" text-anchor="middle" font-size="15" fill="#111111">without it?</text>
+
+  <!-- omit: muted -->
+  <rect x="355" y="103" width="170" height="70" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="440" y="125" text-anchor="middle" font-size="15" fill="#222222">Omit it: general</text>
+  <text x="440" y="143" text-anchor="middle" font-size="15" fill="#222222">knowledge the model</text>
+  <text x="440" y="161" text-anchor="middle" font-size="15" fill="#222222">already holds</text>
+
+  <!-- Q2: specific to this organisation, client or task (key, hexagon) -->
+  <polygon points="60,256 90,214 250,214 280,256 250,298 90,298" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="170" y="243" text-anchor="middle" font-size="15" fill="#111111">Is it specific to</text>
+  <text x="170" y="261" text-anchor="middle" font-size="15" fill="#111111">this organisation,</text>
+  <text x="170" y="279" text-anchor="middle" font-size="15" fill="#111111">client or task?</text>
+
+  <!-- Q4: does it change the output (key, hexagon) -->
+  <polygon points="330,256 360,214 520,214 550,256 520,298 360,298" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="440" y="238" text-anchor="middle" font-size="15" fill="#111111">Does it change</text>
+  <text x="440" y="256" text-anchor="middle" font-size="15" fill="#111111">what the output</text>
+  <text x="440" y="274" text-anchor="middle" font-size="15" fill="#111111">should contain?</text>
+
+  <!-- include: good -->
+  <rect x="620" y="228" width="240" height="56" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="740" y="261" text-anchor="middle" font-size="15" fill="#111111">Include it, stated plainly</text>
+
+  <!-- Q3: already in the input material (key, hexagon) -->
+  <polygon points="60,366 90,330 250,330 280,366 250,402 90,402" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="170" y="362" text-anchor="middle" font-size="15" fill="#111111">Is it already in the</text>
+  <text x="170" y="380" text-anchor="middle" font-size="15" fill="#111111">input material?</text>
+
+  <!-- point to input: detail -->
+  <rect x="70" y="436" width="200" height="46" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="170" y="455" text-anchor="middle" font-size="15" fill="#111111">Point to the input</text>
+  <text x="170" y="473" text-anchor="middle" font-size="15" fill="#111111">rather than restate it</text>
+</svg>

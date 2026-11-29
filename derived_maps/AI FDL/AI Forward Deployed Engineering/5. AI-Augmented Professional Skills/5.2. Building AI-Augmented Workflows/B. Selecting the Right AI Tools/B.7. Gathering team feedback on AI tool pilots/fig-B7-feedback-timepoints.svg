@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Feedback collected at fixed points, each answering a different question</title>
+<desc>Four feedback points run in order: before use, midpoint, end, and a later check made without the tool. Before use gives the baseline for change. The midpoint reveals failure modes before they become habits. The end gives judgement and adoption intent. The later check shows whether the gain persists.</desc>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker>
+</defs>
+<line x1="220" y1="195" x2="273" y2="195" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+<line x1="453" y1="195" x2="506" y2="195" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+<line x1="686" y1="195" x2="739" y2="195" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+<line x1="130" y1="240" x2="130" y2="330" stroke="#222222" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arr)"/>
+<line x1="363" y1="240" x2="363" y2="330" stroke="#222222" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arr)"/>
+<line x1="596" y1="240" x2="596" y2="330" stroke="#222222" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arr)"/>
+<line x1="829" y1="240" x2="829" y2="330" stroke="#222222" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arr)"/>
+
+<rect x="40" y="150" width="180" height="90" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="130" y="183" font-size="15" font-weight="bold" fill="#111111" text-anchor="middle">Before use</text>
+<text x="130" y="202" font-size="15" fill="#111111" text-anchor="middle">expectations and</text>
+<text x="130" y="221" font-size="15" fill="#111111" text-anchor="middle">concerns</text>
+
+<rect x="273" y="150" width="180" height="90" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="363" y="183" font-size="15" font-weight="bold" fill="#111111" text-anchor="middle">Midpoint</text>
+<text x="363" y="202" font-size="15" fill="#111111" text-anchor="middle">early workflow and</text>
+<text x="363" y="221" font-size="15" fill="#111111" text-anchor="middle">problems</text>
+
+<rect x="506" y="150" width="180" height="90" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="596" y="183" font-size="15" font-weight="bold" fill="#111111" text-anchor="middle">End</text>
+<text x="596" y="202" font-size="15" fill="#111111" text-anchor="middle">considered view and</text>
+<text x="596" y="221" font-size="15" fill="#111111" text-anchor="middle">intent to keep</text>
+
+<rect x="739" y="150" width="180" height="90" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="829" y="183" font-size="15" font-weight="bold" fill="#111111" text-anchor="middle">Later check</text>
+<text x="829" y="202" font-size="15" fill="#111111" text-anchor="middle">use without</text>
+<text x="829" y="221" font-size="15" fill="#111111" text-anchor="middle">the tool</text>
+
+<rect x="40" y="330" width="180" height="80" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="130" y="375" font-size="15" fill="#111111" text-anchor="middle">Baseline for change</text>
+
+<rect x="273" y="330" width="180" height="80" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="363" y="367" font-size="15" fill="#111111" text-anchor="middle">Failure modes before</text>
+<text x="363" y="386" font-size="15" fill="#111111" text-anchor="middle">they become habits</text>
+
+<rect x="506" y="330" width="180" height="80" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="596" y="367" font-size="15" fill="#111111" text-anchor="middle">Judgement and</text>
+<text x="596" y="386" font-size="15" fill="#111111" text-anchor="middle">adoption intent</text>
+
+<rect x="739" y="330" width="180" height="80" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="829" y="367" font-size="15" fill="#111111" text-anchor="middle">Whether the gain</text>
+<text x="829" y="386" font-size="15" fill="#111111" text-anchor="middle">persists</text>
+</svg>

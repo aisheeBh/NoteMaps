@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Landscape audit as a repeating loop</title>
+  <desc>Four steps run left to right along the top: purchasing records, observed use, categorising each tool, and assigning an owner and data path. A decision follows: if there is a gap between records and use, unsanctioned use is brought into review before a dated record is kept and the audit repeats each quarter. If there is no gap, the dated record is kept directly.</desc>
+  <defs>
+    <marker id="b4-arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- connectors -->
+  <g stroke="#222222" fill="none" stroke-width="1.5">
+    <path d="M225 150 H275" marker-end="url(#b4-arrow)"/>
+    <path d="M445 150 H495" marker-end="url(#b4-arrow)"/>
+    <path d="M665 150 H715" marker-end="url(#b4-arrow)"/>
+    <path d="M800 200 V280" marker-end="url(#b4-arrow)"/>
+    <path d="M685 345 H610" marker-end="url(#b4-arrow)"/>
+    <path d="M800 410 V450" marker-end="url(#b4-arrow)"/>
+    <path d="M515 380 V480 H685" marker-end="url(#b4-arrow)"/>
+  </g>
+  <text x="647" y="337" font-size="14" fill="#111111" text-anchor="middle">yes</text>
+  <text x="812" y="434" font-size="14" fill="#111111">no</text>
+
+  <!-- purchasing records: key -->
+  <rect x="55" y="100" width="170" height="100" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="140" y="140" font-size="15" font-weight="bold" fill="#111111" text-anchor="middle">Purchasing records</text>
+  <text x="140" y="164" font-size="14" fill="#111111" text-anchor="middle">what was bought</text>
+
+  <!-- observed use: key -->
+  <rect x="275" y="100" width="170" height="100" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="360" y="140" font-size="15" font-weight="bold" fill="#111111" text-anchor="middle">Observed use</text>
+  <text x="360" y="160" font-size="14" fill="#111111" text-anchor="middle">what people</text>
+  <text x="360" y="178" font-size="14" fill="#111111" text-anchor="middle">actually open</text>
+
+  <!-- categorise: detail -->
+  <rect x="495" y="100" width="170" height="100" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="580" y="132" font-size="15" font-weight="bold" fill="#111111" text-anchor="middle">Categorise each tool</text>
+  <text x="580" y="152" font-size="14" fill="#111111" text-anchor="middle">using the placement</text>
+  <text x="580" y="170" font-size="14" fill="#111111" text-anchor="middle">questions</text>
+
+  <!-- assign owner: core -->
+  <rect x="715" y="100" width="170" height="100" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="800" y="140" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Assign an owner</text>
+  <text x="800" y="164" font-size="14" fill="#FFFFFF" text-anchor="middle">and a data path</text>
+
+  <!-- decision: accent diamond -->
+  <polygon points="800,280 915,345 800,410 685,345" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="800" y="340" font-size="14" fill="#111111" text-anchor="middle">Is there a gap between</text>
+  <text x="800" y="360" font-size="14" fill="#111111" text-anchor="middle">records and use?</text>
+
+  <!-- bring into review: caution -->
+  <rect x="420" y="310" width="190" height="70" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="515" y="340" font-size="15" font-weight="bold" fill="#111111" text-anchor="middle">Bring unsanctioned use</text>
+  <text x="515" y="362" font-size="14" fill="#111111" text-anchor="middle">into review</text>
+
+  <!-- keep record: good -->
+  <rect x="685" y="450" width="230" height="60" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="800" y="474" font-size="15" font-weight="bold" fill="#111111" text-anchor="middle">Keep a dated record</text>
+  <text x="800" y="494" font-size="14" fill="#111111" text-anchor="middle">and repeat each quarter</text>
+</svg>

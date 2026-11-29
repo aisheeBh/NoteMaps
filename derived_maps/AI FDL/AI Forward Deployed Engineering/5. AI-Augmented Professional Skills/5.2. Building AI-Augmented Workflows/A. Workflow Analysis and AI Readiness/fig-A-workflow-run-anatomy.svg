@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The parts of one run of a workflow, from trigger to output</title>
+  <desc>Seven steps in a left-to-right then right-to-left path: Trigger, Inputs, Transformation, Decision point, Handoff, Check and Output. A dashed feedback box, Errors returned to an earlier step, sits between Check and Transformation, with dashed arrows running from Check to the box and from the box back to Transformation.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Row 1: trigger to decision point -->
+  <rect x="50" y="170" width="170" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="135" y="202" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Trigger</text>
+  <text x="135" y="224" text-anchor="middle" font-size="14" fill="#111111">(request, event or</text>
+  <text x="135" y="242" text-anchor="middle" font-size="14" fill="#111111">deadline)</text>
+
+  <rect x="280" y="170" width="170" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="365" y="202" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Inputs</text>
+  <text x="365" y="224" text-anchor="middle" font-size="14" fill="#111111">(documents, data,</text>
+  <text x="365" y="242" text-anchor="middle" font-size="14" fill="#111111">context)</text>
+
+  <rect x="510" y="170" width="170" height="90" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="595" y="202" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Transformation</text>
+  <text x="595" y="224" text-anchor="middle" font-size="14" fill="#FFFFFF">(draft, sort,</text>
+  <text x="595" y="242" text-anchor="middle" font-size="14" fill="#FFFFFF">calculate)</text>
+
+  <rect x="740" y="170" width="170" height="90" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="825" y="202" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Decision point</text>
+  <text x="825" y="224" text-anchor="middle" font-size="14" fill="#111111">(who decides and on</text>
+  <text x="825" y="242" text-anchor="middle" font-size="14" fill="#111111">what criteria)</text>
+
+  <!-- Row 2: handoff, check, output (right to left) -->
+  <rect x="740" y="380" width="170" height="90" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="825" y="412" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Handoff</text>
+  <text x="825" y="434" text-anchor="middle" font-size="14" fill="#111111">(to the next person</text>
+  <text x="825" y="452" text-anchor="middle" font-size="14" fill="#111111">or system)</text>
+
+  <rect x="510" y="380" width="170" height="90" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="595" y="412" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Check</text>
+  <text x="595" y="434" text-anchor="middle" font-size="14" fill="#111111">(who tests the output</text>
+  <text x="595" y="452" text-anchor="middle" font-size="14" fill="#111111">and against what)</text>
+
+  <rect x="280" y="380" width="170" height="90" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="365" y="412" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Output</text>
+  <text x="365" y="434" text-anchor="middle" font-size="14" fill="#111111">(product, record</text>
+  <text x="365" y="452" text-anchor="middle" font-size="14" fill="#111111">or decision)</text>
+
+  <!-- Feedback box between Check and Transformation -->
+  <rect x="495" y="295" width="200" height="50" rx="6" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="595" y="316" text-anchor="middle" font-size="14" fill="#222222">Errors returned</text>
+  <text x="595" y="334" text-anchor="middle" font-size="14" fill="#222222">to an earlier step</text>
+
+  <!-- Main path -->
+  <line x1="220" y1="215" x2="280" y2="215" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="450" y1="215" x2="510" y2="215" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="680" y1="215" x2="740" y2="215" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="825" y1="260" x2="825" y2="380" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="740" y1="425" x2="680" y2="425" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="510" y1="425" x2="450" y2="425" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Feedback (dashed) -->
+  <line x1="595" y1="380" x2="595" y2="345" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+  <line x1="595" y1="295" x2="595" y2="260" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+</svg>

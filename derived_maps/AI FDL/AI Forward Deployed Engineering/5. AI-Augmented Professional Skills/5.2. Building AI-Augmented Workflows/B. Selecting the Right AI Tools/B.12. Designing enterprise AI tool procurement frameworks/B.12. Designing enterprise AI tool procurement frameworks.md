@@ -39,43 +39,7 @@ A framework works best as a sequence of gates. Each gate asks a bounded question
 
 **Figure 1.** The gates a purchase passes through, from intake to exit.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    I["Intake<br/>business need and owner"]
-    T{"Gate 1: risk tier<br/>assigned?"}
-    D["Gate 2: due diligence<br/>evidence reviewed"]
-    C{"Gate 3: contract terms<br/>agreed?"}
-    P["Gate 4: bounded pilot<br/>on real data"]
-    G{"Gate 5: production<br/>approved?"}
-    M["Monitor use, incidents<br/>and output quality"]
-    R{"Gate 6: renewal<br/>or exit decided?"}
-    X["Exit with data return<br/>and recorded closure"]
-    S["Stop: recorded reason"]
-
-    I ==> T
-    T ==> D ==> C
-    C -- "no" --> S
-    C -- "yes" --> P ==> G
-    G -- "no" --> S
-    G -- "yes" --> M ==> R
-    R -- "renew" --> M
-    R -- "exit" --> X
-
-    class I core
-    class T,C,G,R accent
-    class D,P key
-    class M detail
-    class X good
-    class S caution
-```
+![Figure 1. The gates a purchase passes through, from intake to exit.](fig-B12-purchase-gates.svg)
 
 - **Gate 1, risk tier** — the owner answers the tiering questions in Figure 2. The tier determines the evidence required.
 - **Gate 2, due diligence** — the supplier's documents, certifications and answers are reviewed against the tier.
@@ -94,37 +58,7 @@ Tiering keeps the framework proportionate. The questions below are a schematic; 
 
 **Figure 2.** Questions that place a use in a risk tier.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    S["Proposed AI use"]
-    Q2{"Does its output influence a decision<br/>about a person or client?"}
-    Q3{"Can its output reach a customer<br/>or regulator without review?"}
-    Q4{"Does it process personal or confidential<br/>data, or act in other systems?"}
-    L["Tier 1: low<br/>standard evidence"]
-    M["Tier 2: moderate<br/>added privacy and security review"]
-    H["Tier 3: high<br/>full assessment and named approvers"]
-
-    S ==> Q2
-    Q2 -- "yes" --> H
-    Q2 -- "no" --> Q3
-    Q3 -- "yes" --> H
-    Q3 -- "no" --> Q4
-    Q4 -- "yes" --> M
-    Q4 -- "no" --> L
-
-    class S core
-    class Q2,Q3,Q4 accent
-    class L good
-    class M key
-    class H caution
-```
+![Figure 2. Questions that place a use in a risk tier.](fig-B12-risk-tier.svg)
 
 - The ordering matters. Influence on a decision about a person or client, or reach to a customer or regulator without review, raises a use to the highest tier however little data it touches.
 - Personal or confidential data, and actions in other systems, place a use at least in the moderate tier. The tier must reflect the consequence of error, not only the data involved.
@@ -189,24 +123,7 @@ Approval should be a defined sequence. Each approver knows what they are approvi
 
 **Figure 4.** Approvals for a Tier 3 purchase, in order.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-sequenceDiagram
-    participant O as Business owner
-    participant P as Procurement
-    participant V as Privacy
-    participant S as Security
-    participant K as Risk function
-    participant A as Named senior approver
-    O->>P: Submit use case and tier
-    P->>V: Data flows and sub-processors
-    V-->>P: Approved or conditions
-    P->>S: Architecture and access model
-    S-->>P: Approved or conditions
-    P->>K: Pilot results and residual risk
-    K-->>A: Recommendation
-    A-->>O: Decision recorded
-```
+![Figure 4. Approvals for a Tier 3 purchase, in order.](fig-B12-tier3-approvals.svg)
 
 - Conditions are recorded as conditions, not waived silently. A condition such as "no client data until the sub-processor list is confirmed" must be tracked to closure.
 - The approver decides on residual risk. The functions advise; they do not own the decision on behalf of the business.
@@ -219,42 +136,7 @@ The contract is where the framework's requirements become enforceable. The terms
 
 **Figure 5.** Families of contract terms for AI purchases.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-
-    AI["AI purchase terms"]
-    subgraph DATA["Data"]
-        D1["Use of buyer data for training"]
-        D2["Location and retention"]
-        D3["Sub-processors and notice"]
-    end
-    subgraph MODEL["Model and service"]
-        M1["Notice of material model change"]
-        M2["Documentation and evaluation evidence"]
-        M3["Service levels and remedies"]
-    end
-    subgraph ASSURE["Assurance"]
-        A1["Audit or evidence rights"]
-        A2["Incident notice within agreed time"]
-    end
-    subgraph EXIT["Exit"]
-        E1["Data return in usable format"]
-        E2["Exit assistance period"]
-    end
-
-    AI ==> DATA
-    AI ==> MODEL
-    AI ==> ASSURE
-    AI ==> EXIT
-    D1 -.-> M1
-
-    class AI core
-    class D1,D2,D3,M1,M2,M3,A1,A2,E1,E2 detail
-```
+![Figure 5. Families of contract terms for AI purchases.](fig-B12-contract-terms.svg)
 
 - **Use of buyer data for training** — stated explicitly, with the default set to no use unless the buyer agrees in writing.
 - **Location and retention** — where data is processed and stored, and how long it is kept, including logs.

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The jagged technological frontier for AI-supported tasks</title>
+  <desc>Two panels. Inside the frontier, drafting a summary of provided material and structuring a known analytical method are reliable with AI and give more output, faster, at higher quality. Outside the frontier, a recommendation needing a fact the model lacks and a judgement that looks similar but is harder are faster but less accurate, with plausible errors. A dashed link joins the structuring step and the judgement, which share the same surface task type.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <rect x="40" y="60" width="880" height="160" fill="#FAFAFA" stroke="#555555" stroke-width="1.5"/>
+  <text x="60" y="88" font-size="16" font-weight="bold" fill="#111111">Inside the frontier: reliable with AI</text>
+  <rect x="40" y="290" width="880" height="160" fill="#FAFAFA" stroke="#555555" stroke-width="1.5"/>
+  <text x="60" y="318" font-size="16" font-weight="bold" fill="#111111">Outside the frontier: unreliable with AI</text>
+
+  <g fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)">
+    <line x1="320" y1="150" x2="360" y2="150"/>
+    <line x1="600" y1="150" x2="640" y2="150"/>
+    <line x1="320" y1="380" x2="360" y2="380"/>
+    <line x1="600" y1="380" x2="640" y2="380"/>
+  </g>
+  <line x1="480" y1="190" x2="480" y2="340" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+  <text x="492" y="262" font-size="14" fill="#111111">same surface task type</text>
+
+  <rect x="80" y="110" width="240" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="200" y="145" text-anchor="middle" font-size="15" fill="#111111">Drafting a summary of</text>
+  <text x="200" y="165" text-anchor="middle" font-size="15" fill="#111111">provided material</text>
+
+  <rect x="360" y="110" width="240" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="145" text-anchor="middle" font-size="15" fill="#111111">Structuring a known</text>
+  <text x="480" y="165" text-anchor="middle" font-size="15" fill="#111111">analytical method</text>
+
+  <rect x="640" y="110" width="240" height="80" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="760" y="145" text-anchor="middle" font-size="15" fill="#111111">Outcome: more output,</text>
+  <text x="760" y="165" text-anchor="middle" font-size="15" fill="#111111">faster, higher quality</text>
+
+  <rect x="80" y="340" width="240" height="80" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="200" y="375" text-anchor="middle" font-size="15" fill="#111111">Recommendation that needs</text>
+  <text x="200" y="395" text-anchor="middle" font-size="15" fill="#111111">a fact the model lacks</text>
+
+  <rect x="360" y="340" width="240" height="80" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480" y="375" text-anchor="middle" font-size="15" fill="#111111">Judgement that looks</text>
+  <text x="480" y="395" text-anchor="middle" font-size="15" fill="#111111">similar but is harder</text>
+
+  <rect x="640" y="340" width="240" height="80" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="760" y="375" text-anchor="middle" font-size="15" fill="#111111">Outcome: faster but less</text>
+  <text x="760" y="395" text-anchor="middle" font-size="15" fill="#111111">accurate, plausible errors</text>
+</svg>

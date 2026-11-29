@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>States of a bounded prompt: drafted, counted, revised and accepted</title>
+  <desc>A prompt is drafted and its output counted for items, words and dates. If every bound is met it is accepted. If a bound is missed it is revised by changing one bound only, and the revised prompt is drafted again.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Start -->
+  <circle cx="60" cy="150" r="12" fill="#111111"/>
+
+  <!-- States -->
+  <rect x="170" y="120" width="180" height="60" rx="12" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="260" y="156" text-anchor="middle" font-size="16" fill="#111111">Drafted</text>
+
+  <rect x="470" y="120" width="180" height="60" rx="12" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="560" y="156" text-anchor="middle" font-size="16" fill="#111111">Counted</text>
+
+  <rect x="800" y="120" width="100" height="60" rx="12" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="850" y="156" text-anchor="middle" font-size="16" fill="#111111">Accepted</text>
+
+  <rect x="470" y="300" width="180" height="60" rx="12" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="560" y="336" text-anchor="middle" font-size="16" fill="#111111">Revised</text>
+
+  <!-- End -->
+  <circle cx="930" cy="150" r="14" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+  <circle cx="930" cy="150" r="8" fill="#111111"/>
+
+  <!-- Transitions -->
+  <line x1="72" y1="150" x2="170" y2="150" stroke="#222222" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <line x1="350" y1="150" x2="470" y2="150" stroke="#222222" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="410" y="108" text-anchor="middle" font-size="14" fill="#111111">count items, words and dates</text>
+
+  <line x1="650" y1="150" x2="800" y2="150" stroke="#222222" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="725" y="140" text-anchor="middle" font-size="14" fill="#111111">every bound met</text>
+
+  <line x1="900" y1="150" x2="916" y2="150" stroke="#222222" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <line x1="560" y1="180" x2="560" y2="300" stroke="#222222" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="576" y="246" font-size="14" fill="#111111">a bound is missed</text>
+
+  <path d="M470 330 H260 V180" fill="none" stroke="#222222" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="365" y="352" text-anchor="middle" font-size="14" fill="#111111">change one bound only</text>
+</svg>

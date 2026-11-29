@@ -79,40 +79,7 @@ When a measure is used to judge people or teams, behaviour adapts to the measure
 
 **Figure 1.** Pairing each efficiency target with a quality guardrail.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    O["Outcome the workflow<br/>exists to deliver"]
-    E["Efficiency measure<br/>lead time or throughput"]
-    G["Quality guardrail<br/>rework or error rate"]
-    X["Experience measure<br/>requester or staff view"]
-    D{"Did the efficiency gain<br/>come with a quality loss?"}
-    OK["Gain is credible"]
-    BAD["Gain is an artefact<br/>of the measure"]
-
-    O ==> E
-    O ==> G
-    O ==> X
-    E ==> D
-    G ==> D
-    X ==> D
-    D -- "no" --> OK
-    D -- "yes" --> BAD
-
-    class O core
-    class E,G,X key
-    class D accent
-    class OK good
-    class BAD caution
-```
+![Figure 1. Pairing each efficiency target with a quality guardrail.](fig-A10-efficiency-guardrail.svg)
 
 ---
 
@@ -143,37 +110,7 @@ Every metric carries measurement error. Some is random, such as a timer started 
 
 **Figure 2.** Checks that reveal measurement error before a baseline is accepted.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    R["Raw timestamps<br/>from the system"]
-    T1{"Do start and stop<br/>events exist for every case?"}
-    T2{"Do reopened cases keep<br/>their original identifier?"}
-    T3{"Do hand-timed samples<br/>agree with the log?"}
-    F["Fix or exclude,<br/>and record the rule"]
-    A["Accepted measurement<br/>for the baseline"]
-
-    R ==> T1
-    T1 -- "no" --> F
-    T1 == "yes" ==> T2
-    T2 -- "no" --> F
-    T2 == "yes" ==> T3
-    T3 -- "no" --> F
-    T3 == "yes" ==> A
-    F -.-> R
-
-    class R key
-    class T1,T2,T3 accent
-    class F caution
-    class A good
-```
+![Figure 2. Checks that reveal measurement error before a baseline is accepted.](fig-A10-measurement-checks.svg)
 
 ---
 
@@ -220,33 +157,7 @@ Any reported gain should come with its baseline, its period, its sample size and
 
 **Figure 4.** Choosing which summary of a baseline to report.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    Q{"Is the distribution skewed<br/>or does it have a long tail?"}
-    M["Report median and<br/>90th percentile"]
-    N["Report mean with<br/>standard deviation"]
-    S["Always state sample size,<br/>period and conditions"]
-    G["Baseline ready for comparison"]
-
-    Q == "yes" ==> M
-    Q -- "no" --> N
-    M ==> S
-    N ==> S
-    S ==> G
-
-    class Q accent
-    class M key
-    class N detail
-    class S core
-    class G good
-```
+![Figure 4. Choosing which summary of a baseline to report.](fig-A10-summary-choice.svg)
 
 ---
 
@@ -271,37 +182,7 @@ A related problem is that a metric announced as a target changes behaviour in th
 
 **Figure 5.** Checking whether observation has distorted the baseline.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    O["Observation or timing<br/>begins"]
-    E["Early weeks<br/>most aware of measurement"]
-    L["Later weeks<br/>novelty has worn off"]
-    C{"Do early and late weeks differ<br/>beyond normal variation?"}
-    W["Suspect reactivity<br/>and report it"]
-    B["Baseline taken from<br/>the stable period"]
-
-    O ==> E
-    O ==> L
-    E -.-> C
-    L ==> C
-    C -- "yes" --> W
-    C == "no" ==> B
-
-    class O core
-    class E detail
-    class L key
-    class C accent
-    class W caution
-    class B good
-```
+![Figure 5. Checking whether observation has distorted the baseline.](fig-A10-observer-check.svg)
 
 ---
 

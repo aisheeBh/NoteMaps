@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>A governed write-back, in which the tool proposes a change and a person approves it</title>
+<desc>A user asks the AI tool for a case summary. The tool reads the case with the user's rights and proposes a summary and fields. A validation rule checks the schema and returns pass or fail. The tool then proposes a write to an approver, who approves it in the source system. The source system records the user, tool, record and time in the audit log, and the updated case becomes visible to the user.</desc>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker>
+</defs>
+<g stroke="#666666" stroke-width="1" stroke-dasharray="3 4">
+<line x1="85" y1="80" x2="85" y2="500"/>
+<line x1="245" y1="80" x2="245" y2="500"/>
+<line x1="405" y1="80" x2="405" y2="500"/>
+<line x1="565" y1="80" x2="565" y2="500"/>
+<line x1="725" y1="80" x2="725" y2="500"/>
+<line x1="885" y1="80" x2="885" y2="500"/>
+</g>
+
+<rect x="75" y="109" width="181" height="18" fill="#FFFFFF"/>
+<rect x="388" y="149" width="195" height="18" fill="#FFFFFF"/>
+<rect x="441" y="189" width="88" height="18" fill="#FFFFFF"/>
+<rect x="224" y="229" width="202" height="18" fill="#FFFFFF"/>
+<rect x="216" y="269" width="218" height="18" fill="#FFFFFF"/>
+<rect x="311" y="309" width="188" height="18" fill="#FFFFFF"/>
+<rect x="594" y="349" width="102" height="18" fill="#FFFFFF"/>
+<rect x="736" y="372" width="138" height="36" fill="#FFFFFF"/>
+<rect x="329" y="429" width="152" height="18" fill="#FFFFFF"/>
+
+<line x1="85" y1="130" x2="245" y2="130" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="245" y1="170" x2="725" y2="170" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="725" y1="210" x2="245" y2="210" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+<line x1="245" y1="250" x2="405" y2="250" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="405" y1="290" x2="245" y2="290" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+<line x1="245" y1="330" x2="565" y2="330" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="565" y1="370" x2="725" y2="370" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="725" y1="410" x2="885" y2="410" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="725" y1="450" x2="85" y2="450" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+
+<text x="165" y="122" font-size="14" fill="#111111" text-anchor="middle">Request summary for case</text>
+<text x="485" y="162" font-size="14" fill="#111111" text-anchor="middle">Read case with user rights</text>
+<text x="485" y="202" font-size="14" fill="#111111" text-anchor="middle">Case fields</text>
+<text x="325" y="242" font-size="14" fill="#111111" text-anchor="middle">Proposed summary and fields</text>
+<text x="325" y="282" font-size="14" fill="#111111" text-anchor="middle">Schema check passed or failed</text>
+<text x="405" y="322" font-size="14" fill="#111111" text-anchor="middle">Proposed write for review</text>
+<text x="645" y="362" font-size="14" fill="#111111" text-anchor="middle">Approve write</text>
+<text x="805" y="385" font-size="14" fill="#111111" text-anchor="middle">Record user, tool,</text>
+<text x="805" y="402" font-size="14" fill="#111111" text-anchor="middle">record and time</text>
+<text x="405" y="442" font-size="14" fill="#111111" text-anchor="middle">Updated case visible</text>
+
+<rect x="20" y="30" width="130" height="50" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="85" y="60" font-size="15" fill="#111111" text-anchor="middle">User</text>
+<rect x="180" y="30" width="130" height="50" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="245" y="60" font-size="15" fill="#111111" text-anchor="middle">AI tool</text>
+<rect x="340" y="30" width="130" height="50" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="405" y="60" font-size="15" fill="#111111" text-anchor="middle">Validation rule</text>
+<rect x="500" y="30" width="130" height="50" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="565" y="60" font-size="15" fill="#111111" text-anchor="middle">Approver</text>
+<rect x="660" y="30" width="130" height="50" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="725" y="60" font-size="15" fill="#111111" text-anchor="middle">Source system</text>
+<rect x="820" y="30" width="130" height="50" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="885" y="60" font-size="15" fill="#111111" text-anchor="middle">Audit log</text>
+</svg>

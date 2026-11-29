@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <title>Chain from inputs to the decision a prompt supports</title>
+  <desc>Flowchart. Inputs with their source, completeness and currency feed a prompt and version with recorded conditions, which produces an output. A reviewer checks the output against the source; the checked output goes to a consumer, a system or a person, who makes a decision or takes an action. The prompt and output are both recorded with the prompt, version and date.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+
+  <!-- connectors -->
+  <line x1="215" y1="185" x2="273" y2="185" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="450" y1="185" x2="508" y2="185" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="685" y1="185" x2="743" y2="185" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="832.5" y1="225" x2="832.5" y2="318" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="745" y1="355" x2="687" y2="355" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="362.5" y1="145" x2="362.5" y2="90" stroke="#222222" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <line x1="597.5" y1="145" x2="597.5" y2="90" stroke="#222222" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+
+  <!-- record -->
+  <rect x="300" y="30" width="360" height="58" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="480" y="64" text-anchor="middle" font-size="16" fill="#111111"><tspan font-weight="bold">Record</tspan>: prompt, version, date</text>
+
+  <!-- main chain -->
+  <rect x="40" y="145" width="175" height="80" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="127.5" y="169" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Inputs</text>
+  <text x="127.5" y="189" text-anchor="middle" font-size="16" fill="#111111">source, completeness,</text>
+  <text x="127.5" y="209" text-anchor="middle" font-size="16" fill="#111111">currency</text>
+
+  <rect x="275" y="145" width="175" height="80" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="362.5" y="169" text-anchor="middle" font-size="16" fill="#FFFFFF">Prompt and version</text>
+  <text x="362.5" y="189" text-anchor="middle" font-size="16" fill="#FFFFFF">with recorded</text>
+  <text x="362.5" y="209" text-anchor="middle" font-size="16" fill="#FFFFFF">conditions</text>
+
+  <rect x="510" y="145" width="175" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="597.5" y="190" text-anchor="middle" font-size="16" fill="#111111">Output</text>
+
+  <rect x="745" y="145" width="175" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="832.5" y="169" text-anchor="middle" font-size="16" fill="#111111">Reviewer</text>
+  <text x="832.5" y="189" text-anchor="middle" font-size="16" fill="#111111">checks against the</text>
+  <text x="832.5" y="209" text-anchor="middle" font-size="16" fill="#111111">source</text>
+
+  <rect x="745" y="318" width="175" height="74" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="832.5" y="350" text-anchor="middle" font-size="16" fill="#111111">Consumer</text>
+  <text x="832.5" y="370" text-anchor="middle" font-size="16" fill="#111111">system or person</text>
+
+  <rect x="510" y="318" width="175" height="74" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="597.5" y="360" text-anchor="middle" font-size="16" fill="#111111">Decision or action</text>
+</svg>

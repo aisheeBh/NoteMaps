@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Matching a workflow's complexity profile to the form of AI response</title>
+  <desc>Decision flow. Are rules written down and inputs stable? If yes, are there feedback loops or dense handoffs? If not, map effects around the loop and pilot at the edges; if no, automate the simplest steps with monitoring and fallback. If rules are not written down, is the decision mainly judgement? If yes, use AI for assistance and a person decides; if no, stabilise first and run safe-to-fail probes.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Q1 -->
+  <polygon points="250,50 400,100 250,150 100,100" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="250" y="96" text-anchor="middle" font-size="15" fill="#111111">Are rules written down</text>
+  <text x="250" y="116" text-anchor="middle" font-size="15" fill="#111111">and inputs stable?</text>
+  <line x1="400" y1="100" x2="448" y2="100" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <text x="424" y="92" text-anchor="middle" font-size="15" fill="#111111">yes</text>
+  <line x1="250" y1="150" x2="250" y2="198" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="264" y="180" font-size="15" fill="#111111">no</text>
+
+  <!-- Q2 -->
+  <polygon points="600,50 750,100 600,150 450,100" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="600" y="96" text-anchor="middle" font-size="15" fill="#111111">Are there feedback loops</text>
+  <text x="600" y="116" text-anchor="middle" font-size="15" fill="#111111">or dense handoffs?</text>
+  <line x1="600" y1="150" x2="600" y2="198" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <text x="614" y="182" font-size="15" fill="#111111">yes</text>
+  <polyline points="750,100 840,100 840,198" fill="none" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="762" y="92" font-size="15" fill="#111111">no</text>
+
+  <!-- A3 -->
+  <rect x="480" y="200" width="240" height="60" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="600" y="226" text-anchor="middle" font-size="15" fill="#111111">Map effects around the loop;</text>
+  <text x="600" y="248" text-anchor="middle" font-size="15" fill="#111111">pilot at the edges</text>
+
+  <!-- A1 -->
+  <rect x="740" y="200" width="200" height="76" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="840" y="224" text-anchor="middle" font-size="15" fill="#111111">Automate simplest steps</text>
+  <text x="840" y="244" text-anchor="middle" font-size="15" fill="#111111">with monitoring</text>
+  <text x="840" y="264" text-anchor="middle" font-size="15" fill="#111111">and fallback</text>
+
+  <!-- Q3 -->
+  <polygon points="250,200 400,250 250,300 100,250" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="250" y="246" text-anchor="middle" font-size="15" fill="#111111">Is the decision mainly</text>
+  <text x="250" y="266" text-anchor="middle" font-size="15" fill="#111111">judgement?</text>
+  <line x1="250" y1="300" x2="250" y2="336" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <text x="264" y="322" font-size="15" fill="#111111">yes</text>
+  <polyline points="400,250 420,250 420,368 436,368" fill="none" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="428" y="240" text-anchor="middle" font-size="15" fill="#111111">no</text>
+
+  <!-- A2 -->
+  <rect x="120" y="338" width="260" height="60" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="250" y="364" text-anchor="middle" font-size="15" fill="#111111">Use AI for assistance;</text>
+  <text x="250" y="386" text-anchor="middle" font-size="15" fill="#111111">a person decides</text>
+
+  <!-- A4 -->
+  <rect x="440" y="338" width="220" height="60" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="550" y="364" text-anchor="middle" font-size="15" fill="#111111">Stabilise first;</text>
+  <text x="550" y="386" text-anchor="middle" font-size="15" fill="#111111">run safe-to-fail probes</text>
+</svg>

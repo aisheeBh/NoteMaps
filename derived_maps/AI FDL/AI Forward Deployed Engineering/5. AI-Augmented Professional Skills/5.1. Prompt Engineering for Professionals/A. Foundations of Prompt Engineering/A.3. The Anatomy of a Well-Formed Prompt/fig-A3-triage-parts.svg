@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Triage prompt parts and the failures they prevent</title>
+  <desc>Three parts of the triage prompt, each linked to the failure it prevents. Queue definitions in context prevent serious injury being routed to fast-track. A rule for missing facts, in the constraints and repeated, prevents the best case being assumed. Marking the claim as data prevents text in the claim being read as instructions.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+
+  <!-- pair 1 -->
+  <line x1="400" y1="145" x2="520" y2="145" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+  <rect x="40" y="110" width="360" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="220" y="143" text-anchor="middle" font-size="14" fill="#111111">Queue definitions</text>
+  <text x="220" y="163" text-anchor="middle" font-size="14" fill="#111111">in context</text>
+  <rect x="520" y="110" width="400" height="70" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="720" y="143" text-anchor="middle" font-size="14" fill="#111111">Failure: serious injury</text>
+  <text x="720" y="163" text-anchor="middle" font-size="14" fill="#111111">routed to fast-track</text>
+
+  <!-- pair 2 -->
+  <line x1="400" y1="290" x2="520" y2="290" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+  <rect x="40" y="255" width="360" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="220" y="288" text-anchor="middle" font-size="14" fill="#111111">Rule for missing facts</text>
+  <text x="220" y="308" text-anchor="middle" font-size="14" fill="#111111">in constraints and repeated</text>
+  <rect x="520" y="255" width="400" height="70" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="720" y="288" text-anchor="middle" font-size="14" fill="#111111">Failure: best case assumed</text>
+  <text x="720" y="308" text-anchor="middle" font-size="14" fill="#111111">when facts are absent</text>
+
+  <!-- pair 3 -->
+  <line x1="400" y1="435" x2="520" y2="435" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+  <rect x="40" y="400" width="360" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="220" y="433" text-anchor="middle" font-size="14" fill="#111111">Material marked</text>
+  <text x="220" y="453" text-anchor="middle" font-size="14" fill="#111111">as data</text>
+  <rect x="520" y="400" width="400" height="70" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="720" y="433" text-anchor="middle" font-size="14" fill="#111111">Failure: text in the claim</text>
+  <text x="720" y="453" text-anchor="middle" font-size="14" fill="#111111">read as instructions</text>
+</svg>

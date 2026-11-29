@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>From personal draft to shared team specification</title>
+<desc>Left-to-right flow of six boxes: personal draft, named owner, shared definitions, fixed test set, reviewed version and team library entry. A failed review returns a dashed path from the reviewed version back to shared definitions.</desc>
+<defs>
+<marker id="arr" viewBox="0 0 12 12" refX="12" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L12 6L0 12z" fill="#222222"/></marker>
+</defs>
+
+<!-- Personal draft -->
+<rect x="26" y="150" width="128" height="140" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="90" y="202" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Personal draft</text>
+<text x="90" y="222" text-anchor="middle" font-size="14" fill="#111111">written for</text>
+<text x="90" y="242" text-anchor="middle" font-size="14" fill="#111111">one task</text>
+
+<!-- Named owner -->
+<rect x="182" y="150" width="128" height="140" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="246" y="202" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Named owner</text>
+<text x="246" y="222" text-anchor="middle" font-size="14" fill="#111111">accountable for</text>
+<text x="246" y="242" text-anchor="middle" font-size="14" fill="#111111">outputs</text>
+
+<!-- Shared definitions -->
+<rect x="338" y="150" width="128" height="140" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="402" y="192" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Shared</text>
+<text x="402" y="212" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">definitions</text>
+<text x="402" y="232" text-anchor="middle" font-size="14" fill="#111111">terms with</text>
+<text x="402" y="252" text-anchor="middle" font-size="14" fill="#111111">observable tests</text>
+
+<!-- Fixed test set -->
+<rect x="494" y="150" width="128" height="140" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="558" y="202" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Fixed test set</text>
+<text x="558" y="222" text-anchor="middle" font-size="14" fill="#111111">typical and</text>
+<text x="558" y="242" text-anchor="middle" font-size="14" fill="#111111">awkward inputs</text>
+
+<!-- Reviewed version -->
+<rect x="650" y="150" width="128" height="140" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="714" y="192" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Reviewed</text>
+<text x="714" y="212" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">version</text>
+<text x="714" y="232" text-anchor="middle" font-size="14" fill="#111111">changes logged</text>
+<text x="714" y="252" text-anchor="middle" font-size="14" fill="#111111">with reasons</text>
+
+<!-- Team library entry -->
+<rect x="806" y="150" width="128" height="140" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="870" y="202" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Team library</text>
+<text x="870" y="222" text-anchor="middle" font-size="14" fill="#111111">entry used within</text>
+<text x="870" y="242" text-anchor="middle" font-size="14" fill="#111111">its stated scope</text>
+
+<!-- Main path (thick) -->
+<g stroke="#222222" stroke-width="3" fill="none" marker-end="url(#arr)">
+<line x1="154" y1="220" x2="182" y2="220"/>
+<line x1="310" y1="220" x2="338" y2="220"/>
+<line x1="466" y1="220" x2="494" y2="220"/>
+<line x1="622" y1="220" x2="650" y2="220"/>
+<line x1="778" y1="220" x2="806" y2="220"/>
+</g>
+
+<!-- Failed review loop (dashed) -->
+<path d="M714 290 V330 H402 V292" fill="none" stroke="#333333" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arr)"/>
+<text x="558" y="352" text-anchor="middle" font-size="14" fill="#111111">failed review</text>
+</svg>

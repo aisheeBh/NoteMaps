@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <title>Practitioner habits applied in the grants case</title>
+  <desc>Flowchart in a snake layout. A fluent output that is trusted and forwarded is the failure. The habits that follow are: define the failure first, figures not in the application; name the consumer, and tell the panel which parts are checked; check every figure against its application page; re-test monthly on fixed past applications. Checked drafts are then released with recorded versions.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+
+  <!-- connectors (main path) -->
+  <line x1="280" y1="195" x2="353" y2="195" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="605" y1="195" x2="678" y2="195" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="805" y1="240" x2="805" y2="328" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="680" y1="375" x2="607" y2="375" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="355" y1="375" x2="282" y2="375" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- row 1 -->
+  <rect x="30" y="150" width="250" height="90" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="155" y="190" text-anchor="middle" font-size="16" fill="#111111">Fluent output trusted</text>
+  <text x="155" y="210" text-anchor="middle" font-size="16" fill="#111111">and forwarded</text>
+
+  <rect x="355" y="150" width="250" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="190" text-anchor="middle" font-size="16" fill="#111111">Failure defined first:</text>
+  <text x="480" y="210" text-anchor="middle" font-size="16" fill="#111111">figures not in the application</text>
+
+  <rect x="680" y="150" width="250" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="805" y="190" text-anchor="middle" font-size="16" fill="#111111">Consumer named: panel told</text>
+  <text x="805" y="210" text-anchor="middle" font-size="16" fill="#111111">which parts are checked</text>
+
+  <!-- row 2 -->
+  <rect x="680" y="330" width="250" height="90" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="805" y="370" text-anchor="middle" font-size="16" fill="#111111">Every figure checked</text>
+  <text x="805" y="390" text-anchor="middle" font-size="16" fill="#111111">against its application page</text>
+
+  <rect x="355" y="330" width="250" height="90" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480" y="370" text-anchor="middle" font-size="16" fill="#111111">Monthly re-test on</text>
+  <text x="480" y="390" text-anchor="middle" font-size="16" fill="#111111">fixed past applications</text>
+
+  <rect x="30" y="330" width="250" height="90" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="155" y="370" text-anchor="middle" font-size="16" fill="#111111">Checked drafts released</text>
+  <text x="155" y="390" text-anchor="middle" font-size="16" fill="#111111">with recorded versions</text>
+</svg>

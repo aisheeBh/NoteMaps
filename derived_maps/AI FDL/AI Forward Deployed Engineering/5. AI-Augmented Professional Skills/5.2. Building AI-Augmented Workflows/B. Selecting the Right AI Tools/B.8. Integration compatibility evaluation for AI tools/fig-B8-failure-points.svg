@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Where a request can fail, and what the design should do at each point</title>
+<desc>A request from the user is checked in order: authenticated and authorised, output matches schema, timeout or rate limit, and write already applied. Failing authorisation denies and logs the attempt. Failing schema holds the request for review. A timeout or rate limit leads to retry with backoff and an idempotency key, which then feeds the duplicate check. A write already applied is skipped as a duplicate and logged. Otherwise the write is applied once, logged and reversible.</desc>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker>
+</defs>
+<line x1="190" y1="74" x2="190" y2="100" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+<line x1="190" y1="160" x2="190" y2="186" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<text x="202" y="178" font-size="14" fill="#111111">yes</text>
+<line x1="340" y1="130" x2="560" y2="130" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<text x="370" y="122" font-size="14" fill="#111111">no</text>
+<line x1="190" y1="246" x2="190" y2="272" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<text x="202" y="264" font-size="14" fill="#111111">yes</text>
+<line x1="340" y1="216" x2="560" y2="216" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<text x="370" y="208" font-size="14" fill="#111111">no</text>
+<line x1="340" y1="302" x2="560" y2="302" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<text x="370" y="294" font-size="14" fill="#111111">yes</text>
+<line x1="190" y1="332" x2="190" y2="358" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<text x="202" y="350" font-size="14" fill="#111111">no</text>
+<path d="M710 332 V345 H262 V358" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arr)"/>
+<line x1="340" y1="388" x2="560" y2="388" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<text x="370" y="380" font-size="14" fill="#111111">no</text>
+<line x1="190" y1="418" x2="190" y2="444" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<text x="202" y="436" font-size="14" fill="#111111">yes</text>
+
+<rect x="40" y="30" width="300" height="44" rx="8" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+<text x="190" y="57" font-size="15" fill="#FFFFFF" text-anchor="middle">Request from user</text>
+
+<polygon points="62,100 318,100 340,130 318,160 62,160 40,130" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="190" y="127" font-size="15" fill="#111111" text-anchor="middle">Authenticated and</text>
+<text x="190" y="146" font-size="15" fill="#111111" text-anchor="middle">authorised?</text>
+
+<polygon points="62,186 318,186 340,216 318,246 62,246 40,216" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="190" y="213" font-size="15" fill="#111111" text-anchor="middle">Output matches</text>
+<text x="190" y="232" font-size="15" fill="#111111" text-anchor="middle">schema?</text>
+
+<polygon points="62,272 318,272 340,302 318,332 62,332 40,302" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="190" y="299" font-size="15" fill="#111111" text-anchor="middle">Timeout or</text>
+<text x="190" y="318" font-size="15" fill="#111111" text-anchor="middle">rate limit?</text>
+
+<polygon points="62,358 318,358 340,388 318,418 62,418 40,388" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="190" y="385" font-size="15" fill="#111111" text-anchor="middle">Write already</text>
+<text x="190" y="404" font-size="15" fill="#111111" text-anchor="middle">applied?</text>
+
+<rect x="40" y="444" width="300" height="56" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="190" y="469" font-size="15" fill="#111111" text-anchor="middle">Skip duplicate</text>
+<text x="190" y="488" font-size="15" fill="#111111" text-anchor="middle">and log</text>
+
+<rect x="560" y="100" width="300" height="60" rx="8" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="710" y="135" font-size="15" fill="#111111" text-anchor="middle">Deny and log attempt</text>
+
+<rect x="560" y="186" width="300" height="60" rx="8" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="710" y="213" font-size="15" fill="#111111" text-anchor="middle">Hold and route</text>
+<text x="710" y="232" font-size="15" fill="#111111" text-anchor="middle">for review</text>
+
+<rect x="560" y="272" width="300" height="60" rx="8" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="710" y="299" font-size="15" fill="#111111" text-anchor="middle">Retry with backoff</text>
+<text x="710" y="318" font-size="15" fill="#111111" text-anchor="middle">and idempotency key</text>
+
+<rect x="560" y="358" width="300" height="60" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="710" y="385" font-size="15" fill="#111111" text-anchor="middle">Write once,</text>
+<text x="710" y="404" font-size="15" fill="#111111" text-anchor="middle">log, reversible</text>
+</svg>

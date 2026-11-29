@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Reading an instruction as a stranger would</title>
+  <desc>Flowchart. Read the instruction aloud, list its nouns, pronouns, numbers and qualifiers, and check whether each has one reading. If not, write the readings, choose one and define it. Test the instruction on a boundary input. If two colleagues produce the same output, keep the instruction and log the test; if not, choose a reading again.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Row 1: read, list, decide -->
+  <line x1="204" y1="110" x2="246" y2="110" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="406" y1="110" x2="440" y2="110" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="24" y="78" width="180" height="64" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="114" y="97" font-size="14" fill="#FFFFFF" text-anchor="middle">Read the instruction</text>
+  <text x="114" y="115" font-size="14" fill="#FFFFFF" text-anchor="middle">aloud as someone</text>
+  <text x="114" y="133" font-size="14" fill="#FFFFFF" text-anchor="middle">with no context</text>
+
+  <rect x="246" y="78" width="160" height="64" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="326" y="97" font-size="14" fill="#000000" text-anchor="middle">List every noun,</text>
+  <text x="326" y="115" font-size="14" fill="#000000" text-anchor="middle">pronoun, number and</text>
+  <text x="326" y="133" font-size="14" fill="#000000" text-anchor="middle">qualifier</text>
+
+  <polygon points="560,52 680,110 560,168 440,110" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="560" y="105" font-size="14" fill="#000000" text-anchor="middle">Can each one be read</text>
+  <text x="560" y="125" font-size="14" fill="#000000" text-anchor="middle">in only one way?</text>
+
+  <!-- Yes branch: straight to the test -->
+  <path d="M680 110 H712 V300 H640 V340" fill="none" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="720" y="104" font-size="14" fill="#111111">yes</text>
+
+  <!-- No branch: write readings, choose one -->
+  <line x1="560" y1="168" x2="560" y2="210" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="572" y="192" font-size="14" fill="#111111">no</text>
+
+  <rect x="470" y="210" width="220" height="60" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="580" y="236" font-size="14" fill="#000000" text-anchor="middle">Write each reading and</text>
+  <text x="580" y="254" font-size="14" fill="#000000" text-anchor="middle">the output it would produce</text>
+
+  <path d="M560 270 V305 H285 V340" fill="none" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <rect x="185" y="340" width="200" height="60" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="285" y="366" font-size="14" fill="#000000" text-anchor="middle">Choose one reading and</text>
+  <text x="285" y="384" font-size="14" fill="#000000" text-anchor="middle">define it in the instruction</text>
+
+  <!-- Test on a boundary input -->
+  <line x1="385" y1="370" x2="445" y2="370" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="445" y="340" width="250" height="60" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="570" y="366" font-size="14" fill="#000000" text-anchor="middle">Test on an input at the</text>
+  <text x="570" y="384" font-size="14" fill="#000000" text-anchor="middle">boundary of the rule</text>
+
+  <!-- Two colleagues agree? -->
+  <line x1="695" y1="370" x2="730" y2="370" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <polygon points="830,310 930,370 830,430 730,370" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="830" y="357" font-size="14" fill="#000000" text-anchor="middle">Do two colleagues</text>
+  <text x="830" y="375" font-size="14" fill="#000000" text-anchor="middle">produce the same</text>
+  <text x="830" y="393" font-size="14" fill="#000000" text-anchor="middle">output?</text>
+
+  <!-- Agree: keep and log -->
+  <line x1="830" y1="310" x2="830" y2="270" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="842" y="292" font-size="14" fill="#111111">yes</text>
+  <rect x="730" y="210" width="200" height="60" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="830" y="236" font-size="14" fill="#000000" text-anchor="middle">Keep the instruction</text>
+  <text x="830" y="254" font-size="14" fill="#000000" text-anchor="middle">and log the test</text>
+
+  <!-- Disagree: choose a reading again -->
+  <path d="M830 430 V475 H285 V400" fill="none" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="842" y="452" font-size="14" fill="#111111">no</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Cascade check before a changed step is piloted</title>
+  <desc>Starting from a changed step, the check asks: do other steps use its outputs? If yes, map the downstream owners and return to the buffer question. If no, ask whether there is a buffer or independent check. A missing buffer leads to adding a check at the boundary between steps. Then ask whether any output returns as an input. If yes, monitor beyond the pilot period; if no, the pilot scope and guardrails are set.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Start -->
+  <rect x="340" y="40" width="160" height="40" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="420" y="66" text-anchor="middle" font-size="15" fill="#FFFFFF">Changed step</text>
+  <line x1="420" y1="80" x2="420" y2="108" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+
+  <!-- Q1 -->
+  <polygon points="420,110 580,150 420,190 260,150" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="420" y="145" text-anchor="middle" font-size="15" fill="#111111">Do other steps use</text>
+  <text x="420" y="166" text-anchor="middle" font-size="15" fill="#111111">its outputs?</text>
+  <line x1="580" y1="150" x2="618" y2="150" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="594" y="142" font-size="15" fill="#111111">yes</text>
+  <line x1="420" y1="190" x2="420" y2="228" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="434" y="212" font-size="15" fill="#111111">no</text>
+
+  <!-- Downstream owners -->
+  <rect x="620" y="120" width="280" height="60" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="760" y="145" text-anchor="middle" font-size="15" fill="#111111">Map downstream owners</text>
+  <text x="760" y="167" text-anchor="middle" font-size="15" fill="#111111">and include them in guardrails</text>
+  <polyline points="760,180 760,270 582,270" fill="none" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+
+  <!-- Q2 -->
+  <polygon points="420,230 580,270 420,310 260,270" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="420" y="265" text-anchor="middle" font-size="15" fill="#111111">Is there a buffer or</text>
+  <text x="420" y="285" text-anchor="middle" font-size="15" fill="#111111">independent check?</text>
+  <line x1="260" y1="270" x2="222" y2="270" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="241" y="262" text-anchor="middle" font-size="15" fill="#111111">no</text>
+  <line x1="420" y1="310" x2="420" y2="348" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <text x="434" y="335" font-size="15" fill="#111111">yes</text>
+
+  <!-- Boundary check -->
+  <rect x="20" y="240" width="200" height="60" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="120" y="264" text-anchor="middle" font-size="15" fill="#111111">Add a check at the</text>
+  <text x="120" y="286" text-anchor="middle" font-size="15" fill="#111111">boundary between steps</text>
+  <polyline points="120,300 120,390 258,390" fill="none" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+
+  <!-- Q3 -->
+  <polygon points="420,350 580,390 420,430 260,390" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="420" y="385" text-anchor="middle" font-size="15" fill="#111111">Does any output return</text>
+  <text x="420" y="407" text-anchor="middle" font-size="15" fill="#111111">as an input?</text>
+  <line x1="580" y1="390" x2="618" y2="390" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="594" y="382" font-size="15" fill="#111111">yes</text>
+  <line x1="420" y1="430" x2="420" y2="468" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="434" y="455" font-size="15" fill="#111111">no</text>
+
+  <!-- Monitor -->
+  <rect x="620" y="360" width="280" height="60" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="760" y="386" text-anchor="middle" font-size="15" fill="#111111">Monitor beyond the</text>
+  <text x="760" y="408" text-anchor="middle" font-size="15" fill="#111111">pilot period</text>
+  <polyline points="760,420 760,490 542,490" fill="none" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+
+  <!-- Guardrails set -->
+  <rect x="300" y="470" width="240" height="40" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="420" y="495" text-anchor="middle" font-size="15" fill="#111111">Pilot scope and guardrails set</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Steps for choosing few-shot examples</title>
+<desc>Real inputs are sampled, and the loop repeats until every category appears in at least one example. A borderline case is added, and the loop repeats until an expert has confirmed every label. An order is chosen and recorded, then the examples are tested with the examples in other orders. If the results are stable across orders and inputs, the examples are kept with their version record; if not, the order is chosen again.</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker>
+</defs>
+
+<rect x="130" y="34" width="260" height="52" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text text-anchor="middle" font-size="15" fill="#111111"><tspan x="260" y="56">Sample real inputs</tspan><tspan x="260" y="75">from the task's range</tspan></text>
+<line x1="260" y1="86" x2="260" y2="120" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+<polygon points="260,122 390,170 260,218 130,170" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text text-anchor="middle" font-size="15" fill="#111111"><tspan x="260" y="165">Does every category</tspan><tspan x="260" y="185">appear in an example?</tspan></text>
+<path d="M130 170 H90 V60 H128" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="108" y="163" text-anchor="middle" font-size="14" fill="#111111">no</text>
+<line x1="260" y1="218" x2="260" y2="260" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="272" y="244" font-size="14" fill="#111111">yes</text>
+
+<rect x="130" y="264" width="260" height="52" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text text-anchor="middle" font-size="15" fill="#111111"><tspan x="260" y="286">Add one borderline case</tspan><tspan x="260" y="305">with the reason for its label</tspan></text>
+<line x1="260" y1="316" x2="260" y2="340" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+<polygon points="260,342 390,390 260,438 130,390" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text text-anchor="middle" font-size="15" fill="#111111"><tspan x="260" y="385">Has an expert</tspan><tspan x="260" y="405">confirmed every label?</tspan></text>
+<path d="M130 390 H90 V290 H128" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="108" y="383" text-anchor="middle" font-size="14" fill="#111111">no</text>
+<line x1="390" y1="390" x2="558" y2="390" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="472" y="382" text-anchor="middle" font-size="14" fill="#111111">yes</text>
+
+<rect x="560" y="364" width="280" height="52" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="700" y="395" text-anchor="middle" font-size="15" fill="#111111">Choose and record an order</text>
+<line x1="700" y1="364" x2="700" y2="308" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+
+<rect x="560" y="254" width="280" height="52" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+<text text-anchor="middle" font-size="15" fill="#111111"><tspan x="700" y="276">Test with the examples,</tspan><tspan x="700" y="295">and with other orders</tspan></text>
+<line x1="700" y1="254" x2="700" y2="200" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+
+<polygon points="700,102 820,150 700,198 580,150" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text text-anchor="middle" font-size="15" fill="#111111"><tspan x="700" y="145">Stable across orders</tspan><tspan x="700" y="165">and inputs?</tspan></text>
+<line x1="700" y1="102" x2="700" y2="78" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="720" y="97" font-size="14" fill="#111111">yes</text>
+<path d="M820 150 H880 V390 H842" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="850" y="142" text-anchor="middle" font-size="14" fill="#111111">no</text>
+
+<rect x="560" y="24" width="280" height="52" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text text-anchor="middle" font-size="15" fill="#111111"><tspan x="700" y="46">Keep the examples</tspan><tspan x="700" y="65">with their version record</tspan></text>
+</svg>

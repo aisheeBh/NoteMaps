@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Portfolio decision flow from scored workflows to pilot, remediation or deferral</title>
+  <desc>Decision flow. Any gate failed? If yes, stop or redesign and escalate to the sponsor. If no, is the weighted score and evidence grade adequate? If yes, pilot with guardrails and a named owner. If no, is the dominant weakness remediable in one cycle? If yes, remediate the weakest criterion and re-assess; if no, defer and record the reason.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Gate test -->
+  <polygon points="300,40 480,80 300,120 120,80" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="300" y="85" text-anchor="middle" font-size="15" fill="#111111">Any gate failed?</text>
+  <line x1="480" y1="80" x2="598" y2="80" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="520" y="72" text-anchor="middle" font-size="15" fill="#111111">yes</text>
+  <rect x="600" y="52" width="300" height="56" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="750" y="76" text-anchor="middle" font-size="15" fill="#111111">Stop or redesign;</text>
+  <text x="750" y="98" text-anchor="middle" font-size="15" fill="#111111">escalate to sponsor</text>
+  <line x1="300" y1="120" x2="300" y2="158" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="314" y="142" font-size="15" fill="#111111">no</text>
+
+  <!-- Score test -->
+  <polygon points="300,160 500,210 300,260 100,210" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="300" y="205" text-anchor="middle" font-size="15" fill="#111111">Weighted score and</text>
+  <text x="300" y="227" text-anchor="middle" font-size="15" fill="#111111">evidence grade adequate?</text>
+  <line x1="500" y1="210" x2="598" y2="210" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <text x="520" y="202" text-anchor="middle" font-size="15" fill="#111111">yes</text>
+  <rect x="600" y="180" width="300" height="60" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="750" y="206" text-anchor="middle" font-size="15" fill="#111111">Pilot with guardrails</text>
+  <text x="750" y="228" text-anchor="middle" font-size="15" fill="#111111">and named owner</text>
+  <line x1="300" y1="260" x2="300" y2="298" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="314" y="282" font-size="15" fill="#111111">no</text>
+
+  <!-- Weakness test -->
+  <polygon points="300,295 500,340 300,385 100,340" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="300" y="336" text-anchor="middle" font-size="15" fill="#111111">Dominant weakness</text>
+  <text x="300" y="358" text-anchor="middle" font-size="15" fill="#111111">remediable in one cycle?</text>
+  <line x1="500" y1="340" x2="598" y2="340" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="520" y="332" text-anchor="middle" font-size="15" fill="#111111">yes</text>
+  <rect x="600" y="310" width="300" height="60" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="750" y="336" text-anchor="middle" font-size="15" fill="#111111">Remediate the weakest</text>
+  <text x="750" y="358" text-anchor="middle" font-size="15" fill="#111111">criterion, then re-assess</text>
+  <line x1="300" y1="385" x2="300" y2="423" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="314" y="407" font-size="15" fill="#111111">no</text>
+
+  <!-- Defer -->
+  <rect x="200" y="425" width="200" height="56" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="300" y="449" text-anchor="middle" font-size="15" fill="#111111">Defer, and record</text>
+  <text x="300" y="471" text-anchor="middle" font-size="15" fill="#111111">the reason</text>
+</svg>

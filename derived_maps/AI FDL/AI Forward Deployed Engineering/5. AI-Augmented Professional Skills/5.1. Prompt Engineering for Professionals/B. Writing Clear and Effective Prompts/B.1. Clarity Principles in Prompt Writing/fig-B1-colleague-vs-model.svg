@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Repair in a conversation with a colleague compared with a single prompt to a model</title>
+  <desc>Sequence diagram with three lifelines: Writer, Colleague and Model. The writer asks the colleague, the colleague asks which complaints and what the board decides, the writer answers with three themes, and the colleague confirms and gives a count for each. The writer then sends the same request to the model, which returns a general overview. A note says no question returns and the gap is hidden inside a finished reply.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- lifelines -->
+  <line x1="130" y1="90" x2="130" y2="470" stroke="#666666" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="480" y1="90" x2="480" y2="470" stroke="#666666" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="830" y1="90" x2="830" y2="470" stroke="#666666" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+  <!-- participants -->
+  <rect x="40" y="40" width="180" height="50" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="130" y="71" font-size="16" text-anchor="middle" fill="#111111">Writer</text>
+  <rect x="390" y="40" width="180" height="50" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="71" font-size="16" text-anchor="middle" fill="#111111">Colleague</text>
+  <rect x="740" y="40" width="180" height="50" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="830" y="71" font-size="16" text-anchor="middle" fill="#111111">Model</text>
+
+  <!-- 1. writer to colleague -->
+  <line x1="130" y1="140" x2="480" y2="140" stroke="#111111" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="305" y="130" font-size="14" text-anchor="middle" fill="#111111">Summarise the complaints for the board</text>
+
+  <!-- 2. colleague asks back (feedback) -->
+  <line x1="480" y1="206" x2="130" y2="206" stroke="#111111" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="305" y="178" font-size="14" text-anchor="middle" fill="#111111">Which complaints, and what</text>
+  <text x="305" y="196" font-size="14" text-anchor="middle" fill="#111111">does the board decide?</text>
+
+  <!-- 3. writer answers -->
+  <line x1="130" y1="260" x2="480" y2="260" stroke="#111111" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="305" y="250" font-size="14" text-anchor="middle" fill="#111111">Three themes needing a decision this month</text>
+
+  <!-- 4. colleague confirms -->
+  <line x1="480" y1="320" x2="130" y2="320" stroke="#111111" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="305" y="310" font-size="14" text-anchor="middle" fill="#111111">Understood, and here is the count for each</text>
+
+  <!-- 5. writer to model -->
+  <line x1="130" y1="380" x2="830" y2="380" stroke="#111111" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="345" y="364" width="270" height="20" fill="#FFFFFF"/>
+  <text x="480" y="378" font-size="14" text-anchor="middle" fill="#111111">Summarise the complaints for the board</text>
+
+  <!-- 6. model replies -->
+  <line x1="830" y1="430" x2="130" y2="430" stroke="#111111" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <rect x="325" y="414" width="310" height="20" fill="#FFFFFF"/>
+  <text x="480" y="428" font-size="14" text-anchor="middle" fill="#111111">A general overview of tone, staffing and trends</text>
+
+  <!-- note -->
+  <rect x="110" y="466" width="740" height="44" rx="4" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="480" y="493" font-size="14" text-anchor="middle" fill="#222222">No question returns, and the gap is hidden inside a finished reply</text>
+</svg>

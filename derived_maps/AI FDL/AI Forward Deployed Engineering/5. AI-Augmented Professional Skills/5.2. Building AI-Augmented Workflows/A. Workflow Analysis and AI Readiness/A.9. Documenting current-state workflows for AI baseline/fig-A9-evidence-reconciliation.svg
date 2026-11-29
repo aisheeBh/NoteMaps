@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Reconciling evidence sources before a step enters the baseline</title>
+  <desc>Four evidence sources (interview account, observed sequence, artefact in use, system log entry) feed one question: do at least two sources agree on this step? If yes, the step enters the baseline with its sources cited. If no, a walkthrough of real cases resolves the conflict. If the conflict is still unresolved, the disagreement is recorded and marked as open.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Sources -->
+  <rect x="40" y="40" width="190" height="60" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="135" y="76" text-anchor="middle" font-size="15" fill="#111111">Interview account</text>
+  <rect x="260" y="40" width="190" height="60" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="355" y="76" text-anchor="middle" font-size="15" fill="#111111">Observed sequence</text>
+  <rect x="480" y="40" width="190" height="60" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="575" y="76" text-anchor="middle" font-size="15" fill="#111111">Artefact in use</text>
+  <rect x="700" y="40" width="190" height="60" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="795" y="76" text-anchor="middle" font-size="15" fill="#111111">System log entry</text>
+
+  <!-- Bus joining the four sources -->
+  <line x1="135" y1="100" x2="135" y2="140" stroke="#333333" stroke-width="1.5"/>
+  <line x1="355" y1="100" x2="355" y2="140" stroke="#333333" stroke-width="1.5"/>
+  <line x1="575" y1="100" x2="575" y2="140" stroke="#333333" stroke-width="1.5"/>
+  <line x1="795" y1="100" x2="795" y2="140" stroke="#333333" stroke-width="1.5"/>
+  <line x1="135" y1="140" x2="795" y2="140" stroke="#333333" stroke-width="1.5"/>
+  <line x1="465" y1="140" x2="465" y2="173" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+
+  <!-- Decision -->
+  <polygon points="465,175 625,230 465,285 305,230" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="465" y="225" text-anchor="middle" font-size="15" fill="#111111">Do at least two sources</text>
+  <text x="465" y="247" text-anchor="middle" font-size="15" fill="#111111">agree on this step?</text>
+
+  <!-- Yes: enters baseline -->
+  <line x1="625" y1="230" x2="698" y2="230" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <text x="661" y="222" text-anchor="middle" font-size="15" fill="#111111">yes</text>
+  <rect x="700" y="202" width="220" height="56" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="810" y="225" text-anchor="middle" font-size="15" fill="#111111">Step enters the baseline</text>
+  <text x="810" y="247" text-anchor="middle" font-size="15" fill="#111111">with its sources cited</text>
+
+  <!-- No: walkthrough -->
+  <line x1="465" y1="285" x2="465" y2="338" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="480" y="318" font-size="15" fill="#111111">no</text>
+  <rect x="285" y="340" width="360" height="60" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="465" y="365" text-anchor="middle" font-size="15" fill="#111111">Walkthrough of real cases</text>
+  <text x="465" y="387" text-anchor="middle" font-size="15" fill="#111111">to resolve the conflict</text>
+
+  <!-- Walkthrough returns to decision -->
+  <polyline points="285,370 200,370 200,230 303,230" fill="none" stroke="#222222" stroke-width="1.5" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+
+  <!-- Still unresolved -->
+  <line x1="465" y1="400" x2="465" y2="438" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="480" y="424" font-size="15" fill="#111111">still unresolved</text>
+  <rect x="285" y="440" width="360" height="60" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="465" y="465" text-anchor="middle" font-size="15" fill="#111111">Disagreement recorded</text>
+  <text x="465" y="487" text-anchor="middle" font-size="15" fill="#111111">and marked as open</text>
+</svg>

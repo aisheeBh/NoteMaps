@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Stages of adoption with measures and drop-off</title>
+  <desc>Five adoption stages run left to right: awareness, first trial, repeated use, routine and advocacy, each with its measure. Failing the first task or finding the checking too slow leads to drop-off.</desc>
+  <defs>
+    <marker id="b3f2-arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Stage 1: Awareness (detail) -->
+  <rect x="26" y="170" width="164" height="130" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="108" y="200" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Awareness</text>
+  <text x="108" y="225" font-size="14" fill="#111111" text-anchor="middle">measure: recall of</text>
+  <text x="108" y="245" font-size="14" fill="#111111" text-anchor="middle">purpose</text>
+
+  <!-- Stage 2: First trial (key) -->
+  <rect x="212" y="170" width="164" height="130" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="294" y="200" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">First trial</text>
+  <text x="294" y="225" font-size="14" fill="#111111" text-anchor="middle">measure: first-use</text>
+  <text x="294" y="245" font-size="14" fill="#111111" text-anchor="middle">rate</text>
+
+  <!-- Stage 3: Repeated use (key) -->
+  <rect x="398" y="170" width="164" height="130" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="200" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Repeated use</text>
+  <text x="480" y="225" font-size="14" fill="#111111" text-anchor="middle">measure: return rate</text>
+  <text x="480" y="245" font-size="14" fill="#111111" text-anchor="middle">at weeks two to four</text>
+
+  <!-- Stage 4: Routine (good) -->
+  <rect x="584" y="170" width="164" height="130" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="666" y="200" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Routine</text>
+  <text x="666" y="225" font-size="14" fill="#111111" text-anchor="middle">measure: share of</text>
+  <text x="666" y="245" font-size="14" fill="#111111" text-anchor="middle">relevant tasks</text>
+
+  <!-- Stage 5: Advocacy (good) -->
+  <rect x="770" y="170" width="164" height="130" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="852" y="200" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Advocacy</text>
+  <text x="852" y="225" font-size="14" fill="#111111" text-anchor="middle">measure: unprompted</text>
+  <text x="852" y="245" font-size="14" fill="#111111" text-anchor="middle">recommendation</text>
+
+  <!-- Drop-off (caution) -->
+  <rect x="240" y="340" width="300" height="60" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="390" y="364" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Drop-off</text>
+  <text x="390" y="384" font-size="14" fill="#111111" text-anchor="middle">the user stops returning</text>
+
+  <!-- Main path: solid, thick -->
+  <path d="M190 235 L212 235" fill="none" stroke="#333333" stroke-width="3" marker-end="url(#b3f2-arrow)"/>
+  <path d="M376 235 L398 235" fill="none" stroke="#333333" stroke-width="3" marker-end="url(#b3f2-arrow)"/>
+  <path d="M562 235 L584 235" fill="none" stroke="#333333" stroke-width="3" marker-end="url(#b3f2-arrow)"/>
+  <path d="M748 235 L770 235" fill="none" stroke="#333333" stroke-width="3" marker-end="url(#b3f2-arrow)"/>
+
+  <!-- Drop-off routes -->
+  <path d="M294 300 L294 340" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#b3f2-arrow)"/>
+  <text x="302" y="325" font-size="14" fill="#111111">fails the first task</text>
+  <path d="M480 300 L480 340" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#b3f2-arrow)"/>
+  <text x="488" y="325" font-size="14" fill="#111111">finds the checking too slow</text>
+</svg>

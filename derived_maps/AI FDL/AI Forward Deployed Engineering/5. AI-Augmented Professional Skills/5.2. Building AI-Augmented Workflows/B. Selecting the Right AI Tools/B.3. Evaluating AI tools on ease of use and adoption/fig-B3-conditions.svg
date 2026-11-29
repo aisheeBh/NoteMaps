@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Conditions outside the tool that decide routine use</title>
+  <desc>A trial begins and leads to routine use. Peer use, training on one standard task, named support, compatible access and a policy that allows the tool people need all lead to routine use. Compatible access and policy also lead by dashed links to drop-off, where the trial ends unused.</desc>
+  <defs>
+    <marker id="b3f4-arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Left column: enablers (key) -->
+  <rect x="40" y="80" width="280" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="180" y="123" font-size="14" font-weight="bold" fill="#111111" text-anchor="middle">Peer use</text>
+  <text x="180" y="142" font-size="14" fill="#111111" text-anchor="middle">respected colleagues show the task</text>
+
+  <rect x="40" y="200" width="280" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="180" y="243" font-size="14" font-weight="bold" fill="#111111" text-anchor="middle">Training</text>
+  <text x="180" y="262" font-size="14" fill="#111111" text-anchor="middle">on one standard task</text>
+
+  <rect x="40" y="320" width="280" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="180" y="363" font-size="14" font-weight="bold" fill="#111111" text-anchor="middle">Named support</text>
+  <text x="180" y="382" font-size="14" fill="#111111" text-anchor="middle">answers within a day</text>
+
+  <!-- Centre: routine use (good) -->
+  <rect x="370" y="195" width="230" height="100" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="485" y="228" font-size="14" font-weight="bold" fill="#111111" text-anchor="middle">Routine use</text>
+  <text x="485" y="248" font-size="14" fill="#111111" text-anchor="middle">the usual work is</text>
+  <text x="485" y="268" font-size="14" fill="#111111" text-anchor="middle">done in the tool</text>
+
+  <!-- Start: a trial begins (core) -->
+  <rect x="370" y="390" width="230" height="50" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="485" y="420" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">A trial begins</text>
+
+  <!-- Right column: compatible access and policy (detail), with drop-off in the middle -->
+  <rect x="650" y="80" width="270" height="90" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="785" y="123" font-size="14" font-weight="bold" fill="#111111" text-anchor="middle">Compatible access</text>
+  <text x="785" y="142" font-size="14" fill="#111111" text-anchor="middle">no extra logins or copying</text>
+
+  <rect x="650" y="200" width="270" height="90" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="785" y="243" font-size="14" font-weight="bold" fill="#111111" text-anchor="middle">Drop-off</text>
+  <text x="785" y="262" font-size="14" fill="#111111" text-anchor="middle">the trial ends unused</text>
+
+  <rect x="650" y="320" width="270" height="90" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="785" y="363" font-size="14" font-weight="bold" fill="#111111" text-anchor="middle">Policy that allows</text>
+  <text x="785" y="382" font-size="14" fill="#111111" text-anchor="middle">the tool people need</text>
+
+  <!-- Enablers to routine use (plain arrows) -->
+  <path d="M320 125 L370 215" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#b3f4-arrow)"/>
+  <path d="M320 245 L370 245" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#b3f4-arrow)"/>
+  <path d="M320 365 L370 275" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#b3f4-arrow)"/>
+  <path d="M650 140 L600 215" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#b3f4-arrow)"/>
+  <path d="M650 365 L600 270" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#b3f4-arrow)"/>
+
+  <!-- Main path: trial begins to routine use (solid, thick) -->
+  <path d="M485 390 L485 297" fill="none" stroke="#333333" stroke-width="3" marker-end="url(#b3f4-arrow)"/>
+
+  <!-- Influence towards drop-off (dashed) -->
+  <path d="M785 170 L785 198" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="6 5" marker-end="url(#b3f4-arrow)"/>
+  <path d="M785 320 L785 292" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="6 5" marker-end="url(#b3f4-arrow)"/>
+</svg>

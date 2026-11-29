@@ -43,35 +43,7 @@ Stakeholders describe their experience in three different ways, and only one of 
 
 **Figure 1.** Following a complaint from the symptom that is felt to the cause that can be changed.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    SY["Symptom<br/>approvals take forever"]
-    W1["What does the person<br/>do or wait for next?"]
-    W2["What is that waiting for?"]
-    CA["Cause<br/>a rule, system, skill<br/>or missing information"]
-    OB["Observed in several<br/>typical cases"]
-    PP["Pain point<br/>confirmed and rated"]
-    WI["Wish<br/>a tool to approve faster"]
-
-    SY ==> W1 ==> W2 ==> CA ==> OB ==> PP
-    WI -.-> W2
-    WI -. "test before adopting" .-> OB
-
-    class SY detail
-    class W1,W2 key
-    class CA core
-    class OB accent
-    class PP good
-    class WI caution
-```
+![Figure 1. Following a complaint from the symptom that is felt to the cause that can be changed.](fig-A7-symptom-to-cause.svg)
 
 ---
 
@@ -102,38 +74,7 @@ For a workflow, stakeholders usually fall into several overlapping groups.
 
 **Figure 2.** The groups who should be considered when a workflow's pain points are gathered.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    W["The workflow<br/>and its outcomes"]
-    D["Doers<br/>carry out the steps"]
-    C["Checkers and approvers<br/>review and sign off"]
-    R["Receivers<br/>use the output"]
-    M["Managers and sponsors<br/>set targets and fund change"]
-    S["Specialists<br/>security, legal, quality, IT"]
-    E["External parties<br/>clients, suppliers, regulators"]
-    SI["Silent stakeholders<br/>little voice in design"]
-
-    D ==> W
-    W ==> R
-    C -.-> W
-    M -.-> W
-    S -.-> W
-    E -.-> W
-    SI -.-> W
-
-    class W core
-    class D,C,R key
-    class M,S detail
-    class E accent
-    class SI caution
-```
+![Figure 2. The groups who should be considered when a workflow's pain points are gathered.](fig-A7-stakeholder-groups.svg)
 
 ### Who is easiest to forget
 
@@ -198,25 +139,7 @@ No single method gives a complete picture. Each one trades breadth against depth
 
 **Figure 3.** Choosing methods by the breadth of people reached and the depth of insight they give (schematic placement).
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-quadrantChart
-    title Gathering methods by breadth and depth
-    x-axis Shallow insight --> Deep insight
-    y-axis Few people --> Many people
-    quadrant-1 Broad and deep
-    quadrant-2 Broad but shallow
-    quadrant-3 Narrow and shallow
-    quadrant-4 Narrow but deep
-    Surveys: [0.22, 0.88]
-    Process data: [0.40, 0.78]
-    Workshops: [0.52, 0.62]
-    Structured interviews: [0.45, 0.42]
-    Semi-structured interviews: [0.66, 0.35]
-    Contextual inquiry: [0.86, 0.30]
-    Shadowing: [0.80, 0.14]
-    Log and diary studies: [0.62, 0.52]
-```
+![Figure 3. Choosing methods by the breadth of people reached and the depth of insight they give (schematic placement).](fig-A7-gathering-methods.svg)
 
 ---
 
@@ -270,29 +193,7 @@ A useful statement has five parts. Each one can be checked.
 
 **Figure 4.** From raw observations to rated pain points.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    C1["1. Capture<br/>observations with source"]
-    C2["2. Cluster<br/>similar observations"]
-    C3["3. Name<br/>who, when, what, effect"]
-    C4["4. Rate<br/>frequency, severity, reach, cost"]
-    C5["5. Test<br/>against data and a second observer"]
-    C6["6. Retain<br/>rare but severe pains"]
-
-    C1 ==> C2 ==> C3 ==> C4 ==> C5 ==> C6
-
-    class C1,C2 detail
-    class C3,C4 key
-    class C5 accent
-    class C6 good
-```
+![Figure 4. From raw observations to rated pain points.](fig-A7-pain-point-pipeline.svg)
 
 ---
 
@@ -311,29 +212,7 @@ flowchart LR
 
 **Figure 5.** The cycle of contextual inquiry: observe, interpret with a team, confirm with others, then revise.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    O["OBSERVE<br/>watch real work in progress<br/>and ask about what happens"]
-    I["INTERPRET<br/>team retells the observation<br/>and records individual insights"]
-    CF["CONFIRM<br/>check the reading with other<br/>people and with process data"]
-    RV["REVISE<br/>change the working model<br/>and the pain-point statement"]
-    G["Shared understanding<br/>of the work"]
-
-    O ==> I ==> CF ==> RV
-    RV -.-> O
-    RV ==> G
-
-    class O,I key
-    class CF muted
-    class RV core
-    class G good
-```
+![Figure 5. The cycle of contextual inquiry: observe, interpret with a team, confirm with others, then revise.](fig-A7-contextual-inquiry-cycle.svg)
 
 ---
 

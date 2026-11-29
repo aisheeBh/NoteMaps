@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The internal structure of one augmented step</title>
+  <desc>Flow of one augmented step. Inputs with known origin lead to the context pack and instruction, then to AI generation. A checkpoint asks whether the output matches the source. If no, the output is corrected by hand or re-instructed and returns to AI generation. If yes, the person decides to accept, edit or reject, and the output and record of who checked what is kept.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Row 1: inputs, context, generation -->
+  <rect x="30" y="95" width="200" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="130" y="125" font-size="15" text-anchor="middle" fill="#111111">Inputs</text>
+  <text x="130" y="145" font-size="15" text-anchor="middle" fill="#111111">source material</text>
+  <text x="130" y="165" font-size="15" text-anchor="middle" fill="#111111">with known origin</text>
+
+  <rect x="280" y="95" width="200" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="380" y="125" font-size="15" text-anchor="middle" fill="#111111">Context pack and</text>
+  <text x="380" y="145" font-size="15" text-anchor="middle" fill="#111111">instruction:</text>
+  <text x="380" y="165" font-size="15" text-anchor="middle" fill="#111111">goal, audience, format</text>
+
+  <rect x="530" y="95" width="200" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="630" y="135" font-size="15" text-anchor="middle" fill="#111111">AI generation:</text>
+  <text x="630" y="155" font-size="15" text-anchor="middle" fill="#111111">draft, analysis or label</text>
+
+  <line x1="230" y1="140" x2="280" y2="140" stroke="#333333" stroke-width="4" marker-end="url(#arrow)"/>
+  <line x1="480" y1="140" x2="530" y2="140" stroke="#333333" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <!-- Checkpoint -->
+  <line x1="630" y1="185" x2="630" y2="233" stroke="#333333" stroke-width="4" marker-end="url(#arrow)"/>
+  <polygon points="630,235 740,300 630,365 520,300" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="630" y="295" font-size="15" text-anchor="middle" fill="#111111">Checkpoint</text>
+  <text x="630" y="315" font-size="15" text-anchor="middle" fill="#111111">matches the source?</text>
+
+  <!-- No branch: correction -->
+  <line x1="740" y1="300" x2="780" y2="300" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="760" y="290" font-size="15" text-anchor="middle" fill="#111111">no</text>
+  <rect x="780" y="265" width="150" height="70" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="855" y="295" font-size="15" text-anchor="middle" fill="#111111">Correct by hand</text>
+  <text x="855" y="315" font-size="15" text-anchor="middle" fill="#111111">or re-instruct</text>
+  <path d="M855 265 V140 H734" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+
+  <!-- Yes branch: person decides -->
+  <line x1="630" y1="365" x2="630" y2="408" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="646" y="392" font-size="15" text-anchor="start" fill="#111111">yes</text>
+
+  <rect x="530" y="410" width="200" height="70" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="630" y="440" font-size="15" text-anchor="middle" fill="#FFFFFF">Person decides</text>
+  <text x="630" y="460" font-size="15" text-anchor="middle" fill="#FFFFFF">accept, edit or reject</text>
+
+  <line x1="530" y1="445" x2="484" y2="445" stroke="#333333" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <rect x="280" y="410" width="200" height="70" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="380" y="440" font-size="15" text-anchor="middle" fill="#111111">Output and record</text>
+  <text x="380" y="460" font-size="15" text-anchor="middle" fill="#111111">who checked what</text>
+</svg>

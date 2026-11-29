@@ -95,43 +95,7 @@ Where a job has genuine stages, it may need more than one request; that is a sep
 
 **Figure 1.** Choosing a bound by asking what the reader will check.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    T["Draft a request<br/>for one task"]
-    Q1{"Can one reviewer check<br/>the whole output in one pass?"}
-    Q2{"Is the output a set<br/>of separate items?"}
-    Q3{"Is the length the main<br/>thing the reader checks?"}
-    I["Bound the count of items<br/>and the detail of each"]
-    W["Bound the words, sentences<br/>or paragraphs"]
-    C["Bound the coverage<br/>and the time range"]
-    S["Split the request<br/>into separate tasks"]
-    D["Bounded request"]
-
-    T ==> Q1
-    Q1 -- "no" --> S
-    S -.-> T
-    Q1 -- "yes" --> Q2
-    Q2 -- "yes" --> I
-    Q2 -- "no" --> Q3
-    Q3 -- "yes" --> W
-    Q3 -- "no" --> C
-    I ==> D
-    W ==> D
-    C ==> D
-
-    class T core
-    class Q1,Q2,Q3 key
-    class I,W,C detail
-    class S caution
-    class D good
-```
+![Figure 1. Choosing a bound by asking what the reader will check](fig-B6-bound-choice.svg)
 
 ---
 
@@ -203,22 +167,7 @@ flowchart TD
 
 **Figure 3.** Length compliance as a check on the output, after the request has been sent.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-sequenceDiagram
-    participant A as Author
-    participant M as Model
-    participant C as Checker
-    A->>M: Prompt with scope and limits
-    M-->>A: Output
-    A->>C: Count items, words and time range
-    alt Within every bound
-        C-->>A: Accept the output
-    else Outside a bound
-        C-->>A: Report the specific failure
-        A->>M: Revised prompt naming that failure
-    end
-```
+![Figure 3. Length compliance as a check on the output, after the request has been sent](fig-B6-count-check.svg)
 
 ### Length bias and the pull toward long answers
 
@@ -289,16 +238,7 @@ sequenceDiagram
 
 **Figure 5.** The loop of drafting, counting and revising a bounded prompt.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-stateDiagram-v2
-    [*] --> Drafted
-    Drafted --> Counted : count items, words and dates
-    Counted --> Accepted : every bound met
-    Counted --> Revised : a bound is missed
-    Revised --> Drafted : change one bound only
-    Accepted --> [*]
-```
+![Figure 5. The loop of drafting, counting and revising a bounded prompt](fig-B6-draft-loop.svg)
 
 ### Common mistakes
 

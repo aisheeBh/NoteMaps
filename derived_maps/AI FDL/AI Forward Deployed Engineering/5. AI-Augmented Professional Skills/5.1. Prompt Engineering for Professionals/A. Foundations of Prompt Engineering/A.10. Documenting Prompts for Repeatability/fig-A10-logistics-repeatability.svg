@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <title>Steps taken to restore repeatability in the logistics case</title>
+  <desc>Flowchart. Summaries change with no known cause, so the text is recovered as version 1 and the old test set is re-run on the current model. If the results differ from the original run, the new rule is added and the change recorded; if not, the full record is written and an owner assigned. The record leads to a monthly re-test on a fixed set of past weeks.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+
+  <!-- connectors -->
+  <line x1="190" y1="170" x2="243" y2="170" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="410" y1="170" x2="463" y2="170" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="640" y1="170" x2="698" y2="170" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="880" y1="230" x2="880" y2="298" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="890" y="268" font-size="14" fill="#111111">yes</text>
+  <path d="M740 230 L740 262 L552.5 262 L552.5 298" fill="none" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="748" y="252" font-size="14" fill="#111111">no</text>
+  <line x1="700" y1="340" x2="642" y2="340" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="465" y1="340" x2="412" y2="340" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- row 1 -->
+  <rect x="25" y="125" width="165" height="90" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="107.5" y="165" text-anchor="middle" font-size="16" fill="#111111">Summaries change</text>
+  <text x="107.5" y="185" text-anchor="middle" font-size="16" fill="#111111">with no known cause</text>
+
+  <rect x="245" y="125" width="165" height="90" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="327.5" y="165" text-anchor="middle" font-size="16" fill="#111111">Recover text as</text>
+  <text x="327.5" y="185" text-anchor="middle" font-size="16" fill="#111111">version 1</text>
+
+  <rect x="465" y="125" width="175" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="552.5" y="154" text-anchor="middle" font-size="16" fill="#111111">Re-run the old test</text>
+  <text x="552.5" y="174" text-anchor="middle" font-size="16" fill="#111111">set on the current</text>
+  <text x="552.5" y="194" text-anchor="middle" font-size="16" fill="#111111">model</text>
+
+  <polygon points="725,110 910,110 935,170 910,230 725,230 700,170" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="817.5" y="165" text-anchor="middle" font-size="16" fill="#111111">Do the results differ</text>
+  <text x="817.5" y="185" text-anchor="middle" font-size="16" fill="#111111">from the original run?</text>
+
+  <!-- row 2 -->
+  <rect x="245" y="300" width="165" height="80" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="327.5" y="324" text-anchor="middle" font-size="16" fill="#111111">Monthly re-test on</text>
+  <text x="327.5" y="344" text-anchor="middle" font-size="16" fill="#111111">a fixed set of</text>
+  <text x="327.5" y="364" text-anchor="middle" font-size="16" fill="#111111">past weeks</text>
+
+  <rect x="465" y="300" width="175" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="552.5" y="335" text-anchor="middle" font-size="16" fill="#111111">Write the full record</text>
+  <text x="552.5" y="355" text-anchor="middle" font-size="16" fill="#111111">and assign an owner</text>
+
+  <rect x="700" y="300" width="235" height="80" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="817.5" y="335" text-anchor="middle" font-size="16" fill="#111111">Add the new rule</text>
+  <text x="817.5" y="355" text-anchor="middle" font-size="16" fill="#111111">and record the change</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Pilot conditions compared with full rollout conditions</title>
+  <desc>Pilot conditions are a motivated, selected team, close attention from the project, and bounded scope with clean data. Full rollout conditions are a whole workforce including sceptics, routine attention with competing priorities, legacy systems with mixed data and other teams, and a permanent owner with budget. Dashed links show how each pilot condition meets a different rollout condition.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <rect x="40" y="70" width="300" height="400" fill="#FAFAFA" stroke="#555555" stroke-width="1.5"/>
+  <text x="60" y="100" font-size="16" font-weight="bold" fill="#111111">Pilot conditions</text>
+  <rect x="460" y="70" width="460" height="400" fill="#FAFAFA" stroke="#555555" stroke-width="1.5"/>
+  <text x="480" y="100" font-size="16" font-weight="bold" fill="#111111">Full rollout conditions</text>
+
+  <g fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arrow)">
+    <line x1="310" y1="155" x2="580" y2="155"/>
+    <line x1="310" y1="260" x2="580" y2="260"/>
+    <line x1="310" y1="375" x2="580" y2="345"/>
+    <line x1="310" y1="375" x2="580" y2="430"/>
+  </g>
+
+  <rect x="70" y="130" width="240" height="50" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="190" y="160" text-anchor="middle" font-size="15" fill="#111111">Motivated, selected team</text>
+
+  <rect x="70" y="235" width="240" height="50" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="190" y="255" text-anchor="middle" font-size="15" fill="#111111">Close attention</text>
+  <text x="190" y="275" text-anchor="middle" font-size="15" fill="#111111">from the project</text>
+
+  <rect x="70" y="350" width="240" height="50" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="190" y="370" text-anchor="middle" font-size="15" fill="#111111">Bounded scope</text>
+  <text x="190" y="390" text-anchor="middle" font-size="15" fill="#111111">and clean data</text>
+
+  <rect x="580" y="130" width="300" height="50" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="730" y="160" text-anchor="middle" font-size="15" fill="#111111">Whole workforce, including sceptics</text>
+
+  <rect x="580" y="232" width="300" height="56" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="730" y="255" text-anchor="middle" font-size="15" fill="#111111">Routine attention</text>
+  <text x="730" y="275" text-anchor="middle" font-size="15" fill="#111111">and competing priorities</text>
+
+  <rect x="580" y="317" width="300" height="56" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="730" y="340" text-anchor="middle" font-size="15" fill="#111111">Legacy systems, mixed data,</text>
+  <text x="730" y="360" text-anchor="middle" font-size="15" fill="#111111">other teams</text>
+
+  <rect x="580" y="402" width="300" height="56" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="730" y="425" text-anchor="middle" font-size="15" fill="#111111">Permanent owner</text>
+  <text x="730" y="445" text-anchor="middle" font-size="15" fill="#111111">and budget needed</text>
+</svg>

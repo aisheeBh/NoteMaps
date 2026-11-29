@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Documented, performed and unlogged paths in one workflow</title>
+  <desc>A request is received, then completeness is checked in the case system. A standard case is processed and its decision recorded in the case system. If documents are missing, the case is chased by phone or email and then processed. If a fraud signal appears, the case is flagged to a specialist by phone; that off-system call is not logged, so the decision is still recorded in the case system without it.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Request -->
+  <rect x="20" y="220" width="150" height="60" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="95" y="256" text-anchor="middle" font-size="15" fill="#FFFFFF">Request received</text>
+  <line x1="170" y1="250" x2="208" y2="250" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+
+  <!-- Completeness check -->
+  <rect x="210" y="210" width="150" height="80" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="285" y="245" text-anchor="middle" font-size="15" fill="#111111">Check completeness</text>
+  <text x="285" y="267" text-anchor="middle" font-size="15" fill="#111111">in case system</text>
+
+  <!-- Standard path -->
+  <line x1="330" y1="210" x2="458" y2="155" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <rect x="460" y="120" width="190" height="60" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="555" y="156" text-anchor="middle" font-size="15" fill="#111111">Process standard case</text>
+  <line x1="650" y1="150" x2="843" y2="218" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+
+  <!-- Missing documents path -->
+  <line x1="360" y1="250" x2="458" y2="250" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="410" y="228" text-anchor="middle" font-size="15" fill="#111111">documents</text>
+  <text x="410" y="246" text-anchor="middle" font-size="15" fill="#111111">missing</text>
+  <rect x="460" y="220" width="190" height="60" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="555" y="245" text-anchor="middle" font-size="15" fill="#111111">Chase missing document</text>
+  <text x="555" y="267" text-anchor="middle" font-size="15" fill="#111111">by phone or email</text>
+  <line x1="555" y1="218" x2="555" y2="182" stroke="#222222" stroke-width="1.5" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+
+  <!-- Fraud path -->
+  <line x1="340" y1="290" x2="458" y2="378" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="395" y="345" text-anchor="end" font-size="15" fill="#111111">fraud signal</text>
+  <rect x="460" y="350" width="190" height="60" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="555" y="375" text-anchor="middle" font-size="15" fill="#111111">Flag suspicious case</text>
+  <text x="555" y="397" text-anchor="middle" font-size="15" fill="#111111">to specialist by phone</text>
+  <line x1="650" y1="380" x2="842" y2="282" stroke="#222222" stroke-width="1.5" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+  <text x="790" y="372" text-anchor="middle" font-size="15" fill="#111111">off-system call,</text>
+  <text x="790" y="390" text-anchor="middle" font-size="15" fill="#111111">not logged</text>
+
+  <!-- Decision recorded -->
+  <rect x="760" y="220" width="170" height="60" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="845" y="245" text-anchor="middle" font-size="15" fill="#111111">Decision recorded</text>
+  <text x="845" y="267" text-anchor="middle" font-size="15" fill="#111111">in case system</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Four levels of daily work: day, activity, process and step</title>
+<desc>A vertical chain of four nested levels, from the whole day at the top to a single step at the bottom. Each level is a box with a short description, joined by thick arrows: Day leads to Activity, Activity leads to Process, Process leads to Step.</desc>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker>
+</defs>
+
+<!-- Day -->
+<rect x="270" y="55" width="420" height="76" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+<text x="480" y="87" text-anchor="middle" font-size="20" font-weight="bold" fill="#FFFFFF">Day</text>
+<text x="480" y="114" text-anchor="middle" font-size="16" fill="#FFFFFF">everything one person does</text>
+
+<line x1="480" y1="131" x2="480" y2="173" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+<!-- Activity -->
+<rect x="270" y="173" width="420" height="76" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="480" y="205" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">Activity</text>
+<text x="480" y="232" text-anchor="middle" font-size="16" fill="#111111">a block of related work</text>
+
+<line x1="480" y1="249" x2="480" y2="291" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+<!-- Process -->
+<rect x="270" y="291" width="420" height="76" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="480" y="323" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">Process</text>
+<text x="480" y="350" text-anchor="middle" font-size="16" fill="#111111">repeatable, with trigger and output</text>
+
+<line x1="480" y1="367" x2="480" y2="409" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+<!-- Step -->
+<rect x="270" y="409" width="420" height="76" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="480" y="441" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">Step</text>
+<text x="480" y="468" text-anchor="middle" font-size="16" fill="#111111">one action by one actor</text>
+</svg>

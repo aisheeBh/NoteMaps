@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Invoice approval chain with the proposed AI insertion point</title>
+  <desc>Supplier invoices are received, matched to the purchase order, checked against contract terms, approved by the budget holder and paid in a weekly run. Rejected invoices return from the budget holder step to the supplier and back to receipt. A proposed AI match with weekly sample check is inserted at the matching step.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <g fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)">
+    <line x1="180" y1="185" x2="220" y2="185"/>
+    <line x1="370" y1="185" x2="410" y2="185"/>
+    <line x1="560" y1="185" x2="600" y2="185"/>
+    <line x1="750" y1="185" x2="790" y2="185"/>
+  </g>
+  <g fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arrow)">
+    <line x1="295" y1="150" x2="295" y2="100"/>
+    <line x1="675" y1="220" x2="675" y2="290"/>
+    <path d="M600 325 H105 V220"/>
+  </g>
+  <text x="305" y="132" font-size="14" fill="#111111">AI insertion point</text>
+
+  <rect x="190" y="40" width="210" height="60" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="295" y="65" text-anchor="middle" font-size="15" fill="#111111">AI match with</text>
+  <text x="295" y="85" text-anchor="middle" font-size="15" fill="#111111">weekly sample check</text>
+
+  <rect x="30" y="150" width="150" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="105" y="180" text-anchor="middle" font-size="15" fill="#111111">Receipt of</text>
+  <text x="105" y="200" text-anchor="middle" font-size="15" fill="#111111">supplier invoice</text>
+
+  <rect x="220" y="150" width="150" height="70" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="295" y="180" text-anchor="middle" font-size="15" fill="#FFFFFF">Matching to</text>
+  <text x="295" y="200" text-anchor="middle" font-size="15" fill="#FFFFFF">purchase order</text>
+
+  <rect x="410" y="150" width="150" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="485" y="180" text-anchor="middle" font-size="15" fill="#111111">Term checking</text>
+  <text x="485" y="200" text-anchor="middle" font-size="15" fill="#111111">against contract</text>
+
+  <rect x="600" y="150" width="150" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="675" y="180" text-anchor="middle" font-size="15" fill="#111111">Budget holder</text>
+  <text x="675" y="200" text-anchor="middle" font-size="15" fill="#111111">approval</text>
+
+  <rect x="790" y="150" width="150" height="70" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="865" y="180" text-anchor="middle" font-size="15" fill="#111111">Weekly payment</text>
+  <text x="865" y="200" text-anchor="middle" font-size="15" fill="#111111">run</text>
+
+  <rect x="600" y="290" width="150" height="70" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="675" y="320" text-anchor="middle" font-size="15" fill="#111111">Supplier: rejected</text>
+  <text x="675" y="340" text-anchor="middle" font-size="15" fill="#111111">invoices return</text>
+</svg>

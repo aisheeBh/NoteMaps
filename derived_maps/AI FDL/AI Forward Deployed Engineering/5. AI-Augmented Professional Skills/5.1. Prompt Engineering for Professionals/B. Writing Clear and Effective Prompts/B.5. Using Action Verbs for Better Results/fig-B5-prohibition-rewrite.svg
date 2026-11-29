@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Rewriting a prohibition as a positive, testable instruction</title>
+  <desc>A prohibition such as do not use jargon is turned into a statement of the wanted behaviour. If a boundary is essential for safety, law or policy, the permitted set of terms is stated. The result is a positive instruction ready to test.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Prohibition -->
+  <rect x="30" y="85" width="175" height="90" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="117.5" y="126" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Prohibition</text>
+  <text x="117.5" y="146" text-anchor="middle" font-size="15" fill="#111111">Do not use jargon</text>
+
+  <!-- Question: what should the reader do instead -->
+  <polygon points="365,75 480,130 365,185 250,130" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="365" y="126" text-anchor="middle" font-size="15" fill="#111111">What should the reader</text>
+  <text x="365" y="146" text-anchor="middle" font-size="15" fill="#111111">do instead?</text>
+
+  <!-- Wanted behaviour -->
+  <rect x="525" y="85" width="250" height="90" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="650" y="120" text-anchor="middle" font-size="15" fill="#111111">Name the wanted behaviour</text>
+  <text x="650" y="142" text-anchor="middle" font-size="15" fill="#111111">Explain each term in plain words</text>
+
+  <!-- Question: boundary essential -->
+  <polygon points="650,270 800,330 650,390 500,330" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="650" y="326" text-anchor="middle" font-size="15" fill="#111111">Is a boundary essential</text>
+  <text x="650" y="346" text-anchor="middle" font-size="15" fill="#111111">for safety, law or policy?</text>
+
+  <!-- Permitted set (yes branch) -->
+  <rect x="120" y="300" width="270" height="60" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="255" y="326" text-anchor="middle" font-size="15" fill="#111111">State the permitted set</text>
+  <text x="255" y="346" text-anchor="middle" font-size="15" fill="#111111">Use only the agreed terms</text>
+
+  <!-- Positive instruction -->
+  <rect x="500" y="440" width="300" height="60" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="650" y="466" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Positive instruction</text>
+  <text x="650" y="486" text-anchor="middle" font-size="15" fill="#111111">ready to test</text>
+
+  <!-- Main path -->
+  <line x1="205" y1="130" x2="250" y2="130" stroke="#222222" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="480" y1="130" x2="525" y2="130" stroke="#222222" stroke-width="2.5" marker-end="url(#arr)"/>
+  <path d="M255 360 V470 H500" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <!-- Link to the boundary question -->
+  <line x1="650" y1="175" x2="650" y2="270" stroke="#222222" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Yes and no branches from the boundary question -->
+  <line x1="500" y1="330" x2="390" y2="330" stroke="#222222" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="445" y="320" text-anchor="middle" font-size="14" fill="#111111">yes</text>
+  <line x1="650" y1="390" x2="650" y2="440" stroke="#222222" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="664" y="420" font-size="14" fill="#111111">no</text>
+</svg>

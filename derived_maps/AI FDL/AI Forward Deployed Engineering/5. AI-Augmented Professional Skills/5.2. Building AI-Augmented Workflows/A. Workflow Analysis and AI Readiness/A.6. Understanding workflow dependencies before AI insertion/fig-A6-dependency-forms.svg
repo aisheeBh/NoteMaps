@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Three forms of dependency that AI insertion can disturb</title>
+  <desc>Three panels. Pooled: a shared customer database is used by Analyst A and Analyst B. Sequential: a draft passes to review and then to approval in a hand-off chain. Reciprocal: a designer and an engineer pass work to each other, with feedback returning from engineer to designer.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <rect x="40" y="56" width="880" height="140" fill="#FAFAFA" stroke="#555555" stroke-width="1.5"/>
+  <text x="60" y="82" font-size="16" font-weight="bold" fill="#111111">Pooled: shared resource</text>
+  <line x1="250" y1="130" x2="430" y2="108" fill="none" stroke="#222222" stroke-width="2"/>
+  <line x1="250" y1="130" x2="430" y2="172" fill="none" stroke="#222222" stroke-width="2"/>
+  <rect x="60" y="100" width="190" height="60" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="155" y="125" text-anchor="middle" font-size="15" fill="#111111">Shared customer</text>
+  <text x="155" y="145" text-anchor="middle" font-size="15" fill="#111111">database</text>
+  <rect x="430" y="88" width="170" height="40" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="515" y="113" text-anchor="middle" font-size="15" fill="#111111">Analyst A</text>
+  <rect x="430" y="152" width="170" height="40" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="515" y="177" text-anchor="middle" font-size="15" fill="#111111">Analyst B</text>
+
+  <rect x="40" y="212" width="880" height="140" fill="#FAFAFA" stroke="#555555" stroke-width="1.5"/>
+  <text x="60" y="238" font-size="16" font-weight="bold" fill="#111111">Sequential: hand-off chain</text>
+  <g fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)">
+    <line x1="280" y1="300" x2="380" y2="300"/>
+    <line x1="580" y1="300" x2="680" y2="300"/>
+  </g>
+  <rect x="80" y="270" width="200" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="180" y="305" text-anchor="middle" font-size="15" fill="#111111">Draft</text>
+  <rect x="380" y="270" width="200" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="305" text-anchor="middle" font-size="15" fill="#111111">Review</text>
+  <rect x="680" y="270" width="200" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="780" y="305" text-anchor="middle" font-size="15" fill="#111111">Approve</text>
+
+  <rect x="40" y="368" width="880" height="140" fill="#FAFAFA" stroke="#555555" stroke-width="1.5"/>
+  <text x="60" y="394" font-size="16" font-weight="bold" fill="#111111">Reciprocal: back and forth</text>
+  <line x1="280" y1="444" x2="480" y2="444" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="480" y1="468" x2="280" y2="468" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+  <rect x="80" y="425" width="200" height="50" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="180" y="455" text-anchor="middle" font-size="15" fill="#111111">Designer</text>
+  <rect x="480" y="425" width="200" height="50" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="580" y="455" text-anchor="middle" font-size="15" fill="#111111">Engineer</text>
+</svg>

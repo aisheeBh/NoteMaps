@@ -66,33 +66,7 @@ Almost every AI workflow tool is assembled from the same few parts. Knowing the 
 
 **Figure 1.** Six categories of AI workflow tool, from the underlying model to profession-specific products.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    M["Foundation models<br/>trained on broad data"]
-    A["General-purpose assistants<br/>open-ended conversation"]
-    E["Embedded assistants<br/>inside existing software"]
-    W["Workflow automation<br/>connects apps and triggers steps"]
-    G["Agentic tools<br/>plan and act over several steps"]
-    V["Vertical tools<br/>built for one profession"]
-    M ==> A
-    M ==> E
-    M ==> W
-    M ==> G
-    W -- "can call" --> G
-    E -.-> V
-    A -.-> V
-    class M core
-    class A,E,W key
-    class G caution
-    class V accent
-```
+![Figure 1. Six categories of AI workflow tool, from the underlying model to profession-specific products.](fig-B1-landscape-categories.svg)
 
 ### A comparison of categories
 
@@ -122,38 +96,7 @@ Placement is a short procedure. It can be done in an hour for a single tool and 
 
 **Figure 2.** A placement procedure that sorts a tool by what it touches and whether a person approves its actions.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    S["Name the work in one sentence"]
-    Q1{"Does the output only<br/>go to a person to read?"}
-    Q2{"Does a person approve<br/>each action?"}
-    Q3{"Does it write to other<br/>systems or send messages?"}
-    A1["Assistant category<br/>review the text before use"]
-    A2["Assisted automation<br/>log every action"]
-    A3["Autonomous category<br/>restrict permissions and monitor"]
-    R["Record the model, hosting<br/>and data path with a date"]
-    S --> Q1
-    Q1 -- "yes" --> A1
-    Q1 -- "no" --> Q2
-    Q2 -- "yes" --> A2
-    Q2 -- "no" --> Q3
-    Q3 -- "yes" --> A3
-    A1 --> R
-    A2 --> R
-    A3 --> R
-    class S key
-    class A1 good
-    class A2 key
-    class A3 caution
-    class R core
-```
+![Figure 2. A placement procedure that sorts a tool by what it touches and whether a person approves its actions.](fig-B1-placement-procedure.svg)
 
 ---
 
@@ -197,33 +140,7 @@ Tools are not chosen in a vacuum. A landscape is shaped by how many people alrea
 
 **Figure 3.** The audit sequence in the illustrative case, from the official inventory to a shorter approved list.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    I["Official inventory<br/>four tools listed"]
-    S["Staff survey<br/>seventeen tools found"]
-    M["Classify each tool<br/>placement questions"]
-    D["Remove duplicates<br/>six tools doing one job"]
-    P["Suspend unapproved<br/>connections and permissions"]
-    A["Approved list<br/>six tools with dated records"]
-    I ==> S
-    S ==> M
-    M ==> D
-    D ==> P
-    P ==> A
-    class I detail
-    class S key
-    class M key
-    class D key
-    class P caution
-    class A good
-```
+![Figure 3. The audit sequence in the illustrative case, from the official inventory to a shorter approved list.](fig-B1-audit-case-sequence.svg)
 
 ---
 
@@ -259,37 +176,7 @@ Experienced evaluators treat a category as a set of design decisions rather than
 
 **Figure 4.** A landscape audit as a repeating loop, comparing what was bought with what people actually use.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    P["Purchasing records<br/>what was bought"]
-    O["Observed use<br/>what people actually open"]
-    C["Categorise each tool<br/>using the placement questions"]
-    G["Assign an owner<br/>and a data path"]
-    D{"Is there a gap between<br/>records and use?"}
-    X["Bring unsanctioned use<br/>into review"]
-    K["Keep a dated record<br/>and repeat each quarter"]
-    P --> O
-    O --> C
-    C --> G
-    G --> D
-    D -- "yes" --> X
-    D -- "no" --> K
-    X --> K
-    class P,O key
-    class C detail
-    class G core
-    class D accent
-    class X caution
-    class K good
-```
+![Figure 4. A landscape audit as a repeating loop, comparing what was bought with what people actually use.](fig-B1-audit-loop.svg)
 
 ---
 
@@ -311,40 +198,7 @@ Once a category is chosen, an organisation still decides how the capability reac
 
 **Figure 5.** Choosing a route for a capability: buy, configure or build, depending on data path and control.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    S["A capability is needed"]
-    Q1{"Does the work touch data<br/>that must stay on a controlled path?"}
-    Q2{"Does a standard product<br/>cover the step?"}
-    Q3{"Can settings and permissions<br/>meet the requirement?"}
-    B1["Buy a finished tool<br/>review the data terms"]
-    C1["Configure an existing product<br/>log every change"]
-    BD["Build on a model interface<br/>own the evaluation and upkeep"]
-    R["Record the decision, the data path<br/>and the named review owner"]
-    S --> Q1
-    Q1 -- "no" --> Q2
-    Q1 -- "yes" --> Q3
-    Q2 -- "yes" --> B1
-    Q2 -- "no" --> Q3
-    Q3 -- "yes" --> C1
-    Q3 -- "no" --> BD
-    B1 --> R
-    C1 --> R
-    BD --> R
-    class S core
-    class Q1,Q2,Q3 key
-    class B1 good
-    class C1 detail
-    class BD accent
-    class R core
-```
+![Figure 5. Choosing a route for a capability: buy, configure or build, depending on data path and control.](fig-B1-buy-configure-build.svg)
 
 > **Watch out:** building is not automatically cheaper than buying. The cost of evaluating and maintaining a bespoke workflow over time is frequently underestimated, because the model and its surrounding services keep changing.
 

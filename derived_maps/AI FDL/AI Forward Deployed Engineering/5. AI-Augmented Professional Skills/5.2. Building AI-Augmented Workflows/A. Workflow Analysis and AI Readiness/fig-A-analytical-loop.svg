@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The analytical loop from observation to a revised picture of the work</title>
+  <desc>Eight steps around a loop. Observe the work, record a dated baseline, trace dependencies and loops, judge complexity and cascade risk, assess readiness gate by gate, choose and test one candidate change, measure against the baseline, and revise the picture of the work. Measuring returns by a dashed arrow to observation on the outside of the loop, and revising returns by a dashed arrow to the baseline step.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Row 1 -->
+  <rect x="100" y="80" width="220" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="210" y="114" text-anchor="middle" font-size="14" fill="#111111">Observe the work</text>
+  <text x="210" y="134" text-anchor="middle" font-size="14" fill="#111111">as it is done</text>
+
+  <rect x="370" y="80" width="220" height="80" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="125" text-anchor="middle" font-size="14" fill="#FFFFFF">Record a dated baseline</text>
+
+  <rect x="640" y="80" width="220" height="80" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="750" y="114" text-anchor="middle" font-size="14" fill="#111111">Trace dependencies</text>
+  <text x="750" y="134" text-anchor="middle" font-size="14" fill="#111111">and loops</text>
+
+  <!-- Row 2 (right column and left column) -->
+  <rect x="640" y="230" width="220" height="80" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="750" y="264" text-anchor="middle" font-size="14" fill="#111111">Judge complexity</text>
+  <text x="750" y="284" text-anchor="middle" font-size="14" fill="#111111">and cascade risk</text>
+
+  <rect x="100" y="230" width="220" height="80" rx="6" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="210" y="264" text-anchor="middle" font-size="14" fill="#222222">Revise the picture</text>
+  <text x="210" y="284" text-anchor="middle" font-size="14" fill="#222222">of the work</text>
+
+  <!-- Row 3 -->
+  <rect x="640" y="380" width="220" height="80" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="750" y="414" text-anchor="middle" font-size="14" fill="#111111">Assess readiness,</text>
+  <text x="750" y="434" text-anchor="middle" font-size="14" fill="#111111">gate by gate</text>
+
+  <rect x="370" y="380" width="220" height="80" rx="30" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="480" y="414" text-anchor="middle" font-size="14" fill="#111111">Choose and test one</text>
+  <text x="480" y="434" text-anchor="middle" font-size="14" fill="#111111">candidate change</text>
+
+  <rect x="100" y="380" width="220" height="80" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="210" y="414" text-anchor="middle" font-size="14" fill="#111111">Measure against</text>
+  <text x="210" y="434" text-anchor="middle" font-size="14" fill="#111111">the baseline</text>
+
+  <!-- Main path (solid) -->
+  <line x1="320" y1="120" x2="370" y2="120" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="590" y1="120" x2="640" y2="120" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="750" y1="160" x2="750" y2="230" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="750" y1="310" x2="750" y2="380" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="640" y1="420" x2="590" y2="420" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="370" y1="420" x2="320" y2="420" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="210" y1="380" x2="210" y2="310" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Feedback (dashed) -->
+  <path d="M320 270 H480 V160" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+  <text x="400" y="262" text-anchor="middle" font-size="14" fill="#111111">new baseline</text>
+  <path d="M100 420 H60 V120 H100" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+  <text x="50" y="270" text-anchor="middle" font-size="14" fill="#111111" transform="rotate(-90 50 270)">next observation</text>
+</svg>

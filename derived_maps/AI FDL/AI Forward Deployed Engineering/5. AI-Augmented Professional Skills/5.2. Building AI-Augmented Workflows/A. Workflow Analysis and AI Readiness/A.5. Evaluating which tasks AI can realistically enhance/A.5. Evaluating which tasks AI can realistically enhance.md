@@ -37,41 +37,7 @@ The same week, the same tool turns a messy set of meeting minutes into a clean a
 
 **Figure 1.** Deciding whether a task is a realistic candidate for AI enhancement.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    T["A single task, named precisely"]
-    Q1{"Are inputs and outputs<br/>clearly defined?"}
-    Q2{"Can the output be checked<br/>quickly and reliably?"}
-    Q3{"Is the cost of an error<br/>low or controllable?"}
-    Q4{"Does the right answer depend<br/>on tacit or local context?"}
-    G["Strong candidate:<br/>test on real cases"]
-    R["Candidate with a<br/>mandatory review step"]
-    H["Augment only:<br/>person keeps the judgement"]
-    X["Keep with the person;<br/>AI may gather background"]
-
-    T ==> Q1
-    Q1 == "yes" ==> Q2
-    Q1 -- "no" --> H
-    Q2 == "yes" ==> Q3
-    Q2 -- "no" --> R
-    Q3 == "yes" ==> Q4
-    Q3 -- "no" --> H
-    Q4 -- "no" --> G
-    Q4 -- "yes" --> X
-
-    class T core
-    class Q1,Q2,Q3,Q4 key
-    class G good
-    class R muted
-    class H,X caution
-```
+![Figure 1. Deciding whether a task is a realistic candidate for AI enhancement.](fig-A5-task-fit-decision.svg)
 
 ---
 
@@ -169,33 +135,7 @@ Each criterion below changes how far AI can be trusted with a task. They are not
 
 **Figure 2.** Exposure is the start of the assessment; enhancement depends on what happens after the work is produced.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    E["EXPOSURE<br/>the task could be<br/>performed or accelerated"]
-    O["Output produced<br/>quickly"]
-    C["CHECKING<br/>accuracy confirmed<br/>by a competent person"]
-    R["Rework<br/>errors corrected"]
-    N["ENHANCEMENT<br/>better outcome after<br/>checking and rework"]
-    W["Hidden cost:<br/>error passes unnoticed"]
-
-    E ==> O ==> C ==> N
-    C -- "errors found" --> R
-    R -.-> C
-    C -. "weak checks" .-> W
-
-    class E core
-    class O,C key
-    class N good
-    class R muted
-    class W caution
-```
+![Figure 2. Exposure is the start of the assessment; enhancement depends on what happens after the work is produced.](fig-A5-exposure-to-enhancement.svg)
 
 ### Evidence from controlled work
 
@@ -220,35 +160,7 @@ flowchart LR
 
 **Figure 3.** The jagged technological frontier: similar-looking tasks can fall on opposite sides of reliable performance.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    subgraph IN["Inside the frontier: reliable with AI"]
-        I1["Drafting a summary of<br/>provided material"]
-        I2["Structuring a known<br/>analytical method"]
-        I3["Outcome: more output,<br/>faster, higher quality"]
-    end
-    subgraph OUT["Outside the frontier: unreliable with AI"]
-        O1["Recommendation that needs<br/>a fact the model lacks"]
-        O2["Judgement that looks<br/>similar but is harder"]
-        O3["Outcome: faster but less<br/>accurate, plausible errors"]
-    end
-
-    I1 --> I2 --> I3
-    O1 --> O2 --> O3
-    I2 -. "same surface task type" .-> O2
-
-    class I1,I2 key
-    class I3 good
-    class O1,O2 detail
-    class O3 caution
-```
+![Figure 3. The jagged technological frontier: similar-looking tasks can fall on opposite sides of reliable performance.](fig-A5-jagged-frontier.svg)
 
 ---
 
@@ -266,34 +178,7 @@ flowchart TD
 
 **Figure 4.** Choosing between automation and augmentation for a single task.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    T["Task with a<br/>verified output test"]
-    A["AUTOMATION<br/>AI performs; person<br/>audits a sample"]
-    G["AUGMENTATION<br/>person decides; AI<br/>extends their work"]
-    RA["Risk: undetected<br/>error at scale"]
-    RG["Risk: overreliance<br/>and skill erosion"]
-    OK["Enhancement<br/>measured against<br/>unaided work"]
-
-    T ==> A
-    T ==> G
-    A -.-> RA
-    G -.-> RG
-    A ==> OK
-    G ==> OK
-
-    class T core
-    class A,G key
-    class OK good
-    class RA,RG caution
-```
+![Figure 4. Choosing between automation and augmentation for a single task.](fig-A5-automation-augmentation.svg)
 
 ### Comparison of two modes
 
@@ -330,22 +215,7 @@ A small team of finance staff wants to decide which of five tasks to test with A
 
 **Figure 5.** Placing the five tasks by value and ease of verification (schematic placement; illustrative).
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-quadrantChart
-    title Candidate tasks for a first AI trial
-    x-axis Hard to verify --> Easy to verify
-    y-axis Low value --> High value
-    quadrant-1 Test first
-    quadrant-2 Augment with review
-    quadrant-3 Leave with people
-    quadrant-4 Low priority
-    Bank statement conversion: [0.88, 0.62]
-    Expense claim classification: [0.82, 0.58]
-    Variance commentary draft: [0.48, 0.72]
-    Board forecast explanation: [0.18, 0.86]
-    Receivable write-off decision: [0.12, 0.30]
-```
+![Figure 5. Placing the five tasks by value and ease of verification (schematic placement; illustrative).](fig-A5-candidate-quadrant.svg)
 
 ---
 

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Where each mistake enters the work</title>
+  <desc>Four stages of a request, each marked as a point where a mistake can enter: before writing, with the material and context, with the instructions and constraints, and with the use of the output. Testing and review catch these mistakes before the output is used as good practice, which is specified, tested, checked and recorded.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+
+  <line x1="230" y1="110" x2="230" y2="136" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+  <line x1="230" y1="206" x2="230" y2="232" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+  <line x1="230" y1="302" x2="230" y2="328" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+
+  <line x1="420" y1="363" x2="580" y2="363" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arr)"/>
+  <text x="500" y="336" text-anchor="middle" font-size="14" fill="#111111">caught by testing</text>
+  <text x="500" y="352" text-anchor="middle" font-size="14" fill="#111111">and review</text>
+
+  <rect x="40" y="40" width="380" height="70" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="230" y="70" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Before writing</text>
+  <text x="230" y="92" text-anchor="middle" font-size="14" fill="#111111">no purpose, no finish line, undefined terms</text>
+
+  <rect x="40" y="136" width="380" height="70" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="230" y="166" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Material and context</text>
+  <text x="230" y="188" text-anchor="middle" font-size="14" fill="#111111">missing, overloaded or assumed</text>
+
+  <rect x="40" y="232" width="380" height="70" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="230" y="262" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Instructions and constraints</text>
+  <text x="230" y="284" text-anchor="middle" font-size="14" fill="#111111">contradictory, uncertain or without an exit</text>
+
+  <rect x="40" y="328" width="380" height="70" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="230" y="358" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Use of output</text>
+  <text x="230" y="380" text-anchor="middle" font-size="14" fill="#111111">fluency trusted, one run judged, format unusable</text>
+
+  <rect x="580" y="328" width="340" height="70" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="750" y="358" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Good practice</text>
+  <text x="750" y="380" text-anchor="middle" font-size="14" fill="#111111">specified, tested, checked, recorded</text>
+</svg>

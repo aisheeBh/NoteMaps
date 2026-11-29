@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <title>Import check added to the testing cycle for the finance team</title>
+  <desc>Flowchart. The prompt writes a field list, which is checked mechanically against the import format. If the check passes, the import succeeds on the twenty-invoice test set. If it fails, the failure is recorded with its supplier and layout, the field names, order and allowed values are written as a specification, and the prompt is revised and checked again.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+
+  <g transform="translate(0 -50)">
+  <!-- connectors -->
+  <line x1="240" y1="310" x2="298" y2="310" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="520" y1="310" x2="638" y2="310" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="538" y="298" font-size="14" fill="#111111">passes</text>
+  <line x1="410" y1="350" x2="410" y2="418" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="420" y="388" font-size="14" fill="#111111">fails</text>
+  <line x1="298" y1="460" x2="242" y2="460" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="135" y1="418" x2="135" y2="352" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- nodes -->
+  <rect x="30" y="270" width="210" height="80" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="135" y="315" text-anchor="middle" font-size="16" fill="#FFFFFF">Prompt writes field list</text>
+
+  <rect x="300" y="270" width="220" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="410" y="305" text-anchor="middle" font-size="16" fill="#111111">Mechanical check against</text>
+  <text x="410" y="325" text-anchor="middle" font-size="16" fill="#111111">the import format</text>
+
+  <rect x="640" y="270" width="260" height="80" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="770" y="305" text-anchor="middle" font-size="16" fill="#111111">Import succeeds on the</text>
+  <text x="770" y="325" text-anchor="middle" font-size="16" fill="#111111">twenty-invoice set</text>
+
+  <rect x="300" y="420" width="220" height="80" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="410" y="455" text-anchor="middle" font-size="16" fill="#111111">Failure recorded with</text>
+  <text x="410" y="475" text-anchor="middle" font-size="16" fill="#111111">supplier and layout</text>
+
+  <rect x="30" y="420" width="210" height="80" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="135" y="444" text-anchor="middle" font-size="16" fill="#111111">Field names, order and</text>
+  <text x="135" y="464" text-anchor="middle" font-size="16" fill="#111111">allowed values written</text>
+  <text x="135" y="484" text-anchor="middle" font-size="16" fill="#111111">as specification</text>
+  </g>
+</svg>

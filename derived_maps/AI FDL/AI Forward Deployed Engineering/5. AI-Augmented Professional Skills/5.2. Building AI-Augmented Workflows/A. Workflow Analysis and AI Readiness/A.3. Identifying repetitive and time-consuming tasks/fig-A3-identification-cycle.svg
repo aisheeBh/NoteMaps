@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Cycle that keeps an identification list current</title>
+<desc>A cycle of five stages. Log for two weeks with timestamps, then tally and rank by monthly hours, then check each top task against value, then change the process or support the task. The cycle continues through a dashed arrow to recalculate after each month, which feeds back into logging.</desc>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker>
+</defs>
+
+<!-- Top row -->
+<rect x="40" y="110" width="220" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="150" y="145" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Log for two weeks</text>
+<text x="150" y="170" text-anchor="middle" font-size="16" fill="#111111">with timestamps</text>
+
+<rect x="370" y="110" width="220" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="480" y="145" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Tally and rank</text>
+<text x="480" y="170" text-anchor="middle" font-size="16" fill="#111111">by monthly hours</text>
+
+<rect x="700" y="110" width="220" height="80" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+<text x="810" y="145" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Check each top task</text>
+<text x="810" y="170" text-anchor="middle" font-size="16" fill="#FFFFFF">against value</text>
+
+<!-- Bottom row -->
+<rect x="700" y="330" width="220" height="80" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="810" y="365" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Change the process</text>
+<text x="810" y="390" text-anchor="middle" font-size="16" fill="#111111">or support the task</text>
+
+<rect x="370" y="330" width="220" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="480" y="365" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Recalculate after</text>
+<text x="480" y="390" text-anchor="middle" font-size="16" fill="#111111">each month</text>
+
+<!-- Main path -->
+<line x1="262" y1="150" x2="368" y2="150" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="592" y1="150" x2="698" y2="150" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="810" y1="192" x2="810" y2="328" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+<!-- Feedback (dashed) -->
+<line x1="700" y1="370" x2="592" y2="370" stroke="#222222" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arrow)"/>
+<path d="M370 370 H150 V192" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arrow)"/>
+</svg>

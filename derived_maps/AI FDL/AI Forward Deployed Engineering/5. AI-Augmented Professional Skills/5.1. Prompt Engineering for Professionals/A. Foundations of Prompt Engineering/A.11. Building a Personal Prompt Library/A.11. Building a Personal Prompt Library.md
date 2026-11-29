@@ -45,41 +45,7 @@ A library entry should hold enough that a reader who did not write the prompt ca
 
 **Figure 1.** The sections of a library entry and the question each answers.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    E["Library entry"]
-    N["Name and task<br/>what is this for"]
-    P["Purpose and<br/>when not to use it"]
-    T["Prompt text<br/>exact wording"]
-    X["Example input and output<br/>anonymised"]
-    C["Conditions<br/>tool, model, settings"]
-    L["Known limits<br/>what to check"]
-    V["Version and date<br/>last test"]
-
-    E ==> N
-    E ==> P
-    E ==> T
-    E ==> X
-    E ==> C
-    E ==> L
-    E ==> V
-
-    class E core
-    class N,P key
-    class T key
-    class X detail
-    class C accent
-    class L caution
-    class V good
-```
+![Figure 1. The sections of a library entry and the question each answers](fig-A11-entry-fields.svg)
 
 ---
 
@@ -106,40 +72,7 @@ Before an entry is added, two questions must be answered. The first is whether t
 
 **Figure 3.** The check that must be passed before any entry enters the library.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    A["Candidate prompt"]
-    T{"Does it work on several inputs,<br/>including an awkward one?"}
-    D{"Is the example and test material<br/>free of identifying detail?"}
-    S{"Is storing it permitted<br/>for this data class?"}
-    L{"Are known limits written down?"}
-    IN["Add the entry"]
-    RW["Revise or remove the prompt"]
-    NS["Do not store the material"]
-
-    A ==> T
-    T -- "no" --> RW
-    T -- "yes" --> D
-    D -- "no" --> NS
-    D -- "yes" --> S
-    S -- "no" --> NS
-    S -- "yes" --> L
-    L -- "no" --> RW
-    L -- "yes" --> IN
-
-    class A core
-    class T,D,S,L key
-    class IN good
-    class RW detail
-    class NS caution
-```
+![Figure 3. The check that must be passed before any entry enters the library](fig-A11-admission-check.svg)
 
 ---
 
@@ -154,34 +87,7 @@ A library decays unless it is maintained. Each entry needs an owner, which for a
 
 **Figure 4.** The life of a library entry, from addition through review to retirement.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    AD["Added after testing"]
-    US["In regular use"]
-    RV["Scheduled review"]
-    RT["Re-test after a tool<br/>or model change"]
-    UP["Limits and version updated"]
-    RM["Retired with a note<br/>of its replacement"]
-
-    AD ==> US ==> RV
-    RV -- "still works" --> US
-    RV -- "changed" --> RT ==> UP ==> US
-    RV -- "task gone" --> RM
-
-    class AD good
-    class US core
-    class RV key
-    class RT accent
-    class UP key
-    class RM caution
-```
+![Figure 4. The life of a library entry, from addition through review to retirement](fig-A11-entry-lifecycle.svg)
 
 ---
 

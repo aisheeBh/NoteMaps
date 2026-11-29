@@ -50,41 +50,7 @@ A useful record has a fixed set of sections, so that every prompt is documented 
 
 **Figure 1.** The sections of a prompt record and the question each answers.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    R["Prompt record"]
-    I["Identity<br/>who owns it, which version"]
-    PU["Purpose<br/>what it is for and not for"]
-    TX["Text<br/>exact wording and examples"]
-    CO["Conditions<br/>model, settings, date"]
-    DC["Data class<br/>what may be sent"]
-    TS["Test set and results<br/>what was checked"]
-    KL["Known limits<br/>where to look harder"]
-    CL["Change log<br/>why each version changed"]
-
-    R ==> I
-    R ==> PU
-    R ==> TX
-    R ==> CO
-    R ==> DC
-    R ==> TS
-    R ==> KL
-    R ==> CL
-
-    class R core
-    class I,PU,TX key
-    class CO,DC accent
-    class TS key
-    class KL caution
-    class CL good
-```
+![Figure 1. The sections of a prompt record and the question each answers](fig-A10-record-sections.svg)
 
 > **Key point:** the text of a prompt is only one of its ten sections. Without the conditions, the test set and the change log, the text cannot be repeated or judged.
 
@@ -99,37 +65,7 @@ flowchart TD
 
 **Figure 2.** The life of a prompt version, from drafting to retirement.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    D["Draft"]
-    T["Tested and recorded"]
-    A["Approved for use"]
-    U["In use"]
-    M["Monitored"]
-    C["Change needed"]
-    RT["Retired with reason"]
-
-    D ==> T ==> A ==> U ==> M
-    M -- "issue found" --> C
-    C -. "new draft version" .-> D
-    M -- "no longer needed" --> RT
-
-    class D detail
-    class T key
-    class A good
-    class U core
-    class M key
-    class C accent
-    class RT caution
-```
+![Figure 2. The life of a prompt version, from drafting to retirement](fig-A10-version-life.svg)
 
 ---
 
@@ -189,71 +125,11 @@ The conditions are the part most often missing, and they are the part most likel
 
 **Figure 4.** The steps taken to restore repeatability in the logistics case.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    L["Summaries change<br/>with no known cause"]
-    V["Recover text as version 1"]
-    R["Re-run the old test set<br/>on the current model"]
-    C{"Do the results differ<br/>from the original run?"}
-    W["Write the full record<br/>and assign an owner"]
-    M["Monthly re-test on<br/>a fixed set of past weeks"]
-    N["Add the new rule<br/>and record the change"]
-
-    L ==> V ==> R ==> C
-    C -- "yes" --> N
-    C -- "no" --> W
-    N ==> W ==> M
-
-    class L caution
-    class V detail
-    class R key
-    class C key
-    class N accent
-    class W key
-    class M good
-```
+![Figure 4. The steps taken to restore repeatability in the logistics case](fig-A10-logistics-repeatability.svg)
 
 **Figure 5.** How a fixed monthly re-test separates a model change from a prompt change.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    T["Re-run the fixed set<br/>with recorded conditions"]
-    C{"Do results differ from<br/>the recorded baseline?"}
-    SAME["No change detected<br/>record the date"]
-    CM{"Did the model or a<br/>setting change?"}
-    MC["Record the model change<br/>and re-approve the prompt"]
-    PC["The prompt text changed<br/>check the change log"]
-    INV["Investigate: input data<br/>or the test set itself"]
-
-    T ==> C
-    C -- "no" --> SAME
-    C -- "yes" --> CM
-    CM -- "yes" --> MC
-    CM -- "no" --> PC
-    PC -. "no recorded edit" .-> INV
-
-    class T core
-    class C,CM key
-    class SAME good
-    class MC accent
-    class PC detail
-    class INV caution
-```
+![Figure 5. How a fixed monthly re-test separates a model change from a prompt change](fig-A10-model-or-prompt.svg)
 
 ---
 

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Where the evidence of an AI vendor's controls comes from</title>
+<desc>A vendor claim is first a self-attested questionnaire. It leads, as a dashed link, to a design-only report, then to an operating report over a period. A management-system certificate applies within its stated scope. The operating report and the certificate both lead to verification in a trial with dummy data.</desc>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker>
+</defs>
+<line x1="285" y1="120" x2="285" y2="170" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+<line x1="285" y1="240" x2="285" y2="280" stroke="#222222" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arr)"/>
+<line x1="285" y1="350" x2="285" y2="390" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="435" y1="425" x2="525" y2="425" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="675" y1="350" x2="675" y2="390" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+
+<rect x="135" y="60" width="300" height="60" rx="8" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="285" y="95" font-size="15" fill="#222222" text-anchor="middle">Vendor claim</text>
+
+<rect x="135" y="170" width="300" height="70" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="285" y="202" font-size="15" fill="#111111" text-anchor="middle">Self-attested questionnaire</text>
+<text x="285" y="221" font-size="15" fill="#111111" text-anchor="middle">what the vendor says</text>
+
+<rect x="135" y="280" width="300" height="70" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="285" y="312" font-size="15" fill="#111111" text-anchor="middle">Design-only report</text>
+<text x="285" y="331" font-size="15" fill="#111111" text-anchor="middle">design at one point in time</text>
+
+<rect x="135" y="390" width="300" height="70" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="285" y="422" font-size="15" fill="#111111" text-anchor="middle">Operating report</text>
+<text x="285" y="441" font-size="15" fill="#111111" text-anchor="middle">operation over a period</text>
+
+<rect x="525" y="280" width="300" height="70" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="675" y="312" font-size="15" fill="#111111" text-anchor="middle">Management-system certificate</text>
+<text x="675" y="331" font-size="15" fill="#111111" text-anchor="middle">within its stated scope</text>
+
+<rect x="525" y="390" width="300" height="70" rx="8" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+<text x="675" y="422" font-size="15" fill="#FFFFFF" text-anchor="middle">Verified in a trial</text>
+<text x="675" y="441" font-size="15" fill="#FFFFFF" text-anchor="middle">with dummy data</text>
+</svg>

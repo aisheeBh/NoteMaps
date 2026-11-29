@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Cycle that keeps a process map accurate over time</title>
+<desc>A cycle of seven steps. Define the process, observe and log, draw the swimlane map, validate with the people who do the work, measure elapsed and active time, then version and date the baseline. A decision asks whether the process has changed: if yes, the cycle returns to defining the process; if no, monitoring continues from the baseline. A dashed feedback arrow returns from validation to drawing the map.</desc>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker>
+</defs>
+
+<!-- Top row -->
+<rect x="62" y="60" width="210" height="66" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="167" y="88" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Define the process</text>
+<text x="167" y="112" text-anchor="middle" font-size="15" fill="#111111">trigger, output, people</text>
+
+<rect x="342" y="60" width="210" height="66" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="447" y="88" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Observe and log</text>
+<text x="447" y="112" text-anchor="middle" font-size="15" fill="#111111">over a representative window</text>
+
+<rect x="622" y="60" width="210" height="66" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+<text x="727" y="98" text-anchor="middle" font-size="17" font-weight="bold" fill="#FFFFFF">Draw the swimlane map</text>
+
+<!-- Bottom row of the upper loop -->
+<rect x="622" y="255" width="210" height="66" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+<text x="727" y="283" text-anchor="middle" font-size="17" font-weight="bold" fill="#FFFFFF">Validate with the</text>
+<text x="727" y="307" text-anchor="middle" font-size="15" fill="#FFFFFF">people who do the work</text>
+
+<rect x="342" y="255" width="210" height="66" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="447" y="283" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Measure elapsed</text>
+<text x="447" y="307" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">and active time</text>
+
+<rect x="62" y="255" width="210" height="66" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="167" y="283" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Version and date</text>
+<text x="167" y="307" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">the baseline</text>
+
+<!-- Decision -->
+<polygon points="167,406 277,452 167,498 57,452" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="167" y="448" text-anchor="middle" font-size="15" fill="#111111">Has the process</text>
+<text x="167" y="470" text-anchor="middle" font-size="15" fill="#111111">changed?</text>
+
+<!-- Main path (solid thick) -->
+<line x1="272" y1="93" x2="340" y2="93" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="552" y1="93" x2="620" y2="93" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="700" y1="126" x2="700" y2="253" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="622" y1="288" x2="554" y2="288" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="342" y1="288" x2="274" y2="288" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="167" y1="321" x2="167" y2="404" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+<!-- Feedback from validation to drawing (dashed) -->
+<line x1="800" y1="255" x2="800" y2="128" stroke="#222222" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arrow)"/>
+
+<!-- Yes loop back to start -->
+<path d="M57 452 H32 V93 H62" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="40" y="396" font-size="15" fill="#111111">yes</text>
+
+<!-- No: keep monitoring, back to the baseline -->
+<path d="M277 452 H310 V305 H274" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arrow)"/>
+<text x="322" y="472" font-size="15" fill="#111111">no, keep monitoring</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Order of jobs set by dependency</title>
+  <desc>Two independent extractions feed a comparison. The draft email uses only the comparison. A policy check feeds an internal note that is never quoted in the email.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Key jobs -->
+  <rect x="60" y="177" width="270" height="86" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="195" y="213" font-size="15" font-weight="bold" fill="#111111" text-anchor="middle">Extract payment terms</text>
+  <text x="195" y="235" font-size="14" fill="#111111" text-anchor="middle">Output PAYMENT_TERMS</text>
+
+  <rect x="60" y="377" width="270" height="86" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="195" y="413" font-size="15" font-weight="bold" fill="#111111" text-anchor="middle">Extract renewal dates</text>
+  <text x="195" y="435" font-size="14" fill="#111111" text-anchor="middle">Output RENEWAL_DATES</text>
+
+  <!-- Core comparison -->
+  <rect x="400" y="270" width="260" height="100" rx="4" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="530" y="314" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Compare with last year</text>
+  <text x="530" y="338" font-size="14" fill="#FFFFFF" text-anchor="middle">Output PRICE_CHANGES</text>
+
+  <!-- Outcome: email -->
+  <rect x="700" y="270" width="230" height="100" rx="4" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="815" y="314" font-size="15" font-weight="bold" fill="#111111" text-anchor="middle">Draft supplier email</text>
+  <text x="815" y="338" font-size="14" fill="#111111" text-anchor="middle">Uses PRICE_CHANGES only</text>
+
+  <!-- Policy check -->
+  <rect x="380" y="107" width="300" height="86" rx="4" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="530" y="143" font-size="15" font-weight="bold" fill="#111111" text-anchor="middle">Flag clauses that breach policy</text>
+  <text x="530" y="165" font-size="14" fill="#111111" text-anchor="middle">Output POLICY_FLAGS</text>
+
+  <!-- Internal note -->
+  <rect x="700" y="107" width="230" height="86" rx="4" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="815" y="143" font-size="15" font-weight="bold" fill="#111111" text-anchor="middle">Internal note for the buyer</text>
+  <text x="815" y="165" font-size="14" fill="#111111" text-anchor="middle">Never quoted in the email</text>
+
+  <!-- Dependencies: solid thick arrows for the main path -->
+  <line x1="330" y1="220" x2="398" y2="306" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="330" y1="420" x2="398" y2="334" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="660" y1="320" x2="698" y2="320" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Influence: dashed arrow -->
+  <line x1="680" y1="150" x2="698" y2="150" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+</svg>

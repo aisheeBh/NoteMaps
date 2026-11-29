@@ -50,32 +50,7 @@ Integration can be assessed as a stack. A failure at any layer can stop the work
 
 **Figure 1.** The layers that an integration must pass through, from identity to exit.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    I["Identity<br/>who is the user"]
-    A["Authorisation<br/>whose rights apply"]
-    D["Data exchange<br/>schema, formats, identifiers"]
-    E["Events and triggers<br/>push or poll"]
-    W["Write-back<br/>overwrite, append, approve"]
-    R["Reliability<br/>limits, retries, duplicates"]
-    O["Observability<br/>logs of every action"]
-    X["Change and exit<br/>versions, export, removal"]
-
-    I ==> A ==> D ==> E ==> W ==> R ==> O ==> X
-
-    class I,A key
-    class D,E detail
-    class W caution
-    class R,O detail
-    class X good
-```
+![Figure 1. The layers that an integration must pass through, from identity to exit](fig-B8-integration-layers.svg)
 
 ---
 
@@ -196,99 +171,15 @@ Scoring every criterion with a weight can hide a fatal weakness, so compatibilit
 
 **Figure 2.** The integration evaluation as a sequence of gated steps.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    S1["1. Inventory systems<br/>and owners"]
-    S2["2. Map data flows<br/>read and write"]
-    S3["3. Write testable<br/>requirements"]
-    S4["4. Test matrix in<br/>a production copy"]
-    G{"Gates passed?"}
-    S5["5. Operational<br/>assessment"]
-    S6["6. Decision with<br/>named owners"]
-    RE["Redesign and re-test"]
-
-    S1 ==> S2 ==> S3 ==> S4 ==> G
-    G -- "yes" --> S5 ==> S6
-    G -- "no" --> RE
-    RE -.-> S4
-
-    class S1,S2,S3 key
-    class S4 detail
-    class G accent
-    class S5 detail
-    class S6 good
-    class RE accent
-```
+![Figure 2. The integration evaluation as a sequence of gated steps](fig-B8-evaluation-gates.svg)
 
 **Figure 3.** A governed write-back, in which the tool proposes a change and a person approves it.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-sequenceDiagram
-    participant U as User
-    participant T as AI tool
-    participant V as Validation rule
-    participant H as Approver
-    participant S as Source system
-    participant L as Audit log
-    U->>T: Request summary for case
-    T->>S: Read case with user rights
-    S-->>T: Case fields
-    T->>V: Proposed summary and fields
-    V-->>T: Schema check passed or failed
-    T->>H: Proposed write for review
-    H->>S: Approve write
-    S->>L: Record user, tool, record and time
-    S-->>U: Updated case visible
-```
+![Figure 3. A governed write-back, in which the tool proposes a change and a person approves it](fig-B8-governed-writeback.svg)
 
 **Figure 4.** Where a request can fail, and what the design should do at each point.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    R["Request from user"]
-    A{"Authenticated and<br/>authorised?"}
-    F{"Output matches<br/>schema?"}
-    T{"Timeout or<br/>rate limit?"}
-    W{"Write already<br/>applied?"}
-    OK["Write once,<br/>log, reversible"]
-    D1["Deny and log attempt"]
-    D2["Hold and route<br/>for review"]
-    D3["Retry with backoff<br/>and idempotency key"]
-    D4["Skip duplicate<br/>and log"]
-
-    R ==> A
-    A -- "no" --> D1
-    A -- "yes" --> F
-    F -- "no" --> D2
-    F -- "yes" --> T
-    T -- "yes" --> D3
-    T -- "no" --> W
-    D3 -.-> W
-    W -- "yes" --> D4
-    W -- "no" --> OK
-
-    class R core
-    class A,F,T,W key
-    class D1,D2 caution
-    class D3 accent
-    class D4 detail
-    class OK good
-```
+![Figure 4. Where a request can fail, and what the design should do at each point](fig-B8-failure-points.svg)
 
 ---
 
@@ -307,36 +198,7 @@ Many integration failures occur in the mapping between two systems that describe
 
 **Figure 5.** Each mapped value passes through transformation and validation, and every outcome is logged.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    SF["Source field<br/>type and allowed values"]
-    TR["Transform<br/>dates, zones, codes"]
-    V{"Passes validation<br/>and identifier match?"}
-    TF["Target field<br/>written once"]
-    H["Held for review<br/>or rejected"]
-    LG["Log every mapped value<br/>and outcome"]
-
-    SF ==> TR ==> V
-    V -- "yes" --> TF
-    V -- "no" --> H
-    TF ==> LG
-    H ==> LG
-
-    class SF key
-    class TR accent
-    class V accent
-    class TF good
-    class H caution
-    class LG core
-```
+![Figure 5. Each mapped value passes through transformation and validation, and every outcome is logged](fig-B8-field-mapping.svg)
 
 ## Common Compatibility Failures
 

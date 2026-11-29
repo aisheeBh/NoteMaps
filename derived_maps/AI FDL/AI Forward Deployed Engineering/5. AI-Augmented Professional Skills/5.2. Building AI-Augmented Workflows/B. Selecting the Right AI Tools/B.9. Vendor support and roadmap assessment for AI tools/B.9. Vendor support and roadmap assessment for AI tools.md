@@ -50,15 +50,7 @@ AI tools are usually built on models supplied by someone else. When that supplie
 
 **Figure 1.** Lifecycle stages of a publicly released model, as one API provider defines them.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-stateDiagram-v2
-    [*] --> Active
-    Active --> Legacy: no further updates
-    Legacy --> Deprecated: replacement recommended
-    Deprecated --> Retired: retirement date reached
-    Retired --> [*]
-```
+![Figure 1. Lifecycle stages of a publicly released model, as one API provider defines them.](fig-B9-lifecycle-stages.svg)
 
 - **Active** — fully supported and recommended.
 - **Legacy** — no longer updated; deprecation may follow.
@@ -108,30 +100,7 @@ A team receives a retirement notice on day 0. The provider's minimum is 60 days.
 
 **Figure 2.** Steps in a migration after a retirement notice.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    A["Retirement notice received<br/>(day 0)"]
-    B["Inventory every dependent<br/>workflow and user"]
-    C["Select and test a replacement<br/>against the evaluation set"]
-    D["Change control and<br/>staff briefing"]
-    E["Cut over and watch<br/>output quality"]
-    F["Old model retired"]
-    X["Late start: window<br/>may be missed"]
-
-    A ==> B ==> C ==> D ==> E ==> F
-    B -.-> X
-
-    class A core
-    class B,C,D,E key
-    class F good
-    class X caution
-```
+![Figure 2. Steps in a migration after a retirement notice.](fig-B9-migration-steps.svg)
 
 ---
 
@@ -153,43 +122,7 @@ The following test does not measure how likely a feature is. It sorts claims by 
 
 **Figure 4.** Testing a roadmap claim before planning around it.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    S["Roadmap item stated<br/>in a presentation"]
-    Q1{"Is it written into<br/>the contract?"}
-    Q2{"Is there a dated<br/>release or beta?"}
-    Q3{"Has the vendor met<br/>earlier dates?"}
-    Q4{"Can a reference customer<br/>confirm the capability?"}
-    C["Contracted obligation<br/>with a remedy"]
-    E["Credible but unproven<br/>re-check at each review"]
-    I["Intention only<br/>plan without it"]
-    X["Marketing language<br/>do not plan on it"]
-
-    S ==> Q1
-    Q1 -- "yes" --> C
-    Q1 -- "no" --> Q2
-    Q2 -- "no" --> I
-    Q2 -- "yes" --> Q3
-    Q3 -- "no" --> X
-    Q3 -- "yes" --> Q4
-    Q4 -- "yes" --> E
-    Q4 -- "no" --> I
-
-    class S core
-    class Q1,Q2,Q3,Q4 key
-    class C good
-    class E detail
-    class I muted
-    class X caution
-```
+![Figure 4. Testing a roadmap claim before planning around it.](fig-B9-roadmap-claim-test.svg)
 
 ### Signals that a vendor's roadmap is credible
 
@@ -245,37 +178,7 @@ flowchart TD
 
 **Figure 5.** Whether an orderly exit is possible, decided before a contract is signed.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    S["Decision to leave a tool"]
-    Q1{"Can all data be exported<br/>in a usable format?"}
-    Q2{"Can prompts, templates and<br/>workflows be re-created?"}
-    Q3{"Is there an evaluation set<br/>to judge a replacement?"}
-    Q4{"Has an export been tested<br/>by re-import elsewhere?"}
-    G["Orderly exit possible"]
-    R["Exit at risk<br/>start remediation now"]
-
-    S ==> Q1
-    Q1 -- "yes" --> Q2
-    Q1 -- "no" --> R
-    Q2 -- "yes" --> Q3
-    Q2 -- "no" --> R
-    Q3 -- "yes" --> Q4
-    Q3 -- "no" --> R
-    Q4 -- "yes" --> G
-    Q4 -- "no" --> R
-
-    class S core
-    class Q1,Q2,Q3,Q4 key
-    class G good
-    class R caution
-```
+![Figure 5. Whether an orderly exit is possible, decided before a contract is signed.](fig-B9-exit-decision.svg)
 
 > **Watch out:** an export that exists but cannot be imported into anything else is a backup, not a portability route.
 

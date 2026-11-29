@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Diagnostic path for a poor output</title>
+  <desc>A vertical sequence of five questions, starting from a poor output. Each question has a yes branch that leads to the next question and a no branch that leads to a single box, add the missing element and retest. A yes answer to the last question leads to the cause lying in the wider process.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Main spine -->
+  <rect x="60" y="34" width="400" height="40" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="260" y="59" text-anchor="middle" font-size="15" fill="#FFFFFF">Poor output</text>
+
+  <rect x="60" y="100" width="400" height="40" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="260" y="125" text-anchor="middle" font-size="15" fill="#111111">Was the purpose and finish line stated?</text>
+
+  <rect x="60" y="166" width="400" height="40" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="260" y="191" text-anchor="middle" font-size="15" fill="#111111">Was the material present and sufficient?</text>
+
+  <rect x="60" y="232" width="400" height="40" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="260" y="257" text-anchor="middle" font-size="15" fill="#111111">Were terms defined and requirements consistent?</text>
+
+  <rect x="60" y="298" width="400" height="40" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="260" y="323" text-anchor="middle" font-size="15" fill="#111111">Was an exit for silence allowed?</text>
+
+  <rect x="60" y="364" width="400" height="40" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="260" y="389" text-anchor="middle" font-size="15" fill="#111111">Was the result tested beyond one run?</text>
+
+  <rect x="60" y="430" width="400" height="40" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="260" y="455" text-anchor="middle" font-size="15" fill="#111111">Cause lies in the wider process</text>
+
+  <!-- Remedy box for every no answer -->
+  <rect x="600" y="110" width="300" height="284" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="750" y="248" text-anchor="middle" font-size="15" fill="#111111">Add the missing element</text>
+  <text x="750" y="266" text-anchor="middle" font-size="15" fill="#111111">and retest</text>
+
+  <!-- Yes spine arrows -->
+  <line x1="260" y1="74" x2="260" y2="100" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="260" y1="140" x2="260" y2="166" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="260" y1="206" x2="260" y2="232" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="260" y1="272" x2="260" y2="298" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="260" y1="338" x2="260" y2="364" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="260" y1="404" x2="260" y2="430" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <text x="282" y="158" font-size="15" fill="#111111">yes</text>
+  <text x="282" y="224" font-size="15" fill="#111111">yes</text>
+  <text x="282" y="290" font-size="15" fill="#111111">yes</text>
+  <text x="282" y="356" font-size="15" fill="#111111">yes</text>
+  <text x="282" y="422" font-size="15" fill="#111111">yes</text>
+
+  <!-- No arrows to the remedy box -->
+  <line x1="460" y1="120" x2="600" y2="120" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="460" y1="186" x2="600" y2="186" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="460" y1="252" x2="600" y2="252" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="460" y1="318" x2="600" y2="318" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="460" y1="384" x2="600" y2="384" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <text x="530" y="112" text-anchor="middle" font-size="15" fill="#111111">no</text>
+  <text x="530" y="178" text-anchor="middle" font-size="15" fill="#111111">no</text>
+  <text x="530" y="244" text-anchor="middle" font-size="15" fill="#111111">no</text>
+  <text x="530" y="310" text-anchor="middle" font-size="15" fill="#111111">no</text>
+  <text x="530" y="376" text-anchor="middle" font-size="15" fill="#111111">no</text>
+</svg>

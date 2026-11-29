@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 12 12" refX="12" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0L12 6L0 12z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Reviewing a draft goal for ways it can be met while failing the decision</title>
+  <desc>Flowchart. A draft goal and done test is checked. If a poor output could pass every test while missing the decision, or if there is a cheap literal route to pass, a test is added that closes the route. Otherwise, if human reviewers do not reach the same verdict on a sample of outputs, the wording is fixed and retested on awkward inputs. If they do reach the same verdict, the goal is used and sample outputs are reviewed over time.</desc>
+
+  <!-- Draft -->
+  <rect x="50" y="82" width="200" height="56" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="150" y="115" font-size="15" text-anchor="middle" fill="#111111">Draft goal and done test</text>
+
+  <!-- Decision 1: poor output passes every test? -->
+  <polygon points="480,50 605,110 480,170 355,110" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="98" font-size="14" text-anchor="middle" fill="#111111">Can a poor output</text>
+  <text x="480" y="115" font-size="14" text-anchor="middle" fill="#111111">pass every test while</text>
+  <text x="480" y="132" font-size="14" text-anchor="middle" fill="#111111">missing the decision?</text>
+
+  <!-- Decision 2: cheap literal route? -->
+  <polygon points="780,40 905,110 780,180 655,110" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="780" y="90" font-size="14" text-anchor="middle" fill="#111111">Is there a cheap</text>
+  <text x="780" y="107" font-size="14" text-anchor="middle" fill="#111111">route to pass, such</text>
+  <text x="780" y="124" font-size="14" text-anchor="middle" fill="#111111">as length, keywords</text>
+  <text x="780" y="141" font-size="14" text-anchor="middle" fill="#111111">or a template?</text>
+
+  <!-- Added test -->
+  <rect x="365" y="230" width="230" height="80" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="480" y="256" font-size="15" text-anchor="middle" fill="#111111">Add a test that closes the</text>
+  <text x="480" y="275" font-size="15" text-anchor="middle" fill="#111111">route, such as a required</text>
+  <text x="480" y="294" font-size="15" text-anchor="middle" fill="#111111">item or a source check</text>
+
+  <!-- Fix wording -->
+  <rect x="50" y="235" width="200" height="70" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="150" y="266" font-size="15" text-anchor="middle" fill="#111111">Fix the wording and</text>
+  <text x="150" y="284" font-size="15" text-anchor="middle" fill="#111111">retest on awkward inputs</text>
+
+  <!-- Decision 3: reviewers agree? -->
+  <polygon points="780,360 905,430 780,500 655,430" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="780" y="418" font-size="14" text-anchor="middle" fill="#111111">Do human reviewers</text>
+  <text x="780" y="435" font-size="14" text-anchor="middle" fill="#111111">reach the same verdict</text>
+  <text x="780" y="452" font-size="14" text-anchor="middle" fill="#111111">on a sample of outputs?</text>
+
+  <!-- Outcome -->
+  <rect x="365" y="395" width="230" height="70" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="480" y="427" font-size="15" text-anchor="middle" fill="#111111">Use the goal and sample</text>
+  <text x="480" y="445" font-size="15" text-anchor="middle" fill="#111111">outputs over time</text>
+
+  <!-- Connectors -->
+  <g fill="none" stroke="#222222" stroke-linecap="round">
+    <path d="M250 110 L355 110" stroke-width="3" marker-end="url(#arrow)"/>
+    <path d="M605 110 L655 110" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M480 170 L480 230" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M780 180 L780 270 L595 270" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M905 110 L930 110 L930 430 L905 430" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M655 430 L595 430" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M780 500 L780 515 L150 515 L150 305" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M365 270 L250 270" stroke-width="3" marker-end="url(#arrow)"/>
+    <path d="M150 235 L150 138" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  </g>
+
+  <!-- Connector labels -->
+  <text x="630" y="101" font-size="14" text-anchor="middle" fill="#111111">no</text>
+  <text x="492" y="206" font-size="14" text-anchor="start" fill="#111111">yes</text>
+  <text x="792" y="226" font-size="14" text-anchor="start" fill="#111111">yes</text>
+  <text x="912" y="101" font-size="14" text-anchor="start" fill="#111111">no</text>
+  <text x="625" y="422" font-size="14" text-anchor="middle" fill="#111111">yes</text>
+  <text x="792" y="508" font-size="14" text-anchor="start" fill="#111111">no</text>
+</svg>

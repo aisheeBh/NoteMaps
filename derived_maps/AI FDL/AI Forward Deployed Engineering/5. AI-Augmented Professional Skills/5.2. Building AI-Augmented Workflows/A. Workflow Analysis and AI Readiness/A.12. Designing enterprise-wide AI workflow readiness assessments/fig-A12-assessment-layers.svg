@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The three layers of an enterprise readiness assessment</title>
+  <desc>Three nested layers stacked from top to bottom. The organisation layer asks whether the enterprise can support AI, through governance and decision rights, data foundations, and skills and capacity. The portfolio layer asks where the candidate workflows are, through a workflow inventory and comparable profiles with triage. The workflow layer asks whether this one workflow is ready, through its baseline and metrics, complexity and risk profile, and readiness score and gates. Each layer feeds the next, ending in a decision for a specific AI role.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Organisation layer -->
+  <rect x="40" y="40" width="880" height="110" fill="#E6E6E6" stroke="#666666" stroke-width="1"/>
+  <text x="60" y="64" font-size="15" fill="#111111">Organisation layer: can the enterprise support AI?</text>
+  <rect x="60" y="84" width="250" height="52" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="185" y="115" text-anchor="middle" font-size="15" fill="#111111">Governance and decision rights</text>
+  <rect x="370" y="84" width="220" height="52" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480" y="115" text-anchor="middle" font-size="15" fill="#111111">Data foundations</text>
+  <rect x="650" y="84" width="250" height="52" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="775" y="115" text-anchor="middle" font-size="15" fill="#111111">Skills and capacity</text>
+  <line x1="480" y1="150" x2="480" y2="178" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+
+  <!-- Portfolio layer -->
+  <rect x="40" y="180" width="880" height="110" fill="#E6E6E6" stroke="#666666" stroke-width="1"/>
+  <text x="60" y="204" font-size="15" fill="#111111">Portfolio layer: where are the candidates?</text>
+  <rect x="60" y="224" width="390" height="52" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="255" y="255" text-anchor="middle" font-size="15" fill="#111111">Workflow inventory</text>
+  <rect x="510" y="224" width="390" height="52" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="705" y="255" text-anchor="middle" font-size="15" fill="#111111">Comparable profiles and triage</text>
+  <line x1="480" y1="290" x2="480" y2="318" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+
+  <!-- Workflow layer -->
+  <rect x="40" y="320" width="880" height="110" fill="#E6E6E6" stroke="#666666" stroke-width="1"/>
+  <text x="60" y="344" font-size="15" fill="#111111">Workflow layer: is this one ready?</text>
+  <rect x="60" y="364" width="240" height="52" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="180" y="395" text-anchor="middle" font-size="15" fill="#111111">Baseline and metrics</text>
+  <rect x="340" y="364" width="280" height="52" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480" y="395" text-anchor="middle" font-size="15" fill="#111111">Complexity and risk profile</text>
+  <rect x="660" y="364" width="240" height="52" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="780" y="395" text-anchor="middle" font-size="15" fill="#111111">Readiness score and gates</text>
+  <line x1="480" y1="430" x2="480" y2="458" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+
+  <!-- Output -->
+  <rect x="280" y="460" width="400" height="50" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="480" y="490" text-anchor="middle" font-size="15" fill="#111111">Decision for a specific AI role</text>
+</svg>

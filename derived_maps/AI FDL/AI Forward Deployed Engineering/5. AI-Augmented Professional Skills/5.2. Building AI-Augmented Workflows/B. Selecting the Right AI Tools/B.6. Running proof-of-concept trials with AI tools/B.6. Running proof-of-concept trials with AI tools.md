@@ -83,36 +83,7 @@ Measures should cover the whole path from input to outcome, not only the moment 
 
 **Figure 1.** The layers of measurement, from what people do to what the work achieves.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    P["Perception<br/>what users believe"]
-    A["Adoption<br/>what users do when free to choose"]
-    T["Activity time<br/>clock time to produce output"]
-    W["Review and rework<br/>time to check and correct"]
-    Q["Quality and errors<br/>blind ratings against a rubric"]
-    O["Outcome<br/>cycle time, cost, customer result"]
-
-    P -.-> A
-    A ==> T
-    T ==> W
-    W ==> Q
-    Q ==> O
-
-    class P muted
-    class A detail
-    class T key
-    class W caution
-    class Q key
-    class O good
-```
+![Figure 1. The layers of measurement, from what people do to what the work achieves](fig-B6-measurement-layers.svg)
 
 ---
 
@@ -139,38 +110,7 @@ Three controlled studies of AI assistance illustrate what good trial design reve
 
 **Figure 2.** A trial design that separates the tool's effect from task difficulty, using random allocation of tasks.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    T["Fixed set of real tasks,<br/>listed before the trial"]
-    G["Grade each task by expected difficulty"]
-    R["Randomly allocate each task<br/>within its difficulty band"]
-    C["Condition A<br/>current method"]
-    E["Condition B<br/>with the tool"]
-    M["Timed, blind-rated output"]
-    D["Compare within bands<br/>and report the spread"]
-
-    T ==> G ==> R
-    R ==> C
-    R ==> E
-    C ==> M
-    E ==> M
-    M ==> D
-
-    class T core
-    class G accent
-    class R key
-    class C detail
-    class E key
-    class M detail
-    class D good
-```
+![Figure 2. A trial design that separates the tool's effect from task difficulty, using random allocation of tasks](fig-B6-randomised-task-trial.svg)
 
 ---
 
@@ -187,36 +127,7 @@ flowchart TD
 
 **Figure 3.** The decision gate at the end of a trial.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    S{"Did a stop rule fire?<br/>data, safety or quality failure"}
-    H{"Did the planned measures<br/>reach the threshold?"}
-    U{"Is the result stable across<br/>task types and users?"}
-    ST["Stop<br/>record the reason"]
-    AD["Adapt<br/>change the workflow<br/>and re-test"]
-    PI["Pilot<br/>with live work and support"]
-    NO["Do not adopt<br/>for this task class"]
-
-    S -- "yes" --> ST
-    S -- "no" --> H
-    H -- "no" --> NO
-    H -- "yes" --> U
-    U -- "no" --> AD
-    U -- "yes" --> PI
-
-    class S,H,U key
-    class ST caution
-    class AD accent
-    class PI good
-    class NO caution
-```
+![Figure 3. The decision gate at the end of a trial](fig-B6-trial-decision-gate.svg)
 
 ---
 
@@ -232,33 +143,7 @@ A trial needs enough time for the tool to be learned, for measures to settle and
 
 **Figure 4.** The phases of a trial, with the one that is not measured shown separately.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    S["Set-up<br/>accounts, rules, baseline"]
-    F["Familiarisation<br/>practice, not measured"]
-    M["Measured period<br/>fixed task set"]
-    W["Washout<br/>only if crossover"]
-    R["Blind review<br/>and analysis"]
-    D["Decision gate"]
-
-    S ==> F ==> M ==> W ==> R ==> D
-    F -.-> M
-
-    class S key
-    class F muted
-    class M core
-    class W accent
-    class R detail
-    class D good
-```
+![Figure 4. The phases of a trial, with the one that is not measured shown separately](fig-B6-trial-phases.svg)
 
 > **Watch out:** a familiarisation period that is too short turns the measured period into a learning period, so early results understate the tool. A period that is too long lets novelty become habit and changes the workload being measured.
 
@@ -320,37 +205,7 @@ An apparent gain in a trial has several possible sources, and only some of them 
 
 **Figure 5.** Questions to ask before accepting an apparent gain as the tool's effect.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    A["Apparent gain<br/>in the trial"]
-    Q1{"Were tasks fixed before<br/>the trial began?"}
-    Q2{"Was the comparison measured<br/>at the same time?"}
-    Q3{"Did review and correction<br/>time count in the total?"}
-    Q4{"Does the gain persist<br/>after the novelty fades?"}
-    G["Plausible tool effect<br/>to test at larger scale"]
-    W["Apparent gain only<br/>do not scale on this evidence"]
-
-    A ==> Q1
-    Q1 -- "no" --> W
-    Q1 -- "yes" --> Q2
-    Q2 -- "no" --> W
-    Q2 -- "yes" --> Q3
-    Q3 -- "no" --> W
-    Q3 -- "yes" --> Q4
-    Q4 -- "no" --> W
-    Q4 -- "yes" --> G
-
-    class A core
-    class Q1,Q2,Q3,Q4 key
-    class G good
-    class W caution
-```
+![Figure 5. Questions to ask before accepting an apparent gain as the tool's effect](fig-B6-apparent-gain-questions.svg)
 
 ## Case Study (Illustrative): A Finance Team's Reconciliation Pilot
 

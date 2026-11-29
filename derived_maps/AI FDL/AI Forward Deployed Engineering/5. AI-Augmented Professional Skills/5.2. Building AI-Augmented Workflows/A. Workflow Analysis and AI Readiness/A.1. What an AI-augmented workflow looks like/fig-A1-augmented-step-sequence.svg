@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>One augmented step as a conversation between person, assistant and source</title>
+  <desc>Sequence of messages. The person briefs the AI assistant with goal, audience and constraints. The assistant returns a draft with claims and references. The person checks each claim against the source material, which confirms or contradicts it. The person asks the assistant to correct the contradicted claims, receives a revised draft, and then accepts, edits or rejects it and records the check.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Lifelines -->
+  <line x1="170" y1="100" x2="170" y2="500" stroke="#666666" stroke-width="1" stroke-dasharray="6 4"/>
+  <line x1="480" y1="100" x2="480" y2="500" stroke="#666666" stroke-width="1" stroke-dasharray="6 4"/>
+  <line x1="790" y1="100" x2="790" y2="500" stroke="#666666" stroke-width="1" stroke-dasharray="6 4"/>
+
+  <!-- Participants -->
+  <rect x="70" y="40" width="200" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="170" y="76" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">Person</text>
+
+  <rect x="380" y="40" width="200" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="76" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">AI assistant</text>
+
+  <rect x="690" y="40" width="200" height="60" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="790" y="76" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">Source material</text>
+
+  <!-- 1. Person to assistant -->
+  <line x1="170" y1="150" x2="480" y2="150" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="325" y="142" font-size="15" text-anchor="middle" fill="#111111">Brief with goal, audience and constraints</text>
+
+  <!-- 2. Assistant to person -->
+  <line x1="480" y1="200" x2="170" y2="200" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="325" y="192" font-size="15" text-anchor="middle" fill="#111111">Draft with claims and references</text>
+
+  <!-- 3. Person to source -->
+  <rect x="350" y="228" width="260" height="22" fill="#FFFFFF"/>
+  <line x1="170" y1="250" x2="790" y2="250" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="480" y="244" font-size="15" text-anchor="middle" fill="#111111">Check each claim against the source</text>
+
+  <!-- 4. Source to person (return) -->
+  <rect x="390" y="280" width="180" height="22" fill="#FFFFFF"/>
+  <line x1="790" y1="300" x2="170" y2="300" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="480" y="296" font-size="15" text-anchor="middle" fill="#111111">Confirmed or contradicted</text>
+
+  <!-- 5. Person to assistant -->
+  <line x1="170" y1="350" x2="480" y2="350" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="325" y="342" font-size="15" text-anchor="middle" fill="#111111">Ask for correction of contradicted claims</text>
+
+  <!-- 6. Assistant to person -->
+  <line x1="480" y1="400" x2="170" y2="400" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="325" y="392" font-size="15" text-anchor="middle" fill="#111111">Revised draft</text>
+
+  <!-- 7. Person to self -->
+  <rect x="222" y="436" width="312" height="22" fill="#FFFFFF"/>
+  <path d="M170 440 H215 V470 H172" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="230" y="452" font-size="15" text-anchor="start" fill="#111111">Accept, edit or reject, and record the check</text>
+</svg>

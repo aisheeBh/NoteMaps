@@ -48,52 +48,7 @@ Ambiguity takes several recognisable forms. Each has its own signature and its o
 
 **Figure 2.** The kinds of ambiguity an instruction can contain, and the fix each one usually needs.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    I["An instruction"]
-    Q1{"Could a careful reader produce<br/>two or more different outputs?"}
-    OK["Clear enough:<br/>keep the wording"]
-    K{"Which kind of<br/>ambiguity is it?"}
-    LX["Lexical<br/>a word with several meanings"]
-    RF["Referential<br/>a reference with several candidates"]
-    SC["Scope<br/>a qualifier with unclear reach"]
-    ST["Structural<br/>phrases grouped two ways"]
-    NU["Numerical<br/>an unclear boundary or unit"]
-    PR["Pragmatic<br/>a word that depends on the audience"]
-    CF["Conflicting<br/>two rules that clash"]
-    FX["Define, fix, state<br/>or set a priority"]
-
-    I ==> Q1
-    Q1 -- "no" --> OK
-    Q1 -- "yes" --> K
-    K --> LX
-    K --> RF
-    K --> SC
-    K --> ST
-    K --> NU
-    K --> PR
-    K --> CF
-    LX --> FX
-    RF --> FX
-    SC --> FX
-    ST --> FX
-    NU --> FX
-    PR --> FX
-    CF --> FX
-
-    class I core
-    class Q1,K key
-    class OK,FX good
-    class LX,RF,SC,ST,NU,PR detail
-    class CF caution
-```
+![Figure 2. The kinds of ambiguity an instruction can contain, and the fix each one usually needs.](fig-B4-ambiguity-kinds.svg)
 
 ### Lexical ambiguity
 
@@ -113,36 +68,7 @@ flowchart TD
 
 **Figure 3.** How an unresolved referent turns into a confident error in a workflow.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    E1["Instruction: move the report and the<br/>draft to the archive, then rename it"]
-    E2{"What does it refer to?"}
-    E3["Reading one: the report"]
-    E4["Reading two: the draft"]
-    E5["Report renamed,<br/>draft left unchanged"]
-    E6["Draft renamed,<br/>report left unchanged"]
-    E7["Reviewer sees a tidy list<br/>and does not check the names"]
-
-    E1 ==> E2
-    E2 -- "reads as the report" --> E3
-    E2 -- "reads as the draft" --> E4
-    E3 --> E5
-    E4 --> E6
-    E5 ==> E7
-    E6 ==> E7
-
-    class E1 core
-    class E2 key
-    class E3,E4 detail
-    class E5,E6,E7 caution
-```
+![Figure 3. How an unresolved referent turns into a confident error in a workflow.](fig-B4-referent-error.svg)
 
 ### Scope ambiguity
 
@@ -189,39 +115,7 @@ The most reliable detection method is to read the instruction as someone with no
 
 **Figure 4.** Reading an instruction as a stranger would, from the first reading to a tested and logged version.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    S1["Read the instruction aloud<br/>as someone with no context"]
-    S2["List every noun, pronoun,<br/>number and qualifier"]
-    S3{"Can each one be read<br/>in only one way?"}
-    S4["Write each reading and<br/>the output it would produce"]
-    S5["Choose one reading and<br/>define it in the instruction"]
-    S6["Test on an input at the<br/>boundary of the rule"]
-    S7{"Do two colleagues<br/>produce the same output?"}
-    S8["Keep the instruction<br/>and log the test"]
-
-    S1 ==> S2 ==> S3
-    S3 -- "no" --> S4 ==> S5 ==> S6
-    S3 -- "yes" --> S6
-    S6 ==> S7
-    S7 -- "no" --> S5
-    S7 -- "yes" --> S8
-
-    class S1 core
-    class S2 detail
-    class S3,S7 key
-    class S4 accent
-    class S5 detail
-    class S6 accent
-    class S8 good
-```
+![Figure 4. Reading an instruction as a stranger would, from the first reading to a tested and logged version.](fig-B4-stranger-reading.svg)
 
 - **Step one** is to read it aloud. Ambiguity is often easier to hear than to see.
 - **Step two** is to list each word that refers to something, each number and each qualifier.
@@ -257,30 +151,7 @@ flowchart TD
 
 **Figure 5.** The repair cycle that removes an ambiguity, repeated until no tested case is open to two readings.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    R1["A vague word or unclear<br/>reference has been found"]
-    R2["Replace it with an observable<br/>criterion or one named referent"]
-    R3["Test the revised instruction<br/>on boundary and awkward cases"]
-    R4{"Is any case still open<br/>to two readings?"}
-    R5["Record the definition<br/>with the instruction"]
-
-    R1 ==> R2 ==> R3 ==> R4
-    R4 -- "yes" --> R2
-    R4 -- "no" --> R5
-
-    class R1 accent
-    class R2 key
-    class R3 detail
-    class R4 key
-    class R5 good
-```
+![Figure 5. The repair cycle that removes an ambiguity, repeated until no tested case is open to two readings.](fig-B4-repair-cycle.svg)
 
 ### Define terms that carry weight
 

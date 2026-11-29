@@ -112,22 +112,7 @@ Time-consumption is less visible. A task can look brief while its total cost is 
 
 **Figure 1.** Placing tasks by how often they recur and how long each occurrence takes (illustrative positions).
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111','quadrant1Fill':'#FFFFFF','quadrant2Fill':'#F2F2F2','quadrant3Fill':'#FFFFFF','quadrant4Fill':'#F2F2F2'}}}%%
-quadrantChart
-    title Recurring tasks by frequency and duration (illustrative positions)
-    x-axis Rare --> Frequent
-    y-axis Short per occurrence --> Long per occurrence
-    quadrant-1 Frequent and long
-    quadrant-2 Rare and long
-    quadrant-3 Rare and short
-    quadrant-4 Frequent and short
-    Leave request replies: [0.85, 0.25]
-    Quarterly board pack: [0.1, 0.85]
-    Invoice matching: [0.7, 0.6]
-    Password resets: [0.8, 0.12]
-    Supplier negotiation: [0.2, 0.9]
-```
+![Figure 1. Placing tasks by how often they recur and how long each occurrence takes (illustrative positions).](fig-A3-frequency-duration-quadrant.svg)
 
 > **Key point:** the upper-right quadrant is where hours accumulate fastest. The lower-right quadrant hides the most surprise, because frequent short tasks are individually invisible; the upper-left holds rare, long tasks that seldom repeat often enough to justify attention on repetition grounds.
 
@@ -160,29 +145,7 @@ Some of the most time-consuming work is not a named task. It is repetition hidde
 
 **Figure 2.** How hidden repetition accumulates inside ordinary work.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    W["Task starts"] ==> Q{"Missing input<br/>or unclear instruction?"}
-    Q -- "yes" --> C["Clarification email<br/>and wait for reply"]
-    C -.-> Q
-    Q -- "no" --> E["Re-key data<br/>into a second system"]
-    E ==> R{"Previously checked<br/>and unrecorded?"}
-    R -- "yes" --> K["Check again<br/>to be safe"]
-    K -.-> R
-    R -- "no" --> D["Output produced"]
-
-    class W core
-    class Q,R key
-    class C,K caution
-    class E detail
-    class D key
-```
+![Figure 2. How hidden repetition accumulates inside ordinary work.](fig-A3-hidden-repetition.svg)
 
 > **Watch out:** hidden repetition rarely appears in a task list because it is not treated as a task. Logging at the level of the whole working session, with interruptions recorded, is the only reliable way to see it.
 
@@ -210,29 +173,7 @@ flowchart TD
 
 **Figure 3.** Classifying a logged task into a candidate category.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    T["Logged task"] ==> R{"Recurs with the same structure<br/>at least monthly?"}
-    R -- "no" --> X["Not a repetitive candidate<br/>judge on time alone"]
-    R -- "yes" --> H{"Monthly hours above<br/>the agreed threshold?"}
-    H -- "no" --> L["Low priority<br/>track, do not rank high"]
-    H -- "yes" --> U{"Governed by explicit<br/>rules?"}
-    U -- "yes" --> CA["Candidate: rules-based<br/>repetitive work"]
-    U -- "no" --> CB["Candidate for support<br/>judgement-heavy repetitive work"]
-
-    class T core
-    class R,H,U key
-    class X,L detail
-    class CA good
-    class CB caution
-```
+![Figure 3. Classifying a logged task into a candidate category.](fig-A3-task-classification.svg)
 
 ---
 
@@ -254,26 +195,7 @@ Not all time-consuming work should be reduced. The identification step should se
 
 **Figure 4.** Separating value-creating time, necessary overhead and waste.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    T["Time-consuming task"] ==> V{"Does it change the output<br/>in a way the recipient values?"}
-    V -- "yes" --> VC["Value-creating time<br/>support it, do not cut it"]
-    V -- "no" --> O{"Required by a rule,<br/>control or safety duty?"}
-    O -- "yes" --> NO["Necessary overhead<br/>redesign, keep the control"]
-    O -- "no" --> W["Waste<br/>primary target for removal"]
-
-    class T core
-    class V,O key
-    class VC good
-    class NO key
-    class W caution
-```
+![Figure 4. Separating value-creating time, necessary overhead and waste.](fig-A3-value-overhead-waste.svg)
 
 ---
 
@@ -318,24 +240,7 @@ flowchart TD
 
 **Figure 5.** The cycle that keeps an identification list current.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    L["Log for two weeks<br/>with timestamps"] ==> T["Tally and rank<br/>by monthly hours"]
-    T ==> V["Check each top task<br/>against value"]
-    V ==> C["Change the process<br/>or support the task"]
-    C -.-> R["Recalculate after<br/>each month"]
-    R -.-> L
-
-    class L,T key
-    class V core
-    class C good
-    class R key
-```
+![Figure 5. The cycle that keeps an identification list current.](fig-A3-identification-cycle.svg)
 
 ---
 

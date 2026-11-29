@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Decision steps in the illustrative consultancy case</title>
+<desc>Agree the net value formula and the value per hour, estimate active users from a two-week trial, time review on sampled outputs, estimate governance cost for each option, and run sensitivity tests on activation and review. If one option stays ahead under the tests, buy the writing assistant with a quarterly review, which dashed-links to piloting the automation with a budget cap. If not, measure the largest driver before deciding, which dashed-links back to estimating active users.</desc>
+<defs>
+  <marker id="b4f5-arrow" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="12" refY="6" orient="auto">
+    <path d="M0 0L12 6L0 12z" fill="#222222"/>
+  </marker>
+</defs>
+
+<!-- Connectors first so shapes sit on top -->
+<path d="M210 68 L210 86" fill="none" stroke="#222222" stroke-width="4" marker-end="url(#b4f5-arrow)"/>
+<path d="M210 136 L210 154" fill="none" stroke="#222222" stroke-width="4" marker-end="url(#b4f5-arrow)"/>
+<path d="M210 204 L210 222" fill="none" stroke="#222222" stroke-width="4" marker-end="url(#b4f5-arrow)"/>
+<path d="M210 272 L210 290" fill="none" stroke="#222222" stroke-width="4" marker-end="url(#b4f5-arrow)"/>
+<path d="M380 315 L560 315" fill="none" stroke="#222222" stroke-width="4" marker-end="url(#b4f5-arrow)"/>
+<path d="M700 370 L700 402" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#b4f5-arrow)"/>
+<path d="M700 260 L700 174" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#b4f5-arrow)"/>
+<path d="M560 430 L380 430" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#b4f5-arrow)"/>
+<path d="M560 146 L380 111" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#b4f5-arrow)"/>
+
+<!-- Connector labels -->
+<text x="712" y="390" font-size="14" fill="#111111">yes</text>
+<text x="712" y="220" font-size="14" fill="#111111">no</text>
+
+<!-- Agree the net value formula: key -->
+<rect x="40" y="18" width="340" height="50" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="210" y="39" font-size="14" fill="#111111" text-anchor="middle">Agree the net value formula</text>
+<text x="210" y="58" font-size="14" fill="#111111" text-anchor="middle">and the value per hour</text>
+
+<!-- Estimate active users: key -->
+<rect x="40" y="86" width="340" height="50" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="210" y="107" font-size="14" fill="#111111" text-anchor="middle">Estimate active users</text>
+<text x="210" y="126" font-size="14" fill="#111111" text-anchor="middle">from a two-week trial</text>
+
+<!-- Time review on sampled outputs: detail -->
+<rect x="40" y="154" width="340" height="50" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="210" y="184" font-size="14" fill="#111111" text-anchor="middle">Time review on sampled outputs</text>
+
+<!-- Estimate governance cost: detail -->
+<rect x="40" y="222" width="340" height="50" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="210" y="243" font-size="14" fill="#111111" text-anchor="middle">Estimate governance cost</text>
+<text x="210" y="262" font-size="14" fill="#111111" text-anchor="middle">for each option</text>
+
+<!-- Run sensitivity tests: accent -->
+<rect x="40" y="290" width="340" height="50" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="210" y="311" font-size="14" fill="#111111" text-anchor="middle">Run sensitivity tests</text>
+<text x="210" y="330" font-size="14" fill="#111111" text-anchor="middle">on activation and review</text>
+
+<!-- Does one option stay ahead: decision diamond (accent) -->
+<polygon points="700,260 840,315 700,370 560,315" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="700" y="311" font-size="14" fill="#111111" text-anchor="middle">Does one option stay ahead</text>
+<text x="700" y="331" font-size="14" fill="#111111" text-anchor="middle">under the tests?</text>
+
+<!-- Measure the largest driver: accent -->
+<rect x="560" y="118" width="280" height="56" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="700" y="141" font-size="14" font-weight="bold" fill="#111111" text-anchor="middle">Measure the largest driver</text>
+<text x="700" y="161" font-size="14" fill="#111111" text-anchor="middle">before deciding</text>
+
+<!-- Buy the writing assistant: good -->
+<rect x="560" y="402" width="280" height="56" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="700" y="425" font-size="14" font-weight="bold" fill="#111111" text-anchor="middle">Buy the writing assistant</text>
+<text x="700" y="445" font-size="14" fill="#111111" text-anchor="middle">with a quarterly review</text>
+
+<!-- Pilot the automation: caution -->
+<rect x="40" y="402" width="340" height="56" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="210" y="425" font-size="14" font-weight="bold" fill="#111111" text-anchor="middle">Pilot the automation</text>
+<text x="210" y="445" font-size="14" fill="#111111" text-anchor="middle">with a budget cap</text>
+</svg>

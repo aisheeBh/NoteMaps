@@ -34,39 +34,7 @@ On the first live batch, short messages were given categories that the text did 
 
 **Figure 1.** The cycle of testing across varied inputs: failures point to a specific part of the wording, one change is made, and the same set is run again.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    A["Choose inputs that differ<br/>along the dimensions of use"]
-    B["Run the same prompt<br/>on each input"]
-    C["Check each output against<br/>the features it must have"]
-    D{"Does a feature fail<br/>on some inputs only?"}
-    E["Find the wording that<br/>leaves the case open"]
-    F["Change one part<br/>of the wording"]
-    G["Rerun the same set<br/>and record the result"]
-    H["Widen the set to a<br/>dimension not yet covered"]
-
-    A ==> B ==> C ==> D
-    D -- "yes" --> E
-    E ==> F ==> G
-    G -. "back to the same set" .-> B
-    D -- "no" --> H
-    H ==> A
-
-    class A,B,C key
-    class D key
-    class E caution
-    class F accent
-    class G good
-    class H detail
-```
+![Figure 1. The cycle of testing across varied inputs: failures point to a specific part of the wording, one change is made, and the same set is run again](fig-B10-test-cycle.svg)
 
 ---
 
@@ -132,48 +100,7 @@ flowchart TD
 
 **Figure 4.** From a pattern in the results to the first change worth trying.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    Q1{"Do failures cluster<br/>on one kind of input?"}
-    Q2{"Is that kind missing or<br/>conflicting material?"}
-    Q3{"Is that kind an extreme<br/>length or a very short message?"}
-    Q4{"Does a reworded request<br/>change the result?"}
-    A1["Define the extreme case<br/>and state a rule for it"]
-    A2["Define the key word that<br/>carries the change"]
-    A3["Add a rule for missing<br/>or conflicting statements"]
-    A4["Check the form of the output<br/>and state the rule plainly"]
-    N["Rerun the same input<br/>before drawing a conclusion"]
-    R["Rerun the whole set<br/>after one change"]
-
-    Q1 -- "yes" --> Q2
-    Q1 -- "no" --> N
-    Q2 -- "yes" --> A3
-    Q2 -- "no" --> Q3
-    Q3 -- "yes" --> A1
-    Q3 -- "no" --> Q4
-    Q4 -- "yes" --> A2
-    Q4 -- "no" --> A4
-    A1 ==> R
-    A2 ==> R
-    A3 ==> R
-    A4 ==> R
-
-    class Q1,Q2,Q3,Q4 key
-    class A1 accent
-    class A2 caution
-    class A3,A4 detail
-    class N muted
-    class R good
-```
+![Figure 4. From a pattern in the results to the first change worth trying](fig-B10-failure-to-change.svg)
 
 > **Watch out:** a failure that appears on one run and not the next can be random variation rather than a wording problem. Rerunning the same input before drawing conclusions separates the two, but it does not replace a set of varied inputs.
 
@@ -202,43 +129,7 @@ flowchart TD
 
 **Figure 5.** A paraphrase test: the same request is worded three ways, run on one input, and any change in substance is traced to a word.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    O["Original request<br/>one fixed input"]
-    P1["Rewording one<br/>same meaning"]
-    P2["Rewording two<br/>same meaning"]
-    P3["Rewording three<br/>same meaning"]
-    R{"Does the substance of<br/>the output change?"}
-    W["Identify the word or phrase<br/>that differs between versions"]
-    K["Define that word in the<br/>prompt and retest"]
-    S["Output is stable<br/>across rewordings"]
-
-    O ==> P1
-    O ==> P2
-    O ==> P3
-    P1 --> R
-    P2 --> R
-    P3 --> R
-    R -- "yes" --> W
-    W ==> K
-    K -. "run the paraphrases again" .-> R
-    R -- "no" --> S
-
-    class O core
-    class P1,P2,P3 key
-    class R key
-    class W caution
-    class K accent
-    class S good
-```
+![Figure 5. A paraphrase test: the same request is worded three ways, run on one input, and any change in substance is traced to a word](fig-B10-paraphrase-test.svg)
 
 ---
 
@@ -274,7 +165,7 @@ flowchart TD
 
 ## Study Card: Behavioural Testing by Varying Inputs
 
-**Study card — Ribeiro and colleagues (2020), "Beyond Accuracy: Behavioral Testing of NLP Models with CheckList" (ACL 2020)**
+**Study card — Ribeiro and colleagues (2020), "Beyond Accuracy: Behavioural Testing of NLP Models with CheckList" (ACL 2020)**
 
 - **Design:** the authors proposed a method for testing language-processing systems by behaviour, borrowing from software testing. Tests are organised as a matrix of linguistic capabilities against test types. Three test types are central:
   - **minimum functionality tests**, which are simple cases targeting one specific behaviour;

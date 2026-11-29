@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Repair sequence for the tender section</title>
+  <desc>A first draft with invented projects is checked: does every claim cite a listed project number. If not, the draft returns to drafting with the citation rule and is checked again. If so, not stated is allowed for missing dates or clients, and a second reviewer checks each citation. If the reviewer matches each citation, the section is accepted with its citation record; otherwise it returns to drafting.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+
+  <!-- main path -->
+  <line x1="230" y1="150" x2="320" y2="150" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+  <line x1="560" y1="150" x2="620" y2="150" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="590" y="142" text-anchor="middle" font-size="14" fill="#111111">yes</text>
+  <line x1="770" y1="180" x2="770" y2="250" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+  <line x1="440" y1="180" x2="440" y2="250" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="452" y="218" font-size="14" fill="#111111">no</text>
+  <line x1="620" y1="280" x2="560" y2="280" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="590" y="272" text-anchor="middle" font-size="14" fill="#111111">no</text>
+  <line x1="770" y1="310" x2="770" y2="380" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="782" y="350" font-size="14" fill="#111111">yes</text>
+
+  <!-- redraft loop -->
+  <path d="M320 280 H270 V205 H380 V182" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arr)"/>
+  <text x="330" y="224" text-anchor="middle" font-size="14" fill="#111111">redraft</text>
+
+  <!-- first draft -->
+  <rect x="30" y="120" width="200" height="60" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="130" y="148" text-anchor="middle" font-size="14" fill="#111111">First draft</text>
+  <text x="130" y="168" text-anchor="middle" font-size="14" fill="#111111">fluent, invented projects</text>
+
+  <!-- decision: citation -->
+  <rect x="320" y="120" width="240" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="440" y="148" text-anchor="middle" font-size="14" fill="#111111">Does every claim cite</text>
+  <text x="440" y="168" text-anchor="middle" font-size="14" fill="#111111">a listed project number?</text>
+
+  <!-- allowed -->
+  <rect x="620" y="120" width="300" height="60" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="770" y="148" text-anchor="middle" font-size="14" fill="#111111">Allow not stated</text>
+  <text x="770" y="168" text-anchor="middle" font-size="14" fill="#111111">for missing dates or clients</text>
+
+  <!-- return to drafting -->
+  <rect x="320" y="250" width="240" height="60" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="440" y="278" text-anchor="middle" font-size="14" fill="#111111">Return to drafting</text>
+  <text x="440" y="298" text-anchor="middle" font-size="14" fill="#111111">with the citation rule</text>
+
+  <!-- second reviewer -->
+  <rect x="620" y="250" width="300" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="770" y="278" text-anchor="middle" font-size="14" fill="#111111">Does a second reviewer</text>
+  <text x="770" y="298" text-anchor="middle" font-size="14" fill="#111111">match each citation?</text>
+
+  <!-- accepted -->
+  <rect x="620" y="380" width="300" height="60" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="770" y="408" text-anchor="middle" font-size="14" fill="#111111">Section accepted</text>
+  <text x="770" y="428" text-anchor="middle" font-size="14" fill="#111111">with the citation record</text>
+</svg>

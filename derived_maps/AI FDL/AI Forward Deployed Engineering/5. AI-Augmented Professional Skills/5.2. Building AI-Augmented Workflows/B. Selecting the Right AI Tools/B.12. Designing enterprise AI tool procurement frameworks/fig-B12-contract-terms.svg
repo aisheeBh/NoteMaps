@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Families of contract terms for AI purchases</title>
+  <desc>Four families of contract terms for an AI purchase. Data covers use of buyer data for training, location and retention, and sub-processors with notice. Model and service covers notice of material model change, documentation and evaluation evidence, and service levels with remedies. Assurance covers audit or evidence rights and incident notice within an agreed time. Exit covers data return in a usable format and an exit assistance period. Use of buyer data for training is linked to notice of material model change.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- core -->
+  <rect x="30" y="225" width="200" height="60" rx="8" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="130" y="260" font-size="15" text-anchor="middle" fill="#FFFFFF">AI purchase terms</text>
+
+  <!-- bus from core to the four families -->
+  <line x1="230" y1="255" x2="265" y2="255" stroke="#222222" stroke-width="3"/>
+  <line x1="265" y1="69" x2="265" y2="441" stroke="#222222" stroke-width="3"/>
+  <line x1="265" y1="69" x2="298" y2="69" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="265" y1="193" x2="298" y2="193" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="265" y1="317" x2="298" y2="317" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="265" y1="441" x2="298" y2="441" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- family: data -->
+  <rect x="300" y="24" width="620" height="90" rx="8" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="316" y="44" font-size="15" font-weight="bold" fill="#111111">Data</text>
+  <rect x="320" y="54" width="180" height="50" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="410" y="74" font-size="15" text-anchor="middle" fill="#111111">Use of buyer data</text>
+  <text x="410" y="92" font-size="15" text-anchor="middle" fill="#111111">for training</text>
+  <rect x="520" y="54" width="180" height="50" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="610" y="74" font-size="15" text-anchor="middle" fill="#111111">Location and</text>
+  <text x="610" y="92" font-size="15" text-anchor="middle" fill="#111111">retention</text>
+  <rect x="720" y="54" width="180" height="50" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="810" y="74" font-size="15" text-anchor="middle" fill="#111111">Sub-processors and</text>
+  <text x="810" y="92" font-size="15" text-anchor="middle" fill="#111111">notice</text>
+
+  <!-- family: model and service -->
+  <rect x="300" y="148" width="620" height="90" rx="8" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="316" y="168" font-size="15" font-weight="bold" fill="#111111">Model and service</text>
+  <rect x="320" y="178" width="180" height="50" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="410" y="198" font-size="15" text-anchor="middle" fill="#111111">Notice of material</text>
+  <text x="410" y="216" font-size="15" text-anchor="middle" fill="#111111">model change</text>
+  <rect x="520" y="178" width="180" height="50" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="610" y="198" font-size="15" text-anchor="middle" fill="#111111">Documentation and</text>
+  <text x="610" y="216" font-size="15" text-anchor="middle" fill="#111111">evaluation evidence</text>
+  <rect x="720" y="178" width="180" height="50" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="810" y="198" font-size="15" text-anchor="middle" fill="#111111">Service levels and</text>
+  <text x="810" y="216" font-size="15" text-anchor="middle" fill="#111111">remedies</text>
+
+  <!-- family: assurance -->
+  <rect x="300" y="272" width="620" height="90" rx="8" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="316" y="292" font-size="15" font-weight="bold" fill="#111111">Assurance</text>
+  <rect x="320" y="302" width="180" height="50" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="410" y="322" font-size="15" text-anchor="middle" fill="#111111">Audit or evidence</text>
+  <text x="410" y="340" font-size="15" text-anchor="middle" fill="#111111">rights</text>
+  <rect x="520" y="302" width="180" height="50" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="610" y="322" font-size="15" text-anchor="middle" fill="#111111">Incident notice</text>
+  <text x="610" y="340" font-size="15" text-anchor="middle" fill="#111111">within agreed time</text>
+
+  <!-- family: exit -->
+  <rect x="300" y="396" width="620" height="90" rx="8" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="316" y="416" font-size="15" font-weight="bold" fill="#111111">Exit</text>
+  <rect x="320" y="426" width="180" height="50" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="410" y="446" font-size="15" text-anchor="middle" fill="#111111">Data return in</text>
+  <text x="410" y="464" font-size="15" text-anchor="middle" fill="#111111">usable format</text>
+  <rect x="520" y="426" width="180" height="50" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="610" y="446" font-size="15" text-anchor="middle" fill="#111111">Exit assistance</text>
+  <text x="610" y="464" font-size="15" text-anchor="middle" fill="#111111">period</text>
+
+  <!-- dashed link: use of buyer data and notice of material model change -->
+  <line x1="490" y1="104" x2="490" y2="176" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+</svg>

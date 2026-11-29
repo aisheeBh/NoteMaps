@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The repair cycle that removes an ambiguity</title>
+  <desc>Flowchart. A vague word or unclear reference is replaced with an observable criterion or one named referent, then tested on boundary and awkward cases. If any case is still open to two readings, the replacement is repeated; if not, the definition is recorded with the instruction.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Main path -->
+  <line x1="214" y1="190" x2="262" y2="190" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="462" y1="190" x2="510" y2="190" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="610" y1="230" x2="610" y2="270" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Loop back while a case is still open -->
+  <path d="M510 330 H362 V230" fill="none" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="436" y="322" font-size="14" fill="#111111" text-anchor="middle">yes</text>
+
+  <!-- Exit when no case is open -->
+  <line x1="710" y1="330" x2="760" y2="330" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="735" y="322" font-size="14" fill="#111111" text-anchor="middle">no</text>
+
+  <rect x="24" y="150" width="190" height="80" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="119" y="185" font-size="14" fill="#000000" text-anchor="middle">A vague word or unclear</text>
+  <text x="119" y="205" font-size="14" fill="#000000" text-anchor="middle">reference has been found</text>
+
+  <rect x="262" y="150" width="200" height="80" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="362" y="177" font-size="14" fill="#000000" text-anchor="middle">Replace it with an</text>
+  <text x="362" y="195" font-size="14" fill="#000000" text-anchor="middle">observable criterion</text>
+  <text x="362" y="213" font-size="14" fill="#000000" text-anchor="middle">or one named referent</text>
+
+  <rect x="510" y="150" width="200" height="80" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="610" y="177" font-size="14" fill="#000000" text-anchor="middle">Test the revised</text>
+  <text x="610" y="195" font-size="14" fill="#000000" text-anchor="middle">instruction on boundary</text>
+  <text x="610" y="213" font-size="14" fill="#000000" text-anchor="middle">and awkward cases</text>
+
+  <polygon points="610,270 710,330 610,390 510,330" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="610" y="317" font-size="14" fill="#000000" text-anchor="middle">Is any case still</text>
+  <text x="610" y="335" font-size="14" fill="#000000" text-anchor="middle">open to two</text>
+  <text x="610" y="353" font-size="14" fill="#000000" text-anchor="middle">readings?</text>
+
+  <rect x="760" y="290" width="170" height="80" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="845" y="325" font-size="14" fill="#000000" text-anchor="middle">Record the definition</text>
+  <text x="845" y="345" font-size="14" fill="#000000" text-anchor="middle">with the instruction</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Parts that a format statement can specify</title>
+  <desc>A format requirement stated in plain words in the prompt can specify seven things: the order of parts, headings and labels, counts and limits, field names, tone and register, an example of the shape, and a rule for missing content.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Core -->
+  <rect x="40" y="245" width="220" height="110" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="150" y="277" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Format requirement</text>
+  <text x="150" y="298" text-anchor="middle" font-size="15" fill="#FFFFFF">stated in plain words</text>
+  <text x="150" y="319" text-anchor="middle" font-size="15" fill="#FFFFFF">in the prompt</text>
+
+  <!-- Parts -->
+  <rect x="330" y="40" width="600" height="56" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="630" y="64" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Order of parts</text>
+  <text x="630" y="84" text-anchor="middle" font-size="14" fill="#111111">the sequence the reader meets</text>
+
+  <rect x="330" y="108" width="600" height="56" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="630" y="132" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Headings and labels</text>
+  <text x="630" y="152" text-anchor="middle" font-size="14" fill="#111111">exact names for each part</text>
+
+  <rect x="330" y="176" width="600" height="56" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="630" y="200" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Counts and limits</text>
+  <text x="630" y="220" text-anchor="middle" font-size="14" fill="#111111">items, words, sentences</text>
+
+  <rect x="330" y="244" width="600" height="56" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="630" y="268" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Field names</text>
+  <text x="630" y="288" text-anchor="middle" font-size="14" fill="#111111">what each item must contain</text>
+
+  <rect x="330" y="312" width="600" height="56" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="630" y="336" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Tone and register</text>
+  <text x="630" y="356" text-anchor="middle" font-size="14" fill="#111111">voice, audience, jargon</text>
+
+  <rect x="330" y="380" width="600" height="56" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="630" y="404" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Example of the shape</text>
+  <text x="630" y="424" text-anchor="middle" font-size="14" fill="#111111">one worked instance</text>
+
+  <rect x="330" y="448" width="600" height="56" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="630" y="472" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Missing-content rule</text>
+  <text x="630" y="492" text-anchor="middle" font-size="14" fill="#111111">what to write when nothing applies</text>
+
+  <!-- Connectors -->
+  <line x1="260" y1="300" x2="300" y2="300" stroke="#222222" stroke-width="2.5"/>
+  <line x1="300" y1="68" x2="300" y2="476" stroke="#222222" stroke-width="2.5"/>
+  <line x1="300" y1="68" x2="330" y2="68" stroke="#222222" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="300" y1="136" x2="330" y2="136" stroke="#222222" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="300" y1="204" x2="330" y2="204" stroke="#222222" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="300" y1="272" x2="330" y2="272" stroke="#222222" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="300" y1="340" x2="330" y2="340" stroke="#222222" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="300" y1="408" x2="330" y2="408" stroke="#222222" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="300" y1="476" x2="330" y2="476" stroke="#222222" stroke-width="1.5" marker-end="url(#arr)"/>
+</svg>

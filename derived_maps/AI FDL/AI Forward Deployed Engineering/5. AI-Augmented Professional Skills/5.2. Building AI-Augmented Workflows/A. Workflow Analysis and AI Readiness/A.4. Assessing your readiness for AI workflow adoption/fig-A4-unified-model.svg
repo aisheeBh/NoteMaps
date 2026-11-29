@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>How the unified model's constructs relate to the decision to use</title>
+<desc>Performance expectancy, effort expectancy and social influence each lead to intention to use, which leads to actual use. Facilitating conditions lead directly to actual use and influence intention to use through a dashed arrow. Moderators, namely age, gender, experience and voluntariness, influence performance expectancy and social influence through dashed arrows.</desc>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker>
+</defs>
+
+<!-- Moderators (detail) -->
+<rect x="30" y="40" width="190" height="110" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="125" y="72" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Moderators:</text>
+<text x="125" y="95" text-anchor="middle" font-size="15" fill="#111111">age, gender,</text>
+<text x="125" y="115" text-anchor="middle" font-size="15" fill="#111111">experience,</text>
+<text x="125" y="135" text-anchor="middle" font-size="15" fill="#111111">voluntariness</text>
+
+<!-- Antecedents (key) -->
+<rect x="280" y="120" width="200" height="56" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="380" y="142" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Performance expectancy</text>
+<text x="380" y="164" text-anchor="middle" font-size="15" fill="#111111">it will help my work</text>
+
+<rect x="280" y="200" width="200" height="56" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="380" y="222" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Social influence</text>
+<text x="380" y="244" text-anchor="middle" font-size="15" fill="#111111">people I respect expect it</text>
+
+<rect x="280" y="280" width="200" height="56" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="380" y="302" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Effort expectancy</text>
+<text x="380" y="324" text-anchor="middle" font-size="15" fill="#111111">it is manageable</text>
+
+<!-- Intention (core) -->
+<rect x="540" y="223" width="160" height="70" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+<text x="620" y="264" text-anchor="middle" font-size="17" font-weight="bold" fill="#FFFFFF">Intention to use</text>
+
+<!-- Actual use (good) -->
+<rect x="760" y="223" width="170" height="70" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="845" y="264" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Actual use</text>
+
+<!-- Facilitating conditions (accent) -->
+<rect x="30" y="360" width="190" height="80" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="125" y="384" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Facilitating conditions</text>
+<text x="125" y="404" text-anchor="middle" font-size="15" fill="#111111">support and</text>
+<text x="125" y="424" text-anchor="middle" font-size="15" fill="#111111">infrastructure exist</text>
+
+<!-- Solid influence paths -->
+<line x1="480" y1="148" x2="538" y2="246" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="480" y1="228" x2="538" y2="258" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="480" y1="308" x2="538" y2="270" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="700" y1="258" x2="758" y2="258" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M220 420 H845 V295" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+<!-- Dashed influence paths -->
+<path d="M220 386 H620 V295" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arrow)"/>
+<line x1="220" y1="110" x2="278" y2="148" stroke="#222222" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arrow)"/>
+<line x1="220" y1="140" x2="278" y2="226" stroke="#222222" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arrow)"/>
+</svg>

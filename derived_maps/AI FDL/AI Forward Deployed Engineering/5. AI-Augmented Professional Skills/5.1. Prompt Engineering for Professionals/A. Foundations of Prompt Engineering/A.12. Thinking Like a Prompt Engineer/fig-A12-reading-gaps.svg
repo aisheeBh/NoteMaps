@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <title>Reading a draft prompt as the model reads it</title>
+  <desc>Flowchart. A draft prompt is read as the model reads it, knowing only the page. If there is a gap the model must fill, the typical fill is predicted and written down, then the gap is closed in the text or an honest silence is allowed. If there is no gap, the prompt is ready to test.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+
+  <!-- connectors -->
+  <line x1="280" y1="80" x2="280" y2="113" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="280" y1="175" x2="280" y2="213" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="430" y1="255" x2="558" y2="255" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="440" y="247" font-size="14" fill="#111111">yes</text>
+  <line x1="700" y1="290" x2="700" y2="338" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M700 400 L700 445 L382 445" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="280" y1="295" x2="280" y2="418" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="290" y="360" font-size="14" fill="#111111">no</text>
+
+  <!-- nodes -->
+  <rect x="180" y="30" width="200" height="50" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="280" y="60" text-anchor="middle" font-size="16" fill="#FFFFFF">Draft prompt</text>
+
+  <rect x="150" y="113" width="260" height="62" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="280" y="142" text-anchor="middle" font-size="16" fill="#111111">Read it as the model:</text>
+  <text x="280" y="162" text-anchor="middle" font-size="16" fill="#111111">only the page is known</text>
+
+  <polygon points="155,215 405,215 430,255 405,295 155,295 130,255" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="280" y="250" text-anchor="middle" font-size="16" fill="#111111">Is there a gap the</text>
+  <text x="280" y="270" text-anchor="middle" font-size="16" fill="#111111">model must fill?</text>
+
+  <rect x="560" y="220" width="280" height="70" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="700" y="250" text-anchor="middle" font-size="16" fill="#111111">Predict the typical fill</text>
+  <text x="700" y="270" text-anchor="middle" font-size="16" fill="#111111">and write it down</text>
+
+  <rect x="560" y="338" width="280" height="64" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="700" y="365" text-anchor="middle" font-size="16" fill="#111111">Close the gap in the text</text>
+  <text x="700" y="385" text-anchor="middle" font-size="16" fill="#111111">or allow an honest silence</text>
+
+  <rect x="180" y="418" width="200" height="54" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="280" y="450" text-anchor="middle" font-size="16" fill="#111111">Prompt ready to test</text>
+</svg>

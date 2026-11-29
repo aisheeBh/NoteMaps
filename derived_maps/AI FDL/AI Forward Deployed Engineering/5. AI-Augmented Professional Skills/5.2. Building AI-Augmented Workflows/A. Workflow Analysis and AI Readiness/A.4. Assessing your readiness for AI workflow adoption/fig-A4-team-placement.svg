@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Team members placed by willingness and capability</title>
+<desc>A two-by-two chart. The horizontal axis runs from cautious to willing, the vertical axis from developing to capable. Top right is ready to lead a pilot, top left capable but cautious, bottom left still building skill, bottom right keen but needs checking support. Four illustrative members are placed as labelled points: Member A top right, Member B bottom right, Member C top left, Member D bottom left.</desc>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222222"/></marker>
+</defs>
+
+<!-- Quadrants -->
+<rect x="200" y="90" width="340" height="160" fill="#E6E6E6" stroke="#333333" stroke-width="1.5"/>
+<rect x="540" y="90" width="340" height="160" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<rect x="200" y="250" width="340" height="160" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<rect x="540" y="250" width="340" height="160" fill="#E6E6E6" stroke="#333333" stroke-width="1.5"/>
+
+<!-- Quadrant labels -->
+<text x="212" y="116" font-size="16" font-weight="bold" fill="#111111">Capable but cautious</text>
+<text x="868" y="116" text-anchor="end" font-size="16" font-weight="bold" fill="#111111">Ready to lead a pilot</text>
+<text x="212" y="398" font-size="16" font-weight="bold" fill="#111111">Still building skill</text>
+<text x="868" y="398" text-anchor="end" font-size="16" font-weight="bold" fill="#111111">Keen but needs checking support</text>
+
+<!-- Members -->
+<circle cx="778" cy="154" r="8" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+<text x="792" y="159" font-size="15" font-weight="bold" fill="#111111">Member A</text>
+
+<circle cx="710" cy="298" r="8" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+<text x="724" y="303" font-size="15" font-weight="bold" fill="#111111">Member B</text>
+
+<circle cx="336" cy="186" r="8" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+<text x="350" y="191" font-size="15" font-weight="bold" fill="#111111">Member C</text>
+
+<circle cx="404" cy="346" r="8" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+<text x="418" y="351" font-size="15" font-weight="bold" fill="#111111">Member D</text>
+
+<!-- Axes -->
+<line x1="190" y1="410" x2="190" y2="88" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="180" y="98" text-anchor="end" font-size="15" fill="#111111">Capable</text>
+<text x="180" y="414" text-anchor="end" font-size="15" fill="#111111">Developing</text>
+
+<line x1="200" y1="428" x2="880" y2="428" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="200" y="452" font-size="15" fill="#111111">Cautious</text>
+<text x="880" y="452" text-anchor="end" font-size="15" fill="#111111">Willing</text>
+<text x="540" y="484" text-anchor="middle" font-size="16" fill="#111111">Willingness</text>
+
+<text x="200" y="520" font-size="14" fill="#111111">Illustrative positions. Conditions are not yet scored.</text>
+</svg>

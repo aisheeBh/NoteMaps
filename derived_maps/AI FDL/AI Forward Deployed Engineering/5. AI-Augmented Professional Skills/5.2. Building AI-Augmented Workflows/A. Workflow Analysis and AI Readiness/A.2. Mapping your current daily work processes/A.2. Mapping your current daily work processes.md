@@ -40,23 +40,7 @@ The most useful level for mapping is usually the **process**. It is repeatable, 
 
 **Figure 1.** Four levels at which daily work can be described.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    D["Day<br/>everything one person does"] ==> AC["Activity<br/>a block of related work"]
-    AC ==> PR["Process<br/>repeatable, with trigger and output"]
-    PR ==> ST["Step<br/>one action by one actor"]
-
-    class D core
-    class AC key
-    class PR good
-    class ST detail
-```
+![Figure 1. Four levels at which daily work can be described.](fig-A2-work-levels.svg)
 
 ---
 
@@ -74,23 +58,7 @@ No single source describes a process accurately. Each source has characteristic 
 
 **Figure 2.** Three sources of evidence combined into one validated map.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    SR["Self-report<br/>intentions and workarounds"] ==> V["Draft map"]
-    OB["Observation<br/>actual order and waits"] ==> V
-    ST["System traces<br/>timestamps and volumes"] ==> V
-    V ==> VAL["Validated map<br/>checked with the people involved"]
-
-    class SR,OB,ST detail
-    class V key
-    class VAL good
-```
+![Figure 2. Three sources of evidence combined into one validated map.](fig-A2-evidence-sources.svg)
 
 ### Study card — time-use diaries versus survey estimates (Walthery and Gershuny, 2019)
 
@@ -143,20 +111,7 @@ flowchart LR
 
 **Figure 3.** Elapsed time separated into active work and waiting, in the illustrative calculation.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    E["Elapsed time<br/>40 hours"] ==> AT["Active work<br/>4 hours, about 10 per cent"]
-    E -.-> W["Waiting, queuing and handoffs<br/>36 hours, about 90 per cent"]
-
-    class E core
-    class AT good
-    class W caution
-```
+![Figure 3. Elapsed time separated into active work and waiting, in the illustrative calculation.](fig-A2-elapsed-vs-active.svg)
 
 ---
 
@@ -192,40 +147,7 @@ flowchart LR
 
 **Figure 4.** The client data request as a swimlane map, with handoffs and waits.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    subgraph CL["Client"]
-        C1["Sends request"] --> C2["Replies with<br/>filter details"]
-    end
-    subgraph CO["Coordinator"]
-        O1["Triages and assigns"]
-    end
-    subgraph AN["Analyst"]
-        A1["Clarifies with client"] --> A2["Writes and runs query"] --> A3["Sends extract"]
-    end
-    subgraph RV["Reviewer"]
-        R1["Checks output"] --> R2{"Correct?"}
-    end
-
-    C1 ==> O1 ==> A1
-    A1 -.-> C2
-    C2 -.-> A2
-    A2 ==> R1
-    R2 -- "no, filter misread" --> A2
-    R2 -- "yes" --> A3
-    A3 ==> Z["Extract received"]
-
-    class C1,C2,O1,A1,R1 detail
-    class A2,A3 key
-    class R2 caution
-    class Z good
-```
+![Figure 4. The client data request as a swimlane map, with handoffs and waits.](fig-A2-client-request-swimlane.svg)
 
 ---
 
@@ -329,30 +251,7 @@ These are often the most informative parts of a map. They show where knowledge i
 
 **Figure 5.** The cycle that keeps a process map accurate over time.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    P["Define the process<br/>trigger, output, people"] ==> O["Observe and log<br/>over a representative window"]
-    O ==> D["Draw the swimlane map"]
-    D ==> V["Validate with the<br/>people who do the work"]
-    V ==> M["Measure elapsed and active time"]
-    M ==> F["Version and date the baseline"]
-    F ==> C{"Has the process<br/>changed?"}
-    C -- "yes" --> P
-    C -. "no, keep monitoring" .-> F
-    V -.-> D
-
-    class P,O key
-    class D,V core
-    class M key
-    class F good
-    class C caution
-```
+![Figure 5. The cycle that keeps a process map accurate over time.](fig-A2-map-maintenance-cycle.svg)
 
 ---
 

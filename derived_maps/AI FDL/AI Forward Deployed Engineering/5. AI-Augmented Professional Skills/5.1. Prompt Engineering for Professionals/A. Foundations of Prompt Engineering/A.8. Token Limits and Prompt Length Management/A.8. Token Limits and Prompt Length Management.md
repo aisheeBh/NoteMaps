@@ -54,45 +54,7 @@ When the material does not fit, a professional has a small set of options. Each 
 
 **Figure 2.** The decision path for a request whose material does not fit the budget.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    Q0["Request with material"]
-    Q1{"Does the whole request,<br/>with reserved output, fit?"}
-    GO["Send the request"]
-    T1{"Is some material<br/>irrelevant to the task?"}
-    TR["Trim the irrelevant material"]
-    Q2{"Can the task be split<br/>by section?"}
-    SP["Process sections separately,<br/>then combine"]
-    Q3{"Can the question be<br/>narrowed?"}
-    NQ["Ask the narrower question"]
-    ST["Summarise in stages<br/>and check each stage"]
-
-    Q0 ==> Q1
-    Q1 -- "yes" --> GO
-    Q1 -- "no" --> T1
-    T1 -- "yes" --> TR
-    TR -. "measure again" .-> Q1
-    T1 -- "no" --> Q2
-    Q2 -- "yes" --> SP
-    Q2 -- "no" --> Q3
-    Q3 -- "yes" --> NQ
-    Q3 -- "no" --> ST
-
-    class Q0 core
-    class Q1,T1,Q2,Q3 key
-    class TR,NQ detail
-    class SP accent
-    class ST caution
-    class GO good
-```
+![Figure 2. The decision path for a request whose material does not fit the budget.](fig-A8-fit-decision.svg)
 
 ---
 
@@ -127,31 +89,7 @@ flowchart TD
 
 **Figure 4.** Stages of processing a long agreement, with the check that follows each stage.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart LR
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    A["Measure against the budget"]
-    B["Trim excluded material<br/>and record it"]
-    C["Summarise each clause group<br/>with one standard"]
-    D["Send amendments whole<br/>with a check note"]
-    E["Combine into one table"]
-    F["Check deadlines and<br/>amendments against source"]
-
-    A ==> B ==> C ==> D ==> E ==> F
-
-    class A core
-    class B detail
-    class C key
-    class D accent
-    class E key
-    class F good
-```
+![Figure 4. Stages of processing a long agreement, with the check that follows each stage.](fig-A8-agreement-stages.svg)
 
 ---
 
@@ -167,31 +105,7 @@ flowchart LR
 
 **Figure 5.** How a single early omission travels through a staged summary to the final answer.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    S1["Clause 14 omitted<br/>from its stage summary"]
-    S2["Combined table<br/>has no row for clause 14"]
-    S3["Final answer reads<br/>complete and fluent"]
-    R["Reviewer compares the table<br/>with the source clauses"]
-    OK["Omission found<br/>and the stage redone"]
-
-    S1 ==> S2 ==> S3
-    S3 -. "without a source check" .-> X["Omission reaches the reader"]
-    S3 ==> R ==> OK
-
-    class S1,S2 caution
-    class S3 detail
-    class X caution
-    class R key
-    class OK good
-```
+![Figure 5. How a single early omission travels through a staged summary to the final answer.](fig-A8-omission-path.svg)
 
 ---
 

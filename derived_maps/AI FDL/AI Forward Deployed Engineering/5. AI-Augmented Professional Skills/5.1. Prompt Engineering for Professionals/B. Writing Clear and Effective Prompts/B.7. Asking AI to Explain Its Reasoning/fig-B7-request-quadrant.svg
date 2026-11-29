@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Justification requests by how much they reveal and how easily they are checked</title>
+  <desc>A two-by-two chart. The horizontal axis runs from hard to check on the left to easy to check on the right. The vertical axis runs from reveals little at the bottom to reveals much at the top. Quoted passages with locators and conditions that would change the answer sit high and to the right; bare percentage confidence, bare explanation of steps, and yes or no with no reasons sit low.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <text x="505" y="38" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Justification requests by how much they reveal and how easily they are checked</text>
+
+  <!-- Plot frame and midlines -->
+  <rect x="130" y="70" width="750" height="400" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <line x1="505" y1="70" x2="505" y2="470" stroke="#666666" stroke-width="1.5"/>
+  <line x1="130" y1="270" x2="880" y2="270" stroke="#666666" stroke-width="1.5"/>
+
+  <!-- Quadrant titles -->
+  <text x="140" y="92" font-size="14" font-weight="bold" fill="#111111">Reveals much but hard to check</text>
+  <text x="870" y="92" text-anchor="end" font-size="14" font-weight="bold" fill="#111111">Reveals much and easy to check</text>
+  <text x="140" y="458" font-size="14" font-weight="bold" fill="#111111">Reveals little and hard to check</text>
+  <text x="870" y="458" text-anchor="end" font-size="14" font-weight="bold" fill="#111111">Easy to check but reveals little</text>
+
+  <!-- Axes -->
+  <line x1="130" y1="486" x2="880" y2="486" stroke="#222222" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="130" y="506" font-size="14" fill="#111111">Hard to check</text>
+  <text x="880" y="506" text-anchor="end" font-size="14" fill="#111111">Easy to check</text>
+  <line x1="120" y1="470" x2="120" y2="70" stroke="#222222" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="112" y="80" text-anchor="end" font-size="14" fill="#111111">Reveals much</text>
+  <text x="112" y="470" text-anchor="end" font-size="14" fill="#111111">Reveals little</text>
+
+  <!-- Points -->
+  <circle cx="745" cy="190" r="6" fill="#1F3B5C"/>
+  <text x="735" y="195" text-anchor="end" font-size="14" fill="#111111">Quoted passages with locators</text>
+
+  <circle cx="542.5" cy="150" r="6" fill="#1F3B5C"/>
+  <text x="552" y="155" font-size="14" fill="#111111">Stated assumptions</text>
+
+  <circle cx="595" cy="110" r="6" fill="#1F3B5C"/>
+  <text x="605" y="115" font-size="14" fill="#111111">Conditions that would change the answer</text>
+
+  <circle cx="430" cy="222" r="6" fill="#1F3B5C"/>
+  <text x="420" y="227" text-anchor="end" font-size="14" fill="#111111">Alternatives considered</text>
+
+  <circle cx="295" cy="290" r="6" fill="#1F3B5C"/>
+  <text x="305" y="295" font-size="14" fill="#111111">Expressed uncertainty</text>
+
+  <circle cx="220" cy="310" r="6" fill="#1F3B5C"/>
+  <text x="230" y="315" font-size="14" fill="#111111">Bare percentage confidence</text>
+
+  <circle cx="242.5" cy="370" r="6" fill="#1F3B5C"/>
+  <text x="252" y="375" font-size="14" fill="#111111">Bare explanation of steps</text>
+
+  <circle cx="820" cy="430" r="6" fill="#1F3B5C"/>
+  <text x="810" y="435" text-anchor="end" font-size="14" fill="#111111">Yes or no with no reasons</text>
+</svg>
