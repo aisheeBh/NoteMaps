@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Questions for judging how intelligent a machine really is</title>
+  <desc>A claim that a system is intelligent is tested by four questions in turn: whether it learns or only follows fixed rules, whether it copes with inputs unlike its training, how many different tasks it can do, and whether its confidence matches its accuracy. Each answer leads to one of six outcomes, from automation with a clever label to broad, calibrated capability.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Main spine: solid thick arrows -->
+  <line x1="160" y1="205" x2="208" y2="205" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="350" y1="205" x2="398" y2="205" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="540" y1="205" x2="588" y2="205" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="730" y1="205" x2="778" y2="205" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="375" y="198" font-size="14" text-anchor="middle" fill="#111111">learns</text>
+  <text x="564" y="198" font-size="14" text-anchor="middle" fill="#111111">yes</text>
+  <text x="754" y="198" font-size="14" text-anchor="middle" fill="#111111">many</text>
+
+  <!-- Answers down to outcomes: plain arrows -->
+  <line x1="280" y1="250" x2="280" y2="328" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="290" y="296" font-size="14" fill="#111111">fixed rules only</text>
+  <line x1="470" y1="250" x2="470" y2="328" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="480" y="296" font-size="14" fill="#111111">no</text>
+  <line x1="660" y1="250" x2="660" y2="328" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="670" y="296" font-size="14" fill="#111111">one</text>
+  <line x1="850" y1="250" x2="850" y2="328" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="860" y="296" font-size="14" fill="#111111">yes</text>
+
+  <!-- Fourth question "no" routed under the outcomes to the broad-but-brittle outcome -->
+  <path d="M920 205 H940 V465 H470 V412" fill="none" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="700" y="458" font-size="14" text-anchor="middle" fill="#111111">no</text>
+
+  <!-- Claim -->
+  <rect x="20" y="160" width="140" height="90" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="90" y="192" font-size="14" text-anchor="middle" fill="#FFFFFF">A claim:</text>
+  <text x="90" y="214" font-size="14" text-anchor="middle" fill="#FFFFFF">this system</text>
+  <text x="90" y="236" font-size="14" text-anchor="middle" fill="#FFFFFF">is intelligent</text>
+
+  <!-- Questions -->
+  <rect x="210" y="160" width="140" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="280" y="192" font-size="14" text-anchor="middle" fill="#111111">Does it learn or</text>
+  <text x="280" y="214" font-size="14" text-anchor="middle" fill="#111111">only follow</text>
+  <text x="280" y="236" font-size="14" text-anchor="middle" fill="#111111">fixed rules?</text>
+
+  <rect x="400" y="160" width="140" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="470" y="192" font-size="14" text-anchor="middle" fill="#111111">Does it cope with</text>
+  <text x="470" y="214" font-size="14" text-anchor="middle" fill="#111111">inputs unlike its</text>
+  <text x="470" y="236" font-size="14" text-anchor="middle" fill="#111111">training?</text>
+
+  <rect x="590" y="160" width="140" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="660" y="192" font-size="14" text-anchor="middle" fill="#111111">How many different</text>
+  <text x="660" y="214" font-size="14" text-anchor="middle" fill="#111111">tasks can it do?</text>
+
+  <rect x="780" y="160" width="140" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="850" y="192" font-size="14" text-anchor="middle" fill="#111111">Does its confidence</text>
+  <text x="850" y="214" font-size="14" text-anchor="middle" fill="#111111">match its accuracy?</text>
+
+  <!-- Outcomes -->
+  <rect x="210" y="330" width="140" height="80" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="280" y="364" font-size="14" text-anchor="middle" fill="#111111">Automation with</text>
+  <text x="280" y="386" font-size="14" text-anchor="middle" fill="#111111">a clever label</text>
+
+  <rect x="400" y="330" width="140" height="80" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="470" y="364" font-size="14" text-anchor="middle" fill="#111111">Narrow skill,</text>
+  <text x="470" y="386" font-size="14" text-anchor="middle" fill="#111111">brittle in practice</text>
+
+  <rect x="590" y="330" width="140" height="80" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="660" y="364" font-size="14" text-anchor="middle" fill="#111111">Specialist</text>
+  <text x="660" y="386" font-size="14" text-anchor="middle" fill="#111111">intelligence</text>
+
+  <rect x="780" y="330" width="140" height="80" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="850" y="364" font-size="14" text-anchor="middle" fill="#111111">Broad, calibrated</text>
+  <text x="850" y="386" font-size="14" text-anchor="middle" fill="#111111">capability</text>
+</svg>

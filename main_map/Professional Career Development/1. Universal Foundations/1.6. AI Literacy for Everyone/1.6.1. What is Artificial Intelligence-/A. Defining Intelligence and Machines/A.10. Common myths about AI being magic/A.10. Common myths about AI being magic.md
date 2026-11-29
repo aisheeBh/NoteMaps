@@ -117,36 +117,7 @@ But magic is exactly the wrong frame. Every AI output is produced by **computati
 
 **Figure 2.** The people behind an AI product.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    C["Creators<br/>writers, artists,<br/>coders, the public"]
-    L["Labellers and raters<br/>tag, rank, flag"]
-    E["Engineers<br/>design, train, test"]
-    I["Infrastructure workers<br/>data centres, power, chips"]
-    M["THE AI PRODUCT<br/>what the user sees"]
-    R["Reviewers and support<br/>check, correct, escalate"]
-    U["User"]
-
-    C ==> E
-    L ==> E
-    I ==> E
-    E ==> M
-    M ==> U
-    R -.-> M
-    U -. "feedback" .-> L
-
-    class M core
-    class E key
-    class C,L,I detail
-    class R accent
-    class U detail
-```
+![Figure 2. The people behind an AI product.](fig-A10-behind-product.svg)
 
 ### Case study: "Just Walk Out" checkout
 
@@ -231,27 +202,7 @@ flowchart TD
 
 **Figure 4.** Five questions to ask of any AI system that seems magical.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    M["Something seems magical"]
-    Q1["1. DATA<br/>What was it built from?"]
-    Q2["2. METHOD<br/>What does it actually compute?"]
-    Q3["3. PEOPLE<br/>Who built, labels, reviews it?"]
-    Q4["4. EVIDENCE<br/>How was it tested, on what?"]
-    Q5["5. LIMITS<br/>Where does it fail, and<br/>who checks?"]
-    O["An understood tool:<br/>trusted as far as<br/>the evidence goes"]
-
-    M ==> Q1 ==> Q2 ==> Q3 ==> Q4 ==> Q5 ==> O
-
-    class M core
-    class Q1,Q2,Q3,Q4,Q5 key
-    class O good
-```
+![Figure 4. Five questions to ask of any AI system that seems magical.](fig-A10-five-questions.svg)
 
 > **Mnemonic — "Do Magicians Perform Every Lie?":** Data, Method, People, Evidence, Limits.
 
@@ -281,16 +232,7 @@ A sales team is shown a "magical" AI that reads a customer's emails and instantl
 
 **Figure 5.** Recurring episodes in which machines appeared more capable or self-sufficient than they were.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111','cScale0':'#BCD5EE','cScale1':'#FFE6A8','cScale2':'#D3ECD3','cScale3':'#F2F2F2','cScale4':'#BCD5EE','cScale5':'#FFE6A8','cScale6':'#D3ECD3','cScaleLabel0':'#000000','cScaleLabel1':'#000000','cScaleLabel2':'#000000','cScaleLabel3':'#000000','cScaleLabel4':'#000000','cScaleLabel5':'#000000','cScaleLabel6':'#000000'}}}%%
-timeline
-    1770 : The Mechanical Turk - a hidden chess player
-    1907 : Clever Hans - answers from unseen cues
-    1966 : ELIZA - understanding read into keyword matching
-    2019 : Contractors found reviewing voice-assistant audio
-    2023 : Invented legal citations filed in court
-    2024 : Debate over human review behind automated checkout
-```
+![Figure 5. Recurring episodes in which machines appeared more capable or self-sufficient than they were.](fig-A10-magic-timeline.svg)
 
 - **The pattern:** in each case, audiences credited the machine with powers that actually belonged to **hidden people**, **unintended cues** or **their own interpretation**.
 - **The constant:** human readiness to see agency and mind wherever behaviour is fluent and the mechanism is hidden.

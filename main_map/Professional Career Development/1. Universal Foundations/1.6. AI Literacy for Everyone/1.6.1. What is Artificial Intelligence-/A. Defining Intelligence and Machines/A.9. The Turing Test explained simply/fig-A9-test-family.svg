@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The family of tests descended from Turing's imitation game</title>
+  <desc>The imitation game of 1950 at the root branches into three questions. Can it pass as human? leads to the three-party test, which leads to the two-party test and the total Turing test that adds a body. Can it show a specific ability? leads to Winograd schemas for common sense and the Lovelace test for originality. Can a machine tell humans apart? leads to CAPTCHA.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <rect x="40" y="225" width="200" height="90" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="140" y="262" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">IMITATION GAME</text>
+  <text x="140" y="288" text-anchor="middle" font-size="15" fill="#FFFFFF">Turing, 1950</text>
+
+  <rect x="290" y="40" width="630" height="200" rx="6" fill="#FAFAFA" stroke="#555555" stroke-width="1.5"/>
+  <text x="900" y="66" text-anchor="end" font-size="15" font-weight="bold" fill="#111111">Can it pass as human?</text>
+  <rect x="330" y="100" width="180" height="44" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="420" y="127" text-anchor="middle" font-size="15" fill="#000000">Three-party test</text>
+  <rect x="580" y="84" width="180" height="40" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="670" y="109" text-anchor="middle" font-size="15" fill="#000000">Two-party test</text>
+  <rect x="580" y="146" width="180" height="60" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="670" y="171" text-anchor="middle" font-size="15" fill="#000000">Total Turing Test</text>
+  <text x="670" y="191" text-anchor="middle" font-size="15" fill="#000000">adds a body</text>
+  <line x1="510" y1="122" x2="580" y2="104" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="510" y1="122" x2="580" y2="176" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <rect x="290" y="262" width="630" height="86" rx="6" fill="#FAFAFA" stroke="#555555" stroke-width="1.5"/>
+  <text x="900" y="288" text-anchor="end" font-size="15" font-weight="bold" fill="#111111">Can a machine tell humans apart?</text>
+  <rect x="330" y="284" width="180" height="44" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="420" y="311" text-anchor="middle" font-size="15" fill="#000000">CAPTCHA</text>
+
+  <rect x="290" y="372" width="630" height="142" rx="6" fill="#FAFAFA" stroke="#555555" stroke-width="1.5"/>
+  <text x="900" y="398" text-anchor="end" font-size="15" font-weight="bold" fill="#111111">Can it show a specific ability?</text>
+  <rect x="330" y="388" width="220" height="52" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="440" y="411" text-anchor="middle" font-size="15" fill="#000000">Winograd schemas</text>
+  <text x="440" y="429" text-anchor="middle" font-size="15" fill="#000000">common sense</text>
+  <rect x="330" y="452" width="220" height="52" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="440" y="475" text-anchor="middle" font-size="15" fill="#000000">Lovelace test</text>
+  <text x="440" y="493" text-anchor="middle" font-size="15" fill="#000000">originality</text>
+
+  <line x1="240" y1="270" x2="330" y2="122" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="240" y1="270" x2="330" y2="306" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <line x1="240" y1="270" x2="330" y2="414" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <line x1="240" y1="270" x2="330" y2="478" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+</svg>

@@ -45,33 +45,7 @@ Behind the label stand three old and difficult questions: **what intelligence is
 
 **Figure 1.** The three questions packed into the phrase "artificial intelligence".
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    AI["ARTIFICIAL INTELLIGENCE"]
-    A["ARTIFICIAL<br/>made by design"]
-    I["INTELLIGENCE<br/>achieving goals across<br/>varied situations"]
-    M["MACHINE<br/>a general-purpose<br/>symbol processor"]
-    Q1["What counts as made?<br/>who is responsible?"]
-    Q2["Which capacities?<br/>how general? how measured?"]
-    Q3["Can a program have them?<br/>with or without a mind?"]
-
-    AI ==> A
-    AI ==> I
-    AI ==> M
-    A -.-> Q1
-    I -.-> Q2
-    M -.-> Q3
-
-    class AI core
-    class A,I,M key
-    class Q1,Q2,Q3 accent
-```
+![Figure 1. The three questions packed into the phrase "artificial intelligence".](fig-A-three-questions.svg)
 
 ---
 
@@ -112,51 +86,13 @@ flowchart TD
 
 **Figure 2.** Four families of definitions of artificial intelligence.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    Q["What is artificial intelligence?"]
-    T["BY TASK<br/>does what would need<br/>intelligence in a person"]
-    A["BY AGENT<br/>acts well towards goals<br/>in an environment"]
-    L["BY LEARNING<br/>acquires new skills<br/>efficiently"]
-    G["BY LAW<br/>infers outputs from inputs<br/>with some autonomy"]
-    U["Use the family that fits<br/>the purpose: design, testing,<br/>governance or explanation"]
-
-    Q ==> T
-    Q ==> A
-    Q ==> L
-    Q ==> G
-    T --> U
-    A --> U
-    L --> U
-    G --> U
-
-    class Q core
-    class T,A,L,G key
-    class U good
-```
+![Figure 2. Four families of definitions of artificial intelligence.](fig-A-definition-families.svg)
 
 > **In practice:** use the definition that fits the purpose. A regulator needs a **legal** definition to decide scope; an engineer needs an **agent** definition to design and test; anyone judging claims of "real intelligence" needs a **learning and generality** standard.
 
 **Figure 3.** How the definition of artificial intelligence has developed.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111','cScale0':'#BCD5EE','cScale1':'#FFE6A8','cScale2':'#D3ECD3','cScale3':'#F2F2F2','cScale4':'#BCD5EE','cScale5':'#FFE6A8','cScale6':'#D3ECD3','cScale7':'#F2F2F2','cScaleLabel0':'#000000','cScaleLabel1':'#000000','cScaleLabel2':'#000000','cScaleLabel3':'#000000','cScaleLabel4':'#000000','cScaleLabel5':'#000000','cScaleLabel6':'#000000','cScaleLabel7':'#000000'}}}%%
-timeline
-    1950 : Turing - judge machines by behaviour
-    1955 : McCarthy names the field
-    1968 : Minsky - tasks needing intelligence
-    1980 : Searle - weak and strong AI
-    1995 : Russell and Norvig - rational agents
-    2007 : Legg and Hutter - goals across environments
-    2019 : Chollet - skill-acquisition efficiency
-    2023 to 2024 : OECD and EU legal definitions
-```
+![Figure 3. How the definition of artificial intelligence has developed.](fig-A-definition-timeline.svg)
 
 ---
 
@@ -324,36 +260,7 @@ A mid-sized insurer applies an inference-based definition — *does the system i
 
 **Figure 6.** Deciding whether a tool should be treated as an AI system.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    T["A tool in use"]
-    Q1{"Are its outputs inferred,<br/>not just rules written<br/>by people?"}
-    Q2{"Does it act or decide<br/>without a person?"}
-    Q3{"Does it change<br/>after deployment?"}
-    N["Ordinary software:<br/>standard controls"]
-    A1["AI system:<br/>test, document, review"]
-    A2["Add oversight<br/>for autonomy"]
-    A3["Add monitoring<br/>for drift"]
-
-    T ==> Q1
-    Q1 -- "no" --> N
-    Q1 == "yes" ==> A1
-    A1 ==> Q2
-    Q2 -- "yes" --> A2
-    A1 ==> Q3
-    Q3 -- "yes" --> A3
-
-    class T core
-    class Q1,Q2,Q3 key
-    class N accent
-    class A1,A2,A3 good
-```
+![Figure 6. Deciding whether a tool should be treated as an AI system.](fig-A-ai-inventory-decision.svg)
 
 ### Setting realistic expectations
 

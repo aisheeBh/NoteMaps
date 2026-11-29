@@ -122,38 +122,7 @@ Intelligence is often confused with the things it helps produce. Separating them
 
 **Figure 1.** Intelligence and the capacities most often confused with it.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    I["INTELLIGENCE<br/>capacity to learn,<br/>reason and adapt"]
-    K["Knowledge<br/>what has been stored"]
-    S["Skill<br/>what has been practised"]
-    W["Wisdom and rationality<br/>using the capacity well"]
-    C["Creativity<br/>new and useful ideas"]
-    X["Look-alikes, not intelligence:<br/>instinct, habit, rote answers"]
-    O["Intelligent behaviour<br/>in a new situation"]
-
-    I -- "builds" --> K
-    I -- "speeds" --> S
-    I -. "supports" .-> C
-    K ==> O
-    S ==> O
-    W ==> O
-    I ==> O
-    X -. "can mimic" .-> O
-
-    class I core
-    class K,S key
-    class W,C detail
-    class O good
-    class X caution
-```
+![Figure 1. Intelligence and the capacities most often confused with it](fig-A1-look-alikes.svg)
 
 ---
 
@@ -251,41 +220,7 @@ flowchart TD
 
 **Figure 5.** The common core of definitions of intelligence: an agent pursuing goals across many environments.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    A["AGENT<br/>person, animal,<br/>team or machine"]
-    G["Goals<br/>what counts as success"]
-    subgraph ENV["A wide range of environments"]
-        E1["Familiar situation"]
-        E2["Changed situation"]
-        E3["Entirely new situation"]
-    end
-    P["Perceive"]
-    L["Learn"]
-    R["Reason and plan"]
-    S["Goals achieved<br/>across the range"]
-
-    G ==> A
-    A --> P --> L --> R
-    R ==> E1
-    R ==> E2
-    R ==> E3
-    E1 -.-> P
-    E2 -.-> P
-    E3 -.-> P
-    E3 ==> S
-
-    class A core
-    class G,P,L,R key
-    class E1,E2,E3 detail
-    class S good
-```
+![Figure 5. The common core of definitions of intelligence: an agent pursuing goals across many environments](fig-A1-definition-agent.svg)
 
 > **Key point:** the more *varied and unfamiliar* the situations in which an agent succeeds, the more intelligent it is. Succeeding brilliantly in one narrow, familiar setting is **competence**, not necessarily intelligence.
 
@@ -335,17 +270,7 @@ flowchart TD
 
 **Figure 6.** Milestones in the scientific idea of intelligence.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111','cScale0':'#BCD5EE','cScale1':'#FFE6A8','cScale2':'#D3ECD3','cScale3':'#F2F2F2','cScale4':'#BCD5EE','cScale5':'#FFE6A8','cScale6':'#D3ECD3','cScaleLabel0':'#000000','cScaleLabel1':'#000000','cScaleLabel2':'#000000','cScaleLabel3':'#000000','cScaleLabel4':'#000000','cScaleLabel5':'#000000','cScaleLabel6':'#000000'}}}%%
-timeline
-    1904 : Spearman proposes g
-    1905 : Binet and Simon's school test
-    1912 to 1916 : IQ ratio, Stanford-Binet
-    1938 to 1963 : Primary abilities, fluid and crystallised
-    1983 to 1990 : Multiple, triarchic, emotional intelligence
-    1993 : Carroll's three strata
-    2007 : One definition for people and machines
-```
+![Figure 6. Milestones in the scientific idea of intelligence](fig-A1-milestones.svg)
 
 ---
 

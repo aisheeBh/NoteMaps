@@ -56,16 +56,7 @@ For three centuries, philosophers and engineers have asked whether a machine cou
 
 **Figure 1.** The idea that thinking is calculation, from philosophy to the founding conjecture of AI.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111','cScale0':'#BCD5EE','cScale1':'#FFE6A8','cScale2':'#D3ECD3','cScale3':'#F2F2F2','cScale4':'#BCD5EE','cScale5':'#FFE6A8','cScale6':'#D3ECD3','cScaleLabel0':'#000000','cScaleLabel1':'#000000','cScaleLabel2':'#000000','cScaleLabel3':'#000000','cScaleLabel4':'#000000','cScaleLabel5':'#000000','cScaleLabel6':'#000000'}}}%%
-timeline
-    1651 : Hobbes - reason is reckoning
-    Late 1600s : Leibniz - a calculus of reasoning
-    1854 : Boole - logic as algebra
-    1943 : McCulloch and Pitts - logical neurons
-    1955 : Every feature of intelligence can be described precisely
-    1976 : Physical symbol system hypothesis
-```
+![Figure 1. The idea that thinking is calculation, from philosophy to the founding conjecture of AI](fig-A3-thinking-timeline.svg)
 
 ### The founding conjecture
 
@@ -153,42 +144,7 @@ timeline
 
 **Figure 3.** Three ways to teach a machine, and what each passes on.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    H["HUMAN TEACHER<br/>engineer, expert, user"]
-    T["TELL<br/>rules, facts, instructions"]
-    S["SHOW<br/>examples with answers"]
-    R["REWARD<br/>scores for outcomes"]
-    M["Machine behaviour"]
-    T1["Risk: gaps in the rules"]
-    S1["Risk: copied bias,<br/>shortcuts"]
-    R1["Risk: gaming the score"]
-    G["Capability that matches<br/>what was intended"]
-
-    H ==> T
-    H ==> S
-    H ==> R
-    T --> M
-    S --> M
-    R --> M
-    T -.-> T1
-    S -.-> S1
-    R -.-> R1
-    M ==> G
-
-    class H core
-    class T,S,R key
-    class M detail
-    class T1,S1,R1 caution
-    class G good
-```
+![Figure 3. Three ways to teach a machine, and what each passes on](fig-A3-teaching-methods.svg)
 
 ### An early demonstration
 

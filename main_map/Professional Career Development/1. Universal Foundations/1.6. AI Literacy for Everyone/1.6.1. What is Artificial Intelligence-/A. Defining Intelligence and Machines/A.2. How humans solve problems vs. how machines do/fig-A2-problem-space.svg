@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>A problem described as a space of states joined by operators</title>
+  <desc>From an initial state in which a report is late and its data incomplete, operators lead to states with missing data requested, an estimate used for missing data, or a deadline renegotiated. Requesting missing data can reach a dead end, while an estimate leads to a draft with a stated caveat. The goal state is an accurate report accepted on time.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Connectors -->
+  <path d="M190 140 H330" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="260" y="116" font-size="14" text-anchor="middle" fill="#111111">operator:</text>
+  <text x="260" y="131" font-size="14" text-anchor="middle" fill="#111111">email owner</text>
+
+  <path d="M115 185 V285 H330" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="150" y="277" font-size="14" fill="#111111">operator: call client</text>
+
+  <path d="M60 185 V435 H330" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="100" y="427" font-size="14" fill="#111111">operator: estimate</text>
+
+  <path d="M430 240 V185" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M530 140 H620" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M530 435 H620" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M740 390 V330" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <path d="M430 95 V60 H900 V285 H860" fill="none" stroke="#333333" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+  <text x="620" y="52" font-size="14" fill="#111111">if data arrives</text>
+
+  <!-- Initial state (core) -->
+  <rect x="40" y="95" width="150" height="90" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="115" y="128" font-size="16" font-weight="bold" text-anchor="middle" fill="#FFFFFF">INITIAL STATE</text>
+  <text x="115" y="150" font-size="15" text-anchor="middle" fill="#FFFFFF">report is late,</text>
+  <text x="115" y="170" font-size="15" text-anchor="middle" fill="#FFFFFF">data incomplete</text>
+
+  <!-- Missing data requested (key) -->
+  <rect x="330" y="95" width="200" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="430" y="134" font-size="15" text-anchor="middle" fill="#111111">State: missing data</text>
+  <text x="430" y="155" font-size="15" text-anchor="middle" fill="#111111">requested</text>
+
+  <!-- Deadline renegotiated (key) -->
+  <rect x="330" y="240" width="200" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="430" y="282" font-size="15" text-anchor="middle" fill="#111111">State: deadline</text>
+  <text x="430" y="302" font-size="15" text-anchor="middle" fill="#111111">renegotiated</text>
+
+  <!-- Estimate used (key) -->
+  <rect x="330" y="390" width="200" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="430" y="430" font-size="15" text-anchor="middle" fill="#111111">State: estimate used</text>
+  <text x="430" y="450" font-size="15" text-anchor="middle" fill="#111111">for missing data</text>
+
+  <!-- Dead end (caution) -->
+  <rect x="620" y="95" width="240" height="90" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="740" y="134" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">Dead end:</text>
+  <text x="740" y="156" font-size="15" text-anchor="middle" fill="#111111">data never arrives</text>
+
+  <!-- Goal state (good) -->
+  <rect x="620" y="240" width="240" height="90" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="740" y="276" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">GOAL STATE</text>
+  <text x="740" y="296" font-size="15" text-anchor="middle" fill="#111111">accurate report</text>
+  <text x="740" y="316" font-size="15" text-anchor="middle" fill="#111111">accepted on time</text>
+
+  <!-- Draft with caveat (detail) -->
+  <rect x="620" y="390" width="240" height="90" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="740" y="430" font-size="15" text-anchor="middle" fill="#111111">State: draft complete</text>
+  <text x="740" y="450" font-size="15" text-anchor="middle" fill="#111111">with stated caveat</text>
+</svg>

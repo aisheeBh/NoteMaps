@@ -55,17 +55,7 @@ In about twenty-five pages he reframed the question, predicted its answer, and a
 
 **Figure 1.** Alan Turing's life and work.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111','cScale0':'#BCD5EE','cScale1':'#FFE6A8','cScale2':'#D3ECD3','cScale3':'#F2F2F2','cScale4':'#BCD5EE','cScale5':'#FFE6A8','cScale6':'#D3ECD3','cScaleLabel0':'#000000','cScaleLabel1':'#000000','cScaleLabel2':'#000000','cScaleLabel3':'#000000','cScaleLabel4':'#000000','cScaleLabel5':'#000000','cScaleLabel6':'#000000'}}}%%
-timeline
-    1912 : Born in London
-    1936 : On Computable Numbers
-    1939 to 1945 : Bletchley Park, the Bombe, naval Enigma
-    1945 to 1948 : ACE design, Intelligent Machinery report
-    1950 : Computing Machinery and Intelligence
-    1952 : Morphogenesis, prosecution
-    1954 : Death, aged 41
-```
+![Figure 1. Alan Turing's life and work.](fig-A8-turing-timeline.svg)
 
 ---
 
@@ -111,32 +101,7 @@ The tape holds **1 0 1 1** (eleven); the head starts on the rightmost digit in s
 
 **Figure 3.** The universal machine: one machine that can imitate any other, given its description.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    M1["Description of machine A<br/>e.g. adds numbers"]
-    M2["Description of machine B<br/>e.g. sorts names"]
-    IN["Input data"]
-    U["UNIVERSAL MACHINE<br/>reads a description,<br/>then behaves like it"]
-    O1["Same output machine A<br/>would have produced"]
-    O2["Same output machine B<br/>would have produced"]
-
-    M1 --> U
-    M2 -.-> U
-    IN ==> U
-    U ==> O1
-    U -.-> O2
-
-    class U core
-    class M1,M2 key
-    class IN detail
-    class O1,O2 good
-```
+![Figure 3. The universal machine: one machine that can imitate any other, given its description.](fig-A8-universal-machine.svg)
 
 ### What cannot be computed
 
@@ -167,33 +132,7 @@ flowchart TD
 
 **Figure 4.** The structure of Turing's 1950 argument.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    Q["Can machines think?<br/>too vague to debate"]
-    G["Replace it: can a machine<br/>do well in the imitation game?"]
-    C["Digital computers are universal,<br/>so the question is about programs"]
-    P["Prediction: by about 2000,<br/>interrogators right at most 70 %"]
-    O["Nine objections<br/>considered and answered"]
-    L["Route to success:<br/>build a learning child machine"]
-    R["Conclusion: no good reason<br/>to deny machines could think"]
-
-    Q ==> G ==> C ==> P
-    C ==> O ==> R
-    C --> L --> R
-
-    class Q detail
-    class G,C key
-    class P,O accent
-    class L key
-    class R good
-```
+![Figure 4. The structure of Turing's 1950 argument.](fig-A8-turing-argument.svg)
 
 ---
 
