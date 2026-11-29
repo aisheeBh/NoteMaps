@@ -54,22 +54,7 @@ Imagine sitting at a screen with two chat windows open. In one, a person is typi
 
 **Figure 2.** A round of the three-party test as a sequence of messages.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111','actorBkg':'#BCD5EE','actorBorder':'#1F3B5C','actorTextColor':'#000000','signalColor':'#222222','signalTextColor':'#111111','noteBkgColor':'#FFE6A8','noteBorderColor':'#7A5200','noteTextColor':'#000000'}}}%%
-sequenceDiagram
-    participant I as Interrogator
-    participant W1 as Witness 1
-    participant W2 as Witness 2
-    I->>W1: What did you have for breakfast?
-    I->>W2: What did you have for breakfast?
-    W1-->>I: Just coffee, running late again
-    W2-->>I: Toast and marmalade, as usual
-    I->>W1: What is 17 times 23?
-    W1-->>I: Ugh, give me a sec... 391?
-    I->>W2: What is 17 times 23?
-    W2-->>I: No idea without a calculator
-    Note over I: After five minutes the<br/>interrogator names the human
-```
+![Figure 2. A round of the three-party test as a sequence of messages.](fig-A9-witness-exchange.svg)
 
 ### Scoring
 
@@ -123,41 +108,7 @@ A team runs 40 five-minute games; its chatbot is picked as the human in 14.
 
 **Figure 3.** The family of tests descended from Turing's imitation game.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    T["IMITATION GAME<br/>Turing, 1950"]
-    subgraph IMIT["Can it pass as human?"]
-        A1["Three-party test"]
-        A2["Two-party test"]
-        A3["Total Turing Test<br/>adds a body"]
-    end
-    subgraph ABIL["Can it show a specific ability?"]
-        B1["Winograd schemas<br/>common sense"]
-        B2["Lovelace test<br/>originality"]
-    end
-    subgraph REV["Can a machine tell humans apart?"]
-        C1["CAPTCHA"]
-    end
-
-    T ==> A1
-    A1 --> A2
-    A1 --> A3
-    T -.-> B1
-    T -.-> B2
-    T -.-> C1
-
-    class T core
-    class A1 key
-    class A2,A3 detail
-    class B1,B2 accent
-    class C1 detail
-```
+![Figure 3. The family of tests descended from Turing's imitation game.](fig-A9-test-family.svg)
 
 ---
 
@@ -281,40 +232,7 @@ flowchart TD
 
 **Figure 6.** Deciding how to present a conversational AI system to the public.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    S["Conversational AI<br/>meets the public"]
-    Q1{"Could people mistake<br/>it for a human?"}
-    Q2{"Is it disclosed<br/>at the start?"}
-    Q3{"Is there an easy<br/>route to a person?"}
-    BAD["Risk: deception,<br/>loss of trust, legal exposure"]
-    FIX["Add clear disclosure"]
-    ESC["Add escalation to staff"]
-    OK["Transparent, trusted service"]
-
-    S ==> Q1
-    Q1 -- "no" --> Q3
-    Q1 -- "yes" --> Q2
-    Q2 -- "no" --> BAD
-    BAD -.-> FIX
-    FIX -.-> Q2
-    Q2 -- "yes" --> Q3
-    Q3 -- "no" --> ESC
-    ESC -.-> Q3
-    Q3 == "yes" ==> OK
-
-    class S core
-    class Q1,Q2,Q3 key
-    class BAD caution
-    class FIX,ESC key
-    class OK good
-```
+![Figure 6. Deciding how to present a conversational AI system to the public.](fig-A9-presenting-ai.svg)
 
 ---
 

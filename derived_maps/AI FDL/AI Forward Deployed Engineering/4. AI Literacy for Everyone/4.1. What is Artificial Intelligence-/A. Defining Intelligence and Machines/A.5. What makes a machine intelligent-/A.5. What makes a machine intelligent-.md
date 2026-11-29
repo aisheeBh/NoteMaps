@@ -79,30 +79,7 @@ All four are sometimes called "intelligent", yet they differ enormously in **wha
 
 **Figure 2.** An agent perceiving and acting in its environment, judged by a performance measure.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    E["ENVIRONMENT<br/>documents, people,<br/>roads, markets"]
-    S["SENSORS<br/>camera, text input,<br/>database queries"]
-    A["AGENT PROGRAM<br/>represent, reason,<br/>plan, learn"]
-    X["ACTUATORS<br/>messages, motors,<br/>transactions"]
-    P["PERFORMANCE MEASURE<br/>how success is judged"]
-
-    E ==> S ==> A ==> X ==> E
-    P -. "defines what<br/>counts as good" .-> A
-    E -. "outcomes<br/>are scored" .-> P
-
-    class A core
-    class S,X key
-    class E detail
-    class P accent
-```
+![Figure 2. An agent perceiving and acting in its environment, judged by a performance measure.](fig-A5-agent-cycle.svg)
 
 ### What makes an environment hard
 
@@ -212,34 +189,7 @@ Russell and Norvig describe agents of increasing capability. Each rung adds an i
 
 **Figure 4.** Intelligence as the efficiency of turning priors and experience into new skills.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    PR["PRIORS<br/>built-in knowledge"]
-    EX["EXPERIENCE<br/>data and practice"]
-    I["INTELLIGENCE<br/>efficiency of conversion"]
-    SK["SKILL on new tasks"]
-    G["High generalisation:<br/>new tasks unlike any seen"]
-    L["Low generalisation:<br/>tasks like the training data"]
-
-    PR ==> I
-    EX ==> I
-    I ==> SK
-    SK --> G
-    SK --> L
-
-    class I core
-    class PR,EX key
-    class SK detail
-    class G good
-    class L caution
-```
+![Figure 4. Intelligence as the efficiency of turning priors and experience into new skills.](fig-A5-skill-generalisation.svg)
 
 ### Benchmarks and their limits
 
@@ -304,40 +254,7 @@ A procurement team must explain to its board what each of five products actually
 
 **Figure 6.** Questions for judging how intelligent a machine really is.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    C["A claim: this system<br/>is intelligent"]
-    Q1{"Does it learn or<br/>only follow fixed rules?"}
-    Q2{"Does it cope with<br/>inputs unlike its training?"}
-    Q3{"How many different<br/>tasks can it do?"}
-    Q4{"Does its confidence<br/>match its accuracy?"}
-    R1["Automation with<br/>a clever label"]
-    R2["Narrow skill,<br/>brittle in practice"]
-    R3["Specialist intelligence"]
-    R4["Broad, calibrated<br/>capability"]
-
-    C ==> Q1
-    Q1 -- "fixed rules only" --> R1
-    Q1 == "learns" ==> Q2
-    Q2 -- "no" --> R2
-    Q2 == "yes" ==> Q3
-    Q3 -- "one" --> R3
-    Q3 == "many" ==> Q4
-    Q4 -- "no" --> R2
-    Q4 == "yes" ==> R4
-
-    class C core
-    class Q1,Q2,Q3,Q4 key
-    class R1,R2 caution
-    class R3 key
-    class R4 good
-```
+![Figure 6. Questions for judging how intelligent a machine really is.](fig-A5-judging-claims.svg)
 
 ### Case study: IBM Watson, from quiz champion to the clinic
 

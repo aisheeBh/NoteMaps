@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>How the definition of artificial intelligence has developed</title>
+  <desc>A horizontal timeline of eight milestones, evenly spaced. 1950: Turing judges machines by behaviour. 1955: McCarthy names the field. 1968: Minsky defines AI as tasks needing intelligence. 1980: Searle distinguishes weak and strong AI. 1995: Russell and Norvig describe rational agents. 2007: Legg and Hutter define intelligence as achieving goals across environments. 2019: Chollet defines it as skill-acquisition efficiency. 2023 to 2024: OECD and EU legal definitions. Cards alternate above and below the axis.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- axis -->
+  <line x1="40" y1="270" x2="920" y2="270" stroke="#333333" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- connectors -->
+  <line x1="130" y1="218" x2="130" y2="262" stroke="#333333" stroke-width="1.5"/>
+  <line x1="230" y1="278" x2="230" y2="322" stroke="#333333" stroke-width="1.5"/>
+  <line x1="330" y1="218" x2="330" y2="262" stroke="#333333" stroke-width="1.5"/>
+  <line x1="430" y1="278" x2="430" y2="322" stroke="#333333" stroke-width="1.5"/>
+  <line x1="530" y1="218" x2="530" y2="262" stroke="#333333" stroke-width="1.5"/>
+  <line x1="630" y1="278" x2="630" y2="322" stroke="#333333" stroke-width="1.5"/>
+  <line x1="730" y1="218" x2="730" y2="262" stroke="#333333" stroke-width="1.5"/>
+  <line x1="830" y1="278" x2="830" y2="322" stroke="#333333" stroke-width="1.5"/>
+
+  <!-- milestones -->
+  <circle cx="130" cy="270" r="8" fill="#FFFFFF" stroke="#111111" stroke-width="2.5"/>
+  <circle cx="230" cy="270" r="8" fill="#FFFFFF" stroke="#111111" stroke-width="2.5"/>
+  <circle cx="330" cy="270" r="8" fill="#FFFFFF" stroke="#111111" stroke-width="2.5"/>
+  <circle cx="430" cy="270" r="8" fill="#FFFFFF" stroke="#111111" stroke-width="2.5"/>
+  <circle cx="530" cy="270" r="8" fill="#FFFFFF" stroke="#111111" stroke-width="2.5"/>
+  <circle cx="630" cy="270" r="8" fill="#FFFFFF" stroke="#111111" stroke-width="2.5"/>
+  <circle cx="730" cy="270" r="8" fill="#FFFFFF" stroke="#111111" stroke-width="2.5"/>
+  <circle cx="830" cy="270" r="8" fill="#FFFFFF" stroke="#111111" stroke-width="2.5"/>
+
+  <!-- 1950 key (above) -->
+  <rect x="37" y="118" width="186" height="100" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="130" y="144" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">1950</text>
+  <text x="130" y="168" text-anchor="middle" font-size="14" fill="#000000">Turing:</text>
+  <text x="130" y="186" text-anchor="middle" font-size="14" fill="#000000">judge machines</text>
+  <text x="130" y="204" text-anchor="middle" font-size="14" fill="#000000">by behaviour</text>
+
+  <!-- 1955 accent (below) -->
+  <rect x="137" y="322" width="186" height="100" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="230" y="348" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">1955</text>
+  <text x="230" y="372" text-anchor="middle" font-size="14" fill="#000000">McCarthy names</text>
+  <text x="230" y="390" text-anchor="middle" font-size="14" fill="#000000">the field</text>
+
+  <!-- 1968 good (above) -->
+  <rect x="237" y="118" width="186" height="100" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="330" y="144" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">1968</text>
+  <text x="330" y="168" text-anchor="middle" font-size="14" fill="#000000">Minsky:</text>
+  <text x="330" y="186" text-anchor="middle" font-size="14" fill="#000000">tasks needing</text>
+  <text x="330" y="204" text-anchor="middle" font-size="14" fill="#000000">intelligence</text>
+
+  <!-- 1980 muted (below) -->
+  <rect x="337" y="322" width="186" height="100" rx="6" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="430" y="348" text-anchor="middle" font-size="16" font-weight="bold" fill="#222222">1980</text>
+  <text x="430" y="372" text-anchor="middle" font-size="14" fill="#222222">Searle:</text>
+  <text x="430" y="390" text-anchor="middle" font-size="14" fill="#222222">weak and strong AI</text>
+
+  <!-- 1995 key (above) -->
+  <rect x="437" y="118" width="186" height="100" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="530" y="144" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">1995</text>
+  <text x="530" y="168" text-anchor="middle" font-size="14" fill="#000000">Russell and Norvig:</text>
+  <text x="530" y="186" text-anchor="middle" font-size="14" fill="#000000">rational agents</text>
+
+  <!-- 2007 accent (below) -->
+  <rect x="537" y="322" width="186" height="100" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="630" y="348" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">2007</text>
+  <text x="630" y="372" text-anchor="middle" font-size="14" fill="#000000">Legg and Hutter:</text>
+  <text x="630" y="390" text-anchor="middle" font-size="14" fill="#000000">goals across</text>
+  <text x="630" y="408" text-anchor="middle" font-size="14" fill="#000000">environments</text>
+
+  <!-- 2019 good (above) -->
+  <rect x="637" y="118" width="186" height="100" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="730" y="144" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">2019</text>
+  <text x="730" y="168" text-anchor="middle" font-size="14" fill="#000000">Chollet:</text>
+  <text x="730" y="186" text-anchor="middle" font-size="14" fill="#000000">skill-acquisition</text>
+  <text x="730" y="204" text-anchor="middle" font-size="14" fill="#000000">efficiency</text>
+
+  <!-- 2023 to 2024 muted (below) -->
+  <rect x="737" y="322" width="186" height="100" rx="6" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="830" y="348" text-anchor="middle" font-size="16" font-weight="bold" fill="#222222">2023 to 2024</text>
+  <text x="830" y="372" text-anchor="middle" font-size="14" fill="#222222">OECD and EU:</text>
+  <text x="830" y="390" text-anchor="middle" font-size="14" fill="#222222">legal definitions</text>
+</svg>

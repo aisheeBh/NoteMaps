@@ -34,32 +34,7 @@ The tools people use at work every day speak in the first person, apologise, exp
 
 **Figure 1.** The human decisions that shape an AI system.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    P["1. Purpose<br/>chosen by an organisation"]
-    D["2. Data<br/>selected by people"]
-    DS["3. Design<br/>chosen by engineers"]
-    T["4. Training<br/>funded and run"]
-    B["5. Behaviour shaped<br/>examples, ratings, rules"]
-    TE["6. Testing<br/>standards set by people"]
-    DE["7. Deployment<br/>instructions, safeguards"]
-    M["8. Monitoring<br/>fixes, updates, withdrawal"]
-    O["The system's behaviour:<br/>a product of these choices"]
-
-    P ==> D ==> DS ==> T ==> B ==> TE ==> DE ==> M
-    M -. "feedback" .-> B
-    DE ==> O
-
-    class P core
-    class D,DS,T,B,TE,DE,M key
-    class O good
-```
+![Figure 1. The human decisions that shape an AI system.](fig-A11-human-decisions.svg)
 
 ### The persona is a design choice
 
@@ -160,40 +135,7 @@ flowchart TD
 
 **Figure 4.** Why people attribute minds to machines.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    subgraph CUES["Design cues"]
-        C1["First-person language"]
-        C2["Names, voices, avatars"]
-        C3["Emotional expressions"]
-    end
-    subgraph DRIVERS["Human drivers"]
-        D1["Using ourselves<br/>as the model"]
-        D2["Wanting to explain<br/>and predict"]
-        D3["Wanting connection"]
-    end
-    A["ATTRIBUTION OF A MIND<br/>it feels, it cares"]
-    R["Risks: misplaced trust,<br/>dependence, blurred responsibility"]
-
-    C1 --> A
-    C2 --> A
-    C3 --> A
-    D1 --> A
-    D2 --> A
-    D3 --> A
-    A ==> R
-
-    class A core
-    class C1,C2,C3 accent
-    class D1,D2,D3 key
-    class R caution
-```
+![Figure 4. Why people attribute minds to machines.](fig-A11-attribution-drivers.svg)
 
 **Study card — Colombatto and Fleming (2024)**
 

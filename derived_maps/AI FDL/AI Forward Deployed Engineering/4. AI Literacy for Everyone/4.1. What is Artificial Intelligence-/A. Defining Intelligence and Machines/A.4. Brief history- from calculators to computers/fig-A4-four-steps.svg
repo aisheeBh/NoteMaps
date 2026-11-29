@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The four conceptual steps from calculating aid to universal computer</title>
+  <desc>Four steps in order: a calculator performs one operation per command with the person holding the plan; a programmable machine takes its sequence from outside, by cards, tape or wiring; a stored-program machine keeps instructions in memory and branches on results; and a universal machine runs any precisely described symbol process. This makes the question possible of whether some such program could think.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Connectors -->
+  <path d="M230 210 H270" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M460 210 H500" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M690 210 H730" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M790 270 V350" fill="none" stroke="#333333" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+
+  <!-- 1. Calculator (detail) -->
+  <rect x="40" y="150" width="190" height="120" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="135" y="180" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">1. CALCULATOR</text>
+  <text x="135" y="202" font-size="14" text-anchor="middle" fill="#111111">one operation per</text>
+  <text x="135" y="221" font-size="14" text-anchor="middle" fill="#111111">command; the person</text>
+  <text x="135" y="240" font-size="14" text-anchor="middle" fill="#111111">holds the plan</text>
+
+  <!-- 2. Programmable (key) -->
+  <rect x="270" y="150" width="190" height="120" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="365" y="180" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">2. PROGRAMMABLE</text>
+  <text x="365" y="202" font-size="14" text-anchor="middle" fill="#111111">sequence supplied</text>
+  <text x="365" y="221" font-size="14" text-anchor="middle" fill="#111111">from outside:</text>
+  <text x="365" y="240" font-size="14" text-anchor="middle" fill="#111111">cards, tape, wiring</text>
+
+  <!-- 3. Stored program (key) -->
+  <rect x="500" y="150" width="190" height="120" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="595" y="180" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">3. STORED PROGRAM</text>
+  <text x="595" y="202" font-size="14" text-anchor="middle" fill="#111111">instructions in memory;</text>
+  <text x="595" y="221" font-size="14" text-anchor="middle" fill="#111111">branching on results</text>
+
+  <!-- 4. Universal (core) -->
+  <rect x="730" y="150" width="190" height="120" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="825" y="180" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4. UNIVERSAL</text>
+  <text x="825" y="202" font-size="14" text-anchor="middle" fill="#FFFFFF">any precisely described</text>
+  <text x="825" y="221" font-size="14" text-anchor="middle" fill="#FFFFFF">symbol process</text>
+
+  <!-- Question (good) -->
+  <rect x="660" y="350" width="260" height="80" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="790" y="382" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">The question becomes possible:</text>
+  <text x="790" y="405" font-size="15" text-anchor="middle" fill="#111111">could some such program think?</text>
+</svg>

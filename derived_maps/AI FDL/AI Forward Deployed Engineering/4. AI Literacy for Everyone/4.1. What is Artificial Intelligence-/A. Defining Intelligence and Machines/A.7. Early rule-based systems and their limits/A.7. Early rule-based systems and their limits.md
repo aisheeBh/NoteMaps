@@ -36,35 +36,7 @@ In blind evaluations its advice was judged as good as that of specialists. Yet i
 
 **Figure 1.** The architecture of a classic expert system.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    EXP["Human expert"]
-    KE["Knowledge engineer<br/>interviews and encodes"]
-    KB["KNOWLEDGE BASE<br/>if-then rules,<br/>domain facts"]
-    IE["INFERENCE ENGINE<br/>match, select, apply"]
-    WM["WORKING MEMORY<br/>facts of this case"]
-    EF["Explanation facility<br/>why and how"]
-    UI["User interface"]
-    U["User<br/>doctor, engineer, clerk"]
-
-    EXP --> KE ==> KB
-    KB ==> IE
-    WM <==> IE
-    IE --> EF --> UI
-    UI <--> U
-    U -- "answers questions" --> WM
-
-    class IE core
-    class KB,WM key
-    class EF,UI detail
-    class EXP,KE,U accent
-```
+![Figure 1. The architecture of a classic expert system.](fig-A7-expert-system-architecture.svg)
 
 ### The recognise–act cycle
 
@@ -271,37 +243,7 @@ flowchart TD
 
 **Figure 5.** When to use rules, when to use learning, and when to combine them.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    D["A decision to support"]
-    Q1{"Must every outcome<br/>be traceable to a<br/>stated rule?"}
-    Q2{"Can experts state<br/>the rules fully?"}
-    Q3{"Are there plenty of<br/>good examples?"}
-    R["RULES<br/>statute, eligibility,<br/>safety limits"]
-    L["LEARNING<br/>perception, variable<br/>inputs, tacit skill"]
-    H["HYBRID<br/>learned judgement inside<br/>rule-based constraints"]
-
-    D ==> Q1
-    Q1 -- "yes" --> R
-    Q1 -- "no" --> Q2
-    Q2 -- "yes" --> R
-    Q2 -- "partly" --> H
-    Q2 -- "no" --> Q3
-    Q3 -- "yes" --> L
-    Q3 -- "no" --> H
-
-    class D core
-    class Q1,Q2,Q3 key
-    class R good
-    class L accent
-    class H good
-```
+![Figure 5. When to use rules, when to use learning, and when to combine them.](fig-A7-rules-or-learning.svg)
 
 ### Case study: the rise and maintenance of XCON
 

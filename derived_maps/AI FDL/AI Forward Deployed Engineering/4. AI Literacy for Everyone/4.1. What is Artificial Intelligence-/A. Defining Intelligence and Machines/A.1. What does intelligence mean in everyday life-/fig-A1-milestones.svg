@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Milestones in the scientific idea of intelligence</title>
+  <desc>A timeline of seven milestones in order: Spearman's general factor g in 1904, Binet and Simon's school test in 1905, the IQ ratio and Stanford-Binet in 1912 to 1916, primary abilities with fluid and crystallised intelligence in 1938 to 1963, multiple, triarchic and emotional intelligence in 1983 to 1990, Carroll's three strata in 1993, and one definition for people and machines in 2007.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Axis -->
+  <path d="M40 270 H925" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Stems -->
+  <path d="M130 200 V270 M370 200 V270 M610 200 V270 M850 200 V270" stroke="#333333" stroke-width="1.5" fill="none"/>
+  <path d="M250 270 V340 M490 270 V340 M730 270 V340" stroke="#333333" stroke-width="1.5" fill="none"/>
+
+  <!-- Markers on the axis -->
+  <circle cx="130" cy="270" r="6" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="250" cy="270" r="6" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="370" cy="270" r="6" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="490" cy="270" r="6" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="610" cy="270" r="6" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="730" cy="270" r="6" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="850" cy="270" r="6" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+
+  <!-- 1904 (above) -->
+  <rect x="45" y="90" width="170" height="110" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="130" y="114" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">1904</text>
+  <text x="130" y="136" font-size="14" text-anchor="middle" fill="#111111">Spearman proposes g</text>
+
+  <!-- 1905 (below) -->
+  <rect x="165" y="340" width="170" height="110" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="250" y="364" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">1905</text>
+  <text x="250" y="386" font-size="14" text-anchor="middle" fill="#111111">Binet and Simon's</text>
+  <text x="250" y="405" font-size="14" text-anchor="middle" fill="#111111">school test</text>
+
+  <!-- 1912 to 1916 (above) -->
+  <rect x="285" y="90" width="170" height="110" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="370" y="114" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">1912 to 1916</text>
+  <text x="370" y="136" font-size="14" text-anchor="middle" fill="#111111">IQ ratio,</text>
+  <text x="370" y="155" font-size="14" text-anchor="middle" fill="#111111">Stanford-Binet</text>
+
+  <!-- 1938 to 1963 (below) -->
+  <rect x="405" y="340" width="170" height="110" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="490" y="364" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">1938 to 1963</text>
+  <text x="490" y="386" font-size="14" text-anchor="middle" fill="#111111">Primary abilities,</text>
+  <text x="490" y="405" font-size="14" text-anchor="middle" fill="#111111">fluid and crystallised</text>
+
+  <!-- 1983 to 1990 (above) -->
+  <rect x="525" y="90" width="170" height="110" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="610" y="114" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">1983 to 1990</text>
+  <text x="610" y="136" font-size="14" text-anchor="middle" fill="#111111">Multiple, triarchic,</text>
+  <text x="610" y="155" font-size="14" text-anchor="middle" fill="#111111">emotional intelligence</text>
+
+  <!-- 1993 (below) -->
+  <rect x="645" y="340" width="170" height="110" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="730" y="364" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">1993</text>
+  <text x="730" y="386" font-size="14" text-anchor="middle" fill="#111111">Carroll's three strata</text>
+
+  <!-- 2007 (above) -->
+  <rect x="765" y="90" width="170" height="110" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="850" y="114" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">2007</text>
+  <text x="850" y="136" font-size="14" text-anchor="middle" fill="#111111">One definition for</text>
+  <text x="850" y="155" font-size="14" text-anchor="middle" fill="#111111">people and machines</text>
+
+  <text x="40" y="500" font-size="14" fill="#111111">Schematic timeline: events in order, not drawn to scale.</text>
+</svg>

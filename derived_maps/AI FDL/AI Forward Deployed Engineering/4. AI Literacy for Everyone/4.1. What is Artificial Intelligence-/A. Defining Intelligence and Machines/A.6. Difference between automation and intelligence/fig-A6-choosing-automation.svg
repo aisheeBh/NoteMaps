@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Choosing rules-based automation, AI or a person for a process step</title>
+  <desc>A step in a process is tested by three questions. If the rules can be fully written down and inputs are structured and stable, rules-based automation is chosen; if not, the step is simplified first and re-checked. If the rules cannot be written down and an occasional error is tolerable and catchable, AI with checks is chosen; otherwise a person decides and AI may assist.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Connectors -->
+  <line x1="180" y1="285" x2="218" y2="285" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="390" y1="285" x2="428" y2="285" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="409" y="277" font-size="14" text-anchor="middle" fill="#111111">yes</text>
+  <line x1="600" y1="285" x2="668" y2="285" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="634" y="277" font-size="14" text-anchor="middle" fill="#111111">yes</text>
+
+  <line x1="480" y1="250" x2="480" y2="204" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="490" y="230" font-size="14" fill="#111111">no</text>
+  <line x1="556" y1="204" x2="556" y2="248" stroke="#222222" stroke-width="1.5" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="566" y="230" font-size="14" fill="#111111">re-check</text>
+
+  <line x1="305" y1="320" x2="305" y2="388" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="315" y="358" font-size="14" fill="#111111">no</text>
+  <line x1="218" y1="425" x2="184" y2="425" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="200" y="418" font-size="14" text-anchor="middle" fill="#111111">yes</text>
+  <line x1="392" y1="425" x2="428" y2="425" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="410" y="418" font-size="14" text-anchor="middle" fill="#111111">no</text>
+
+  <!-- Step -->
+  <rect x="30" y="250" width="150" height="70" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="105" y="279" font-size="14" text-anchor="middle" fill="#FFFFFF">A step in</text>
+  <text x="105" y="301" font-size="14" text-anchor="middle" fill="#FFFFFF">a process</text>
+
+  <!-- Question 1 -->
+  <rect x="220" y="250" width="170" height="70" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="305" y="279" font-size="14" text-anchor="middle" fill="#111111">Can the rules be</text>
+  <text x="305" y="301" font-size="14" text-anchor="middle" fill="#111111">fully written down?</text>
+
+  <!-- Question 2 -->
+  <rect x="430" y="250" width="170" height="70" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="515" y="279" font-size="14" text-anchor="middle" fill="#111111">Are inputs structured</text>
+  <text x="515" y="301" font-size="14" text-anchor="middle" fill="#111111">and stable?</text>
+
+  <!-- Rules-based outcome -->
+  <rect x="670" y="250" width="250" height="70" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="795" y="279" font-size="14" font-weight="bold" text-anchor="middle" fill="#111111">RULES-BASED AUTOMATION</text>
+  <text x="795" y="301" font-size="14" text-anchor="middle" fill="#111111">scripts, workflows, RPA</text>
+
+  <!-- Simplify first -->
+  <rect x="400" y="140" width="230" height="60" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="515" y="167" font-size="14" text-anchor="middle" fill="#111111">Simplify or standardise</text>
+  <text x="515" y="189" font-size="14" text-anchor="middle" fill="#111111">the process first</text>
+
+  <!-- Question 3 -->
+  <rect x="220" y="390" width="170" height="70" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="305" y="410" font-size="14" text-anchor="middle" fill="#111111">Is an occasional</text>
+  <text x="305" y="430" font-size="14" text-anchor="middle" fill="#111111">error tolerable</text>
+  <text x="305" y="450" font-size="14" text-anchor="middle" fill="#111111">and catchable?</text>
+
+  <!-- AI with checks -->
+  <rect x="30" y="390" width="150" height="70" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="105" y="417" font-size="14" font-weight="bold" text-anchor="middle" fill="#111111">AI WITH CHECKS</text>
+  <text x="105" y="439" font-size="14" text-anchor="middle" fill="#111111">sampling, thresholds</text>
+
+  <!-- Person decides -->
+  <rect x="430" y="390" width="170" height="70" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="515" y="417" font-size="14" font-weight="bold" text-anchor="middle" fill="#111111">PERSON DECIDES</text>
+  <text x="515" y="439" font-size="14" text-anchor="middle" fill="#111111">AI may assist</text>
+</svg>

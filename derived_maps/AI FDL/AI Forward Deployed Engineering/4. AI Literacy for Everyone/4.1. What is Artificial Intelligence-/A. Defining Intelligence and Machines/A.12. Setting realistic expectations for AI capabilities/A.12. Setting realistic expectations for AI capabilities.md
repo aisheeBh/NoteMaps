@@ -147,35 +147,7 @@ Elsewhere, a sceptical manager refuses to let staff use AI at all — and watche
 
 **Figure 4.** Setting expectations from evidence rather than demonstrations.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    D["Impressive demo<br/>or vendor claim"]
-    T["Define the real task<br/>and success measure"]
-    S["Test on representative<br/>real cases, with a baseline"]
-    M["Measure error rate,<br/>checking time, total cost"]
-    Q{"Net benefit after<br/>checking and errors?"}
-    P["Pilot with oversight;<br/>re-measure"]
-    N["Do not deploy now;<br/>revisit as tools improve"]
-    G["Set expectations in writing:<br/>gains, limits, controls"]
-
-    D ==> T ==> S ==> M ==> Q
-    Q -- "yes" --> P ==> G
-    Q -- "no" --> N
-    N -.-> S
-
-    class D accent
-    class T,S,M key
-    class Q core
-    class P,G good
-    class N caution
-```
+![Figure 4. Setting expectations from evidence rather than demonstrations.](fig-A12-expectations-flow.svg)
 
 ### Matching autonomy to evidence
 
@@ -241,32 +213,7 @@ A service team writes 2,000 replies a month, each taking 10 minutes by hand. A p
 
 **Figure 6.** The parts of a realistic expectations statement.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-
-    E["EXPECTATIONS STATEMENT<br/>for one AI use"]
-    T1["Task and setting"]
-    T2["Measured benefit,<br/>as a range"]
-    T3["Known failure modes<br/>and error rate"]
-    T4["Controls<br/>who checks what"]
-    T5["Owner"]
-    T6["Review date"]
-
-    E --> T1
-    E --> T2
-    E --> T3
-    E --> T4
-    E --> T5
-    E --> T6
-
-    class E core
-    class T1,T2,T3 key
-    class T4,T5,T6 detail
-```
+![Figure 6. The parts of a realistic expectations statement.](fig-A12-statement-parts.svg)
 
 ---
 

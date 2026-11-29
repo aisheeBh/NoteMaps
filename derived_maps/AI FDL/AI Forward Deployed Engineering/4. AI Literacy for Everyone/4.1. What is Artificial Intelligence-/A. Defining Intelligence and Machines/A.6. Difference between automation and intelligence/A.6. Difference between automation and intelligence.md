@@ -81,34 +81,7 @@ Meanwhile, an AI writing assistant that can draft a persuasive letter about almo
 
 **Figure 1.** From fixed automation to learning systems.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    subgraph AUTO["AUTOMATION: behaviour specified"]
-        F["Fixed sequence<br/>bottling line, macro"]
-        P["Programmable sequence<br/>reprogrammable robot"]
-        FB["Feedback control<br/>governor, thermostat"]
-        RB["Rule-based decisions<br/>if-then workflows, RPA"]
-    end
-    subgraph INTEL["INTELLIGENCE: behaviour learned or inferred"]
-        L["Learned judgement<br/>fraud scoring, document reading"]
-        G["Broad capability<br/>general AI assistants"]
-    end
-
-    F --> P --> FB --> RB
-    RB == "the boundary:<br/>unspecified cases" ==> L
-    L --> G
-
-    class F,P,FB detail
-    class RB key
-    class L accent
-    class G core
-```
+![Figure 1. From fixed automation to learning systems.](fig-A6-automation-spectrum.svg)
 
 ---
 
@@ -154,33 +127,7 @@ flowchart TD
 
 **Figure 4.** Four functions that can each be automated to a different degree.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-
-    A1["1. ACQUIRE information<br/>e.g. collect transactions"]
-    A2["2. ANALYSE information<br/>e.g. score fraud risk"]
-    A3["3. SELECT a decision<br/>e.g. block or allow"]
-    A4["4. IMPLEMENT the action<br/>e.g. freeze the card"]
-    L1["often highly automated"]
-    L2["AI is strongest here"]
-    L3["often kept with people<br/>for high stakes"]
-    L4["automated once<br/>decision is made"]
-
-    A1 ==> A2 ==> A3 ==> A4
-    A1 -.-> L1
-    A2 -.-> L2
-    A3 -.-> L3
-    A4 -.-> L4
-
-    class A1,A4 key
-    class A2 core
-    class A3 key
-    class L1,L2,L3,L4 detail
-```
+![Figure 4. Four functions that can each be automated to a different degree.](fig-A6-four-functions.svg)
 
 > **In practice:** describing a system by **which function is automated, to what level** is far more useful than calling it "automated" or "AI". A fraud system might automate analysis fully, recommend decisions, and require a person to approve freezing a business account.
 
@@ -246,40 +193,7 @@ flowchart TD
 
 **Figure 6.** Choosing rules-based automation, AI or a person for a step in a process.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    S["A step in a process"]
-    Q1{"Can the rules be<br/>fully written down?"}
-    Q2{"Are inputs structured<br/>and stable?"}
-    Q3{"Is an occasional error<br/>tolerable and catchable?"}
-    R["RULES-BASED AUTOMATION<br/>scripts, workflows, RPA"]
-    AI["AI WITH CHECKS<br/>sampling, thresholds"]
-    H["PERSON DECIDES<br/>AI may assist"]
-    X["Simplify or standardise<br/>the process first"]
-
-    S ==> Q1
-    Q1 -- "yes" --> Q2
-    Q2 -- "yes" --> R
-    Q2 -- "no" --> X
-    X -.-> Q2
-    Q1 -- "no" --> Q3
-    Q3 -- "yes" --> AI
-    Q3 -- "no" --> H
-
-    class S core
-    class Q1,Q2,Q3 key
-    class R good
-    class AI accent
-    class H good
-    class X caution
-```
+![Figure 6. Choosing rules-based automation, AI or a person for a step in a process.](fig-A6-choosing-automation.svg)
 
 ### Worked example (illustrative): redesigning accounts payable
 

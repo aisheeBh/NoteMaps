@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>AI literacy as four linked capacities</title>
+  <desc>A central AI literacy box linked to four capacities: recognise AI, know how it was built, judge its output, and decide responsibly.</desc>
+  <line x1="360" y1="250" x2="340" y2="200" stroke="#333333" stroke-width="2"/>
+  <line x1="600" y1="250" x2="620" y2="200" stroke="#333333" stroke-width="2"/>
+  <line x1="360" y1="290" x2="340" y2="350" stroke="#333333" stroke-width="2"/>
+  <line x1="600" y1="290" x2="620" y2="350" stroke="#333333" stroke-width="2"/>
+  <rect x="360" y="230" width="240" height="80" rx="8" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="277" text-anchor="middle" font-size="24" font-weight="bold" fill="#FFFFFF">AI literacy</text>
+  <rect x="40" y="120" width="300" height="110" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="190" y="160" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">1. Recognise</text>
+  <text x="190" y="192" text-anchor="middle" font-size="16" fill="#111111">Notice when a system is involved</text>
+  <text x="190" y="214" text-anchor="middle" font-size="16" fill="#111111">in a score, ranking or drafted reply</text>
+  <rect x="620" y="120" width="300" height="110" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="770" y="160" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">2. Know how it was built</text>
+  <text x="770" y="192" text-anchor="middle" font-size="16" fill="#111111">What data and target shaped it,</text>
+  <text x="770" y="214" text-anchor="middle" font-size="16" fill="#111111">and what it was not trained to do</text>
+  <rect x="40" y="310" width="300" height="110" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="190" y="350" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">3. Judge its output</text>
+  <text x="190" y="382" text-anchor="middle" font-size="16" fill="#111111">Ask how it was checked, and against</text>
+  <text x="190" y="404" text-anchor="middle" font-size="16" fill="#111111">what; how often such outputs fail</text>
+  <rect x="620" y="310" width="300" height="110" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="770" y="350" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">4. Decide responsibly</text>
+  <text x="770" y="382" text-anchor="middle" font-size="16" fill="#111111">Set reliance to the stakes;</text>
+  <text x="770" y="404" text-anchor="middle" font-size="16" fill="#111111">name who answers for the result</text>
+  <text x="480" y="490" text-anchor="middle" font-size="16" fill="#111111">Each capacity supports and checks the others.</text>
+</svg>

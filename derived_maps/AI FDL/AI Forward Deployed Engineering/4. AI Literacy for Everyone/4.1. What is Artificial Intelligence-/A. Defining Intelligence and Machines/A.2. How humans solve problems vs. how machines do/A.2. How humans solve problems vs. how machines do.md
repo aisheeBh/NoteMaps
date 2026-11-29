@@ -33,38 +33,7 @@ A child sees at once that a photograph shows a cat on a sofa; for decades the be
 
 **Figure 1.** A problem described as a space of states joined by operators.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    S["INITIAL STATE<br/>report is late,<br/>data incomplete"]
-    A["State: missing data<br/>requested"]
-    B["State: estimate used<br/>for missing data"]
-    C["State: deadline<br/>renegotiated"]
-    D["Dead end:<br/>data never arrives"]
-    E["State: draft complete<br/>with stated caveat"]
-    G["GOAL STATE<br/>accurate report<br/>accepted on time"]
-
-    S -- "operator: email owner" --> A
-    S -- "operator: estimate" --> B
-    S -- "operator: call client" --> C
-    A --> D
-    B --> E
-    C --> A
-    E ==> G
-    A -. "if data arrives" .-> G
-
-    class S core
-    class A,B,C key
-    class E detail
-    class G good
-    class D caution
-```
+![Figure 1. A problem described as a space of states joined by operators](fig-A2-problem-space.svg)
 
 ### Well-defined and ill-defined problems
 
@@ -181,38 +150,7 @@ flowchart TD
 
 **Figure 3.** The two modes of human problem solving.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    P["A problem arrives"]
-    R{"Recognised as<br/>a familiar type?"}
-    S1["FAST: recognise and act<br/>chunks, intuition"]
-    S2["SLOW: deliberate search<br/>heuristics, analogy, plans"]
-    B["Risk: biases<br/>availability, anchoring"]
-    F["Risk: overload<br/>few items held at once"]
-    O["Good-enough solution<br/>satisficing"]
-
-    P ==> R
-    R -- "yes" --> S1
-    R -- "no" --> S2
-    S1 ==> O
-    S2 ==> O
-    S1 -.-> B
-    S2 -.-> F
-    S2 -. "with practice,<br/>becomes recognition" .-> S1
-
-    class P core
-    class R key
-    class S1,S2 accent
-    class O good
-    class B,F caution
-```
+![Figure 3. The two modes of human problem solving](fig-A2-fast-slow.svg)
 
 ---
 
@@ -357,32 +295,7 @@ A logistics coordinator plans a van route from a depot to twelve shops.
 
 **Figure 6.** Dividing a problem between human and machine strengths.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    V["Vague situation"]
-    H1["HUMAN: frame the problem<br/>goals, constraints, values"]
-    M1["MACHINE: search, compute,<br/>match patterns at scale"]
-    H2["HUMAN: check against<br/>context and common sense"]
-    M2["MACHINE: re-run with<br/>corrected constraints"]
-    D["HUMAN: decide and<br/>take responsibility"]
-    O["Solution that is both<br/>efficient and fit for purpose"]
-
-    V ==> H1 ==> M1 ==> H2
-    H2 -. "problem found" .-> M2
-    M2 -.-> H2
-    H2 ==> D ==> O
-
-    class V core
-    class H1,H2,D key
-    class M1,M2 accent
-    class O good
-```
+![Figure 6. Dividing a problem between human and machine strengths](fig-A2-human-machine-split.svg)
 
 ### Principles for combining the two
 

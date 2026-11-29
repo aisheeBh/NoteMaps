@@ -199,34 +199,7 @@ Babbage often demonstrated his engine with the polynomial *f*(*x*) = *x*² + *x*
 
 **Figure 3.** The stored-program cycle at the heart of every modern computer.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    subgraph MEM["MEMORY holds both"]
-        P["Program<br/>instructions"]
-        D["Data<br/>numbers, text, images"]
-    end
-    F["1. FETCH<br/>next instruction"]
-    DE["2. DECODE<br/>what it asks for"]
-    EX["3. EXECUTE<br/>calculate, move, compare"]
-    B{"4. BRANCH?<br/>result decides<br/>next instruction"}
-
-    P ==> F ==> DE ==> EX
-    D --> EX
-    EX --> D
-    EX ==> B
-    B -- "continue in order" --> F
-    B -. "jump elsewhere" .-> F
-
-    class F,DE,EX key
-    class B accent
-    class P,D detail
-```
+![Figure 3. The stored-program cycle at the heart of every modern computer](fig-A4-stored-program.svg)
 
 ### Computers go to work
 
@@ -268,18 +241,7 @@ flowchart TD
 
 **Figure 4.** Milestones from counting aids to pocket computers.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111','cScale0':'#BCD5EE','cScale1':'#FFE6A8','cScale2':'#D3ECD3','cScale3':'#F2F2F2','cScale4':'#BCD5EE','cScale5':'#FFE6A8','cScale6':'#D3ECD3','cScale7':'#F2F2F2','cScaleLabel0':'#000000','cScaleLabel1':'#000000','cScaleLabel2':'#000000','cScaleLabel3':'#000000','cScaleLabel4':'#000000','cScaleLabel5':'#000000','cScaleLabel6':'#000000','cScaleLabel7':'#000000'}}}%%
-timeline
-    Antiquity : Abacus : Antikythera mechanism
-    1614 to 1642 : Logarithms, slide rule, Pascaline
-    1804 to 1843 : Jacquard cards, Babbage, Lovelace
-    1890 : Hollerith census tabulator
-    1936 to 1937 : Universal machine, logic as switching
-    1941 to 1949 : Z3, Colossus, ENIAC, first stored program
-    1947 to 1971 : Transistor, chip, microprocessor
-    1977 onwards : Personal computers, then smartphones
-```
+![Figure 4. Milestones from counting aids to pocket computers](fig-A4-milestones.svg)
 
 ### The growth of speed
 
@@ -308,28 +270,7 @@ timeline
 
 **Figure 6.** The four conceptual steps from calculating aid to universal computer.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    C1["1. CALCULATOR<br/>one operation per command;<br/>person holds the plan"]
-    C2["2. PROGRAMMABLE<br/>sequence supplied from outside:<br/>cards, tape, wiring"]
-    C3["3. STORED PROGRAM<br/>instructions in memory;<br/>branching on results"]
-    C4["4. UNIVERSAL<br/>any precisely described<br/>symbol process"]
-    Q["The question becomes possible:<br/>could some such program think?"]
-
-    C1 ==> C2 ==> C3 ==> C4
-    C4 -.-> Q
-
-    class C1 detail
-    class C2,C3 key
-    class C4 core
-    class Q good
-```
+![Figure 6. The four conceptual steps from calculating aid to universal computer](fig-A4-four-steps.svg)
 
 > **Remember:** a calculator **does arithmetic when told**; a computer **follows a program that can decide its own next step** and can process any kind of symbol.
 

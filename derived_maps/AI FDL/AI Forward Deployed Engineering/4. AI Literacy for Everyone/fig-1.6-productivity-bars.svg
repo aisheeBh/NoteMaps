@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Reported gains in issues resolved per hour by agent experience</title>
+  <desc>Schematic bars: an average gain of about 14 per cent, a gain of about 34 per cent for novice and lower-skilled agents, and a minimal effect for the most experienced agents.</desc>
+  <line x1="160" y1="80" x2="160" y2="440" stroke="#333333" stroke-width="1.5"/>
+  <line x1="160" y1="440" x2="860" y2="440" stroke="#333333" stroke-width="1.5"/>
+  <text x="150" y="445" text-anchor="end" font-size="16" fill="#111111">0</text>
+  <text x="150" y="355" text-anchor="end" font-size="16" fill="#111111">10</text>
+  <text x="150" y="265" text-anchor="end" font-size="16" fill="#111111">20</text>
+  <text x="150" y="175" text-anchor="end" font-size="16" fill="#111111">30</text>
+  <text x="150" y="85" text-anchor="end" font-size="16" fill="#111111">40</text>
+  <text x="160" y="62" font-size="16" fill="#111111">Gain in issues resolved per hour (%)</text>
+  <rect x="240" y="314" width="120" height="126" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <rect x="440" y="134" width="120" height="306" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <rect x="640" y="435" width="120" height="5" fill="#E6E6E6" stroke="#666666" stroke-width="1"/>
+  <text x="300" y="302" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">about 14%</text>
+  <text x="500" y="122" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">about 34%</text>
+  <text x="700" y="420" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">minimal</text>
+  <text x="300" y="470" text-anchor="middle" font-size="16" fill="#111111">Average</text>
+  <text x="300" y="492" text-anchor="middle" font-size="16" fill="#111111">agent</text>
+  <text x="500" y="470" text-anchor="middle" font-size="16" fill="#111111">Novice and</text>
+  <text x="500" y="492" text-anchor="middle" font-size="16" fill="#111111">lower-skilled</text>
+  <text x="700" y="470" text-anchor="middle" font-size="16" fill="#111111">Most</text>
+  <text x="700" y="492" text-anchor="middle" font-size="16" fill="#111111">experienced</text>
+  <text x="480" y="525" text-anchor="middle" font-size="14" fill="#111111">Schematic; not plotted from raw data. Values are the averages reported in the study.</text>
+</svg>

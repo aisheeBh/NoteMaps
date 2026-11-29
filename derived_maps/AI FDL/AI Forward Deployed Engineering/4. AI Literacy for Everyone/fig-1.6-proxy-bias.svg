@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>How a convenient proxy produces unequal outcomes</title>
+  <desc>A chain from the real goal of medical need, through a proxy of past spending and a model trained on that proxy, to unequal outcomes and a corrected target.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="20" y="210" width="160" height="130" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="100" y="250" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Real goal</text>
+  <text x="100" y="276" text-anchor="middle" font-size="16" fill="#111111">Medical need</text>
+  <text x="100" y="298" text-anchor="middle" font-size="16" fill="#111111">in the patient</text>
+  <rect x="210" y="210" width="160" height="130" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="290" y="250" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Proxy</text>
+  <text x="290" y="276" text-anchor="middle" font-size="16" fill="#111111">Past health</text>
+  <text x="290" y="298" text-anchor="middle" font-size="16" fill="#111111">spending</text>
+  <rect x="400" y="210" width="160" height="130" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="250" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Model</text>
+  <text x="480" y="276" text-anchor="middle" font-size="16" fill="#111111">Trained to predict</text>
+  <text x="480" y="298" text-anchor="middle" font-size="16" fill="#111111">the proxy</text>
+  <rect x="590" y="210" width="160" height="130" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="670" y="250" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Outcome</text>
+  <text x="670" y="276" text-anchor="middle" font-size="16" fill="#111111">Same score,</text>
+  <text x="670" y="298" text-anchor="middle" font-size="16" fill="#111111">sicker Black patients</text>
+  <text x="670" y="320" text-anchor="middle" font-size="16" fill="#111111">flagged less often</text>
+  <rect x="780" y="210" width="160" height="130" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="860" y="250" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Fix</text>
+  <text x="860" y="276" text-anchor="middle" font-size="16" fill="#111111">Target need,</text>
+  <text x="860" y="298" text-anchor="middle" font-size="16" fill="#111111">not spending</text>
+  <line x1="180" y1="275" x2="210" y2="275" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="370" y1="275" x2="400" y2="275" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="560" y1="275" x2="590" y2="275" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="750" y1="275" x2="780" y2="275" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="195" y="190" text-anchor="middle" font-size="16" fill="#111111">stands in for</text>
+  <text x="385" y="190" text-anchor="middle" font-size="16" fill="#111111">is the target</text>
+  <text x="575" y="190" text-anchor="middle" font-size="16" fill="#111111">produces</text>
+  <text x="765" y="190" text-anchor="middle" font-size="16" fill="#111111">prompts</text>
+  <rect x="20" y="400" width="920" height="56" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="480" y="434" text-anchor="middle" font-size="18" fill="#222222">The system is accurate on its measure; the error lies in the choice of target.</text>
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#111111">Schematic of the 2019 health-algorithm case; not drawn from the study's data.</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The build cycle for an AI system</title>
+  <desc>Seven steps form a cycle: define the task, collect and label data, choose the model, train, evaluate on unseen data, deploy and monitor. A dashed feedback path returns from monitoring to the definition of the task.</desc>
+
+  <rect x="40" y="110" width="190" height="100" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="54" y="138" font-size="16" font-weight="bold" fill="#111111">1. Define the task</text>
+  <text x="54" y="162" font-size="14" fill="#111111">what decision it supports</text>
+  <text x="54" y="184" font-size="14" fill="#111111">and who acts on it</text>
+
+  <rect x="270" y="110" width="190" height="100" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="284" y="138" font-size="16" font-weight="bold" fill="#111111">2. Collect data</text>
+  <text x="284" y="162" font-size="14" fill="#111111">label it and set the target</text>
+  <text x="284" y="184" font-size="14" fill="#111111">the target shapes fairness</text>
+
+  <rect x="500" y="110" width="190" height="100" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="514" y="138" font-size="16" font-weight="bold" fill="#111111">3. Choose model</text>
+  <text x="514" y="162" font-size="14" fill="#111111">representation and</text>
+  <text x="514" y="184" font-size="14" fill="#111111">model family</text>
+
+  <rect x="730" y="110" width="190" height="100" rx="8" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="744" y="138" font-size="16" font-weight="bold" fill="#FFFFFF">4. Train</text>
+  <text x="744" y="162" font-size="14" fill="#FFFFFF">adjust parameters to</text>
+  <text x="744" y="184" font-size="14" fill="#FFFFFF">reduce error on examples</text>
+
+  <line x1="230" y1="160" x2="268" y2="160" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="460" y1="160" x2="498" y2="160" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="690" y1="160" x2="728" y2="160" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="825" y1="210" x2="825" y2="296" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="730" y1="350" x2="692" y2="350" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="500" y1="350" x2="462" y2="350" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="730" y="300" width="190" height="100" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="744" y="328" font-size="16" font-weight="bold" fill="#111111">5. Evaluate</text>
+  <text x="744" y="352" font-size="14" fill="#111111">on unseen data, by</text>
+  <text x="744" y="374" font-size="14" fill="#111111">subgroup and condition</text>
+
+  <rect x="500" y="300" width="190" height="100" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="514" y="328" font-size="16" font-weight="bold" fill="#111111">6. Deploy</text>
+  <text x="514" y="352" font-size="14" fill="#111111">into a workflow with</text>
+  <text x="514" y="374" font-size="14" fill="#111111">informed people</text>
+
+  <rect x="270" y="300" width="190" height="100" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="284" y="328" font-size="16" font-weight="bold" fill="#111111">7. Monitor, update</text>
+  <text x="284" y="352" font-size="14" fill="#111111">data and users drift</text>
+  <text x="284" y="374" font-size="14" fill="#111111">over time</text>
+
+  <path d="M365 400 L365 420 L20 420 L20 160 L40 160" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="10 6" marker-end="url(#arrow)"/>
+  <text x="200" y="446" font-size="14" fill="#111111" text-anchor="middle">Monitoring feeds back into the definition of the task</text>
+
+  <text x="40" y="500" font-size="14" fill="#111111">Schematic: in practice the steps repeat and overlap.</text>
+</svg>
