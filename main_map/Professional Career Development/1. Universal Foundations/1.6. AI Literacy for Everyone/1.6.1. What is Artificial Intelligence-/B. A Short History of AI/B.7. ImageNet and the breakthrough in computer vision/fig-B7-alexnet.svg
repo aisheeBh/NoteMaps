@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The shape of the AlexNet network, simplified</title>
+  <desc>Six stages left to right: input photograph, convolutional layers 1-2, convolutional layers 3-5, fully connected layers 6-7, output layer 8 with 1,000 scores, and the top-five predictions.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">AlexNet, from photograph to five answers</text>
+  <rect x="31" y="190" width="128" height="150" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="95.0" y="240.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Input</text>
+  <text x="95.0" y="260.2" text-anchor="middle" font-size="15" fill="#111111">photograph</text>
+  <text x="95.0" y="280.2" text-anchor="middle" font-size="15" fill="#111111">224 by 224</text>
+  <text x="95.0" y="300.2" text-anchor="middle" font-size="15" fill="#111111">pixels, colour</text>
+  <rect x="185" y="190" width="128" height="150" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="249.0" y="250.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Layers 1-2</text>
+  <text x="249.0" y="270.2" text-anchor="middle" font-size="15" fill="#111111">edges, colours</text>
+  <text x="249.0" y="290.2" text-anchor="middle" font-size="15" fill="#111111">and textures</text>
+  <rect x="339" y="190" width="128" height="150" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="403.0" y="250.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Layers 3-5</text>
+  <text x="403.0" y="270.2" text-anchor="middle" font-size="15" fill="#111111">shapes and</text>
+  <text x="403.0" y="290.2" text-anchor="middle" font-size="15" fill="#111111">object parts</text>
+  <rect x="493" y="190" width="128" height="150" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="557.0" y="240.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Layers 6-7</text>
+  <text x="557.0" y="260.2" text-anchor="middle" font-size="15" fill="#111111">combine</text>
+  <text x="557.0" y="280.2" text-anchor="middle" font-size="15" fill="#111111">evidence</text>
+  <text x="557.0" y="300.2" text-anchor="middle" font-size="15" fill="#111111">(dropout)</text>
+  <rect x="647" y="190" width="128" height="150" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="711.0" y="250.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">Layer 8</text>
+  <text x="711.0" y="270.2" text-anchor="middle" font-size="15" fill="#FFFFFF">scores for</text>
+  <text x="711.0" y="290.2" text-anchor="middle" font-size="15" fill="#FFFFFF">1,000 categories</text>
+  <rect x="801" y="190" width="128" height="150" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="865.0" y="240.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Top-5 answers</text>
+  <text x="865.0" y="260.2" text-anchor="middle" font-size="15" fill="#111111">e.g. tabby cat,</text>
+  <text x="865.0" y="280.2" text-anchor="middle" font-size="15" fill="#111111">tiger cat, lynx,</text>
+  <text x="865.0" y="300.2" text-anchor="middle" font-size="15" fill="#111111">fox</text>
+  <path d="M159 265 L185 265" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M313 265 L339 265" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M467 265 L493 265" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M621 265 L647 265" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M775 265 L801 265" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="185" y1="372" x2="739" y2="372" stroke="#222222" stroke-width="2"/>
+  <line x1="185" y1="362" x2="185" y2="372" stroke="#222222" stroke-width="2"/>
+  <line x1="739" y1="362" x2="739" y2="372" stroke="#222222" stroke-width="2"/>
+  <text x="462" y="400" text-anchor="middle" font-size="15" fill="#111111">Eight learned layers: five convolutional, three fully connected</text>
+  <text x="480" y="470" text-anchor="middle" font-size="14" font-style="italic" fill="#222222">Simplified schematic; the real network has more detail in each layer.</text>
+</svg>

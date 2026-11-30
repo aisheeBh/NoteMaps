@@ -1,6 +1,6 @@
 # B.7. ImageNet and the breakthrough in computer vision
 
-In September 2012 the results of an annual image-recognition contest were announced at a workshop in Florence. Most entries, built with the best methods of the time, misjudged roughly a quarter of the test images. One entry, from a three-person team at the University of Toronto, cut that error by about ten percentage points in a single year. Within months, computer vision — a field that had spent decades hand-designing ways for machines to see — had switched to deep neural networks, and the rest of AI soon followed.
+In October 2012 the results of an annual image-recognition contest were announced at a workshop in Florence. Most entries, built with the best methods of the time, misjudged roughly a quarter of the test images. One entry, from a three-person team at the University of Toronto, cut that error by about ten percentage points in a single year. Within months, computer vision — a field that had spent decades hand-designing ways for machines to see — had switched to deep neural networks, and the rest of AI soon followed.
 
 > **Definition — ImageNet:** a large database of labelled photographs organised by the categories of the WordNet lexical database, created by Fei-Fei Li and colleagues from 2007 and published in 2009; its annual recognition challenge (2010–2017) became the benchmark that launched modern deep learning.
 
@@ -56,33 +56,7 @@ In September 2012 the results of an annual image-recognition contest were announ
 
 **Figure 1.** How ImageNet was assembled.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    W["WordNet noun hierarchy<br/>tens of thousands of categories"]
-    S["Image search engines<br/>queried in several languages"]
-    C["Millions of candidate<br/>images, many wrong"]
-    T["Crowd workers verify:<br/>does this image show<br/>the category?"]
-    Q["Agreement checks<br/>across several workers"]
-    I["ImageNet: over 14 million<br/>labelled images"]
-    L["Challenge subset:<br/>1,000 categories,<br/>about 1.2 million images"]
-    E["Errors and biased<br/>labels remain"]
-
-    W ==> S ==> C ==> T ==> Q ==> I ==> L
-    Q -.-> E
-
-    class I core
-    class W,S key
-    class C,T,Q detail
-    class L good
-    class E caution
-```
+![Figure 1. How ImageNet was assembled.](fig-B7-assembly.svg)
 
 - **Crowdsourcing**
   - Labelling was done through Amazon Mechanical Turk, an online marketplace where workers are paid small sums for short tasks.
@@ -138,29 +112,7 @@ flowchart TD
 
 **Figure 2.** The shape of the AlexNet network, simplified.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    IN["Input photograph<br/>224 by 224 pixels, colour"]
-    C1["Convolutional layers 1-2<br/>edges, colours, textures"]
-    C2["Convolutional layers 3-5<br/>shapes and object parts"]
-    F1["Fully connected layers 6-7<br/>combine evidence,<br/>with dropout"]
-    OUT["Output layer 8<br/>scores for 1,000 categories"]
-    T5["Top-5 predictions<br/>e.g. tabby cat, tiger cat,<br/>Egyptian cat, lynx, fox"]
-
-    IN ==> C1 ==> C2 ==> F1 ==> OUT ==> T5
-
-    class IN detail
-    class C1,C2 key
-    class F1 key
-    class OUT core
-    class T5 good
-```
+![Figure 2. The shape of the AlexNet network, simplified.](fig-B7-alexnet.svg)
 
 ### Why the result was so persuasive
 
@@ -293,34 +245,7 @@ A model is tested on ten images. *Illustrative figures.*
 
 **Figure 4.** Reusing an ImageNet-trained network for a new task.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    A["Train on ImageNet:<br/>1.2 million images,<br/>1,000 categories"]
-    B["Learned layers:<br/>general visual features"]
-    C["Old final layer:<br/>1,000 ImageNet labels"]
-    D["New final layer:<br/>e.g. 3 skin-lesion types"]
-    E["Fine-tune on a few<br/>thousand new images"]
-    F["Useful model for<br/>the new task"]
-
-    A ==> B
-    B --> C
-    B ==> D
-    D ==> E ==> F
-
-    class A detail
-    class B core
-    class C detail
-    class D accent
-    class E key
-    class F good
-```
+![Figure 4. Reusing an ImageNet-trained network for a new task.](fig-B7-transfer.svg)
 
 ### Beyond naming the picture
 
@@ -402,23 +327,7 @@ flowchart TD
 
 **Figure 5.** ImageNet's history, 2006–2021.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111','cScale0':'#BCD5EE','cScale1':'#D3ECD3','cScale2':'#FFE6A8','cScale3':'#F6CACA','cScaleLabel0':'#000000','cScaleLabel1':'#000000','cScaleLabel2':'#000000','cScaleLabel3':'#000000'}}}%%
-timeline
-    title From database to benchmark to case study in data ethics
-    2006-2009 : Project begins under Fei-Fei Li
-              : Crowdsourced labelling
-              : Dataset published
-    2010-2012 : Annual challenge begins
-              : AlexNet wins by a wide margin
-    2013-2017 : Deep networks dominate
-              : Error falls below human estimate
-              : ResNet with 152 layers
-              : Classification challenge ends
-    2019-2021 : Offensive person labels exposed and removed
-              : New test set reveals benchmark over-fitting
-              : Faces blurred in challenge images
-```
+![Figure 5. ImageNet's history, 2006–2021.](fig-B7-timeline.svg)
 
 ---
 
