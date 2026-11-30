@@ -1,6 +1,6 @@
 # B.1. The 1956 Dartmouth Conference: AI is born
 
-In the summer of 1956 a small group of mathematicians, engineers and psychologists gathered on the campus of Dartmouth College in Hanover, New Hampshire. They had no shared laboratory, no agreed method and only a modest grant — but they had a name for what they wanted to build: **artificial intelligence**. Nothing they produced that summer worked better than the programs some of them brought with them, yet the meeting is remembered as the founding event of a scientific field that now shapes economies.
+In the summer of 1956 a small group of mathematicians, engineers and psychologists gathered on the campus of Dartmouth College in Hanover, New Hampshire. They had no shared laboratory and no agreed method — but they had a name for what they wanted to build: **artificial intelligence**. Nothing they produced that summer worked better than the programs some of them brought with them, yet the meeting is remembered as the founding event of a scientific field that now shapes economies.
 
 > **Definition — Dartmouth Summer Research Project on Artificial Intelligence:** an informal workshop held at Dartmouth College over roughly eight weeks in the summer of 1956, proposed by John McCarthy, Marvin Minsky, Nathaniel Rochester and Claude Shannon, at which "artificial intelligence" was adopted as the name of a new research field.
 
@@ -42,48 +42,13 @@ The workshop did not appear from nothing. Between 1943 and 1955 several lines of
   - A general-purpose machine invited the question of whether "general-purpose thinking" could be programmed.
 - **Early game programs**
   - Christopher Strachey wrote a draughts (checkers) program for the Ferranti Mark 1 in the early 1950s.
-  - Arthur Samuel at IBM began a checkers program that improved by playing — work he later described as "machine learning".
+  - Arthur Samuel at IBM began a checkers program that improved by playing.
 - **Learning machines**
   - At a 1955 computer conference in Los Angeles, a session on "learning machines" included papers by Oliver Selfridge on pattern recognition and by Allen Newell on chess.
 
 **Figure 1.** The intellectual streams that converged on the 1956 workshop.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    subgraph IDEAS["Ideas, 1936 to 1950"]
-        L["Formal logic<br/>reasoning as symbol rules"]
-        T["Computability<br/>Turing 1936 and 1950"]
-        N["Artificial neurons<br/>McCulloch and Pitts 1943"]
-        I["Information theory<br/>Shannon 1948"]
-        C["Cybernetics<br/>Wiener 1948"]
-    end
-    subgraph MACHINES["Machines, 1948 to 1955"]
-        S["Stored-program<br/>computers"]
-        G["Game and learning<br/>programs"]
-    end
-    D["Dartmouth workshop<br/>summer 1956"]
-    F["A named field:<br/>artificial intelligence"]
-
-    L --> D
-    T --> D
-    N --> D
-    I --> D
-    C -.-> D
-    S ==> D
-    G --> D
-    D ==> F
-
-    class D core
-    class L,T,N,I key
-    class C,S,G detail
-    class F good
-```
+![Figure 1. The intellectual streams that converged on the 1956 workshop](fig-B1-intellectual-streams.svg)
 
 > **Key point:** by 1955 the *idea* that thought might be computation and the *machines* to test it both existed; what was missing was a community that treated the question as its full-time work.
 
@@ -109,7 +74,7 @@ flowchart TD
 
 ### What it asked for
 
-- **Funding:** submitted to the Rockefeller Foundation on 31 August 1955; it requested $13,500 and received $7,500, roughly half.
+- **Funding:** submitted to the Rockefeller Foundation in 1955 (the proposal is dated 31 August 1955); the grant amount is not given here because sources disagree.
 - **Scale:** "a 2 month, 10 man study of artificial intelligence".
 - **The founding conjecture:** that "every aspect of learning or any other feature of intelligence can in principle be so precisely described that a machine can be made to simulate it."
 - **The promise:** "a significant advance can be made in one or more of these problems if a carefully selected group of scientists work on it together for a summer."
@@ -142,7 +107,7 @@ The proposal named seven topics. Each became a recognisable strand of research, 
 
 - **Informal and fluid**
   - It ran for roughly eight weeks from mid-June to mid-August 1956.
-  - Participants came and went; only a few, such as Ray Solomonoff, stayed for most of the period.
+  - Participants came and went; only McCarthy, Minsky and Ray Solomonoff stayed for most of the period.
   - There was no fixed timetable of talks and no joint project.
 - **Small**
   - Accounts list somewhere between ten and twenty people who attended at some point.
@@ -174,34 +139,7 @@ Allen Newell and Herbert Simon, with the programmer Cliff Shaw at the RAND Corpo
 
 **Figure 2.** How the Logic Theorist searched for a proof.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    G["Theorem to prove"]
-    M["Choose a method:<br/>substitution, detachment,<br/>chaining"]
-    H["Heuristics rank<br/>the candidate steps"]
-    S["New sub-goal:<br/>a simpler statement"]
-    K{"Matches a known<br/>axiom or theorem?"}
-    P["Proof found"]
-    X["Dead end or<br/>effort limit reached"]
-
-    G ==> M ==> H ==> S ==> K
-    K == "yes" ==> P
-    K -- "no" --> M
-    H -.-> X
-
-    class G core
-    class M,H key
-    class S,K detail
-    class P good
-    class X caution
-```
+![Figure 2. How the Logic Theorist searched for a proof](fig-B1-logic-theorist-search.svg)
 
 **Two reactions to the Logic Theorist**
 
@@ -230,7 +168,7 @@ The summer brought together people who would later lead rival approaches.
 ### Outputs, honestly assessed
 
 - **No breakthrough was produced at Dartmouth itself.**
-  - The Logic Theorist was built before the workshop.
+  - The Logic Theorist was developed at RAND in 1955–56, before the workshop.
   - Most later achievements came from work begun elsewhere.
 - **The name stuck.**
   - McCarthy chose "artificial intelligence" partly to distinguish the effort from cybernetics and from Wiener's dominance of that field.
@@ -255,27 +193,13 @@ The summer brought together people who would later lead rival approaches.
 
 **Figure 3.** From proposal to laboratories, 1955–1963.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111','cScale0':'#BCD5EE','cScale1':'#FFE6A8','cScale2':'#D3ECD3','cScale3':'#F2F2F2','cScaleLabel0':'#000000','cScaleLabel1':'#000000','cScaleLabel2':'#000000','cScaleLabel3':'#000000'}}}%%
-timeline
-    1955 : Proposal sent to the Rockefeller Foundation
-         : Logic Theorist under development at RAND
-    1956 : Dartmouth summer workshop
-         : Logic Theorist presented at a September information-theory symposium at MIT
-    1957 : General Problem Solver begun by Newell, Shaw and Simon
-    1958 : McCarthy designs the LISP language
-         : Teddington symposium on the mechanisation of thought processes
-    1959 : MIT Artificial Intelligence Project led by McCarthy and Minsky
-         : Samuel publishes on machine learning in checkers
-    1963 : Stanford AI Laboratory founded by McCarthy
-         : Large defence research funding reaches MIT
-```
+![Figure 3. From proposal to laboratories, 1955 to 1963](fig-B1-institutions-timeline.svg)
 
 - **MIT** — McCarthy and Minsky started the Artificial Intelligence Project around 1959; it grew into one of the world's leading AI laboratories.
 - **Carnegie Institute of Technology** (later Carnegie Mellon University) — Newell and Simon built the General Problem Solver and a school of research joining AI with psychology.
-- **Stanford** — McCarthy moved there in 1962 and founded the Stanford Artificial Intelligence Laboratory.
+- **Stanford** — McCarthy moved there and founded the Stanford Artificial Intelligence Laboratory, which received ARPA support from 1963.
 - **Britain** — the 1958 Teddington symposium, hosted by the National Physical Laboratory, brought British and American researchers together; Edinburgh later became a major centre.
-- **Funding** — from 1963 ARPA, the US military's Advanced Research Projects Agency, gave large, loosely directed grants to MIT, Carnegie and Stanford, allowing researchers to pursue their own agendas.
+- **Funding** — from 1963 ARPA, the US military's Advanced Research Projects Agency, gave large, loosely directed grants, mainly to MIT and Stanford, allowing researchers to pursue their own agendas.
 
 > **Definition — LISP:** a programming language designed by John McCarthy in 1958 for manipulating symbols and lists; for three decades it was the main language of AI research.
 
@@ -293,7 +217,7 @@ The founders and their immediate successors made confident forecasts.
   - a digital computer would be the world's chess champion;
   - a digital computer would discover and prove an important new mathematical theorem;
   - most theories in psychology would take the form of computer programs.
-- **Herbert Simon (1965):** machines would be capable, within twenty years, of doing any work a man can do.
+- **Herbert Simon (1960, reprinted in his 1965 book):** machines would be capable, within twenty years, of doing any work a man can do.
 - **Marvin Minsky (1967):** within a generation the problem of creating artificial intelligence would be substantially solved.
 
 **Figure 4.** Predicted and actual dates for three early forecasts.
@@ -371,7 +295,7 @@ The founders and their immediate successors made confident forecasts.
   4. **Asked for a small, bounded sum** — two months, ten people.
   5. **Listed concrete topics** — so funders could see what the money would buy.
 - **Result:**
-  - partial funding, a loosely attended workshop and no joint breakthrough;
+  - a loosely attended workshop and no joint breakthrough;
   - but a named field, a durable network and, within a few years, well-funded laboratories.
 - **Side effects:**
   - the bold framing created expectations that could not be met, contributing to later disappointment and funding cuts.
@@ -472,7 +396,7 @@ A strategy team proposes a "two-month sprint" to build an assistant that will "h
 1. John McCarthy (Dartmouth; organiser, coined the name), Marvin Minsky (Harvard; neural-network and theoretical interests), Nathaniel Rochester (IBM; computer design and access to machines), Claude Shannon (Bell Labs; scientific prestige and information theory).
 2. "Every aspect of learning or any other feature of intelligence can in principle be so precisely described that a machine can be made to simulate it." It is a working assumption that motivates research; nothing at the workshop demonstrated it, and it remains debated.
 3. Formal logic as symbol manipulation; Turing's computability and his 1950 question about machine thinking; McCulloch and Pitts's artificial neurons; Shannon's information theory; Wiener's cybernetics; stored-program computers.
-4. A program by Newell, Shaw and Simon that proved 38 of the first 52 theorems in chapter 2 of *Principia Mathematica* by working backwards from the goal using heuristics. It was a working demonstration that a machine could perform a recognisably intelligent task; it was built before the workshop.
+4. A program by Newell, Shaw and Simon that proved 38 of the first 52 theorems in chapter 2 of *Principia Mathematica* by working backwards from the goal using heuristics. It was a working demonstration that a machine could perform a recognisably intelligent task; it was developed at RAND in 1955–56, before the workshop.
 5. Exploring possible steps towards a goal while using rules of thumb to choose which to try first. Everyday heuristic: when lost in a city, head towards the tallest buildings to find the centre.
 6. To mark out a new field distinct from cybernetics (dominated by Wiener and focused on feedback and control) and broader than the narrowly mathematical "automata studies"; the name was memorable and neutral about method.
 7. Simon and Newell (1958): a computer chess champion within ten years — achieved in 1997, about thirty years late; a computer-discovered important theorem within ten years — the Robbins proof of 1996 is a candidate, about thirty years late. (Minsky's 1967 forecast of general AI within a generation remains unmet.)
