@@ -86,25 +86,7 @@ A doctor in the 1970s types into a terminal: the patient has a fever, a stiff ne
 
 **Figure 1.** Milestones of symbolic AI, 1956–1984.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111','cScale0':'#BCD5EE','cScale1':'#FFE6A8','cScale2':'#D3ECD3','cScale3':'#F2F2F2','cScaleLabel0':'#000000','cScaleLabel1':'#000000','cScaleLabel2':'#000000','cScaleLabel3':'#000000'}}}%%
-timeline
-    title From general methods to expert knowledge
-    1956-1959 : Logic Theorist
-              : General Problem Solver
-              : LISP language
-    1964-1972 : ELIZA chatbot
-              : Dendral begins in chemistry
-              : SHRDLU blocks world
-              : Shakey robot, A-star search, STRIPS planner
-              : Prolog language
-    1972-1980 : MYCIN for infections
-              : Frames, scripts and semantic networks
-              : PROSPECTOR for geology
-    1980-1984 : XCON configures computers at DEC
-              : Commercial expert-system shells
-              : Cyc common-sense project begins
-```
+![Figure 1. Milestones of symbolic AI, 1956 to 1984](fig-B2-symbolic-milestones.svg)
 
 ---
 
@@ -164,8 +146,8 @@ timeline
 - **Developer:** John McDermott at Carnegie Mellon University, for Digital Equipment Corporation (DEC).
 - **Task:** configure orders for VAX computers — choosing and arranging the cabinets, cables, boards and components a customer's order needed.
 - **Why it was needed:** orders were highly varied; human configurers made frequent errors, leading to delays and costly field fixes.
-- **Growth:** from several hundred rules at launch to many thousands by the late 1980s.
-- **Results:** DEC reported very large savings — figures of around $25 million a year were widely quoted in the mid-1980s — and far higher configuration accuracy.
+- **Growth:** the rule base grew to many thousands of rules by the late 1980s (sources give counts from about 2,500 to over 10,000, depending on date).
+- **Results:** DEC's savings were reported as "tens of millions of dollars each year" in secondary accounts.
 - **Costs:** a dedicated team was needed simply to maintain the rules as products changed.
 - **Conclusion:** expert systems could pay for themselves in narrow, well-defined, high-volume tasks — and they needed continuous upkeep.
 
@@ -184,38 +166,7 @@ timeline
 
 **Figure 2.** The parts of a classic expert system.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    EX["Human experts"]
-    KE["Knowledge engineer<br/>interviews and encodes"]
-    KB["Knowledge base<br/>facts and if-then rules"]
-    IE["Inference engine<br/>applies rules"]
-    WM["Working memory<br/>facts about this case"]
-    EF["Explanation facility<br/>why and how"]
-    UI["User interface<br/>questions and advice"]
-    U["User"]
-
-    EX --> KE ==> KB
-    KB ==> IE
-    WM <--> IE
-    IE --> EF
-    IE ==> UI
-    EF --> UI
-    UI <--> U
-
-    class IE core
-    class KB,WM key
-    class EX,U detail
-    class KE accent
-    class EF,UI good
-```
+![Figure 2. The parts of a classic expert system](fig-B2-expert-system-architecture.svg)
 
 - **Knowledge base** — the domain rules and facts; written once, used for every case.
 - **Inference engine** — the general reasoning program; it does not know anything about the domain.
@@ -297,32 +248,7 @@ The 1970s produced several ways of organising symbolic knowledge beyond flat rul
 
 **Figure 3.** A small semantic network with frame-style defaults.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    A["Animal"]
-    B["Bird<br/>default: can fly"]
-    F["Fish<br/>default: swims"]
-    C["Canary<br/>colour: yellow"]
-    P["Penguin<br/>exception: cannot fly"]
-    W["Wings"]
-
-    B -- "is a" --> A
-    F -- "is a" --> A
-    C -- "is a" --> B
-    P -- "is a" --> B
-    B -- "has" --> W
-
-    class A core
-    class B,F key
-    class C detail
-    class P caution
-```
+![Figure 3. A small semantic network with frame-style defaults](fig-B2-semantic-network.svg)
 
 > **Example:** asked "can a canary fly?", the network inherits *can fly* from Bird. Asked about a penguin, it must find the exception stored locally — and every such exception must be written by hand.
 
