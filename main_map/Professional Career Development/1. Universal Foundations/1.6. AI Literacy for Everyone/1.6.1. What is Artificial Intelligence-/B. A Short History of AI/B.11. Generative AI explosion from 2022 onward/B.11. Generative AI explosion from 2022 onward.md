@@ -2,7 +2,7 @@
 
 In April 2022 a research laboratory showed pictures of an astronaut riding a horse, drawn by a computer from a one-line description. By August anyone with a gaming graphics card could download a model that did the same. In November a chatbot answered questions on any subject in fluent prose, and within weeks tens of millions of people were using it.
 
-Over the following three years, systems that generate text, images, audio, video and computer code became the fastest-adopted technology in history, the focus of the largest corporate investment wave since the internet, and a central concern of governments everywhere.
+Over the following three years, systems that generate text, images, audio, video and computer code became some of the fastest-adopted technologies of recent decades, the focus of one of the largest corporate investment waves since the internet, and a central concern of governments in many countries.
 
 > **Definition — Generative AI:** artificial-intelligence systems that create new content — text, images, audio, video, code or designs — in response to prompts, by learning the patterns of very large collections of existing content.
 
@@ -102,24 +102,7 @@ Over the following three years, systems that generate text, images, audio, video
 
 **Figure 2.** The generative AI explosion, 2022–2026.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111','cScale0':'#FFE6A8','cScale1':'#BCD5EE','cScale2':'#D3ECD3','cScale3':'#F2F2F2','cScaleLabel0':'#000000','cScaleLabel1':'#000000','cScaleLabel2':'#000000','cScaleLabel3':'#000000'}}}%%
-timeline
-    title Four years that changed the technology industry
-    2022 : DALL-E 2, Midjourney, Stable Diffusion
-         : ChatGPT launched
-    2023 : Microsoft invests in OpenAI
-         : Bard, Bing chat, GPT-4, Claude, Llama 2
-         : Hollywood strikes over AI terms
-         : Bletchley Park safety summit
-    2024 : Video generation previews
-         : Voice and multimodal assistants
-         : Reasoning models appear
-    2025-2026 : DeepSeek R1 shakes markets
-              : Olympiad gold-level mathematics
-              : Agents and coding tools spread
-              : Hundreds of millions of weekly users
-```
+![Figure 2. The generative AI explosion, 2022–2026.](fig-B11-timeline.svg)
 
 ---
 
@@ -129,32 +112,7 @@ timeline
 
 **Figure 3.** Where the money in generative AI flows.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    E["Energy and<br/>data-centre construction"]
-    C["Chips<br/>GPUs and AI accelerators"]
-    K["Cloud computing<br/>rented capacity"]
-    M["Model developers<br/>train foundation models"]
-    A["Applications<br/>assistants, copilots, agents"]
-    U["Users<br/>people and organisations"]
-    D["Data<br/>web, licensed content,<br/>user feedback"]
-
-    E ==> C ==> K ==> M ==> A ==> U
-    D --> M
-    U -. "feedback and fees" .-> A
-
-    class M core
-    class C,K key
-    class E,D detail
-    class A key
-    class U good
-```
+![Figure 3. Where the money in generative AI flows.](fig-B11-value-chain.svg)
 
 - **Chips** — Nvidia, maker of the GPUs used for most AI training, saw its market value pass one trillion dollars in 2023 and several trillion by 2025, briefly becoming the world's most valuable company.
 - **Cloud and data centres** — the largest technology companies' combined capital spending, much of it on AI data centres, was guided at roughly 700 billion dollars or more for 2026.
@@ -284,30 +242,7 @@ A legal-operations team of six reviews its weekly work. *Illustrative figures.*
 
 **Figure 5.** Why the explosion sustained itself.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    U["Mass public use"]
-    R["Revenue and<br/>investor confidence"]
-    I["Investment in chips,<br/>data centres, talent"]
-    B["Bigger and better models"]
-    P["New products:<br/>agents, video, coding"]
-    X["Pressures: cost,<br/>energy, lawsuits,<br/>regulation, errors"]
-
-    U ==> R ==> I ==> B ==> P ==> U
-    X -.-> I
-    X -.-> U
-
-    class B core
-    class U,R,I key
-    class P good
-    class X caution
-```
+![Figure 5. Why the explosion sustained itself.](fig-B11-drivers.svg)
 
 - **Reinforcing loop** — use brought revenue and investor confidence; investment brought better models; better models brought new products and more use.
 - **Balancing pressures** — electricity and water demands of data centres, lawsuits, regulation, public mistrust and the cost of errors.
