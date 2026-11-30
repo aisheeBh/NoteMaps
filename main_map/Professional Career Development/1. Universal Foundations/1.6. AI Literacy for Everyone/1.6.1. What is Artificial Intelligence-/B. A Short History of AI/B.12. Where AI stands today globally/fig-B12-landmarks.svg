@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Recent landmarks in the state of AI, 2024 to 2026</title>
+  <desc>Three year columns in time order. 2024: Nobel Prizes for neural-network and protein-structure work, the EU AI Act entering into force, and reasoning models. 2025: DeepSeek R1 and the open-weight surge, Olympiad gold-level mathematics and corporate investment more than doubling. 2026: US and China models near parity, ChatGPT passing 900 million weekly users, EU AI Act timing under review and the New Delhi summit.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Recent landmarks, 2024 to 2026</text>
+  <rect x="40" y="100" width="260" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="170.0" y="136.3" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">2024</text>
+  <rect x="40" y="180" width="260" height="230" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="170.0" y="264.2" text-anchor="middle" font-size="15" fill="#111111">Nobel Prizes for neural-network</text>
+  <text x="170.0" y="288.2" text-anchor="middle" font-size="15" fill="#111111">and protein-structure work</text>
+  <text x="170.0" y="312.2" text-anchor="middle" font-size="15" fill="#111111">EU AI Act enters into force</text>
+  <text x="170.0" y="336.2" text-anchor="middle" font-size="15" fill="#111111">Reasoning models appear</text>
+  <rect x="340" y="100" width="260" height="60" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="470.0" y="136.3" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">2025</text>
+  <rect x="340" y="180" width="260" height="230" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="470.0" y="252.2" text-anchor="middle" font-size="15" fill="#111111">DeepSeek R1 and the</text>
+  <text x="470.0" y="276.2" text-anchor="middle" font-size="15" fill="#111111">open-weight surge</text>
+  <text x="470.0" y="300.2" text-anchor="middle" font-size="15" fill="#111111">Olympiad gold-level mathematics</text>
+  <text x="470.0" y="324.2" text-anchor="middle" font-size="15" fill="#111111">Corporate AI investment</text>
+  <text x="470.0" y="348.2" text-anchor="middle" font-size="15" fill="#111111">more than doubles</text>
+  <rect x="640" y="100" width="260" height="60" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="770.0" y="136.3" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">2026</text>
+  <rect x="640" y="180" width="260" height="230" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="770.0" y="252.2" text-anchor="middle" font-size="15" fill="#111111">US and China models near parity</text>
+  <text x="770.0" y="276.2" text-anchor="middle" font-size="15" fill="#111111">ChatGPT passes 900 million</text>
+  <text x="770.0" y="300.2" text-anchor="middle" font-size="15" fill="#111111">weekly users</text>
+  <text x="770.0" y="324.2" text-anchor="middle" font-size="15" fill="#111111">EU AI Act timing under review</text>
+  <text x="770.0" y="348.2" text-anchor="middle" font-size="15" fill="#111111">New Delhi AI summit</text>
+  <path d="M40 448 L920 448" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="480" y="480" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Time</text>
+</svg>

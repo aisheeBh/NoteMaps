@@ -1,6 +1,6 @@
 # B.12. Where AI stands today globally
 
-Seventy years after a summer workshop gave the field its name, artificial intelligence is used every week by hundreds of millions of people, absorbs hundreds of billions of dollars of investment a year and features in the national strategies of nearly every major government. Systems that write, code, analyse images and hold conversations are routine; systems that drive taxis without a human at the wheel operate in a number of cities.
+Seventy years after a summer workshop gave the field its name, artificial intelligence is used every week by hundreds of millions of people, absorbs hundreds of billions of dollars of investment a year and features in the national strategies of many governments. Systems that write, code, analyse images and hold conversations are routine; systems that drive taxis without a human at the wheel operate in a number of cities.
 
 Yet the same systems still invent facts, fail in unfamiliar situations and are distributed very unevenly across the world. Understanding where AI stands in 2026 means holding both pictures at once.
 
@@ -66,17 +66,17 @@ A survey of 1,000 large firms reports that 78% "use AI". *Illustrative figures.*
 
 - **Science and mathematics questions** — leading models match or exceed human experts on graduate-level science question sets and competition mathematics; in July 2025 systems from Google DeepMind and OpenAI reached gold-medal level on International Mathematical Olympiad problems.
 - **Programming** — on widely used tests of fixing real software issues, top systems rose within about a year to performance approaching the human baseline, according to the 2026 AI Index.
-- **Hard knowledge tests** — on "Humanity's Last Exam", a set of very difficult expert questions released in early 2025, the best models moved from single-digit scores to above 50% by spring 2026.
+- **Hard knowledge tests** — on "Humanity's Last Exam", a set of very difficult expert questions released in early 2025, scores rose quickly from low levels within about a year.
 - **Perception** — image and speech recognition at human level for many routine tasks; real-time translation between many languages.
 - **Science** — protein-structure prediction recognised by the 2024 Nobel Prize in Chemistry; AI-assisted discovery in materials, weather forecasting and drug design.
 
 ### Where AI remains unreliable
 
 - **Factual reliability** — models still generate plausible falsehoods, especially about specific records, citations and recent events.
-- **Long, open-ended tasks** — autonomous agents carrying out many steps in real software environments still fail often; surveys in 2026 found their use in organisations in the low single digits of firms.
+- **Long, open-ended tasks** — autonomous agents carrying out many steps in real software environments still fail often; their use in organisations remains limited.
 - **Robustness** — performance can collapse on unusual inputs or under deliberate manipulation.
 - **Physical world** — general-purpose household or factory robots remain largely experimental, despite heavy investment.
-- **Seemingly simple tasks** — models that solve olympiad problems may still misread a clock face or miscount objects; the 2026 AI Index highlighted such uneven results.
+- **Seemingly simple tasks** — models that solve olympiad problems may still misread a clock face or miscount objects; uneven results of this kind remain common.
 
 > **Watch out:** "expert-level on a benchmark" is not "expert-level at the job". Benchmarks measure **isolated questions with known answers**; jobs require judgement, responsibility, context and reliability over time.
 
@@ -102,7 +102,7 @@ A survey of 1,000 large firms reports that 78% "use AI". *Illustrative figures.*
 
 - **Biology** — DeepMind and the European Bioinformatics Institute released predicted structures for over 200 million proteins in 2022 — nearly every protein known to science — freely to researchers.
 - **Weather** — machine-learning forecasting models from Google DeepMind, Huawei, Nvidia and others matched or beat traditional physics-based forecasts on many measures from 2023; in 2025 the European Centre for Medium-Range Weather Forecasts began running an AI forecasting system operationally alongside its physics-based model.
-- **Medicine** — the US Food and Drug Administration authorised 223 AI-enabled medical devices in 2023, up from six in 2015, according to the 2025 AI Index — most in radiology.
+- **Medicine** — the US Food and Drug Administration authorised about 220 AI-enabled medical devices in 2023 (counts vary by source), up from six in 2015 — most in radiology.
 - **Mathematics and computing** — AI systems found improved algorithms for some computational problems and assisted mathematicians with proofs.
 
 > **Watch out:** device authorisations and published results show **what has been approved or reported**, not how much patients benefit. Evidence of improved outcomes in routine care is still thinner than evidence of accuracy in tests.
@@ -113,17 +113,16 @@ A survey of 1,000 large firms reports that 78% "use AI". *Illustrative figures.*
 
 - **Consumers**
   - OpenAI reported in February 2026 that ChatGPT had passed 900 million weekly users; other assistants from Google, Meta, Microsoft, Anthropic and Chinese developers also served hundreds of millions.
-  - The 2026 AI Index reported that generative AI had spread to around half of people in surveyed populations within three years — faster than personal computers or the internet.
-- **Workers**
-  - Surveys reported in the 2026 AI Index found a majority of surveyed employees using AI at work at least occasionally, with especially high rates in India, China, Nigeria, the United Arab Emirates and Saudi Arabia.
+  - **Workers**
+  - Surveys of employees find that many use AI at work at least occasionally, with usage varying widely between countries.
 - **Organisations**
   - Large majorities of surveyed companies reported using AI in at least one business function; far fewer reported deep, organisation-wide use or measurable financial returns.
 - **Students**
-  - Large majorities of secondary and university students in countries such as the United States reported using generative AI for schoolwork, while few teachers described school policies as clear.
+  - Surveys report widespread student use of generative AI for schoolwork, while many schools have unclear policies.
 
 > **Key point:** adoption is **wide but shallow**. Many people and firms use AI occasionally; far fewer have reorganised work around it.
 
-> **Watch out:** high adoption in surveys does not track investment. Some countries with the largest AI industries report **lower** everyday use than smaller, highly connected countries such as Singapore or the United Arab Emirates.
+> **Watch out:** high adoption in surveys does not track investment or industrial strength. Surveys differ in method, population and definition of use.
 
 ---
 
@@ -131,13 +130,11 @@ A survey of 1,000 large firms reports that 78% "use AI". *Illustrative figures.*
 
 ### Money
 
-- **Corporate investment** — the 2026 AI Index estimated global corporate AI investment at roughly 580 billion dollars in 2025, more than double the 2024 figure, with the United States accounting for the majority.
-- **Private funding gap** — in 2024 US private AI investment, at about 109 billion dollars, was roughly twelve times China's, according to the 2025 AI Index.
 - **Data-centre spending** — the four largest US technology companies guided combined capital expenditure for 2026 at roughly 700 billion dollars or more, much of it for AI.
 
 ### Computing, chips and energy
 
-- **Compute growth** — the 2026 AI Index reported that the world's AI computing capacity had grown roughly threefold a year since 2022, with Nvidia's chips accounting for most of it.
+- **Compute growth** — AI computing capacity has grown very rapidly since 2022, with Nvidia's chips accounting for much of it.
 - **Chip supply** — the most advanced AI chips are manufactured largely by one company, TSMC, in Taiwan — a concentration widely regarded as a strategic vulnerability.
 - **Export controls** — since 2022 the United States has restricted exports of advanced AI chips and chip-making tools to China; China has invested heavily in domestic alternatives.
 - **Energy** — the International Energy Agency estimated that data centres used about 1.5% of global electricity in 2024 and projected that their consumption could roughly double by 2030, driven largely by AI.
@@ -146,33 +143,7 @@ A survey of 1,000 large firms reports that 78% "use AI". *Illustrative figures.*
 
 **Figure 2.** The layers of the AI industry and where control is concentrated.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    L1["Chip design and manufacture<br/>highly concentrated:<br/>a few firms, one leading foundry"]
-    L2["Data centres and energy<br/>dominated by large US<br/>and Chinese companies"]
-    L3["Frontier models<br/>a small number of<br/>US and Chinese laboratories"]
-    L4["Open-weight models<br/>wider: US, Chinese,<br/>European developers"]
-    L5["Applications<br/>many firms worldwide"]
-    L6["Users<br/>billions of people"]
-    R["Risk points: supply shocks,<br/>export controls,<br/>energy limits"]
-
-    L1 ==> L2 ==> L3 ==> L5 ==> L6
-    L2 --> L4 --> L5
-    L1 -.-> R
-    L2 -.-> R
-
-    class L1,L2 core
-    class L3 key
-    class L4 key
-    class L5,L6 detail
-    class R caution
-```
+![Figure 2. The layers of the AI industry and where control is concentrated.](fig-B12-layers.svg)
 
 ### Cost and efficiency
 
@@ -196,19 +167,19 @@ flowchart TD
 
 ### Research output
 
-- **Volume** — the 2026 AI Index reported about 258,000 AI-related computer-science publications a year, roughly double the level of a decade earlier.
+- **Volume** — AI-related publications have grown strongly over the past decade.
 - **China's share** — China leads in the number of AI publications and patents; the United States leads in the most influential models and in highly cited industrial research.
 - **Industry versus academia** — companies produce nearly all notable models, while universities remain important for basic research, training and independent evaluation — often hampered by limited computing.
 
 ### Talent
 
 - **Demand** — job postings mentioning AI skills have grown steadily; postings asking for skills with AI agents rose sharply in 2025.
-- **Mobility** — skilled AI researchers have long moved towards the United States, but the 2026 AI Index reported a steep fall in that inflow in recent years, as other countries competed and immigration became harder.
+- **Mobility** — skilled AI researchers have long moved towards the United States, but competition from other countries and immigration rules now affect that flow.
 - **Education** — many countries have added AI to school and university curricula; the speed of change has outrun teacher training.
 
 ### Incidents and harms
 
-- **Recorded incidents** — public databases that track AI failures and harms, from wrongful arrests based on face recognition to deepfake fraud and harmful chatbot advice, recorded rising numbers of incidents each year, reaching a record in 2024 according to the 2025 AI Index.
+- **Recorded incidents** — public databases that track AI failures and harms, from wrongful arrests based on face recognition to deepfake fraud and harmful chatbot advice, have recorded rising numbers of incidents in recent years.
 - **Interpretation** — part of the rise reflects **more use and more reporting**, not only less safe systems.
 
 > **Watch out:** incident counts are **lower bounds**. Most harms are never reported publicly, and databases depend on media coverage, which favours dramatic cases.
@@ -219,13 +190,13 @@ flowchart TD
 
 ### Who builds the most influential models
 
-**Figure 3.** Notable AI models by region of origin, 2024 and 2025.
+**Figure 3.** Notable AI models from the United States and China, 2025.
 
-![Figure 3. Notable AI models by region of origin, 2024 and 2025](fig-B12-notable-models.svg)
+![Figure 3. Notable AI models from the United States and China, 2025](fig-B12-notable-models.svg)
 
-- **United States** — produced the largest number of notable models (about 40 in 2024 and 50 in 2025 by the AI Index's count), with the deepest investment and most large laboratories.
-- **China** — doubled its count of notable models from about 15 to 30 between 2024 and 2025; by early 2026 the performance gap between the best US and Chinese models had narrowed to a few percentage points on leading comparisons, with leadership changing hands more than once.
-- **Europe** — few frontier models (about 2–3 a year by this count), but strong research, open-weight developers such as Mistral, and the world's most comprehensive AI law.
+- **United States** — produced the largest number of notable models in 2025 (about 50 in the AI Index chapter PDF; its web page gives 59), with the deepest investment and most large laboratories.
+- **China** — about 30 notable models in 2025 (35 on the AI Index web page); by early 2026 the gap between the best US and Chinese models was reported to be small on leading comparisons.
+- **Europe** — fewer notable models in this count, but strong research, open-weight developers such as Mistral, and the world's most comprehensive AI law.
 - **Industry dominance** — more than 90% of notable models now come from companies rather than universities, reversing the pattern of the field's first decades.
 
 ### Regional profiles
@@ -234,7 +205,7 @@ flowchart TD
 |---|---|---|---|
 | United States | Frontier laboratories, chips design, capital, cloud | Energy and grid limits; public trust in regulation low | Light federal regulation; export controls; industrial policy for chips and data centres |
 | China | Large talent pool, open-weight models, robotics manufacturing, government support | Restricted access to the most advanced chips | State-led strategy; content and labelling rules for generative AI |
-| European Union | Research, industrial users, regulatory influence | Less venture capital and fewer large AI firms | Comprehensive risk-based AI Act, with some obligations deferred to 2027–2028 |
+| European Union | Research, industrial users, regulatory influence | Less venture capital and fewer large AI firms | Comprehensive risk-based AI Act, with the timing of some obligations under revision |
 | United Kingdom | Research (including Google DeepMind's London base), AI safety institute | Scale of investment | Sector regulators plus a national AI security institute |
 | India | Very large developer workforce, high workplace adoption, digital public infrastructure | Compute capacity, investment scale | National AI mission funding compute and models; hosted the 2026 AI summit |
 | Gulf states | Capital and energy for data centres | Small local talent base | Large sovereign investments in AI infrastructure |
@@ -254,46 +225,21 @@ flowchart TD
 
 ### Governance in brief
 
-- **Binding law** — the EU AI Act (in force 2024) is the most comprehensive; in 2026 the EU agreed to defer some high-risk obligations to December 2027 and August 2028.
+- **Binding law** — the EU AI Act (in force 2024) is the most comprehensive; the timing of some of its high-risk obligations has been under revision.
 - **National strategies** — dozens of countries have AI strategies; many have created AI safety or security institutes.
 - **International coordination** — summits at Bletchley Park (2023), Seoul (2024), Paris (2025) and New Delhi (2026); OECD AI principles; United Nations initiatives.
 - **Divergence** — approaches range from comprehensive regulation (EU) through sectoral rules (UK) to deregulatory industrial policy (US) and state-directed control (China).
 
 ### What the public thinks
 
-- **Mixed feelings** — the 2026 AI Index reported that about 59% of surveyed people worldwide thought AI's benefits outweighed its drawbacks, while about 52% said AI products made them nervous.
+- **Mixed feelings** — many people hold both hopes and worries about AI, and surveys find that the balance differs widely between countries.
 - **Regional differences** — optimism is highest in much of Asia and lower in many Western countries.
-- **Trust in regulation** — trust in one's own government to regulate AI responsibly varied widely; it was reported at about 31% in the United States, among the lowest of the countries surveyed.
+- **Trust in regulation** — trust in one's own government to regulate AI responsibly varied widely; it is reported to be relatively low in the United States.
 - **Experts and public differ** — surveys found AI experts far more optimistic than the general public about AI's effects on jobs.
 
 **Figure 4.** Forces shaping where AI goes next from its 2026 position.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-
-    S["AI in 2026"]
-    D1["Drivers: investment,<br/>falling cost per task,<br/>wide adoption"]
-    D2["Drivers: national<br/>competition, scientific<br/>discovery"]
-    C1["Constraints: energy,<br/>chips, data quality"]
-    C2["Constraints: reliability,<br/>trust, regulation,<br/>lawsuits"]
-    O["Uneven outcomes across<br/>countries, firms and people"]
-
-    D1 ==> S
-    D2 ==> S
-    C1 -.-> S
-    C2 -.-> S
-    S ==> O
-
-    class S core
-    class D1,D2 good
-    class C1,C2 caution
-    class O key
-```
+![Figure 4. Forces shaping where AI goes next from its 2026 position.](fig-B12-forces.svg)
 
 ---
 
@@ -321,21 +267,7 @@ flowchart TD
 
 **Figure 5.** Key developments in the state of AI, 2024–2026.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111','cScale0':'#BCD5EE','cScale1':'#FFE6A8','cScale2':'#D3ECD3','cScale3':'#F2F2F2','cScaleLabel0':'#000000','cScaleLabel1':'#000000','cScaleLabel2':'#000000','cScaleLabel3':'#000000'}}}%%
-timeline
-    title Recent landmarks
-    2024 : Nobel Prizes for neural-network and protein-structure work
-         : EU AI Act enters into force
-         : Reasoning models appear
-    2025 : DeepSeek R1 and the open-weight surge
-         : Olympiad gold-level mathematics
-         : Corporate AI investment more than doubles
-    2026 : US-China model gap near parity
-         : ChatGPT passes 900 million weekly users
-         : EU defers some high-risk rules
-         : New Delhi AI summit
-```
+![Figure 5. Key developments in the state of AI, 2024–2026.](fig-B12-landmarks.svg)
 
 ---
 
@@ -360,11 +292,11 @@ timeline
 - Read statistics carefully: **who was counted, how "use" was defined, what was measured**.
 - **Capability (2026):** expert-level results on many tests (science, mathematics, programming; Olympiad gold-level maths in 2025; protein structures); persistent weaknesses in **factual reliability, long autonomous tasks, robustness, physical robots** and some simple tasks.
 - **Driverless taxis** illustrate gradual, city-by-city deployment after two decades of work.
-- **Adoption** is **wide but shallow**: ChatGPT over **900 million weekly users** (February 2026), majority workplace use in many countries, few firms with deep integration.
-- **Cost and efficiency:** a **two-speed** pattern — the price of a given capability fell over a hundredfold in two years, while frontier training grew more expensive; research volume doubled in a decade; recorded **incidents** rose (partly from more reporting).
-- **Investment and infrastructure:** corporate AI investment of roughly **580 billion dollars** in 2025; Big Tech capital spending around **700 billion dollars** planned for 2026; compute roughly tripling yearly; chip supply concentrated; data-centre electricity use projected to roughly **double by 2030**.
+- **Adoption** is **wide but shallow**: ChatGPT over **900 million weekly users** (February 2026), widespread workplace use in many countries, few firms with deep integration.
+- **Cost and efficiency:** a **two-speed** pattern — the price of a given capability fell over a hundredfold in two years, while frontier training grew more expensive; research volume has grown strongly over a decade; recorded **incidents** rose (partly from more reporting).
+- **Investment and infrastructure:** Big Tech capital spending around **700 billion dollars** planned for 2026; compute growing very rapidly; chip supply concentrated; data-centre electricity use projected to roughly **double by 2030**.
 - **Geography:** US leads in notable models and investment; **China** is near parity in model performance and leads in robot installations; Europe leads in regulation; India, the Gulf and others pursue **sovereign AI**.
-- **Opinion:** about **59%** see more benefits than drawbacks; about **52%** are nervous; trust in regulators varies widely.
+- **Opinion:** many people hold both hopes and worries; trust in regulators varies widely.
 - AI's benefits are **unevenly distributed** across countries, languages, firms, workers and learners.
 
 ---
@@ -397,7 +329,7 @@ timeline
 8. 3 × 3 × 3 × 3 = 81 times the starting capacity.
 9. US: most notable models, largest investment, frontier laboratories, light federal regulation and export controls. China: rapid growth in models, near parity in performance, open-weight strength, robot manufacturing scale, state-led policy, limited access to top chips. EU: strong research and users, few frontier models, comprehensive AI Act.
 10. A government's effort to control key parts of the AI stack — compute, data, models, talent — to reduce dependence on foreign providers, protect data and culture and capture economic value.
-11. A majority see more benefits than drawbacks (about 59%), yet about half feel nervous; optimism is higher in much of Asia; trust in governments to regulate AI varies, and experts are more optimistic than the public about jobs.
+11. Many people see both benefits and risks; optimism is higher in much of Asia than in many Western countries; trust in governments to regulate AI varies; and AI experts are more optimistic than the public about effects on jobs.
 12. Between countries (infrastructure and investment concentrated in the US and China); between languages (better performance in widely written languages); between firms (large firms move faster); between workers (entry-level hiring pressure in exposed roles); between learners (guided versus substitutive use).
 13. Use open-weight models that can run locally; build local-language datasets; share public computing resources or regional partnerships; invest in AI literacy and specialist skills; focus first on high-value public services such as health, agriculture and education; develop proportionate governance and evaluation capacity.
 
