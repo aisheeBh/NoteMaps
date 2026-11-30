@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>How a data cascade starts upstream and surfaces as a costly failure</title>
+  <desc>Four upstream triggers (poor data collection practices, conflicts with domain experts, physical-world changes such as weather or equipment, and inadequate documentation) lead to an upstream data issue. The issue goes unnoticed during model building, the model passes tests that share the same flaw, and the failure surfaces in use. Costly rework follows, and late discovery multiplies the cost of the upstream issue.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" font-size="22" font-weight="bold" fill="#111111" text-anchor="middle">How a data cascade starts upstream and surfaces as a costly failure</text>
+
+  <rect x="40" y="84" width="270" height="340" fill="#FFFFFF" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="175" y="112" font-size="20" font-weight="bold" fill="#111111" text-anchor="middle">Triggers</text>
+
+  <g stroke="#222222" stroke-width="2" marker-end="url(#arrow)">
+    <line x1="290" y1="154" x2="378" y2="130"/>
+    <line x1="290" y1="230" x2="378" y2="130"/>
+    <line x1="290" y1="306" x2="378" y2="130"/>
+    <line x1="290" y1="382" x2="378" y2="130"/>
+  </g>
+
+  <rect x="60" y="128" width="230" height="52" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="175" y="152" font-size="16" fill="#111111" text-anchor="middle">Poor data</text>
+  <text x="175" y="170" font-size="16" fill="#111111" text-anchor="middle">collection practices</text>
+  <rect x="60" y="204" width="230" height="52" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="175" y="228" font-size="16" fill="#111111" text-anchor="middle">Conflicts with</text>
+  <text x="175" y="246" font-size="16" fill="#111111" text-anchor="middle">domain experts</text>
+  <rect x="60" y="280" width="230" height="52" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="175" y="304" font-size="16" fill="#111111" text-anchor="middle">Physical-world changes:</text>
+  <text x="175" y="322" font-size="16" fill="#111111" text-anchor="middle">weather, equipment</text>
+  <rect x="60" y="356" width="230" height="52" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="175" y="380" font-size="16" fill="#111111" text-anchor="middle">Inadequate</text>
+  <text x="175" y="398" font-size="16" fill="#111111" text-anchor="middle">documentation</text>
+
+  <g stroke="#222222" stroke-width="4" marker-end="url(#arrow)">
+    <line x1="510" y1="156" x2="510" y2="188"/>
+    <line x1="510" y1="240" x2="510" y2="272"/>
+    <line x1="510" y1="324" x2="510" y2="356"/>
+    <line x1="510" y1="408" x2="510" y2="440"/>
+  </g>
+
+  <rect x="380" y="104" width="260" height="52" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="510" y="135" font-size="16" fill="#FFFFFF" text-anchor="middle">Upstream data issue</text>
+
+  <rect x="380" y="188" width="260" height="52" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="510" y="212" font-size="16" fill="#111111" text-anchor="middle">Unnoticed during</text>
+  <text x="510" y="230" font-size="16" fill="#111111" text-anchor="middle">model building</text>
+
+  <rect x="380" y="272" width="260" height="52" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="510" y="296" font-size="16" fill="#111111" text-anchor="middle">Model passes tests</text>
+  <text x="510" y="314" font-size="16" fill="#111111" text-anchor="middle">sharing the same flaw</text>
+
+  <rect x="380" y="356" width="260" height="52" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="510" y="387" font-size="16" fill="#111111" text-anchor="middle">Failure surfaces in use</text>
+
+  <rect x="380" y="440" width="260" height="52" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="510" y="464" font-size="16" fill="#111111" text-anchor="middle">Costly rework:</text>
+  <text x="510" y="482" font-size="16" fill="#111111" text-anchor="middle">recollect data, retrain</text>
+
+  <path d="M640 466 H700 V130 H640" fill="none" stroke="#222222" stroke-width="2.5" stroke-dasharray="10 6" marker-end="url(#arrow)"/>
+  <text x="716" y="290" font-size="16" fill="#111111">Late discovery</text>
+  <text x="716" y="310" font-size="16" fill="#111111">multiplies the cost</text>
+</svg>

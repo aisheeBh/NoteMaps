@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Minimax on a two-level game tree</title>
+  <desc>MAX chooses between moves A and B. Under A, MIN picks the lower of replies 3 and 12, giving 3. Under B, MIN picks the lower of replies 2 and 8, giving 2. MAX chooses A. The reply scoring 8 under B need not be examined because of pruning.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Minimax on a two-level game tree</text>
+  <rect x="330" y="80" width="300" height="70" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480.0" y="110.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">MAX to move</text>
+  <text x="480.0" y="130.2" text-anchor="middle" font-size="15" fill="#FFFFFF">value 3: choose move A</text>
+  <rect x="130" y="200" width="260" height="80" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="260.0" y="225.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">After move A</text>
+  <text x="260.0" y="245.2" text-anchor="middle" font-size="15" fill="#111111">MIN picks min of 3 and 12</text>
+  <text x="260.0" y="265.2" text-anchor="middle" font-size="15" fill="#111111">value 3</text>
+  <rect x="545" y="200" width="260" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="675.0" y="225.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">After move B</text>
+  <text x="675.0" y="245.2" text-anchor="middle" font-size="15" fill="#111111">MIN picks min of 2 and 8</text>
+  <text x="675.0" y="265.2" text-anchor="middle" font-size="15" fill="#111111">value 2</text>
+  <path d="M440 150 L260 200" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="285.0" y="170" width="90" height="24" rx="4" fill="#FFFFFF" stroke="#666666" stroke-width="1"/>
+  <text x="330" y="186" text-anchor="middle" font-size="14" fill="#111111">move A</text>
+  <path d="M520 150 L675 200" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="567.0" y="170" width="90" height="24" rx="4" fill="#FFFFFF" stroke="#666666" stroke-width="1"/>
+  <text x="612" y="186" text-anchor="middle" font-size="14" fill="#111111">move B</text>
+  <path d="M230 280 L130 360" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M290 280 L340 360" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M615 280 L570 360" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M700 280 L780 360" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+  <rect x="40" y="360" width="180" height="70" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="130.0" y="390.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Reply A1</text>
+  <text x="130.0" y="410.2" text-anchor="middle" font-size="15" fill="#111111">score 3</text>
+  <rect x="250" y="360" width="180" height="70" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="340.0" y="390.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Reply A2</text>
+  <text x="340.0" y="410.2" text-anchor="middle" font-size="15" fill="#111111">score 12</text>
+  <rect x="480" y="360" width="180" height="70" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="570.0" y="390.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Reply B1</text>
+  <text x="570.0" y="410.2" text-anchor="middle" font-size="15" fill="#111111">score 2</text>
+  <rect x="690" y="360" width="180" height="70" rx="6" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="780.0" y="380.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#222222">Reply B2</text>
+  <text x="780.0" y="400.2" text-anchor="middle" font-size="15" fill="#222222">score 8</text>
+  <text x="780.0" y="420.2" text-anchor="middle" font-size="15" fill="#222222">not needed (pruned)</text>
+  <text x="480" y="480" text-anchor="middle" font-size="14" font-style="italic" fill="#222222">Illustrative figures; scores are from MAX's point of view.</text>
+</svg>

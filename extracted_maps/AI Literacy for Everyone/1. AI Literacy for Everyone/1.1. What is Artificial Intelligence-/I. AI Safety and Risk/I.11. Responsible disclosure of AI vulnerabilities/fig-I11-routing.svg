@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Routing decision for an AI finding</title>
+  <desc>A sequence of four questions. Each yes answer leads right to a channel: the security contact, the developer's safety or product team, the developer with context, or a coordinating body. The final no answer leads to logging and monitoring.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="46" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">Routing decision for an AI finding</text>
+  <rect x="60" y="120" width="360" height="60" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="240" y="146" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Does it expose data or allow</text>
+  <text x="240" y="168" text-anchor="middle" font-size="15" fill="#111111">actions the user should not have?</text>
+  <rect x="60" y="210" width="360" height="60" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="240" y="236" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Is it a safety or quality failure</text>
+  <text x="240" y="258" text-anchor="middle" font-size="15" fill="#111111">without a breach?</text>
+  <rect x="60" y="300" width="360" height="60" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="240" y="326" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Does it depend on a user's</text>
+  <text x="240" y="348" text-anchor="middle" font-size="15" fill="#111111">deliberate choice of use?</text>
+  <rect x="60" y="390" width="360" height="60" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="240" y="416" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Could it affect many people</text>
+  <text x="240" y="438" text-anchor="middle" font-size="15" fill="#111111">across several developers?</text>
+  <rect x="520" y="120" width="380" height="60" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="710" y="146" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Security channel: contact or bug bounty</text>
+  <text x="710" y="168" text-anchor="middle" font-size="15" fill="#111111">Treat as urgent; keep data exposure minimal</text>
+  <rect x="520" y="210" width="380" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="710" y="236" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Developer's safety or product team</text>
+  <text x="710" y="258" text-anchor="middle" font-size="15" fill="#111111">Report with reproduction; keep a record</text>
+  <rect x="520" y="300" width="380" height="60" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="710" y="326" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Developer, with the context of use</text>
+  <text x="710" y="348" text-anchor="middle" font-size="15" fill="#111111">Consider wider public information</text>
+  <rect x="520" y="390" width="380" height="60" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="710" y="416" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Coordinating body</text>
+  <text x="710" y="438" text-anchor="middle" font-size="15" fill="#111111">So that several developers are told together</text>
+  <line x1="420" y1="150" x2="518" y2="150" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="420" y1="240" x2="518" y2="240" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="420" y1="330" x2="518" y2="330" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="420" y1="420" x2="518" y2="420" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="240" y1="180" x2="240" y2="208" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="240" y1="270" x2="240" y2="298" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="240" y1="360" x2="240" y2="388" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="470" y="142" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Yes</text>
+  <text x="470" y="232" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Yes</text>
+  <text x="470" y="322" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Yes</text>
+  <text x="470" y="412" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Yes</text>
+  <text x="256" y="196" font-size="14" font-weight="bold" fill="#111111">No</text>
+  <text x="256" y="286" font-size="14" font-weight="bold" fill="#111111">No</text>
+  <text x="256" y="376" font-size="14" font-weight="bold" fill="#111111">No</text>
+  <rect x="60" y="480" width="360" height="40" rx="6" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="240" y="506" text-anchor="middle" font-size="15" fill="#111111">No: log the finding and monitor for recurrence</text>
+  <line x1="240" y1="450" x2="240" y2="478" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+</svg>

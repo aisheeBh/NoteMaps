@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Intelligence as the efficiency of turning priors and experience into skill</title>
+  <desc>Priors (built-in knowledge) and experience (data and practice) feed into intelligence, understood as the efficiency of conversion. This produces a skill on new tasks, which leads either to high generalisation on tasks unlike any seen, or to low generalisation on tasks like the training data.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Connectors -->
+  <path d="M280 165 H310 V250 H338" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M280 375 H310 V290 H338" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="572" y1="260" x2="618" y2="260" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M742 240 H760 V165 H778" fill="none" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M742 280 H760 V385 H778" fill="none" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- Priors -->
+  <rect x="40" y="120" width="240" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="160" y="156" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">PRIORS</text>
+  <text x="160" y="180" font-size="14" text-anchor="middle" fill="#111111">built-in knowledge</text>
+
+  <!-- Experience -->
+  <rect x="40" y="330" width="240" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="160" y="366" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">EXPERIENCE</text>
+  <text x="160" y="390" font-size="14" text-anchor="middle" fill="#111111">data and practice</text>
+
+  <!-- Intelligence -->
+  <rect x="338" y="205" width="234" height="110" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="455" y="246" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">INTELLIGENCE</text>
+  <text x="455" y="272" font-size="14" text-anchor="middle" fill="#FFFFFF">efficiency of conversion</text>
+
+  <!-- Skill -->
+  <rect x="618" y="215" width="124" height="90" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="680" y="250" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">SKILL</text>
+  <text x="680" y="274" font-size="14" text-anchor="middle" fill="#111111">on new tasks</text>
+
+  <!-- High generalisation -->
+  <rect x="778" y="110" width="162" height="110" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="859" y="150" font-size="14" font-weight="bold" text-anchor="middle" fill="#111111">High generalisation:</text>
+  <text x="859" y="174" font-size="14" text-anchor="middle" fill="#111111">new tasks unlike</text>
+  <text x="859" y="198" font-size="14" text-anchor="middle" fill="#111111">any seen</text>
+
+  <!-- Low generalisation -->
+  <rect x="778" y="330" width="162" height="110" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="859" y="370" font-size="14" font-weight="bold" text-anchor="middle" fill="#111111">Low generalisation:</text>
+  <text x="859" y="394" font-size="14" text-anchor="middle" fill="#111111">tasks like the</text>
+  <text x="859" y="418" font-size="14" text-anchor="middle" fill="#111111">training data</text>
+</svg>

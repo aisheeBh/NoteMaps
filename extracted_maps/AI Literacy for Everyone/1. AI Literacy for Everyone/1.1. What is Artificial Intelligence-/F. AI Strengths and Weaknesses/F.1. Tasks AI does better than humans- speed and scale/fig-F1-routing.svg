@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>A common design for routing high-volume cases between machine and people</title>
+  <desc>All incoming cases are scored by the AI system. Confident, low-stakes cases are handled automatically and others go to expert review; a random sample of automated cases is audited, and errors found lead to correction and a return to the AI system. Both routes lead to an outcome with a route to appeal.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="5.0" y="218.0" width="130" height="64" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="70" y="245.9" text-anchor="middle" font-size="14" fill="#000000">All incoming</text>
+  <text x="70" y="263.9" text-anchor="middle" font-size="14" fill="#000000">cases</text>
+  <rect x="145.0" y="214.0" width="170" height="72" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="230" y="245.9" text-anchor="middle" font-size="14" fill="#FFFFFF">AI system scores</text>
+  <text x="230" y="263.9" text-anchor="middle" font-size="14" fill="#FFFFFF">every case</text>
+  <polygon points="500,200.0 610.0,250 500,300.0 390.0,250" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="500" y="245.9" text-anchor="middle" font-size="14" fill="#000000">Confident and</text>
+  <text x="500" y="263.9" text-anchor="middle" font-size="14" fill="#000000">low stakes?</text>
+  <rect x="415.0" y="72.0" width="210" height="56" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="520" y="95.9" text-anchor="middle" font-size="14" fill="#000000">Random sample</text>
+  <text x="520" y="113.9" text-anchor="middle" font-size="14" fill="#000000">audited by people</text>
+  <rect x="110.0" y="64.0" width="240" height="72" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="230" y="86.9" text-anchor="middle" font-size="14" fill="#000000">Errors found:</text>
+  <text x="230" y="104.9" text-anchor="middle" font-size="14" fill="#000000">correct, retrain,</text>
+  <text x="230" y="122.9" text-anchor="middle" font-size="14" fill="#000000">adjust rules</text>
+  <rect x="675.0" y="130.0" width="170" height="60" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="760" y="164.9" text-anchor="middle" font-size="14" fill="#000000">Handled automatically</text>
+  <rect x="675.0" y="310.0" width="170" height="60" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="760" y="344.9" text-anchor="middle" font-size="14" fill="#000000">Expert review</text>
+  <rect x="810.0" y="218.0" width="140" height="64" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="880" y="245.9" text-anchor="middle" font-size="14" fill="#000000">Outcome with</text>
+  <text x="880" y="263.9" text-anchor="middle" font-size="14" fill="#000000">route to appeal</text>
+  <line x1="140.0" y1="250.0" x2="140.0" y2="250.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="320.0" y1="250.0" x2="385.0" y2="250.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="610" y1="250" x2="640" y2="250" stroke="#222222" stroke-width="3.5"/>
+  <line x1="640" y1="250" x2="640" y2="160" stroke="#222222" stroke-width="3.5"/>
+  <line x1="640" y1="160" x2="675" y2="160" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <text x="652" y="236" text-anchor="start" font-size="14" fill="#111111">yes</text>
+  <line x1="500" y1="300" x2="500" y2="340" stroke="#222222" stroke-width="3.5"/>
+  <line x1="500" y1="340" x2="675" y2="340" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <text x="512" y="326" text-anchor="start" font-size="14" fill="#111111">no</text>
+  <line x1="804.0" y1="193.0" x2="833.3" y2="215.0" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="804.0" y1="307.0" x2="833.3" y2="285.0" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="670.1" y1="137.5" x2="629.9" y2="127.5" stroke="#222222" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <line x1="410.0" y1="100.0" x2="355.0" y2="100.0" stroke="#222222" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <line x1="230.0" y1="141.0" x2="230.0" y2="209.0" stroke="#222222" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <text x="480" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">A common design for routing high-volume cases between machine and people</text>
+</svg>

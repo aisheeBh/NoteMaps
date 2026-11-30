@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The outer loop of improvement around the inner training loop</title>
+  <desc>An inner loop of training iterations (predict, measure, adjust) runs automatically. Its results are evaluated on held-back data and the errors are analysed. People then choose one or more improvements to data or labels, features, or the model, loss or settings, and the improved system is retrained through the inner loop.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="50" font-size="22" font-weight="bold" fill="#111111" text-anchor="middle">The outer loop of improvement around the inner training loop</text>
+
+  <text x="150" y="98" font-size="15" font-weight="bold" fill="#111111" text-anchor="middle">Inner loop: automatic</text>
+
+  <!-- Top row -->
+  <rect x="40" y="110" width="220" height="70" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="150" y="141" font-size="15" fill="#FFFFFF" text-anchor="middle">Training iterations:</text>
+  <text x="150" y="159" font-size="15" fill="#FFFFFF" text-anchor="middle">predict, measure, adjust</text>
+
+  <rect x="370" y="110" width="220" height="70" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="141" font-size="15" fill="#111111" text-anchor="middle">Evaluate on</text>
+  <text x="480" y="159" font-size="15" fill="#111111" text-anchor="middle">held-back data</text>
+
+  <rect x="700" y="110" width="220" height="70" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="810" y="141" font-size="15" fill="#111111" text-anchor="middle">Analyse errors:</text>
+  <text x="810" y="159" font-size="15" fill="#111111" text-anchor="middle">which cases, why?</text>
+
+  <line x1="262" y1="145" x2="368" y2="145" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="592" y1="145" x2="698" y2="145" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Outer loop: choices -->
+  <line x1="810" y1="182" x2="810" y2="268" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="822" y="230" font-size="14" fill="#111111">then choose a fix</text>
+
+  <rect x="40" y="270" width="880" height="130" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="60" y="298" font-size="16" font-weight="bold" fill="#111111">Outer loop: people choose a fix</text>
+
+  <rect x="60" y="312" width="260" height="60" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="190" y="347" font-size="15" fill="#111111" text-anchor="middle">Improve data or labels</text>
+
+  <rect x="350" y="312" width="260" height="60" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="480" y="347" font-size="15" fill="#111111" text-anchor="middle">Improve features</text>
+
+  <rect x="640" y="312" width="260" height="60" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="770" y="347" font-size="15" fill="#111111" text-anchor="middle">Change model, loss or settings</text>
+
+  <!-- Return to inner loop -->
+  <line x1="150" y1="268" x2="150" y2="184" stroke="#222222" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="162" y="232" font-size="14" fill="#111111">retrain</text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Choosing how to split data for an honest check</title>
+  <desc>A flowchart of four steps. Each question is asked in turn. A yes answer leads to a split type on the right: time-based, group, or whole sites or populations. A no moves down to the next question. If every answer is no, a random split is acceptable.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" font-size="22" font-weight="bold" fill="#111111" text-anchor="middle">Choosing how to split data for an honest check</text>
+
+  <!-- Start: core -->
+  <rect x="150" y="75" width="260" height="40" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="280" y="100" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Labelled dataset</text>
+
+  <!-- Question 1: key -->
+  <rect x="150" y="140" width="260" height="75" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="280" y="172" font-size="15" fill="#111111" text-anchor="middle">Will the model predict</text>
+  <text x="280" y="192" font-size="15" fill="#111111" text-anchor="middle">future events?</text>
+
+  <!-- Question 2: key -->
+  <rect x="150" y="245" width="260" height="85" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="280" y="272" font-size="15" fill="#111111" text-anchor="middle">Do several examples come</text>
+  <text x="280" y="292" font-size="15" fill="#111111" text-anchor="middle">from the same person, device</text>
+  <text x="280" y="312" font-size="15" fill="#111111" text-anchor="middle">or document?</text>
+
+  <!-- Question 3: key -->
+  <rect x="150" y="360" width="260" height="60" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="280" y="384" font-size="15" fill="#111111" text-anchor="middle">Will it be used at new</text>
+  <text x="280" y="404" font-size="15" fill="#111111" text-anchor="middle">sites or in new groups?</text>
+
+  <!-- Random split: detail -->
+  <rect x="150" y="455" width="260" height="50" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="280" y="485" font-size="15" fill="#111111" text-anchor="middle">Random split is acceptable</text>
+
+  <!-- Outcomes: good -->
+  <rect x="520" y="140" width="400" height="75" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="530" y="168" font-size="15" font-weight="bold" fill="#111111">Time-based split: train on the past,</text>
+  <text x="530" y="190" font-size="15" fill="#111111">test on later periods, then check groups.</text>
+
+  <rect x="520" y="250" width="400" height="75" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="530" y="278" font-size="15" font-weight="bold" fill="#111111">Group split: keep each group together,</text>
+  <text x="530" y="298" font-size="15" fill="#111111">then check whether sites are new.</text>
+
+  <rect x="520" y="360" width="400" height="60" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="530" y="396" font-size="15" font-weight="bold" fill="#111111">Hold out whole sites or populations</text>
+
+  <!-- Main path: thick solid -->
+  <line x1="280" y1="115" x2="280" y2="138" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- No paths: plain -->
+  <line x1="280" y1="215" x2="280" y2="243" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="292" y="234" font-size="15" fill="#111111">no</text>
+  <line x1="280" y1="330" x2="280" y2="358" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="292" y="349" font-size="15" fill="#111111">no</text>
+  <line x1="280" y1="420" x2="280" y2="453" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="292" y="441" font-size="15" fill="#111111">no</text>
+
+  <!-- Yes paths: plain -->
+  <line x1="410" y1="177" x2="518" y2="177" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="465" y="170" font-size="15" fill="#111111" text-anchor="middle">yes</text>
+  <line x1="410" y1="287" x2="518" y2="287" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="465" y="280" font-size="15" fill="#111111" text-anchor="middle">yes</text>
+  <line x1="410" y1="390" x2="518" y2="390" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="465" y="383" font-size="15" fill="#111111" text-anchor="middle">yes</text>
+</svg>

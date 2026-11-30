@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The parts of a realistic expectations statement</title>
+  <desc>An expectations statement for one AI use has six parts: the task and setting; the measured benefit, as a range; the known failure modes and error rate; the controls, stating who checks what; the owner; and the review date.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <g transform="translate(0 60)">
+    <rect x="330" y="70" width="300" height="60" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+    <text x="480" y="103" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">EXPECTATIONS STATEMENT</text>
+    <text x="480" y="122" text-anchor="middle" font-size="15" fill="#FFFFFF">for one AI use</text>
+
+    <rect x="35" y="280" width="140" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+    <text x="105" y="320" text-anchor="middle" font-size="14" fill="#000000">Task and setting</text>
+
+    <rect x="185" y="280" width="140" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+    <text x="255" y="310" text-anchor="middle" font-size="14" fill="#000000">Measured benefit,</text>
+    <text x="255" y="328" text-anchor="middle" font-size="14" fill="#000000">as a range</text>
+
+    <rect x="335" y="280" width="140" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+    <text x="405" y="300" text-anchor="middle" font-size="14" fill="#000000">Known failure</text>
+    <text x="405" y="318" text-anchor="middle" font-size="14" fill="#000000">modes and</text>
+    <text x="405" y="336" text-anchor="middle" font-size="14" fill="#000000">error rate</text>
+
+    <rect x="485" y="280" width="140" height="70" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+    <text x="555" y="310" text-anchor="middle" font-size="14" fill="#000000">Controls</text>
+    <text x="555" y="328" text-anchor="middle" font-size="14" fill="#000000">who checks what</text>
+
+    <rect x="635" y="280" width="140" height="70" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+    <text x="705" y="320" text-anchor="middle" font-size="14" fill="#000000">Owner</text>
+
+    <rect x="785" y="280" width="140" height="70" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+    <text x="855" y="320" text-anchor="middle" font-size="14" fill="#000000">Review date</text>
+
+    <line x1="450" y1="130" x2="105" y2="278" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <line x1="460" y1="130" x2="255" y2="278" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <line x1="470" y1="130" x2="405" y2="278" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <line x1="490" y1="130" x2="555" y2="278" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <line x1="500" y1="130" x2="705" y2="278" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <line x1="510" y1="130" x2="855" y2="278" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  </g>
+</svg>

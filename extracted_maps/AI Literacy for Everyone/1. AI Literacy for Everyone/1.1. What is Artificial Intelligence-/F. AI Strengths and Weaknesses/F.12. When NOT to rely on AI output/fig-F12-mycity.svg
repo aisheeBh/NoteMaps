@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>How an authoritative-looking answer outran its reliability</title>
+  <desc>An official government website signals authority. Fluent, confident answers to legal questions make users unable to check the answer easily, so a wrong answer is acted on and leads to unlawful practice. A disclaimer in small print is a weak counterweight. A better design, with answers drawn from cited rules, refusal when unsure and a route to a human adviser, prevents the wrong answer being acted on.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">How an authoritative-looking answer outran its reliability</text>
+
+  <rect x="30" y="110" width="190" height="70" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="125" y="137" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Official government</text>
+  <text x="125" y="158" text-anchor="middle" font-size="14" fill="#111111">website signals authority</text>
+
+  <rect x="265" y="110" width="190" height="70" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="360" y="137" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Fluent, confident answers</text>
+  <text x="360" y="158" text-anchor="middle" font-size="14" fill="#111111">to legal questions</text>
+
+  <rect x="500" y="110" width="190" height="70" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="595" y="137" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Users cannot easily</text>
+  <text x="595" y="158" text-anchor="middle" font-size="14" fill="#111111">check the answer</text>
+
+  <rect x="735" y="110" width="190" height="70" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="830" y="137" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Wrong answer acted on:</text>
+  <text x="830" y="158" text-anchor="middle" font-size="14" fill="#111111">unlawful practice</text>
+
+  <rect x="500" y="280" width="190" height="60" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="595" y="305" text-anchor="middle" font-size="14" fill="#111111">Disclaimer in small print:</text>
+  <text x="595" y="325" text-anchor="middle" font-size="14" fill="#111111">weak counterweight</text>
+
+  <rect x="735" y="280" width="190" height="110" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="830" y="305" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Better design:</text>
+  <text x="830" y="325" text-anchor="middle" font-size="14" fill="#111111">answers from cited rules,</text>
+  <text x="830" y="345" text-anchor="middle" font-size="14" fill="#111111">refusal when unsure,</text>
+  <text x="830" y="365" text-anchor="middle" font-size="14" fill="#111111">route to a human adviser</text>
+
+  <g stroke="#222222" fill="none" marker-end="url(#arrow)">
+    <path d="M220 145 H265" stroke-width="3"/>
+    <path d="M455 145 H500" stroke-width="3"/>
+    <path d="M690 145 H735" stroke-width="3"/>
+    <path d="M595 280 V180" stroke-width="2" stroke-dasharray="8 4"/>
+    <path d="M830 280 V180" stroke-width="2" stroke-dasharray="8 4"/>
+  </g>
+  <text x="842" y="236" font-size="14" fill="#111111">prevents</text>
+  <text x="480" y="470" text-anchor="middle" font-size="14" fill="#333333">Simplified summary of a reported case; later versions may differ.</text>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>A feedback loop that reinforces its own ranking</title>
+  <desc>Five boxes in a chain. The model ranks Area A as higher risk, which sends more attention to Area A, which records more incidents there, which produces new data showing Area A riskier, which is used to retrain the model. A dashed arrow returns from the retrained model to the original ranking, reinforcing it.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="38" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">A feedback loop that reinforces its own ranking</text>
+
+  <!-- A: core -->
+  <rect x="50" y="150" width="140" height="100" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <g text-anchor="middle" font-size="14" fill="#FFFFFF">
+    <text x="120" y="176">Model ranks</text>
+    <text x="120" y="194">Area A as</text>
+    <text x="120" y="212">higher risk</text>
+  </g>
+
+  <!-- B: key -->
+  <rect x="230" y="150" width="140" height="100" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <g text-anchor="middle" font-size="14" fill="#111111">
+    <text x="300" y="176">More attention</text>
+    <text x="300" y="194">sent to Area A</text>
+  </g>
+
+  <!-- C: key -->
+  <rect x="410" y="150" width="140" height="100" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <g text-anchor="middle" font-size="14" fill="#111111">
+    <text x="480" y="176">More incidents</text>
+    <text x="480" y="194">recorded in Area A</text>
+    <text x="480" y="212">because more</text>
+    <text x="480" y="230">people are looking</text>
+  </g>
+
+  <!-- D: caution -->
+  <rect x="590" y="150" width="140" height="100" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <g text-anchor="middle" font-size="14" fill="#111111">
+    <text x="660" y="176">New data: Area A</text>
+    <text x="660" y="194">looks even riskier</text>
+  </g>
+
+  <!-- E: caution -->
+  <rect x="770" y="150" width="140" height="100" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <g text-anchor="middle" font-size="14" fill="#111111">
+    <text x="840" y="176">Model retrained</text>
+    <text x="840" y="194">on the new data</text>
+  </g>
+
+  <!-- main chain -->
+  <g stroke="#222222" stroke-width="3" marker-end="url(#arrow)">
+    <line x1="192" y1="200" x2="228" y2="200"/>
+    <line x1="372" y1="200" x2="408" y2="200"/>
+    <line x1="552" y1="200" x2="588" y2="200"/>
+    <line x1="732" y1="200" x2="768" y2="200"/>
+  </g>
+
+  <!-- reinforcing return path -->
+  <path d="M840 250 L840 302 L120 302 L120 254" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+  <text x="480" y="326" text-anchor="middle" font-size="16" fill="#111111">reinforces the ranking</text>
+
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#111111">Schematic; Area A is hypothetical.</text>
+</svg>

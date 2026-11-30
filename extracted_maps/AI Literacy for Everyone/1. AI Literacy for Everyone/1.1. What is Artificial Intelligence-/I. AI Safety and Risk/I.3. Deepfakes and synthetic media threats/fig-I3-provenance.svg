@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>A provenance chain records origin and edits</title>
+  <desc>Four steps: capture signs a record, edits are logged and signed, the platform keeps the credential, and a viewer verifies the signature. Verification gives one of two outcomes. Schematic.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="50" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">A provenance chain records origin and edits</text>
+  <rect x="40" y="110" width="190" height="120" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="135.0" y="153.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">1. Capture</text>
+  <text x="135.0" y="174.0" text-anchor="middle" font-size="14" fill="#111111">Device signs a record</text>
+  <text x="135.0" y="195.0" text-anchor="middle" font-size="14" fill="#111111">of time and origin</text>
+  <line x1="232" y1="170" x2="263" y2="170" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="265" y="110" width="190" height="120" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="360.0" y="153.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">2. Edit</text>
+  <text x="360.0" y="174.0" text-anchor="middle" font-size="14" fill="#111111">Each change is logged</text>
+  <text x="360.0" y="195.0" text-anchor="middle" font-size="14" fill="#111111">and signed again</text>
+  <line x1="457" y1="170" x2="488" y2="170" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="490" y="110" width="190" height="120" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="585.0" y="153.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">3. Publish</text>
+  <text x="585.0" y="174.0" text-anchor="middle" font-size="14" fill="#111111">Platform keeps the</text>
+  <text x="585.0" y="195.0" text-anchor="middle" font-size="14" fill="#111111">credential with file</text>
+  <line x1="682" y1="170" x2="713" y2="170" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="715" y="110" width="190" height="120" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="810.0" y="153.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">4. Verify</text>
+  <text x="810.0" y="174.0" text-anchor="middle" font-size="14" fill="#111111">Software checks the</text>
+  <text x="810.0" y="195.0" text-anchor="middle" font-size="14" fill="#111111">signature, lists edits</text>
+  <text x="40" y="282" text-anchor="start" font-size="16" font-weight="bold" fill="#111111">Possible outcomes at verification</text>
+  <rect x="40" y="300" width="430" height="120" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="255.0" y="343.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Signature valid</text>
+  <text x="255.0" y="364.0" text-anchor="middle" font-size="14" fill="#111111">Origin and edits are shown</text>
+  <text x="255.0" y="385.0" text-anchor="middle" font-size="14" fill="#111111">The record shows who signed it, not that it is true</text>
+  <rect x="490" y="300" width="430" height="120" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="705.0" y="343.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Credential stripped or absent</text>
+  <text x="705.0" y="364.0" text-anchor="middle" font-size="14" fill="#111111">Item is unverified</text>
+  <text x="705.0" y="385.0" text-anchor="middle" font-size="14" fill="#111111">Missing proof is not proof of fakery</text>
+  <text x="480" y="480" text-anchor="middle" font-size="14" fill="#111111">Schematic. Real systems differ in detail and in which steps they support.</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Training changes the model; inference only uses it</title>
+  <desc>Left: three training steps, examples, repeated parameter adjustment and a check on held-back examples, lead to a trained model with frozen parameters. Right: a new input passes through the model to compute an output that is used. A dashed loop leads back to training when retraining with newer data.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" font-size="22" font-weight="bold" fill="#111111" text-anchor="middle">Training changes the model; inference only uses it</text>
+
+  <!-- phase frames -->
+  <rect x="30" y="80" width="270" height="330" rx="8" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <rect x="660" y="80" width="270" height="330" rx="8" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <text x="165" y="112" font-size="20" font-weight="bold" fill="#111111" text-anchor="middle">Training: learning</text>
+  <text x="795" y="112" font-size="20" font-weight="bold" fill="#111111" text-anchor="middle">Inference: using</text>
+
+  <!-- training steps -->
+  <rect x="55" y="135" width="220" height="56" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="165" y="159" font-size="15" fill="#111111" text-anchor="middle">Large set of</text>
+  <text x="165" y="179" font-size="15" fill="#111111" text-anchor="middle">past examples</text>
+  <rect x="55" y="215" width="220" height="56" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="165" y="239" font-size="15" fill="#111111" text-anchor="middle">Repeated adjustment</text>
+  <text x="165" y="259" font-size="15" fill="#111111" text-anchor="middle">of parameters</text>
+  <rect x="55" y="295" width="220" height="56" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="165" y="319" font-size="15" fill="#111111" text-anchor="middle">Check on examples</text>
+  <text x="165" y="339" font-size="15" fill="#111111" text-anchor="middle">held back</text>
+  <line x1="165" y1="191" x2="165" y2="213" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="165" y1="271" x2="165" y2="293" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- trained model -->
+  <rect x="400" y="188" width="160" height="110" rx="8" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="235" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Trained model</text>
+  <text x="480" y="261" font-size="15" fill="#FFFFFF" text-anchor="middle">parameters frozen</text>
+  <line x1="300" y1="243" x2="398" y2="243" stroke="#222222" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="350" y="234" font-size="14" fill="#111111" text-anchor="middle">learns</text>
+  <line x1="562" y1="243" x2="693" y2="243" stroke="#222222" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="627" y="234" font-size="14" fill="#111111" text-anchor="middle">used</text>
+
+  <!-- inference steps -->
+  <rect x="695" y="135" width="220" height="56" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="805" y="159" font-size="15" fill="#111111" text-anchor="middle">One new input</text>
+  <text x="805" y="179" font-size="15" fill="#111111" text-anchor="middle">arrives</text>
+  <rect x="695" y="215" width="220" height="56" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="805" y="239" font-size="15" fill="#111111" text-anchor="middle">Model computes</text>
+  <text x="805" y="259" font-size="15" fill="#111111" text-anchor="middle">an output</text>
+  <rect x="695" y="295" width="220" height="56" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="805" y="319" font-size="15" fill="#111111" text-anchor="middle">Output used:</text>
+  <text x="805" y="339" font-size="15" fill="#111111" text-anchor="middle">decision, answer, image</text>
+  <line x1="805" y1="191" x2="805" y2="213" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="805" y1="271" x2="805" y2="293" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- retraining loop -->
+  <path d="M795 410 V462 H622" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="10 6" marker-end="url(#arrow)"/>
+  <text x="808" y="440" font-size="14" fill="#111111">new data collected</text>
+  <rect x="340" y="440" width="282" height="44" rx="6" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="481" y="467" font-size="15" fill="#222222" text-anchor="middle">Retraining later, with newer data</text>
+  <path d="M340 462 H165 V411" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="10 6" marker-end="url(#arrow)"/>
+</svg>

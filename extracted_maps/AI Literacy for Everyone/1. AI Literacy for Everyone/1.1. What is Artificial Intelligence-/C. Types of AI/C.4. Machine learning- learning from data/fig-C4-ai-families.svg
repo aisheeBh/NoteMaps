@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Machine learning within the wider family of AI approaches</title>
+  <desc>Artificial intelligence at the top branches by solid arrows into rule-based and symbolic AI, where knowledge is written by people, and machine learning, where knowledge is estimated from data. Machine learning branches into classical machine learning and deep learning; deep learning leads to generative and language models. A dashed arrow from rule-based AI and another from machine learning feed hybrid systems, which combine rules with learning.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- artificial intelligence -->
+  <rect x="370" y="60" width="220" height="60" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="96" text-anchor="middle" font-size="18" font-weight="bold" fill="#FFFFFF">Artificial intelligence</text>
+
+  <!-- rule-based and symbolic (muted) -->
+  <rect x="40" y="200" width="240" height="70" rx="6" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="160" y="228" text-anchor="middle" font-size="15" font-weight="bold" fill="#222222">Rule-based and symbolic AI</text>
+  <text x="160" y="250" text-anchor="middle" font-size="14" fill="#222222">knowledge written by people</text>
+
+  <!-- machine learning -->
+  <rect x="370" y="200" width="220" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="228" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Machine learning</text>
+  <text x="480" y="250" text-anchor="middle" font-size="14" fill="#000000">knowledge estimated</text>
+  <text x="480" y="270" text-anchor="middle" font-size="14" fill="#000000">from data</text>
+
+  <!-- classical ML and deep learning -->
+  <rect x="340" y="330" width="200" height="80" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="440" y="358" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Classical ML</text>
+  <text x="440" y="378" text-anchor="middle" font-size="14" fill="#000000">trees, linear models,</text>
+  <text x="440" y="396" text-anchor="middle" font-size="14" fill="#000000">neighbours, ensembles</text>
+
+  <rect x="580" y="330" width="200" height="80" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="680" y="358" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Deep learning</text>
+  <text x="680" y="378" text-anchor="middle" font-size="14" fill="#000000">many-layered</text>
+  <text x="680" y="396" text-anchor="middle" font-size="14" fill="#000000">neural networks</text>
+
+  <!-- generative models -->
+  <rect x="580" y="450" width="200" height="60" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="680" y="476" text-anchor="middle" font-size="14" fill="#000000">Generative models,</text>
+  <text x="680" y="496" text-anchor="middle" font-size="14" fill="#000000">language models</text>
+
+  <!-- hybrid systems (accent) -->
+  <rect x="40" y="450" width="240" height="60" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="160" y="476" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Hybrid systems</text>
+  <text x="160" y="496" text-anchor="middle" font-size="14" fill="#000000">rules plus learning</text>
+
+  <!-- solid hierarchy arrows -->
+  <path d="M400 120 L160 200" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M480 120 L480 200" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M440 280 L440 330" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M540 280 L650 330" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M680 410 L680 450" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- dashed hybrid arrows -->
+  <path d="M160 270 L160 450" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="168" y="360" font-size="14" fill="#111111">combines</text>
+  <path d="M370 240 L320 240 L320 480 L280 480" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="312" y="400" text-anchor="end" font-size="14" fill="#111111">combines</text>
+</svg>

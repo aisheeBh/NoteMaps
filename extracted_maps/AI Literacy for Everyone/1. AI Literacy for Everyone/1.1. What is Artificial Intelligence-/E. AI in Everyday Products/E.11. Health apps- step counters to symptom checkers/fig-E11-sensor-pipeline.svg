@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>How a wearable turns raw sensor signals into health figures</title>
+  <desc>Five stages run left to right: raw signals such as movement and reflected light, filtering to remove noise, extraction of features such as rhythm and peaks, models trained on labelled reference data, and outputs such as steps, heart rate and sleep stages. A dashed box of errors from unusual movement, loose fit and skin feeds into the filtering and the models.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">From raw sensor signals to health figures</text>
+
+  <rect x="25" y="200" width="150" height="100" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="100" y="232" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Raw signals</text>
+  <text x="100" y="256" text-anchor="middle" font-size="14" fill="#111111">movement, reflected</text>
+  <text x="100" y="274" text-anchor="middle" font-size="14" fill="#111111">light, location</text>
+
+  <rect x="215" y="200" width="150" height="100" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="290" y="232" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Filtering</text>
+  <text x="290" y="256" text-anchor="middle" font-size="14" fill="#111111">remove noise,</text>
+  <text x="290" y="274" text-anchor="middle" font-size="14" fill="#111111">arm swings,</text>
+  <text x="290" y="292" text-anchor="middle" font-size="14" fill="#111111">vehicle vibration</text>
+
+  <rect x="405" y="200" width="150" height="100" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="232" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Features</text>
+  <text x="480" y="256" text-anchor="middle" font-size="14" fill="#111111">rhythm, peaks,</text>
+  <text x="480" y="274" text-anchor="middle" font-size="14" fill="#111111">intensity,</text>
+  <text x="480" y="292" text-anchor="middle" font-size="14" fill="#111111">variability</text>
+
+  <rect x="595" y="200" width="150" height="100" rx="4" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="670" y="232" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Models</text>
+  <text x="670" y="256" text-anchor="middle" font-size="14" fill="#FFFFFF">trained on labelled</text>
+  <text x="670" y="274" text-anchor="middle" font-size="14" fill="#FFFFFF">reference data</text>
+
+  <rect x="785" y="200" width="150" height="100" rx="4" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="860" y="232" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Outputs</text>
+  <text x="860" y="256" text-anchor="middle" font-size="14" fill="#000000">steps, heart rate,</text>
+  <text x="860" y="274" text-anchor="middle" font-size="14" fill="#000000">sleep stages, alerts</text>
+
+  <line x1="177" y1="250" x2="213" y2="250" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="367" y1="250" x2="403" y2="250" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="557" y1="250" x2="593" y2="250" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="747" y1="250" x2="783" y2="250" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="300" y="370" width="360" height="90" rx="4" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="480" y="398" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Errors</text>
+  <text x="480" y="422" text-anchor="middle" font-size="14" fill="#000000">unusual movement, loose fit,</text>
+  <text x="480" y="442" text-anchor="middle" font-size="14" fill="#000000">skin and tattoos</text>
+
+  <line x1="400" y1="370" x2="330" y2="302" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <line x1="560" y1="370" x2="630" y2="302" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+
+  <text x="480" y="508" text-anchor="middle" font-size="14" fill="#333333">Simplified. Each output is an estimate inferred from indirect signals.</text>
+</svg>

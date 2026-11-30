@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>AI arrives in consumer products, 1997 to 2018</title>
+  <desc>Four period columns in time order: 1997-2003 Clippy, dictation, PageRank search, Amazon item-to-item and spam filters; 2006-2010 Google Translate, the Netflix Prize and Siri's app; 2011-2014 Siri on iPhone 4S, Google Now, deep-learning speech and Amazon Echo; 2015-2018 Smart Reply, Google Assistant, neural translation and face unlock.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">AI arrives in consumer products, 1997 to 2018</text>
+  <rect x="36" y="100" width="210" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="141.0" y="136.3" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">1997–2003</text>
+  <rect x="36" y="180" width="210" height="230" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="141.0" y="252.2" text-anchor="middle" font-size="15" fill="#111111">Clippy and desktop</text>
+  <text x="141.0" y="276.2" text-anchor="middle" font-size="15" fill="#111111">dictation</text>
+  <text x="141.0" y="300.2" text-anchor="middle" font-size="15" fill="#111111">PageRank search</text>
+  <text x="141.0" y="324.2" text-anchor="middle" font-size="15" fill="#111111">Amazon item-to-item</text>
+  <text x="141.0" y="348.2" text-anchor="middle" font-size="15" fill="#111111">Bayesian spam filters</text>
+  <rect x="262" y="100" width="210" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="367.0" y="136.3" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">2006–2010</text>
+  <rect x="262" y="180" width="210" height="230" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="367.0" y="264.2" text-anchor="middle" font-size="15" fill="#111111">Google Translate</text>
+  <text x="367.0" y="288.2" text-anchor="middle" font-size="15" fill="#111111">Netflix Prize</text>
+  <text x="367.0" y="312.2" text-anchor="middle" font-size="15" fill="#111111">Siri app and Apple</text>
+  <text x="367.0" y="336.2" text-anchor="middle" font-size="15" fill="#111111">acquisition</text>
+  <rect x="488" y="100" width="210" height="60" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="593.0" y="136.3" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">2011–2014</text>
+  <rect x="488" y="180" width="210" height="230" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="593.0" y="252.2" text-anchor="middle" font-size="15" fill="#111111">Siri on iPhone 4S</text>
+  <text x="593.0" y="276.2" text-anchor="middle" font-size="15" fill="#111111">Google Now</text>
+  <text x="593.0" y="300.2" text-anchor="middle" font-size="15" fill="#111111">Deep-learning speech</text>
+  <text x="593.0" y="324.2" text-anchor="middle" font-size="15" fill="#111111">recognition</text>
+  <text x="593.0" y="348.2" text-anchor="middle" font-size="15" fill="#111111">Amazon Echo and Alexa</text>
+  <rect x="714" y="100" width="210" height="60" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="819.0" y="136.3" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">2015–2018</text>
+  <rect x="714" y="180" width="210" height="230" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="819.0" y="252.2" text-anchor="middle" font-size="15" fill="#111111">Smart Reply and</text>
+  <text x="819.0" y="276.2" text-anchor="middle" font-size="15" fill="#111111">photo search</text>
+  <text x="819.0" y="300.2" text-anchor="middle" font-size="15" fill="#111111">Google Assistant</text>
+  <text x="819.0" y="324.2" text-anchor="middle" font-size="15" fill="#111111">Neural translation</text>
+  <text x="819.0" y="348.2" text-anchor="middle" font-size="15" fill="#111111">Face unlock on phones</text>
+  <path d="M36 448 L924 448" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="480" y="480" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Time</text>
+</svg>

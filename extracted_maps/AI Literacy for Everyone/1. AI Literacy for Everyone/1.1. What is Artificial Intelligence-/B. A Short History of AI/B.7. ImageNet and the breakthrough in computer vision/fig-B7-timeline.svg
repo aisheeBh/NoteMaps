@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>ImageNet's history, 2006 to 2021</title>
+  <desc>Four period columns in time order: 2006-2009 project and dataset; 2010-2012 annual challenge and AlexNet; 2013-2017 deep networks dominate and the challenge ends; 2019-2021 label exposure, new test set and face blurring.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">ImageNet's history, 2006 to 2021</text>
+  <rect x="36" y="100" width="210" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="141.0" y="136.3" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">2006–2009</text>
+  <rect x="36" y="180" width="210" height="230" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="141.0" y="264.2" text-anchor="middle" font-size="15" fill="#111111">Project begins under</text>
+  <text x="141.0" y="288.2" text-anchor="middle" font-size="15" fill="#111111">Fei-Fei Li</text>
+  <text x="141.0" y="312.2" text-anchor="middle" font-size="15" fill="#111111">Crowdsourced labelling</text>
+  <text x="141.0" y="336.2" text-anchor="middle" font-size="15" fill="#111111">Dataset published (2009)</text>
+  <rect x="262" y="100" width="210" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="367.0" y="136.3" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">2010–2012</text>
+  <rect x="262" y="180" width="210" height="230" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="367.0" y="276.2" text-anchor="middle" font-size="15" fill="#111111">Annual challenge begins</text>
+  <text x="367.0" y="300.2" text-anchor="middle" font-size="15" fill="#111111">AlexNet wins by a</text>
+  <text x="367.0" y="324.2" text-anchor="middle" font-size="15" fill="#111111">wide margin (2012)</text>
+  <rect x="488" y="100" width="210" height="60" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="593.0" y="136.3" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">2013–2017</text>
+  <rect x="488" y="180" width="210" height="230" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="593.0" y="252.2" text-anchor="middle" font-size="15" fill="#111111">Deep networks dominate</text>
+  <text x="593.0" y="276.2" text-anchor="middle" font-size="15" fill="#111111">Error falls below the</text>
+  <text x="593.0" y="300.2" text-anchor="middle" font-size="15" fill="#111111">human estimate (2015)</text>
+  <text x="593.0" y="324.2" text-anchor="middle" font-size="15" fill="#111111">ResNet with 152 layers</text>
+  <text x="593.0" y="348.2" text-anchor="middle" font-size="15" fill="#111111">Challenge ends (2017)</text>
+  <rect x="714" y="100" width="210" height="60" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="819.0" y="136.3" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">2019–2021</text>
+  <rect x="714" y="180" width="210" height="230" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="819.0" y="240.2" text-anchor="middle" font-size="15" fill="#111111">Offensive person labels</text>
+  <text x="819.0" y="264.2" text-anchor="middle" font-size="15" fill="#111111">exposed and removed</text>
+  <text x="819.0" y="288.2" text-anchor="middle" font-size="15" fill="#111111">New test set reveals</text>
+  <text x="819.0" y="312.2" text-anchor="middle" font-size="15" fill="#111111">benchmark over-fitting</text>
+  <text x="819.0" y="336.2" text-anchor="middle" font-size="15" fill="#111111">Faces blurred in</text>
+  <text x="819.0" y="360.2" text-anchor="middle" font-size="15" fill="#111111">challenge images</text>
+  <path d="M36 448 L924 448" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="480" y="480" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Time</text>
+</svg>

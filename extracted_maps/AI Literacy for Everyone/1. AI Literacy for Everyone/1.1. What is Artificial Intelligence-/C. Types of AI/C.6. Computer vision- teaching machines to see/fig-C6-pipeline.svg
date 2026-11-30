@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>A typical computer vision pipeline, from capture to decision</title>
+  <desc>Capture by camera, scanner or sensor flows through pre-processing to a check of image quality. If quality is good enough, the vision model turns features into predictions, which post-processing refines by applying thresholds, merging boxes and tracking over time. The result becomes a decision or action. If quality is not good enough, the image goes to human review or recapture. Uncertain cases from post-processing also go to human review.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- row 1 -->
+  <rect x="20" y="90" width="160" height="80" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="100" y="118" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Capture</text>
+  <text x="100" y="138" text-anchor="middle" font-size="14" fill="#000000">camera, scanner,</text>
+  <text x="100" y="156" text-anchor="middle" font-size="14" fill="#000000">sensor</text>
+
+  <rect x="215" y="90" width="160" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="295" y="118" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Pre-processing</text>
+  <text x="295" y="138" text-anchor="middle" font-size="14" fill="#000000">resize, normalise,</text>
+  <text x="295" y="156" text-anchor="middle" font-size="14" fill="#000000">correct lighting</text>
+
+  <rect x="410" y="90" width="160" height="80" rx="18" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="490" y="122" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Image quality</text>
+  <text x="490" y="144" text-anchor="middle" font-size="14" fill="#000000">good enough?</text>
+
+  <rect x="605" y="90" width="160" height="80" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="685" y="118" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Vision model</text>
+  <text x="685" y="138" text-anchor="middle" font-size="14" fill="#FFFFFF">features to</text>
+  <text x="685" y="156" text-anchor="middle" font-size="14" fill="#FFFFFF">predictions</text>
+
+  <path d="M180 130 L215 130" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M375 130 L410 130" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M570 130 L605 130" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="578" y="122" font-size="14" fill="#111111">yes</text>
+
+  <!-- row 2 -->
+  <rect x="410" y="270" width="160" height="60" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="490" y="294" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Human review</text>
+  <text x="490" y="314" text-anchor="middle" font-size="14" fill="#000000">or recapture</text>
+  <path d="M490 170 L490 270" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="498" y="226" font-size="14" fill="#111111">no</text>
+
+  <rect x="605" y="270" width="160" height="100" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="685" y="292" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Post-processing</text>
+  <text x="685" y="312" text-anchor="middle" font-size="14" fill="#000000">thresholds,</text>
+  <text x="685" y="330" text-anchor="middle" font-size="14" fill="#000000">merge boxes,</text>
+  <text x="685" y="348" text-anchor="middle" font-size="14" fill="#000000">track over time</text>
+  <path d="M685 170 L685 270" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- row 3: decision -->
+  <rect x="605" y="430" width="160" height="60" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="685" y="456" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Decision or action</text>
+  <text x="685" y="476" text-anchor="middle" font-size="14" fill="#000000">alert, sort, steer</text>
+  <path d="M740 370 L740 430" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- uncertain cases to human review -->
+  <path d="M640 370 L640 400 L490 400 L490 330" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="565" y="418" text-anchor="middle" font-size="14" fill="#111111">uncertain cases</text>
+</svg>

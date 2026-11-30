@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The layers of the AI industry and where control is concentrated</title>
+  <desc>Chip design and manufacture, then data centres and energy, then frontier models, then applications and users in a chain; open-weight models branch from data centres to applications. Supply shocks, export controls and energy limits are risk points under the chip and data-centre layers.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">The layers of the AI industry</text>
+  <rect x="42" y="90" width="190" height="110" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="137.0" y="120.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">Chip design and</text>
+  <text x="137.0" y="140.2" text-anchor="middle" font-size="15" fill="#FFFFFF">manufacture: a few</text>
+  <text x="137.0" y="160.2" text-anchor="middle" font-size="15" fill="#FFFFFF">firms, one leading</text>
+  <text x="137.0" y="180.2" text-anchor="middle" font-size="15" fill="#FFFFFF">foundry</text>
+  <rect x="272" y="90" width="190" height="110" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="367.0" y="120.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">Data centres and</text>
+  <text x="367.0" y="140.2" text-anchor="middle" font-size="15" fill="#FFFFFF">energy: dominated by</text>
+  <text x="367.0" y="160.2" text-anchor="middle" font-size="15" fill="#FFFFFF">large US and Chinese</text>
+  <text x="367.0" y="180.2" text-anchor="middle" font-size="15" fill="#FFFFFF">companies</text>
+  <rect x="502" y="90" width="190" height="110" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="597.0" y="130.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Frontier models:</text>
+  <text x="597.0" y="150.2" text-anchor="middle" font-size="15" fill="#111111">a small number of</text>
+  <text x="597.0" y="170.2" text-anchor="middle" font-size="15" fill="#111111">US and Chinese labs</text>
+  <rect x="732" y="90" width="190" height="110" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="827.0" y="140.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Applications:</text>
+  <text x="827.0" y="160.2" text-anchor="middle" font-size="15" fill="#111111">many firms worldwide</text>
+  <path d="M232 145 L272 145" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M462 145 L502 145" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M692 145 L732 145" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="502" y="250" width="190" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="597.0" y="275.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Open-weight models:</text>
+  <text x="597.0" y="295.2" text-anchor="middle" font-size="15" fill="#111111">wider; US, Chinese,</text>
+  <text x="597.0" y="315.2" text-anchor="middle" font-size="15" fill="#111111">European developers</text>
+  <path d="M365 200 L365 290 L502 290" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M692 290 L800 290 L800 200" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="732" y="380" width="190" height="80" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="827.0" y="415.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Users:</text>
+  <text x="827.0" y="435.2" text-anchor="middle" font-size="15" fill="#111111">billions of people</text>
+  <path d="M826 200 L826 380" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="42" y="420" width="420" height="80" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="252.0" y="455.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Risk points: supply shocks,</text>
+  <text x="252.0" y="475.2" text-anchor="middle" font-size="15" fill="#111111">export controls, energy limits</text>
+  <path d="M137 200 L137 420" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+  <path d="M300 200 L300 420" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+</svg>

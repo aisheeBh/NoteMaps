@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The idea that thinking is calculation, from philosophy to the founding conjecture of AI</title>
+  <desc>A timeline in order: Hobbes in 1651 holds that reason is reckoning; Leibniz in the late 1600s proposes a calculus of reasoning; Boole in 1854 treats logic as algebra; McCulloch and Pitts in 1943 describe logical neurons; the 1955 proposal states that every feature of intelligence can be described precisely; and the 1976 physical symbol system hypothesis closes the sequence.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Axis -->
+  <path d="M40 270 H925" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Stems -->
+  <path d="M140 200 V270 M420 200 V270 M700 200 V270" stroke="#333333" stroke-width="1.5" fill="none"/>
+  <path d="M280 270 V340 M560 270 V340 M840 270 V340" stroke="#333333" stroke-width="1.5" fill="none"/>
+
+  <!-- Markers -->
+  <circle cx="140" cy="270" r="6" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="280" cy="270" r="6" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="420" cy="270" r="6" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="560" cy="270" r="6" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="700" cy="270" r="6" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="840" cy="270" r="6" fill="#1F3B5C" stroke="#000000" stroke-width="1.5"/>
+
+  <!-- 1651 (above) -->
+  <rect x="45" y="90" width="190" height="110" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="140" y="114" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">1651</text>
+  <text x="140" y="136" font-size="14" text-anchor="middle" fill="#111111">Hobbes: reason is</text>
+  <text x="140" y="155" font-size="14" text-anchor="middle" fill="#111111">reckoning</text>
+
+  <!-- Late 1600s (below) -->
+  <rect x="185" y="340" width="190" height="110" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="280" y="364" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">Late 1600s</text>
+  <text x="280" y="386" font-size="14" text-anchor="middle" fill="#111111">Leibniz: a calculus</text>
+  <text x="280" y="405" font-size="14" text-anchor="middle" fill="#111111">of reasoning</text>
+
+  <!-- 1854 (above) -->
+  <rect x="325" y="90" width="190" height="110" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="420" y="114" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">1854</text>
+  <text x="420" y="136" font-size="14" text-anchor="middle" fill="#111111">Boole: logic as algebra</text>
+
+  <!-- 1943 (below) -->
+  <rect x="465" y="340" width="190" height="110" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="560" y="364" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">1943</text>
+  <text x="560" y="386" font-size="14" text-anchor="middle" fill="#111111">McCulloch and Pitts:</text>
+  <text x="560" y="405" font-size="14" text-anchor="middle" fill="#111111">logical neurons</text>
+
+  <!-- 1955 (above) -->
+  <rect x="605" y="90" width="190" height="110" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="700" y="114" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">1955</text>
+  <text x="700" y="136" font-size="14" text-anchor="middle" fill="#111111">Every feature of</text>
+  <text x="700" y="155" font-size="14" text-anchor="middle" fill="#111111">intelligence can be</text>
+  <text x="700" y="174" font-size="14" text-anchor="middle" fill="#111111">described precisely</text>
+
+  <!-- 1976 (below) -->
+  <rect x="745" y="340" width="190" height="110" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="840" y="364" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">1976</text>
+  <text x="840" y="386" font-size="14" text-anchor="middle" fill="#111111">Physical symbol system</text>
+  <text x="840" y="405" font-size="14" text-anchor="middle" fill="#111111">hypothesis</text>
+
+  <text x="40" y="500" font-size="14" fill="#111111">Schematic timeline: events in order, not drawn to scale.</text>
+</svg>

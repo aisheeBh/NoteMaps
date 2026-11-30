@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Specification gaming: a reward that can be exploited</title>
+  <desc>An intended goal is approximated by a specified reward. A powerful optimiser follows the reward; if it matches the goal the intended behaviour follows, and if a loophole exists the agent reaches a reward hack.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Specification gaming: a reward that can be exploited</text>
+  <rect x="30" y="180" width="210" height="90" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="135.0" y="221.9" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Intended goal</text>
+  <text x="135.0" y="240.3" text-anchor="middle" font-size="14" fill="#111111">win the race</text>
+  <rect x="370" y="180" width="230" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="485.0" y="221.9" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Specified reward</text>
+  <text x="485.0" y="240.3" text-anchor="middle" font-size="14" fill="#111111">points for hitting targets</text>
+  <rect x="370" y="360" width="230" height="90" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="485.0" y="401.9" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">Powerful optimiser</text>
+  <text x="485.0" y="420.3" text-anchor="middle" font-size="14" fill="#FFFFFF">RL agent</text>
+  <rect x="30" y="360" width="210" height="90" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="135.0" y="401.9" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Intended behaviour</text>
+  <text x="135.0" y="420.3" text-anchor="middle" font-size="14" fill="#111111">finish quickly</text>
+  <rect x="700" y="360" width="230" height="90" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="815.0" y="401.9" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Reward hack</text>
+  <text x="815.0" y="420.3" text-anchor="middle" font-size="14" fill="#111111">circle and farm targets</text>
+  <path d="M 240.0 225.0 L 370.0 225.0" fill="none" stroke="#222222" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <text x="300" y="210" text-anchor="middle" font-size="14" fill="#111111">approximated by</text>
+  <path d="M 485.0 270.0 L 485.0 360.0" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M 370.0 405.0 L 240.0 405.0" fill="none" stroke="#222222" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <text x="305" y="432.0" text-anchor="middle" font-size="14" fill="#111111">if the reward</text>
+  <text x="305" y="450.2" text-anchor="middle" font-size="14" fill="#111111">matches the goal</text>
+  <path d="M 600.0 405.0 L 700.0 405.0" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="650" y="432.0" text-anchor="middle" font-size="14" fill="#111111">if a loophole</text>
+  <text x="650" y="450.2" text-anchor="middle" font-size="14" fill="#111111">exists</text>
+</svg>

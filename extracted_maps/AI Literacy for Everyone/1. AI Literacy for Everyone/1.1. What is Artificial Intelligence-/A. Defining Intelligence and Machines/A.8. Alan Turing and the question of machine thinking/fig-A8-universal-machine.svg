@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The universal machine: one machine that can imitate any other, given its description</title>
+  <desc>Descriptions of machine A (which adds numbers) and machine B (which sorts names) are fed into a universal machine, as is input data. The universal machine reads a description and then behaves like the machine it describes, so it produces the same output that machine A would have produced, or the same output that machine B would have produced.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Connectors -->
+  <path d="M260 145 H315 V230 H368" fill="none" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M260 395 H315 V310 H368" fill="none" stroke="#222222" stroke-width="1.5" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <line x1="260" y1="275" x2="368" y2="275" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M590 230 H645 V170 H698" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M590 310 H645 V370 H698" fill="none" stroke="#222222" stroke-width="1.5" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+
+  <!-- Description of machine A -->
+  <rect x="40" y="110" width="220" height="70" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="150" y="140" font-size="14" font-weight="bold" text-anchor="middle" fill="#111111">Description of machine A</text>
+  <text x="150" y="162" font-size="14" text-anchor="middle" fill="#111111">e.g. adds numbers</text>
+
+  <!-- Input data -->
+  <rect x="40" y="250" width="220" height="50" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="150" y="280" font-size="14" text-anchor="middle" fill="#111111">Input data</text>
+
+  <!-- Description of machine B -->
+  <rect x="40" y="360" width="220" height="70" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="150" y="390" font-size="14" font-weight="bold" text-anchor="middle" fill="#111111">Description of machine B</text>
+  <text x="150" y="412" font-size="14" text-anchor="middle" fill="#111111">e.g. sorts names</text>
+
+  <!-- Universal machine -->
+  <rect x="368" y="200" width="222" height="140" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="479" y="250" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">UNIVERSAL MACHINE</text>
+  <text x="479" y="278" font-size="14" text-anchor="middle" fill="#FFFFFF">reads a description,</text>
+  <text x="479" y="300" font-size="14" text-anchor="middle" fill="#FFFFFF">then behaves like it</text>
+
+  <!-- Output A -->
+  <rect x="698" y="130" width="222" height="80" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="809" y="165" font-size="14" font-weight="bold" text-anchor="middle" fill="#111111">Same output machine A</text>
+  <text x="809" y="187" font-size="14" text-anchor="middle" fill="#111111">would have produced</text>
+
+  <!-- Output B -->
+  <rect x="698" y="330" width="222" height="80" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="809" y="365" font-size="14" font-weight="bold" text-anchor="middle" fill="#111111">Same output machine B</text>
+  <text x="809" y="387" font-size="14" text-anchor="middle" fill="#111111">would have produced</text>
+</svg>

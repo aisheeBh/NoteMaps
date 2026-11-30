@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Lighthill's classification of AI research and his verdict on each part</title>
+  <desc>The 1973 Lighthill report divides AI research into three categories. A, Advanced Automation: practical applications, judged to show modest progress and no better than conventional engineering. B, Building Robots, the bridge between A and C: judged a failure that had not met its promises. C, computer-based nervous-system research: judged worthwhile as science. Thick arrows show the division; plain arrows lead to each verdict.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- top -->
+  <rect x="280" y="40" width="400" height="70" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="70" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">AI research as Lighthill saw it</text>
+  <text x="480" y="94" text-anchor="middle" font-size="14" fill="#FFFFFF">Science Research Council report, 1973</text>
+
+  <!-- categories -->
+  <path d="M430 110 L175 170" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M480 110 L480 170" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M530 110 L785 170" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="40" y="170" width="270" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="175" y="202" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">A: Advanced Automation</text>
+  <text x="175" y="226" text-anchor="middle" font-size="14" fill="#000000">practical applications</text>
+  <text x="175" y="246" text-anchor="middle" font-size="14" fill="#000000">such as machine translation</text>
+
+  <rect x="345" y="170" width="270" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="202" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">B: Building Robots</text>
+  <text x="480" y="226" text-anchor="middle" font-size="14" fill="#000000">the bridge between A and C</text>
+  <text x="480" y="246" text-anchor="middle" font-size="14" fill="#000000">general-purpose robots</text>
+
+  <rect x="650" y="170" width="270" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="785" y="202" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">C: Nervous-system research</text>
+  <text x="785" y="226" text-anchor="middle" font-size="14" fill="#000000">computers modelling the</text>
+  <text x="785" y="246" text-anchor="middle" font-size="14" fill="#000000">brain and mind</text>
+
+  <!-- verdicts -->
+  <path d="M175 260 L175 330" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M480 260 L480 330" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M785 260 L785 330" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="40" y="330" width="270" height="100" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="175" y="362" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Verdict: modest progress</text>
+  <text x="175" y="386" text-anchor="middle" font-size="14" fill="#000000">no better than</text>
+  <text x="175" y="406" text-anchor="middle" font-size="14" fill="#000000">conventional engineering</text>
+
+  <rect x="345" y="330" width="270" height="100" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="480" y="362" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Verdict: failure</text>
+  <text x="480" y="386" text-anchor="middle" font-size="14" fill="#000000">promises not met</text>
+  <text x="480" y="406" text-anchor="middle" font-size="14" fill="#000000">for general robots</text>
+
+  <rect x="650" y="330" width="270" height="100" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="785" y="362" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Verdict: worthwhile</text>
+  <text x="785" y="386" text-anchor="middle" font-size="14" fill="#000000">as science</text>
+</svg>

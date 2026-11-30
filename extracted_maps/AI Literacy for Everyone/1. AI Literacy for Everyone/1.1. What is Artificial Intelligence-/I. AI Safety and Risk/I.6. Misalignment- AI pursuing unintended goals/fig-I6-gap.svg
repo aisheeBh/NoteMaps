@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Where misalignment enters</title>
+  <desc>Four stages from intended goal to learned behaviour, with two numbered gaps and a deployment box below.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="45" font-size="22" font-weight="bold" text-anchor="middle" fill="#111111">Where a gap can open between intention and behaviour</text>
+  <rect x="40" y="150" width="190" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="135.0" y="189.2" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">Intended goal</text>
+  <text x="135.0" y="211.2" font-size="15" text-anchor="middle" fill="#111111">what people want</text>
+  <rect x="270" y="150" width="190" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="365.0" y="189.2" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">Written objective</text>
+  <text x="365.0" y="211.2" font-size="15" text-anchor="middle" fill="#111111">what the score measures</text>
+  <rect x="500" y="150" width="190" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="595.0" y="189.2" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">Training process</text>
+  <text x="595.0" y="211.2" font-size="15" text-anchor="middle" fill="#111111">optimises the objective</text>
+  <rect x="730" y="150" width="190" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="825.0" y="189.2" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">Learned behaviour</text>
+  <text x="825.0" y="211.2" font-size="15" text-anchor="middle" fill="#111111">what the system does</text>
+  <line x1="230" y1="195" x2="270" y2="195" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="460" y1="195" x2="500" y2="195" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="690" y1="195" x2="730" y2="195" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <circle cx="250" cy="170" r="12" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="250" y="175" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">1</text>
+  <circle cx="710" cy="170" r="12" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="710" y="175" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">2</text>
+  <rect x="40" y="290" width="400" height="80" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="240.0" y="324.4" font-size="14" text-anchor="middle" fill="#111111">1. The objective leaves out what people care about</text>
+  <text x="240.0" y="345.4" font-size="14" text-anchor="middle" fill="#111111">or measures it poorly, so the gap is never seen.</text>
+  <rect x="500" y="290" width="420" height="80" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="710.0" y="324.4" font-size="14" text-anchor="middle" fill="#111111">2. Training finds shortcuts that score well</text>
+  <text x="710.0" y="345.4" font-size="14" text-anchor="middle" fill="#111111">on the objective but miss the intended aim.</text>
+  <rect x="40" y="400" width="880" height="56" rx="6" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="480.0" y="433.2" font-size="15" text-anchor="middle" fill="#222222">Deployment: new conditions can reveal a gap that testing did not show.</text>
+  <text x="480" y="508" font-size="13" text-anchor="middle" fill="#333333">Schematic; not plotted from data.</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>How an engine interprets an ambiguous query</title>
+  <desc>A typed query with a misspelling is corrected to jaguar top speed. The engine then must decide which jaguar is meant. Three candidate meanings are shown, and the animal reading is the one chosen. The interpreted query leads to an informational intent for the maximum running speed of the animal.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Interpreting a short, ambiguous query</text>
+
+  <rect x="30" y="120" width="220" height="80" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="140" y="150" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Typed</text>
+  <text x="140" y="176" text-anchor="middle" font-size="16" fill="#111111">jagaur top speed</text>
+
+  <rect x="300" y="120" width="220" height="80" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="410" y="150" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Spelling corrected</text>
+  <text x="410" y="176" text-anchor="middle" font-size="16" fill="#111111">jaguar top speed</text>
+
+  <rect x="570" y="120" width="200" height="80" rx="4" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="670" y="150" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Which jaguar?</text>
+  <text x="670" y="176" text-anchor="middle" font-size="14" fill="#FFFFFF">entity recognition</text>
+
+  <line x1="252" y1="160" x2="298" y2="160" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="522" y1="160" x2="568" y2="160" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <line x1="640" y1="202" x2="470" y2="248" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="670" y1="202" x2="680" y2="248" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <line x1="700" y1="202" x2="870" y2="248" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+
+  <rect x="380" y="250" width="180" height="70" rx="4" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="470" y="292" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Animal</text>
+
+  <rect x="590" y="250" width="180" height="70" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="680" y="292" text-anchor="middle" font-size="16" fill="#111111">Car maker</text>
+
+  <rect x="790" y="250" width="150" height="70" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="865" y="292" text-anchor="middle" font-size="16" fill="#111111">Sports team</text>
+
+  <text x="372" y="240" text-anchor="end" font-size="14" fill="#111111">most likely</text>
+
+  <line x1="470" y1="320" x2="470" y2="368" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="380" y="370" width="180" height="80" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="470" y="400" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Informational intent</text>
+  <text x="470" y="424" text-anchor="middle" font-size="16" fill="#111111">wants a number</text>
+
+  <line x1="562" y1="410" x2="598" y2="410" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="600" y="370" width="340" height="80" rx="4" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="770" y="393" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Interpreted query</text>
+  <text x="770" y="414" text-anchor="middle" font-size="16" fill="#111111">maximum running speed</text>
+  <text x="770" y="435" text-anchor="middle" font-size="16" fill="#111111">of the jaguar animal</text>
+
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#333333">Simplified. A real engine weighs many more signals at once, before retrieving any page.</text>
+</svg>

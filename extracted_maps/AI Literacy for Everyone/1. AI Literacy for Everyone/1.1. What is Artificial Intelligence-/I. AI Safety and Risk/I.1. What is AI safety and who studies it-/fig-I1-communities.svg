@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Communities that work on AI safety</title>
+  <desc>A central box, AI safety research, is connected to five communities: policy bodies at the top, academic research groups on the left, frontier AI developers on the right, government safety institutes at bottom left and civil society and advocacy groups at bottom right. Each connector is labelled with the main kind of contribution. Schematic: the relationships are simplified and many organisations belong to more than one community.</desc>
+  <text x="480" y="38" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Who works on AI safety</text>
+
+  <rect x="330" y="88" width="300" height="64" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="115" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Policy bodies and</text>
+  <text x="480" y="137" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">international processes</text>
+
+  <rect x="30" y="245" width="230" height="80" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="145" y="275" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Academic research</text>
+  <text x="145" y="297" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">groups</text>
+  <text x="145" y="314" text-anchor="middle" font-size="13" fill="#111111">methods, theory, benchmarks</text>
+
+  <rect x="700" y="245" width="230" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="815" y="275" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Frontier AI developers</text>
+  <text x="815" y="297" text-anchor="middle" font-size="14" fill="#111111">pre-release tests</text>
+  <text x="815" y="317" text-anchor="middle" font-size="14" fill="#111111">and safeguards</text>
+
+  <rect x="370" y="245" width="220" height="80" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="277" text-anchor="middle" font-size="18" font-weight="bold" fill="#FFFFFF">AI safety research</text>
+  <text x="480" y="302" text-anchor="middle" font-size="14" fill="#FFFFFF">evidence, tests, standards</text>
+
+  <rect x="60" y="400" width="270" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="195" y="428" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Government safety institutes</text>
+  <text x="195" y="450" text-anchor="middle" font-size="14" fill="#111111">independent testing</text>
+
+  <rect x="630" y="400" width="270" height="70" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="765" y="428" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Civil society and advocacy</text>
+  <text x="765" y="450" text-anchor="middle" font-size="14" fill="#111111">scrutiny and documentation</text>
+
+  <line x1="480" y1="152" x2="480" y2="244" stroke="#222222" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="492" y="203" font-size="14" fill="#111111">shared evidence</text>
+
+  <line x1="260" y1="285" x2="369" y2="285" stroke="#222222" stroke-width="2"/>
+  <text x="315" y="272" text-anchor="middle" font-size="13" fill="#111111">methods</text>
+
+  <line x1="590" y1="285" x2="699" y2="285" stroke="#222222" stroke-width="2"/>
+  <text x="645" y="272" text-anchor="middle" font-size="13" fill="#111111">tests</text>
+
+  <line x1="420" y1="325" x2="300" y2="400" stroke="#222222" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="330" y="360" text-anchor="end" font-size="14" fill="#111111">public testing</text>
+
+  <line x1="540" y1="325" x2="660" y2="400" stroke="#222222" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="640" y="350" font-size="14" fill="#111111">scrutiny</text>
+
+  <text x="480" y="500" text-anchor="middle" font-size="13" fill="#333333">Schematic: relationships are simplified, and many organisations belong to more than one community.</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>From fixed automation to learning systems</title>
+  <desc>Within automation, behaviour is specified in advance: a fixed sequence, a programmable sequence, feedback control and rule-based decisions, in that order. Where rules run out, at the boundary of unspecified cases, the chain moves into intelligence, where behaviour is learned or inferred: learned judgement and then broad capability.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- Automation group -->
+  <rect x="30" y="40" width="900" height="160" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="50" y="68" font-size="15" font-weight="bold" fill="#111111">AUTOMATION: behaviour specified</text>
+
+  <!-- Automation chain -->
+  <line x1="230" y1="125" x2="275" y2="125" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="457" y1="125" x2="502" y2="125" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="684" y1="125" x2="729" y2="125" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <rect x="50" y="90" width="180" height="70" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="140" y="117" font-size="14" font-weight="bold" text-anchor="middle" fill="#111111">Fixed sequence</text>
+  <text x="140" y="139" font-size="14" text-anchor="middle" fill="#111111">bottling line, macro</text>
+
+  <rect x="277" y="90" width="180" height="70" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="367" y="117" font-size="14" font-weight="bold" text-anchor="middle" fill="#111111">Programmable sequence</text>
+  <text x="367" y="139" font-size="14" text-anchor="middle" fill="#111111">reprogrammable robot</text>
+
+  <rect x="504" y="90" width="180" height="70" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="594" y="117" font-size="14" font-weight="bold" text-anchor="middle" fill="#111111">Feedback control</text>
+  <text x="594" y="139" font-size="14" text-anchor="middle" fill="#111111">governor, thermostat</text>
+
+  <rect x="731" y="90" width="180" height="70" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="821" y="117" font-size="14" font-weight="bold" text-anchor="middle" fill="#111111">Rule-based decisions</text>
+  <text x="821" y="139" font-size="14" text-anchor="middle" fill="#111111">if-then workflows, RPA</text>
+
+  <!-- Boundary arrow from automation into intelligence -->
+  <line x1="821" y1="160" x2="821" y2="318" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="810" y="262" font-size="14" text-anchor="end" fill="#111111">the boundary:</text>
+  <text x="810" y="282" font-size="14" text-anchor="end" fill="#111111">unspecified cases</text>
+
+  <!-- Intelligence group -->
+  <rect x="30" y="240" width="900" height="270" fill="none" stroke="#333333" stroke-width="1.5"/>
+  <text x="50" y="266" font-size="15" font-weight="bold" fill="#111111">INTELLIGENCE: behaviour learned or inferred</text>
+
+  <rect x="731" y="320" width="180" height="80" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="821" y="355" font-size="14" font-weight="bold" text-anchor="middle" fill="#111111">Learned judgement</text>
+  <text x="821" y="375" font-size="14" text-anchor="middle" fill="#111111">fraud scoring,</text>
+  <text x="821" y="395" font-size="14" text-anchor="middle" fill="#111111">document reading</text>
+
+  <line x1="821" y1="400" x2="821" y2="438" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <rect x="731" y="440" width="180" height="60" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="821" y="466" font-size="14" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Broad capability</text>
+  <text x="821" y="486" font-size="14" text-anchor="middle" fill="#FFFFFF">general AI assistants</text>
+</svg>

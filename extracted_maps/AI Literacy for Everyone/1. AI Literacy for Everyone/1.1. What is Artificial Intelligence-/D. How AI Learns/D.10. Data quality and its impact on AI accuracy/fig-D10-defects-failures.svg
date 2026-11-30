@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>How data defects turn into model failures</title>
+  <desc>Six kinds of data defect on the left are linked by arrows to six model failures on the right. Random errors lower the accuracy ceiling. Systematic errors produce a confidently learned false pattern. Missing values that are missing for a reason distort the picture of some cases. Duplicates give over-optimistic test results. Missing groups or conditions give poor performance for some groups. Outdated records lead to decisions fitted to a past world.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" font-size="22" font-weight="bold" fill="#111111" text-anchor="middle">How data defects turn into model failures</text>
+
+  <rect x="40" y="72" width="360" height="440" fill="#FFFFFF" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="220" y="102" font-size="20" font-weight="bold" fill="#111111" text-anchor="middle">Data defects</text>
+  <rect x="560" y="72" width="360" height="440" fill="#FFFFFF" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="740" y="102" font-size="20" font-weight="bold" fill="#111111" text-anchor="middle">Model failures</text>
+
+  <g stroke="#222222" stroke-width="2" marker-end="url(#arrow)">
+    <line x1="372" y1="150" x2="586" y2="150"/>
+    <line x1="372" y1="215" x2="586" y2="215"/>
+    <line x1="372" y1="280" x2="586" y2="280"/>
+    <line x1="372" y1="345" x2="586" y2="345"/>
+    <line x1="372" y1="410" x2="586" y2="410"/>
+    <line x1="372" y1="475" x2="586" y2="475"/>
+  </g>
+
+  <rect x="70" y="125" width="300" height="50" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="220" y="155" font-size="16" fill="#111111" text-anchor="middle">Random errors</text>
+  <rect x="70" y="190" width="300" height="50" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="220" y="220" font-size="16" fill="#111111" text-anchor="middle">Systematic errors</text>
+  <rect x="70" y="255" width="300" height="50" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="220" y="285" font-size="16" fill="#111111" text-anchor="middle">Missing for a reason</text>
+  <rect x="70" y="320" width="300" height="50" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="220" y="350" font-size="16" fill="#111111" text-anchor="middle">Duplicates</text>
+  <rect x="70" y="385" width="300" height="50" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="220" y="408" font-size="16" fill="#111111" text-anchor="middle">Missing groups</text>
+  <text x="220" y="430" font-size="16" fill="#111111" text-anchor="middle">or conditions</text>
+  <rect x="70" y="450" width="300" height="50" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="220" y="480" font-size="16" fill="#111111" text-anchor="middle">Outdated records</text>
+
+  <rect x="590" y="125" width="300" height="50" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="740" y="155" font-size="16" fill="#111111" text-anchor="middle">Lower accuracy ceiling</text>
+  <rect x="590" y="190" width="300" height="50" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="740" y="208" font-size="16" fill="#111111" text-anchor="middle">Confidently learned</text>
+  <text x="740" y="230" font-size="16" fill="#111111" text-anchor="middle">false pattern</text>
+  <rect x="590" y="255" width="300" height="50" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="740" y="273" font-size="16" fill="#111111" text-anchor="middle">Distorted picture</text>
+  <text x="740" y="295" font-size="16" fill="#111111" text-anchor="middle">of some cases</text>
+  <rect x="590" y="320" width="300" height="50" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="740" y="350" font-size="16" fill="#111111" text-anchor="middle">Over-optimistic test results</text>
+  <rect x="590" y="385" width="300" height="50" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="740" y="403" font-size="16" fill="#111111" text-anchor="middle">Poor performance</text>
+  <text x="740" y="425" font-size="16" fill="#111111" text-anchor="middle">for some groups</text>
+  <rect x="590" y="450" width="300" height="50" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="740" y="468" font-size="16" fill="#111111" text-anchor="middle">Decisions fitted to</text>
+  <text x="740" y="490" font-size="16" fill="#111111" text-anchor="middle">a past world</text>
+</svg>

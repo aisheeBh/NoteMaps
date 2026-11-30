@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The weaknesses grouped by what they threaten</title>
+  <desc>AI weaknesses fall into three families: reliability, trust and accountability, and cost. Each family has its own examples and a response that it calls for.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="330.0" y="64.0" width="300" height="56" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="97.6" text-anchor="middle" font-size="16" fill="#FFFFFF">AI weaknesses</text>
+  <rect x="30.0" y="154.0" width="260" height="72" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="160" y="185.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Reliability</text>
+  <text x="160" y="205.2" text-anchor="middle" font-size="15" fill="#000000">will it work when it matters?</text>
+  <rect x="30.0" y="261.0" width="260" height="88" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="160" y="290.9" text-anchor="middle" font-size="14" fill="#000000">Brittleness, missing</text>
+  <text x="160" y="309.9" text-anchor="middle" font-size="14" fill="#000000">common sense, hallucination,</text>
+  <text x="160" y="328.9" text-anchor="middle" font-size="14" fill="#000000">adversarial fragility</text>
+  <rect x="30.0" y="379.0" width="260" height="92" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="160" y="410.9" text-anchor="middle" font-size="14" fill="#000000">Response: test the tail,</text>
+  <text x="160" y="429.9" text-anchor="middle" font-size="14" fill="#000000">constrain the domain,</text>
+  <text x="160" y="448.9" text-anchor="middle" font-size="14" fill="#000000">check the output</text>
+  <line x1="383.8" y1="121.5" x2="282.3" y2="152.5" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="160.0" y1="231.0" x2="160.0" y2="256.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="160.0" y1="354.0" x2="160.0" y2="374.0" stroke="#222222" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <rect x="350.0" y="154.0" width="260" height="72" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="185.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Trust and accountability</text>
+  <text x="480" y="205.2" text-anchor="middle" font-size="15" fill="#000000">can it be justified?</text>
+  <rect x="350.0" y="261.0" width="260" height="88" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480" y="300.4" text-anchor="middle" font-size="14" fill="#000000">Bias, opacity,</text>
+  <text x="480" y="319.4" text-anchor="middle" font-size="14" fill="#000000">privacy exposure</text>
+  <rect x="350.0" y="379.0" width="260" height="92" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="480" y="410.9" text-anchor="middle" font-size="14" fill="#000000">Response: disaggregated</text>
+  <text x="480" y="429.9" text-anchor="middle" font-size="14" fill="#000000">testing, documentation,</text>
+  <text x="480" y="448.9" text-anchor="middle" font-size="14" fill="#000000">access control</text>
+  <line x1="480.0" y1="125.0" x2="480.0" y2="149.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="480.0" y1="231.0" x2="480.0" y2="256.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="480.0" y1="354.0" x2="480.0" y2="374.0" stroke="#222222" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <rect x="670.0" y="154.0" width="260" height="72" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="800" y="185.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Cost</text>
+  <text x="800" y="205.2" text-anchor="middle" font-size="15" fill="#000000">what does it consume?</text>
+  <rect x="670.0" y="261.0" width="260" height="88" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="800" y="300.4" text-anchor="middle" font-size="14" fill="#000000">Energy, water,</text>
+  <text x="800" y="319.4" text-anchor="middle" font-size="14" fill="#000000">hardware, capital</text>
+  <rect x="670.0" y="379.0" width="260" height="92" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="800" y="410.9" text-anchor="middle" font-size="14" fill="#000000">Response: right-size</text>
+  <text x="800" y="429.9" text-anchor="middle" font-size="14" fill="#000000">the model, measure,</text>
+  <text x="800" y="448.9" text-anchor="middle" font-size="14" fill="#000000">disclose</text>
+  <line x1="576.2" y1="121.5" x2="677.7" y2="152.5" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="800.0" y1="231.0" x2="800.0" y2="256.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="800.0" y1="354.0" x2="800.0" y2="374.0" stroke="#222222" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <text x="480" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">The weaknesses grouped by what they threaten</text>
+</svg>

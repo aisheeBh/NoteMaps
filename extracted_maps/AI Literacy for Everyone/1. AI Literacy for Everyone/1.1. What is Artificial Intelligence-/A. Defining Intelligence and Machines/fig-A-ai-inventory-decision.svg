@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Deciding whether a tool should be treated as an AI system</title>
+  <desc>Decision flow. A tool in use is asked whether its outputs are inferred rather than only rules written by people. If no, it is ordinary software needing standard controls. If yes, it is an AI system to test, document and review. That system is then asked whether it acts or decides without a person; if yes, add oversight for autonomy. It is also asked whether it changes after deployment; if yes, add monitoring for drift.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- start -->
+  <rect x="60" y="103" width="180" height="64" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="150" y="140" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">A tool in use</text>
+
+  <!-- first decision -->
+  <path d="M470 65 L590 135 L470 205 L350 135 Z" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="470" y="113" text-anchor="middle" font-size="14" fill="#000000">Are its outputs</text>
+  <text x="470" y="131" text-anchor="middle" font-size="14" fill="#000000">inferred, not just</text>
+  <text x="470" y="149" text-anchor="middle" font-size="14" fill="#000000">rules written</text>
+  <text x="470" y="167" text-anchor="middle" font-size="14" fill="#000000">by people?</text>
+
+  <!-- ordinary software -->
+  <rect x="690" y="103" width="200" height="64" rx="6" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="790" y="131" text-anchor="middle" font-size="14" fill="#222222">Ordinary software:</text>
+  <text x="790" y="149" text-anchor="middle" font-size="14" fill="#222222">standard controls</text>
+
+  <!-- AI system -->
+  <rect x="370" y="285" width="200" height="70" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="470" y="316" text-anchor="middle" font-size="14" fill="#000000">AI system:</text>
+  <text x="470" y="334" text-anchor="middle" font-size="14" fill="#000000">test, document, review</text>
+
+  <!-- second decision -->
+  <path d="M150 250 L270 320 L150 390 L30 320 Z" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="150" y="316" text-anchor="middle" font-size="14" fill="#000000">Does it act or decide</text>
+  <text x="150" y="334" text-anchor="middle" font-size="14" fill="#000000">without a person?</text>
+
+  <!-- third decision -->
+  <path d="M790 250 L910 320 L790 390 L670 320 Z" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="790" y="316" text-anchor="middle" font-size="14" fill="#000000">Does it change</text>
+  <text x="790" y="334" text-anchor="middle" font-size="14" fill="#000000">after deployment?</text>
+
+  <!-- oversight -->
+  <rect x="50" y="435" width="200" height="60" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="150" y="461" text-anchor="middle" font-size="14" fill="#000000">Add oversight</text>
+  <text x="150" y="479" text-anchor="middle" font-size="14" fill="#000000">for autonomy</text>
+
+  <!-- monitoring -->
+  <rect x="690" y="435" width="200" height="60" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="790" y="461" text-anchor="middle" font-size="14" fill="#000000">Add monitoring</text>
+  <text x="790" y="479" text-anchor="middle" font-size="14" fill="#000000">for drift</text>
+
+  <!-- arrows -->
+  <path d="M240 135 L350 135" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M590 135 L690 135" fill="none" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="640" y="127" text-anchor="middle" font-size="14" fill="#000000">no</text>
+  <path d="M470 205 L470 285" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="484" y="250" text-anchor="start" font-size="14" fill="#000000">yes</text>
+  <path d="M370 320 L270 320" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M570 320 L670 320" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M150 390 L150 435" fill="none" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="162" y="417" text-anchor="start" font-size="14" fill="#000000">yes</text>
+  <path d="M790 390 L790 435" fill="none" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="802" y="417" text-anchor="start" font-size="14" fill="#000000">yes</text>
+</svg>

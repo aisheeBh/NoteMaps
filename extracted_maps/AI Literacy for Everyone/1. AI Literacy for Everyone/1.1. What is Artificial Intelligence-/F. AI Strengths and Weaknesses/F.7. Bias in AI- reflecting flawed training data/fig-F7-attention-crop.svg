@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>From eye-tracking data to a decision about cropping</title>
+  <desc>A snake-shaped flow of six boxes. Top row, left to right: eye-tracking data on where people looked, a model learning to predict the most salient region, and an automatic crop of every uploaded image. Bottom row, right to left: small but consistent skews by gender and skin tone, an audit on large image-pair sets, and the decision to stop automating the choice of crop.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="48" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">From eye-tracking data to a decision about cropping</text>
+
+  <!-- top row -->
+  <rect x="50" y="110" width="230" height="90" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <g text-anchor="middle" font-size="14" fill="#111111">
+    <text x="165" y="150">Eye-tracking data:</text>
+    <text x="165" y="170">where people looked</text>
+  </g>
+
+  <rect x="365" y="110" width="230" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <g text-anchor="middle" font-size="14" fill="#111111">
+    <text x="480" y="150">Model learns to predict</text>
+    <text x="480" y="170">the most salient region</text>
+  </g>
+
+  <rect x="680" y="110" width="230" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <g text-anchor="middle" font-size="14" fill="#111111">
+    <text x="795" y="150">Automatic crop of</text>
+    <text x="795" y="170">every uploaded image</text>
+  </g>
+
+  <!-- bottom row -->
+  <rect x="680" y="290" width="230" height="90" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <g text-anchor="middle" font-size="14" fill="#111111">
+    <text x="795" y="320">Small, consistent skews</text>
+    <text x="795" y="340">by gender and skin tone</text>
+    <text x="795" y="360">(about 8% and 4%)</text>
+  </g>
+
+  <rect x="365" y="290" width="230" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <g text-anchor="middle" font-size="14" fill="#111111">
+    <text x="480" y="325">Company audit (2021) on</text>
+    <text x="480" y="345">large image-pair sets</text>
+  </g>
+
+  <rect x="50" y="290" width="230" height="90" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <g text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">
+    <text x="165" y="325">Decision: stop automating</text>
+    <text x="165" y="345">the choice of crop</text>
+  </g>
+
+  <!-- connectors -->
+  <g stroke="#222222" stroke-width="3" marker-end="url(#arrow)">
+    <line x1="282" y1="155" x2="363" y2="155"/>
+    <line x1="597" y1="155" x2="678" y2="155"/>
+    <line x1="795" y1="202" x2="795" y2="288"/>
+    <line x1="678" y1="335" x2="597" y2="335"/>
+    <line x1="363" y1="335" x2="282" y2="335"/>
+  </g>
+
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#111111">Schematic of the 2018 to 2021 image-cropping case.</text>
+</svg>

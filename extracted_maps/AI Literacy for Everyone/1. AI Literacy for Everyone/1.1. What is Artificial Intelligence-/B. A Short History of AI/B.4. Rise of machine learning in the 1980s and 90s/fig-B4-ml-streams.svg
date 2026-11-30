@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Streams that formed machine learning in the 1980s and 1990s</title>
+  <desc>Five streams feed into machine learning as a unified discipline: connectionism with back-propagation, decision-tree learning, probabilistic reasoning with Bayesian networks and hidden Markov models, statistical learning theory with support vector machines, and reinforcement learning. Machine learning then leads to deployed systems for cheques, fraud, speech and spam.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- streams -->
+  <rect x="40" y="50" width="260" height="60" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="170" y="75" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Connectionism</text>
+  <text x="170" y="95" text-anchor="middle" font-size="14" fill="#000000">back-propagation, 1986</text>
+
+  <rect x="40" y="140" width="260" height="60" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="170" y="165" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Learning rules</text>
+  <text x="170" y="185" text-anchor="middle" font-size="14" fill="#000000">decision trees</text>
+
+  <rect x="40" y="230" width="260" height="60" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="170" y="255" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Probabilistic reasoning</text>
+  <text x="170" y="275" text-anchor="middle" font-size="14" fill="#000000">Bayesian networks, HMMs</text>
+
+  <rect x="40" y="320" width="260" height="60" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="170" y="345" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Statistical learning theory</text>
+  <text x="170" y="365" text-anchor="middle" font-size="14" fill="#000000">PAC, VC, SVMs</text>
+
+  <rect x="40" y="410" width="260" height="60" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="170" y="435" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Reinforcement learning</text>
+  <text x="170" y="455" text-anchor="middle" font-size="14" fill="#000000">TD and Q-learning</text>
+
+  <!-- converge -->
+  <path d="M300 80 L400 240" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M300 170 L400 245" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M300 260 L400 260" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M300 350 L400 275" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M300 440 L400 280" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="400" y="215" width="200" height="90" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="500" y="250" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Machine learning</text>
+  <text x="500" y="274" text-anchor="middle" font-size="14" fill="#FFFFFF">as a unified discipline</text>
+
+  <path d="M600 260 L680 260" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="680" y="200" width="240" height="120" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="800" y="236" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Deployed systems</text>
+  <text x="800" y="262" text-anchor="middle" font-size="14" fill="#000000">cheques, fraud,</text>
+  <text x="800" y="282" text-anchor="middle" font-size="14" fill="#000000">speech, spam</text>
+</svg>

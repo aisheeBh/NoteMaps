@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Choosing a neural architecture by the structure of the data</title>
+  <desc>A question, what kind of data, fans out to four data types: rows and columns of tabular business data, which point to tree ensembles rather than deep learning; images or video, which point to a convolutional network or vision transformer; text, speech or time series, which point to a transformer, formerly recurrent networks or LSTMs; and linked entities such as molecules or networks, which point to a graph neural network. Convolutional and transformer choices are both linked by dashed arrows to a pretrained model, where one exists.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- question -->
+  <rect x="330" y="24" width="300" height="42" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="51" text-anchor="middle" font-size="18" font-weight="bold" fill="#FFFFFF">What kind of data?</text>
+
+  <!-- data types -->
+  <rect x="30" y="100" width="200" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="130" y="126" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Rows and columns</text>
+  <text x="130" y="146" text-anchor="middle" font-size="14" fill="#000000">tabular business data</text>
+
+  <rect x="260" y="100" width="200" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="360" y="126" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Images or video</text>
+
+  <rect x="490" y="100" width="200" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="590" y="126" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Text, speech,</text>
+  <text x="590" y="146" text-anchor="middle" font-size="14" fill="#000000">time series</text>
+
+  <rect x="720" y="100" width="200" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="820" y="126" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Linked entities</text>
+  <text x="820" y="146" text-anchor="middle" font-size="14" fill="#000000">molecules, networks</text>
+
+  <!-- architectures -->
+  <rect x="30" y="220" width="200" height="70" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="130" y="248" text-anchor="middle" font-size="14" fill="#000000">Often tree ensembles,</text>
+  <text x="130" y="268" text-anchor="middle" font-size="14" fill="#000000">not deep learning</text>
+
+  <rect x="260" y="220" width="200" height="70" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="360" y="248" text-anchor="middle" font-size="14" fill="#000000">Convolutional network</text>
+  <text x="360" y="268" text-anchor="middle" font-size="14" fill="#000000">or vision transformer</text>
+
+  <rect x="490" y="220" width="200" height="70" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="590" y="248" text-anchor="middle" font-size="14" fill="#000000">Transformer;</text>
+  <text x="590" y="268" text-anchor="middle" font-size="14" fill="#000000">formerly RNN or LSTM</text>
+
+  <rect x="720" y="220" width="200" height="70" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="820" y="262" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Graph neural network</text>
+
+  <!-- pretrained -->
+  <rect x="260" y="370" width="430" height="70" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="475" y="396" text-anchor="middle" font-size="14" fill="#000000">Start from a pretrained model</text>
+  <text x="475" y="418" text-anchor="middle" font-size="14" fill="#000000">where one exists</text>
+
+  <!-- connectors -->
+  <path d="M440 66 L130 100" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M460 66 L360 100" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M500 66 L590 100" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M520 66 L820 100" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <path d="M130 160 L130 220" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M360 160 L360 220" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M590 160 L590 220" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M820 160 L820 220" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <path d="M360 290 L360 370" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <path d="M590 290 L590 370" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+</svg>

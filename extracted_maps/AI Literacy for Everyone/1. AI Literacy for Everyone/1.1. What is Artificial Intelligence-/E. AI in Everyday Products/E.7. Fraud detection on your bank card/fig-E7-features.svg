@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>How a fraud model combines its inputs into a decision</title>
+  <desc>Five input boxes on the left, covering the transaction, the customer's history, recent velocity, device and location, and network intelligence, feed into a central fraud model. The model produces a risk score, which passes to a bank policy with score bands. The policy leads to one of several outcomes: approve, monitor, step up, decline or block.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">How a fraud model turns its inputs into a decision</text>
+  <text x="170" y="100" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Inputs</text>
+
+  <rect x="30" y="110" width="280" height="60" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="170" y="135" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">This transaction</text>
+  <text x="170" y="156" text-anchor="middle" font-size="14" fill="#111111">amount, merchant, channel</text>
+
+  <rect x="30" y="185" width="280" height="60" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="170" y="210" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Customer history</text>
+  <text x="170" y="231" text-anchor="middle" font-size="14" fill="#111111">usual places, amounts, times</text>
+
+  <rect x="30" y="260" width="280" height="60" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="170" y="285" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Velocity</text>
+  <text x="170" y="306" text-anchor="middle" font-size="14" fill="#111111">recent attempts and spend</text>
+
+  <rect x="30" y="335" width="280" height="60" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="170" y="360" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Device and location</text>
+  <text x="170" y="381" text-anchor="middle" font-size="14" fill="#111111">device, IP address, addresses</text>
+
+  <rect x="30" y="410" width="280" height="60" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="170" y="435" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Network intelligence</text>
+  <text x="170" y="456" text-anchor="middle" font-size="14" fill="#111111">merchants and devices seen in fraud</text>
+
+  <line x1="310" y1="140" x2="380" y2="220" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="310" y1="215" x2="380" y2="240" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="310" y1="290" x2="380" y2="260" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="310" y1="365" x2="380" y2="280" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="310" y1="440" x2="380" y2="300" stroke="#222222" stroke-width="1.5" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+
+  <rect x="380" y="200" width="200" height="120" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="257" text-anchor="middle" font-size="18" font-weight="bold" fill="#FFFFFF">Fraud model</text>
+  <text x="480" y="284" text-anchor="middle" font-size="16" fill="#FFFFFF">scores each payment</text>
+
+  <line x1="580" y1="228" x2="640" y2="228" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="640" y="200" width="290" height="56" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="785" y="224" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Risk score</text>
+  <text x="785" y="244" text-anchor="middle" font-size="14" fill="#111111">one number per payment</text>
+
+  <line x1="785" y1="256" x2="785" y2="300" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="640" y="300" width="290" height="56" rx="4" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="785" y="324" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Bank policy</text>
+  <text x="785" y="344" text-anchor="middle" font-size="14" fill="#111111">score bands choose the action</text>
+
+  <line x1="785" y1="356" x2="785" y2="390" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="640" y="390" width="290" height="56" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="785" y="413" text-anchor="middle" font-size="16" fill="#111111">Approve, monitor, step up,</text>
+  <text x="785" y="433" text-anchor="middle" font-size="16" fill="#111111">decline or block</text>
+
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#333333">Simplified. Real models use many features, and their weights are learned from data.</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>One changed word reverses the meaning in a Winograd schema</title>
+  <desc>A sentence about a trophy and a suitcase is completed with either big or small. World knowledge that a container must be larger than its contents decides the referent: the trophy when the word is big, the suitcase when it is small.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="270.0" y="88.0" width="420" height="64" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="115.9" text-anchor="middle" font-size="14" fill="#FFFFFF">The trophy does not fit in</text>
+  <text x="480" y="133.9" text-anchor="middle" font-size="14" fill="#FFFFFF">the suitcase because it is too ...</text>
+  <rect x="125.0" y="215.0" width="150" height="50" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="200" y="244.9" text-anchor="middle" font-size="14" fill="#000000">... big</text>
+  <rect x="350.0" y="210.0" width="260" height="60" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="480" y="235.9" text-anchor="middle" font-size="14" fill="#000000">World knowledge: a container</text>
+  <text x="480" y="253.9" text-anchor="middle" font-size="14" fill="#000000">must be larger than its contents</text>
+  <rect x="685.0" y="215.0" width="150" height="50" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="760" y="244.9" text-anchor="middle" font-size="14" fill="#000000">... small</text>
+  <rect x="125.0" y="355.0" width="150" height="50" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="200" y="384.9" text-anchor="middle" font-size="14" fill="#000000">it = the trophy</text>
+  <rect x="685.0" y="355.0" width="150" height="50" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="760" y="384.9" text-anchor="middle" font-size="14" fill="#000000">it = the suitcase</text>
+  <line x1="400.7" y1="154.0" x2="262.9" y2="213.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="559.3" y1="154.0" x2="697.1" y2="213.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="345.0" y1="240.0" x2="280.0" y2="240.0" stroke="#222222" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <line x1="615.0" y1="240.0" x2="680.0" y2="240.0" stroke="#222222" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <line x1="200.0" y1="270.0" x2="200.0" y2="350.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="760.0" y1="270.0" x2="760.0" y2="350.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <text x="480" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">One changed word reverses the meaning in a Winograd schema</text>
+</svg>

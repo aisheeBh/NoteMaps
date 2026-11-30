@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>How a shortcut is learned and then fails on new data</title>
+  <desc>Training data from particular sources contains an incidental cue that goes with the label. The model learns the cue because it is easier than the real pattern. Test data from the same sources shows high accuracy, because the cue is still present. On a new site the cue is absent or reversed and accuracy collapses. Redesigning the data, with varied sources and external testing, feeds back to the start.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <text x="480" y="50" font-size="22" font-weight="bold" fill="#111111" text-anchor="middle">How a shortcut is learned, then fails</text>
+
+  <!-- top row: main path -->
+  <rect x="40" y="100" width="230" height="90" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="155" y="140" font-size="16" fill="#111111" text-anchor="middle">Training data assembled</text>
+  <text x="155" y="160" font-size="16" fill="#111111" text-anchor="middle">from particular sources</text>
+
+  <rect x="365" y="100" width="230" height="90" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="480" y="130" font-size="16" fill="#111111" text-anchor="middle">Incidental cue goes with</text>
+  <text x="480" y="150" font-size="16" fill="#111111" text-anchor="middle">the label: a scanner, a</text>
+  <text x="480" y="170" font-size="16" fill="#111111" text-anchor="middle">background, a watermark</text>
+
+  <rect x="690" y="100" width="230" height="90" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="805" y="140" font-size="16" fill="#FFFFFF" text-anchor="middle">Model learns the cue:</text>
+  <text x="805" y="160" font-size="16" fill="#FFFFFF" text-anchor="middle">easier than the real pattern</text>
+
+  <line x1="270" y1="145" x2="365" y2="145" stroke="#000000" stroke-width="4" marker-end="url(#arr)"/>
+  <line x1="595" y1="145" x2="690" y2="145" stroke="#000000" stroke-width="4" marker-end="url(#arr)"/>
+
+  <!-- middle row: test branch and new-site branch -->
+  <line x1="700" y1="190" x2="575" y2="270" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="615" y="222" font-size="14" fill="#111111" text-anchor="end">same sources</text>
+
+  <line x1="805" y1="190" x2="805" y2="270" stroke="#000000" stroke-width="4" marker-end="url(#arr)"/>
+  <text x="818" y="236" font-size="14" fill="#111111">new site or setting</text>
+
+  <rect x="420" y="270" width="190" height="90" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="515" y="310" font-size="16" fill="#111111" text-anchor="middle">Test data from the</text>
+  <text x="515" y="330" font-size="16" fill="#111111" text-anchor="middle">same sources</text>
+
+  <rect x="690" y="270" width="230" height="90" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="805" y="320" font-size="16" fill="#111111" text-anchor="middle">New site or setting</text>
+
+  <!-- bottom row: outcomes -->
+  <line x1="515" y1="360" x2="515" y2="400" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="805" y1="360" x2="805" y2="400" stroke="#000000" stroke-width="4" marker-end="url(#arr)"/>
+
+  <rect x="420" y="400" width="190" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="515" y="440" font-size="16" fill="#111111" text-anchor="middle">High accuracy:</text>
+  <text x="515" y="460" font-size="16" fill="#111111" text-anchor="middle">cue still present</text>
+
+  <rect x="690" y="400" width="230" height="90" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="805" y="440" font-size="16" fill="#111111" text-anchor="middle">Accuracy collapses:</text>
+  <text x="805" y="460" font-size="16" fill="#111111" text-anchor="middle">cue absent or reversed</text>
+
+  <rect x="40" y="400" width="230" height="90" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="155" y="430" font-size="16" fill="#111111" text-anchor="middle">Defence: varied sources,</text>
+  <text x="155" y="450" font-size="16" fill="#111111" text-anchor="middle">external testing,</text>
+  <text x="155" y="470" font-size="16" fill="#111111" text-anchor="middle">inspect what the model uses</text>
+
+  <!-- feedback: outcome to defence, defence back to the data -->
+  <path d="M805 490 L805 515 L155 515 L155 492" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arr)"/>
+  <line x1="155" y1="398" x2="155" y2="192" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arr)"/>
+  <text x="170" y="300" font-size="14" fill="#111111">redesign the data</text>
+</svg>

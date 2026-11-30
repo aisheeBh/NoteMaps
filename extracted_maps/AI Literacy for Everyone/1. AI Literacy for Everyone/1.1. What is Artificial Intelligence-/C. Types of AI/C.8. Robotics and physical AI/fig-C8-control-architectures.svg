@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Two ways of building a robot's control system</title>
+  <desc>A classical modular stack runs sensors, perception, localisation and mapping, planning and control in sequence. A learned end-to-end policy takes camera images and a language instruction and outputs motor commands. Both pass through a safety layer of fixed rules.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Two ways of building a robot's control system</text>
+  <rect x="20" y="60" width="920" height="170" rx="6" fill="#FFFFFF" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="34" y="84" text-anchor="start" font-size="16" font-weight="bold" fill="#111111">Classical modular stack</text>
+  <rect x="45" y="105" width="150" height="90" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="120.0" y="156.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Sensors</text>
+  <rect x="225" y="105" width="150" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="300.0" y="146.9" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Perception</text>
+  <text x="300.0" y="165.3" text-anchor="middle" font-size="14" fill="#111111">module</text>
+  <rect x="405" y="105" width="150" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480.0" y="146.9" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Localisation</text>
+  <text x="480.0" y="165.3" text-anchor="middle" font-size="14" fill="#111111">and map</text>
+  <rect x="585" y="105" width="150" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="660.0" y="156.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Planner</text>
+  <rect x="765" y="105" width="150" height="90" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="840.0" y="156.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Controller</text>
+  <path d="M 195.0 150.0 L 225.0 150.0" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M 375.0 150.0 L 405.0 150.0" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M 555.0 150.0 L 585.0 150.0" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M 735.0 150.0 L 765.0 150.0" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="20" y="258" width="920" height="54" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="480.0" y="291.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Safety layer: speed and force limits, emergency stop rules, not learned</text>
+  <path d="M 840.0 195.0 L 480.0 258.0" fill="none" stroke="#222222" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <rect x="20" y="340" width="920" height="130" rx="6" fill="#FFFFFF" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="34" y="364" text-anchor="start" font-size="16" font-weight="bold" fill="#111111">Learned end-to-end policy</text>
+  <rect x="45" y="385" width="250" height="70" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="170.0" y="416.9" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Camera images plus</text>
+  <text x="170.0" y="435.3" text-anchor="middle" font-size="14" fill="#111111">an instruction in words</text>
+  <rect x="355" y="385" width="250" height="70" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480.0" y="416.9" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">Vision-language-action</text>
+  <text x="480.0" y="435.3" text-anchor="middle" font-size="14" fill="#FFFFFF">model</text>
+  <rect x="665" y="385" width="250" height="70" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="790.0" y="426.0" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Motor commands</text>
+  <path d="M 295.0 420.0 L 355.0 420.0" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M 605.0 420.0 L 665.0 420.0" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M 790.0 385.0 L 480.0 312.0" fill="none" stroke="#222222" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+</svg>

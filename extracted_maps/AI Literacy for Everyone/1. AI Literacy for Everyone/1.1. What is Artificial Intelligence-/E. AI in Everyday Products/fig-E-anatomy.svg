@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The common anatomy of everyday AI products</title>
+  <desc>Data flows to features, then to a model that produces a score, then to a policy set by people, then to the action the user experiences, then to feedback on real outcomes, which becomes new data. An objective set by the organisation shapes both the model and the policy.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="46" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">The common anatomy of everyday AI products</text>
+
+  <rect x="40" y="120" width="210" height="70" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="145" y="148" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Data</text>
+  <text x="145" y="170" text-anchor="middle" font-size="14" fill="#000000">behaviour, sensors, text</text>
+
+  <rect x="300" y="120" width="210" height="70" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="405" y="148" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Features</text>
+  <text x="405" y="170" text-anchor="middle" font-size="14" fill="#000000">measurable properties</text>
+
+  <rect x="560" y="120" width="210" height="70" rx="8" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="665" y="148" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Model</text>
+  <text x="665" y="170" text-anchor="middle" font-size="14" fill="#FFFFFF">produces a score</text>
+
+  <rect x="790" y="110" width="140" height="90" rx="8" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="860" y="146" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Objective</text>
+  <text x="860" y="168" text-anchor="middle" font-size="14" fill="#000000">set by the</text>
+  <text x="860" y="186" text-anchor="middle" font-size="14" fill="#000000">organisation</text>
+
+  <rect x="560" y="300" width="210" height="70" rx="8" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="665" y="328" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Policy set by people</text>
+  <text x="665" y="350" text-anchor="middle" font-size="14" fill="#000000">thresholds, limits</text>
+
+  <rect x="300" y="300" width="210" height="70" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="405" y="328" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Action</text>
+  <text x="405" y="350" text-anchor="middle" font-size="14" fill="#000000">what the user experiences</text>
+
+  <rect x="40" y="300" width="210" height="70" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="145" y="328" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Feedback</text>
+  <text x="145" y="350" text-anchor="middle" font-size="14" fill="#000000">real outcomes</text>
+
+  <line x1="250" y1="155" x2="300" y2="155" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="510" y1="155" x2="560" y2="155" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="665" y1="190" x2="665" y2="300" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="560" y1="335" x2="510" y2="335" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="300" y1="335" x2="250" y2="335" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="145" y1="300" x2="145" y2="190" stroke="#222222" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="157" y="250" font-size="14" fill="#111111">becomes new data</text>
+  <line x1="790" y1="155" x2="770" y2="155" stroke="#222222" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <path d="M860 200 V335 H770" fill="none" stroke="#222222" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+
+  <text x="480" y="450" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Two human choices shape the outcome: the objective and the policy.</text>
+</svg>

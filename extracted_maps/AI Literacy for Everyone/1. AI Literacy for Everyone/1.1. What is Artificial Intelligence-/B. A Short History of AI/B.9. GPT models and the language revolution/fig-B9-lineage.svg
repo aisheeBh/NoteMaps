@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The lineage of language models</title>
+  <desc>A chain of five ideas from Shannon's statistics to the 2014 attention models, leading to the 2017 transformer; the transformer branches to the GPT series and to BERT-style encoders; the GPT series leads to chat assistants from 2022. Schematic.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">The lineage of language models</text>
+  <rect x="45" y="110" width="150" height="84" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="120.0" y="137.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Shannon: English</text>
+  <text x="120.0" y="157.2" text-anchor="middle" font-size="15" fill="#111111">as a statistical</text>
+  <text x="120.0" y="177.2" text-anchor="middle" font-size="15" fill="#111111">process, 1948</text>
+  <rect x="225" y="110" width="150" height="84" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="300.0" y="137.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">n-gram models</text>
+  <text x="300.0" y="157.2" text-anchor="middle" font-size="15" fill="#111111">speech and</text>
+  <text x="300.0" y="177.2" text-anchor="middle" font-size="15" fill="#111111">translation</text>
+  <rect x="405" y="110" width="150" height="84" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480.0" y="137.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Neural language</text>
+  <text x="480.0" y="157.2" text-anchor="middle" font-size="15" fill="#111111">model: Bengio</text>
+  <text x="480.0" y="177.2" text-anchor="middle" font-size="15" fill="#111111">and colleagues, 2003</text>
+  <rect x="585" y="110" width="150" height="84" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="660.0" y="147.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Word embeddings</text>
+  <text x="660.0" y="167.2" text-anchor="middle" font-size="15" fill="#111111">word2vec, 2013</text>
+  <rect x="765" y="110" width="150" height="84" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="840.0" y="147.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Sequence-to-sequence</text>
+  <text x="840.0" y="167.2" text-anchor="middle" font-size="15" fill="#111111">and attention, 2014</text>
+  <path d="M195 152 L225 152" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M375 152 L405 152" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M555 152 L585 152" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M735 152 L765 152" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M840 194 L840 258" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="560" y="258" width="150" height="84" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="635.0" y="285.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">BERT and other</text>
+  <text x="635.0" y="305.2" text-anchor="middle" font-size="15" fill="#111111">encoder models,</text>
+  <text x="635.0" y="325.2" text-anchor="middle" font-size="15" fill="#111111">2018</text>
+  <rect x="765" y="258" width="150" height="84" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="840.0" y="295.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">Transformer</text>
+  <text x="840.0" y="315.2" text-anchor="middle" font-size="15" fill="#FFFFFF">2017</text>
+  <path d="M765 300 L710 300" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M840 342 L840 400" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="765" y="400" width="150" height="84" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="840.0" y="437.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">GPT series</text>
+  <text x="840.0" y="457.2" text-anchor="middle" font-size="15" fill="#111111">from 2018</text>
+  <path d="M765 442 L710 442" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="560" y="400" width="150" height="84" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="635.0" y="437.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Chat assistants</text>
+  <text x="635.0" y="457.2" text-anchor="middle" font-size="15" fill="#111111">from 2022</text>
+  <text x="300" y="470" text-anchor="middle" font-size="14" font-style="italic" fill="#222222">Schematic: arrows show influence, not a complete history.</text>
+</svg>

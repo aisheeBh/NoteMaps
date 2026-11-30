@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>A refund request handled by a virtual agent</title>
+  <desc>A sequence across four lanes: the customer, the virtual agent, the order system and a human agent. The customer reports a damaged parcel and asks for a refund. The agent asks for the order number, looks up the order and receives the delivery details and value. Because policy requires human approval above a set value, the agent hands over to a human, who approves the refund and sends confirmation to the customer.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <rect x="50" y="60" width="120" height="50" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="110" y="91" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Customer</text>
+  <rect x="270" y="60" width="120" height="50" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="330" y="91" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Virtual agent</text>
+  <rect x="490" y="60" width="120" height="50" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="550" y="91" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Order system</text>
+  <rect x="710" y="60" width="120" height="50" rx="4" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="770" y="91" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Human agent</text>
+
+  <line x1="110" y1="110" x2="110" y2="492" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <line x1="330" y1="110" x2="330" y2="492" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <line x1="550" y1="110" x2="550" y2="492" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <line x1="770" y1="110" x2="770" y2="492" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+
+  <line x1="112" y1="170" x2="328" y2="170" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="220" y="146" text-anchor="middle" font-size="14" fill="#111111">My parcel arrived damaged,</text>
+  <text x="220" y="162" text-anchor="middle" font-size="14" fill="#111111">I want a refund</text>
+
+  <line x1="328" y1="212" x2="112" y2="212" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="220" y="188" text-anchor="middle" font-size="14" fill="#111111">Sorry to hear that. Please</text>
+  <text x="220" y="204" text-anchor="middle" font-size="14" fill="#111111">confirm the order number</text>
+
+  <line x1="112" y1="250" x2="328" y2="250" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="220" y="240" text-anchor="middle" font-size="14" fill="#111111">Order 48213</text>
+
+  <line x1="332" y1="290" x2="548" y2="290" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="440" y="270" text-anchor="middle" font-size="14" fill="#111111">Look up order 48213</text>
+
+  <line x1="548" y1="330" x2="332" y2="330" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="440" y="310" text-anchor="middle" font-size="14" fill="#111111">Delivered yesterday,</text>
+  <text x="440" y="326" text-anchor="middle" font-size="14" fill="#111111">value £240</text>
+
+  <rect x="150" y="352" width="360" height="50" rx="4" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="330" y="373" text-anchor="middle" font-size="14" fill="#111111">Policy: refunds above £100</text>
+  <text x="330" y="393" text-anchor="middle" font-size="14" fill="#111111">need human approval</text>
+
+  <line x1="332" y1="424" x2="768" y2="424" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="550" y="410" text-anchor="middle" font-size="14" fill="#111111">Hand over with order and summary</text>
+
+  <line x1="768" y1="458" x2="112" y2="458" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="440" y="448" text-anchor="middle" font-size="14" fill="#111111">Refund approved, confirmation sent</text>
+
+  <text x="480" y="520" text-anchor="middle" font-size="14" fill="#333333">Illustrative conversation; the value threshold is an example.</text>
+</svg>

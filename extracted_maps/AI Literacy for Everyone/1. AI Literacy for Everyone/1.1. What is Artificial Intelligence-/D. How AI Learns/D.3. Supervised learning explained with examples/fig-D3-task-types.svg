@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Common supervised tasks grouped by answer type</title>
+  <desc>Supervised learning branches into classification, which outputs a category, and regression, which outputs a number. Classification has binary, multi-class and multi-label examples; regression has examples of prices, demand and durations.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="50" font-size="22" font-weight="bold" fill="#111111" text-anchor="middle">Common supervised tasks by kind of answer</text>
+
+  <rect x="380" y="90" width="200" height="60" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="126" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Supervised learning</text>
+
+  <rect x="120" y="200" width="240" height="60" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="240" y="226" font-size="15" font-weight="bold" fill="#111111" text-anchor="middle">Classification:</text>
+  <text x="240" y="248" font-size="15" fill="#111111" text-anchor="middle">a category</text>
+
+  <rect x="600" y="200" width="240" height="60" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="720" y="226" font-size="15" font-weight="bold" fill="#111111" text-anchor="middle">Regression:</text>
+  <text x="720" y="248" font-size="15" fill="#111111" text-anchor="middle">a number</text>
+
+  <path d="M480 150 L480 175 L240 175 L240 198" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M480 150 L480 175 L720 175 L720 198" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <path d="M140 260 L140 465" stroke="#222222" stroke-width="2"/>
+  <path d="M140 325 L168 325" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M140 395 L168 395" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M140 465 L168 465" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="170" y="300" width="260" height="50" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="300" y="330" font-size="15" fill="#111111" text-anchor="middle">Binary: spam or not</text>
+  <rect x="170" y="370" width="260" height="50" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="300" y="400" font-size="15" fill="#111111" text-anchor="middle">Multi-class: which digit 0 to 9</text>
+  <rect x="170" y="440" width="260" height="50" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="300" y="470" font-size="15" fill="#111111" text-anchor="middle">Multi-label: all tags that apply</text>
+
+  <path d="M610 260 L610 465" stroke="#222222" stroke-width="2"/>
+  <path d="M610 325 L638 325" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M610 395 L638 395" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M610 465 L638 465" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="640" y="300" width="260" height="50" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="770" y="330" font-size="15" fill="#111111" text-anchor="middle">Prices and values</text>
+  <rect x="640" y="370" width="260" height="50" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="770" y="400" font-size="15" fill="#111111" text-anchor="middle">Demand and volumes</text>
+  <rect x="640" y="440" width="260" height="50" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="770" y="470" font-size="15" fill="#111111" text-anchor="middle">Durations and times</text>
+</svg>

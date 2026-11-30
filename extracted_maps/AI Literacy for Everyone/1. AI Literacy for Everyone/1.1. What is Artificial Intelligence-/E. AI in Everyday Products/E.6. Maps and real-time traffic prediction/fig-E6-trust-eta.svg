@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Deciding how far to trust an ETA for an important journey</title>
+  <desc>Three questions. Is the journey departing now or later today? If later, recheck the ETA close to departure. Is it peak hour, bad weather or a major event? If so, add a generous buffer and consider public transport. Are the last steps unseen by the app, such as parking, security or stairs? If so, add time for the final stretch; if not, trust the ETA with a small margin.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="46" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">How far to trust an ETA for an important journey</text>
+
+  <rect x="40" y="110" width="210" height="60" rx="8" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="145" y="136" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Departing now</text>
+  <text x="145" y="156" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">or later today?</text>
+
+  <rect x="330" y="110" width="230" height="60" rx="8" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="445" y="136" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Peak hour, bad weather</text>
+  <text x="445" y="156" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">or major event?</text>
+
+  <rect x="640" y="110" width="230" height="60" rx="8" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="755" y="136" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Last steps unseen by app:</text>
+  <text x="755" y="156" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">parking, security, stairs?</text>
+
+  <rect x="40" y="250" width="210" height="60" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="145" y="276" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Recheck the ETA</text>
+  <text x="145" y="296" text-anchor="middle" font-size="14" fill="#000000">close to departure</text>
+
+  <rect x="330" y="250" width="230" height="60" rx="8" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="445" y="276" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Add a generous buffer;</text>
+  <text x="445" y="296" text-anchor="middle" font-size="14" fill="#000000">consider public transport</text>
+
+  <rect x="640" y="250" width="230" height="60" rx="8" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="755" y="276" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Add time for the</text>
+  <text x="755" y="296" text-anchor="middle" font-size="14" fill="#000000">final stretch</text>
+
+  <rect x="640" y="400" width="230" height="60" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="755" y="426" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Trust the ETA with</text>
+  <text x="755" y="446" text-anchor="middle" font-size="14" fill="#000000">a small margin</text>
+
+  <line x1="250" y1="140" x2="330" y2="140" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="290" y="132" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">now</text>
+  <line x1="145" y1="170" x2="145" y2="250" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="157" y="214" font-size="14" font-weight="bold" fill="#111111">later</text>
+  <path d="M250 280 H300 V140" fill="none" stroke="#222222" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <line x1="445" y1="170" x2="445" y2="250" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="457" y="214" font-size="14" font-weight="bold" fill="#111111">yes</text>
+  <line x1="560" y1="140" x2="640" y2="140" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="600" y="132" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">no</text>
+  <path d="M445 310 V380 H620 V140 H640" fill="none" stroke="#222222" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <line x1="755" y1="170" x2="755" y2="250" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="767" y="214" font-size="14" font-weight="bold" fill="#111111">yes</text>
+  <path d="M870 140 H905 V430 H870" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="915" y="290" font-size="14" font-weight="bold" fill="#111111">no</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Architecture of a rule-based system</title>
+  <desc>Experts, laws and policies pass through knowledge acquisition into the knowledge base of IF-THEN rules. The knowledge base and the working memory of case facts both feed the inference engine at the centre. The engine adds new conclusions back into working memory as facts, produces a conclusion or action, and sends its reasoning to an explanation facility, which returns it to the user interface. The user interface supplies facts to working memory.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- row 1: knowledge -->
+  <rect x="30" y="60" width="200" height="60" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="130" y="86" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Domain experts,</text>
+  <text x="130" y="106" text-anchor="middle" font-size="14" fill="#000000">laws, policies</text>
+
+  <rect x="290" y="60" width="200" height="60" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="390" y="86" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Knowledge acquisition</text>
+  <text x="390" y="106" text-anchor="middle" font-size="14" fill="#000000">rules written and tested</text>
+
+  <rect x="550" y="60" width="200" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="650" y="86" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Knowledge base</text>
+  <text x="650" y="106" text-anchor="middle" font-size="14" fill="#000000">IF-THEN rules</text>
+
+  <!-- row 2: reasoning -->
+  <rect x="30" y="230" width="200" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="130" y="262" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Working memory</text>
+  <text x="130" y="284" text-anchor="middle" font-size="14" fill="#000000">facts of this case</text>
+
+  <rect x="380" y="230" width="200" height="80" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="262" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Inference engine</text>
+  <text x="480" y="284" text-anchor="middle" font-size="14" fill="#FFFFFF">match, select, fire</text>
+
+  <rect x="760" y="230" width="170" height="80" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="845" y="262" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Conclusion</text>
+  <text x="845" y="284" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">or action</text>
+
+  <!-- row 3: explanation and interface -->
+  <rect x="30" y="400" width="200" height="60" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="130" y="426" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">User interface</text>
+  <text x="130" y="446" text-anchor="middle" font-size="14" fill="#000000">facts in, answers out</text>
+
+  <rect x="380" y="400" width="200" height="60" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="480" y="426" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Explanation facility</text>
+  <text x="480" y="446" text-anchor="middle" font-size="14" fill="#000000">which rules fired, why</text>
+
+  <!-- main path -->
+  <path d="M240 90 L290 90" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M490 90 L550 90" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M620 120 L560 230" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M230 270 L380 270" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M580 270 L760 270" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M480 310 L480 400" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M380 430 L230 430" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M130 400 L130 310" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- feedback: new conclusions become facts -->
+  <path d="M400 230 L400 200 L130 200 L130 230" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="265" y="190" text-anchor="middle" font-size="14" fill="#111111">new conclusions added as facts</text>
+</svg>

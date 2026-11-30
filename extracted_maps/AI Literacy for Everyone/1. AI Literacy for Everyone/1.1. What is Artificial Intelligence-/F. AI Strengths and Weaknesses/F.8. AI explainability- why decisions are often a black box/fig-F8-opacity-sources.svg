@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Three sources of opacity</title>
+  <desc>An opacity box at the top, meaning a decision that cannot be explained, branches into three sources: complexity, where the model itself is complex; secrecy, where the model is kept secret; and unfamiliarity, where only specialists can read it. Each source leads to a dashed red box: millions of parameters with distributed knowledge; trade secrets and vendor confidentiality; jargon, code and mathematics beyond the affected person.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="38" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Three sources of opacity</text>
+
+  <!-- root -->
+  <rect x="330" y="76" width="300" height="70" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <g text-anchor="middle" fill="#FFFFFF">
+    <text x="480" y="104" font-size="15" font-weight="bold">Opacity:</text>
+    <text x="480" y="126" font-size="14">a decision that cannot be explained</text>
+  </g>
+
+  <!-- branches -->
+  <g stroke="#222222" stroke-width="2" marker-end="url(#arrow)">
+    <line x1="420" y1="146" x2="200" y2="216"/>
+    <line x1="480" y1="146" x2="480" y2="216"/>
+    <line x1="540" y1="146" x2="760" y2="216"/>
+  </g>
+
+  <!-- complexity -->
+  <rect x="40" y="220" width="280" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <g text-anchor="middle" fill="#111111">
+    <text x="180" y="246" font-size="15" font-weight="bold">Complexity</text>
+    <text x="180" y="266" font-size="14">intrinsic opacity: the model</text>
+    <text x="180" y="284" font-size="14">itself is complex</text>
+  </g>
+
+  <!-- secrecy -->
+  <rect x="340" y="220" width="280" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <g text-anchor="middle" fill="#111111">
+    <text x="480" y="246" font-size="15" font-weight="bold">Secrecy</text>
+    <text x="480" y="266" font-size="14">institutional opacity: the model</text>
+    <text x="480" y="284" font-size="14">is kept secret</text>
+  </g>
+
+  <!-- unfamiliarity -->
+  <rect x="640" y="220" width="280" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <g text-anchor="middle" fill="#111111">
+    <text x="780" y="246" font-size="15" font-weight="bold">Unfamiliarity</text>
+    <text x="780" y="266" font-size="14">expertise opacity: only</text>
+    <text x="780" y="284" font-size="14">specialists can read it</text>
+  </g>
+
+  <!-- links to examples -->
+  <g stroke="#222222" stroke-width="2" marker-end="url(#arrow)">
+    <line x1="180" y1="310" x2="180" y2="344"/>
+    <line x1="480" y1="310" x2="480" y2="344"/>
+    <line x1="780" y1="310" x2="780" y2="344"/>
+  </g>
+
+  <!-- examples: caution, dashed -->
+  <rect x="40" y="346" width="280" height="62" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <g text-anchor="middle" font-size="14" fill="#111111">
+    <text x="180" y="370">Millions of parameters,</text>
+    <text x="180" y="388">distributed knowledge</text>
+  </g>
+
+  <rect x="340" y="346" width="280" height="62" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <g text-anchor="middle" font-size="14" fill="#111111">
+    <text x="480" y="370">Trade secrets,</text>
+    <text x="480" y="388">vendor confidentiality</text>
+  </g>
+
+  <rect x="640" y="346" width="280" height="62" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <g text-anchor="middle" font-size="14" fill="#111111">
+    <text x="780" y="370">Jargon, code and mathematics</text>
+    <text x="780" y="388">beyond the affected person</text>
+  </g>
+
+  <text x="480" y="484" text-anchor="middle" font-size="14" fill="#111111">Schematic; the three sources often overlap in practice.</text>
+</svg>

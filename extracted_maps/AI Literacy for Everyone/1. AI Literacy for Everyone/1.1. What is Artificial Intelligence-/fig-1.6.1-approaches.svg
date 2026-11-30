@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#FFE6A8"/><circle cx="5" cy="5" r="1.6" fill="#7A5200"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Four approaches to artificial intelligence</title>
+  <desc>Four cards compare rules and symbols, statistical learning, neural networks and generative models by where their competence comes from, their strength and their weakness. A bar beneath notes that hybrids combine rules with learned parts.</desc>
+
+  <text x="30" y="70" font-size="22" font-weight="bold" fill="#111111">Where does the competence come from?</text>
+
+  <rect x="30" y="100" width="214" height="250" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="46" y="130" font-size="18" font-weight="bold" fill="#111111">Rules and symbols</text>
+  <text x="46" y="162" font-size="14" font-weight="bold" fill="#111111">Competence from:</text>
+  <text x="46" y="182" font-size="14" fill="#111111">written rules</text>
+  <text x="46" y="214" font-size="14" font-weight="bold" fill="#111111">Strength:</text>
+  <text x="46" y="234" font-size="14" fill="#111111">decisions are traceable</text>
+  <text x="46" y="266" font-size="14" font-weight="bold" fill="#111111">Weakness:</text>
+  <text x="46" y="286" font-size="14" fill="#111111">brittle; costly to extend</text>
+
+  <rect x="262" y="100" width="214" height="250" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="278" y="130" font-size="18" font-weight="bold" fill="#111111">Statistical learning</text>
+  <text x="278" y="162" font-size="14" font-weight="bold" fill="#111111">Competence from:</text>
+  <text x="278" y="182" font-size="14" fill="#111111">patterns in examples</text>
+  <text x="278" y="214" font-size="14" font-weight="bold" fill="#111111">Strength:</text>
+  <text x="278" y="234" font-size="14" fill="#111111">adapts without rules</text>
+  <text x="278" y="266" font-size="14" font-weight="bold" fill="#111111">Weakness:</text>
+  <text x="278" y="286" font-size="14" fill="#111111">inherits flaws in data</text>
+
+  <rect x="494" y="100" width="214" height="250" rx="8" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="510" y="130" font-size="18" font-weight="bold" fill="#FFFFFF">Neural networks</text>
+  <text x="510" y="162" font-size="14" font-weight="bold" fill="#FFFFFF">Competence from:</text>
+  <text x="510" y="182" font-size="14" fill="#FFFFFF">tuned weights</text>
+  <text x="510" y="214" font-size="14" font-weight="bold" fill="#FFFFFF">Strength:</text>
+  <text x="510" y="234" font-size="14" fill="#FFFFFF">learns from raw inputs</text>
+  <text x="510" y="266" font-size="14" font-weight="bold" fill="#FFFFFF">Weakness:</text>
+  <text x="510" y="286" font-size="14" fill="#FFFFFF">opaque; data-hungry</text>
+
+  <rect x="726" y="100" width="214" height="250" rx="8" fill="url(#dots)" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <rect x="738" y="112" width="190" height="34" fill="#FFFFFF"/>
+  <text x="742" y="130" font-size="18" font-weight="bold" fill="#111111">Generative models</text>
+  <rect x="738" y="142" width="190" height="196" fill="#FFFFFF"/>
+  <text x="742" y="162" font-size="14" font-weight="bold" fill="#111111">Competence from:</text>
+  <text x="742" y="182" font-size="14" fill="#111111">structure learned at scale</text>
+  <text x="742" y="214" font-size="14" font-weight="bold" fill="#111111">Strength:</text>
+  <text x="742" y="234" font-size="14" fill="#111111">flexible, fluent output</text>
+  <text x="742" y="266" font-size="14" font-weight="bold" fill="#111111">Weakness:</text>
+  <text x="742" y="286" font-size="14" fill="#111111">fluent is not always true</text>
+
+  <rect x="30" y="380" width="910" height="60" rx="8" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="485" y="416" font-size="16" font-weight="bold" fill="#222222" text-anchor="middle">Hybrid designs combine rules with learned components</text>
+
+  <text x="30" y="500" font-size="14" fill="#111111">Schematic summary of general tendencies, not a ranking of quality.</text>
+</svg>

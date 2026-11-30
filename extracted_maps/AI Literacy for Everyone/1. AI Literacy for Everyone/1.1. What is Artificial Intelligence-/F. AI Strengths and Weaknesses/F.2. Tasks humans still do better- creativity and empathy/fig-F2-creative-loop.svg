@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Creative work as generation, selection and refinement</title>
+  <desc>A loop of brief, generation, selection and refinement, ending in a novel and appropriate result, with a return from refinement to the brief. AI is strong at generation; human judgement is strong at selection and at trial and feedback.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="20.0" y="114.0" width="160" height="72" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="100" y="145.9" text-anchor="middle" font-size="14" fill="#000000">Brief: purpose,</text>
+  <text x="100" y="163.9" text-anchor="middle" font-size="14" fill="#000000">audience, constraints</text>
+  <rect x="210.0" y="114.0" width="160" height="72" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="290" y="145.9" text-anchor="middle" font-size="14" fill="#000000">Generate many</text>
+  <text x="290" y="163.9" text-anchor="middle" font-size="14" fill="#000000">options</text>
+  <rect x="400.0" y="114.0" width="160" height="72" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="145.9" text-anchor="middle" font-size="14" fill="#000000">Select the few</text>
+  <text x="480" y="163.9" text-anchor="middle" font-size="14" fill="#000000">that fit</text>
+  <rect x="590.0" y="114.0" width="160" height="72" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="670" y="145.9" text-anchor="middle" font-size="14" fill="#000000">Refine and test</text>
+  <text x="670" y="163.9" text-anchor="middle" font-size="14" fill="#000000">against reality</text>
+  <rect x="780.0" y="114.0" width="160" height="72" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="860" y="145.9" text-anchor="middle" font-size="14" fill="#000000">Novel and</text>
+  <text x="860" y="163.9" text-anchor="middle" font-size="14" fill="#000000">appropriate result</text>
+  <line x1="185.0" y1="150.0" x2="205.0" y2="150.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="375.0" y1="150.0" x2="395.0" y2="150.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="565.0" y1="150.0" x2="585.0" y2="150.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="755.0" y1="150.0" x2="775.0" y2="150.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <path d="M670 114 L670 68 L100 68 L100 114" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <text x="385" y="60" text-anchor="middle" font-size="14" font-style="italic" fill="#111111">rethink the brief</text>
+  <rect x="202.0" y="290.0" width="176" height="80" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="290" y="325.9" text-anchor="middle" font-size="14" fill="#000000">AI strong:</text>
+  <text x="290" y="343.9" text-anchor="middle" font-size="14" fill="#000000">fast, plentiful variation</text>
+  <rect x="392.0" y="290.0" width="176" height="80" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="325.9" text-anchor="middle" font-size="14" fill="#FFFFFF">Human strong:</text>
+  <text x="480" y="343.9" text-anchor="middle" font-size="14" fill="#FFFFFF">taste, context, stakes</text>
+  <rect x="582.0" y="288.0" width="176" height="84" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="670" y="316.9" text-anchor="middle" font-size="14" fill="#FFFFFF">Human strong:</text>
+  <text x="670" y="334.9" text-anchor="middle" font-size="14" fill="#FFFFFF">trial, feedback,</text>
+  <text x="670" y="352.9" text-anchor="middle" font-size="14" fill="#FFFFFF">accountability</text>
+  <line x1="290.0" y1="285.0" x2="290.0" y2="191.0" stroke="#222222" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <line x1="480.0" y1="285.0" x2="480.0" y2="191.0" stroke="#222222" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <line x1="670.0" y1="283.0" x2="670.0" y2="191.0" stroke="#222222" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <text x="480" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">Creative work as generation, selection and refinement</text>
+</svg>

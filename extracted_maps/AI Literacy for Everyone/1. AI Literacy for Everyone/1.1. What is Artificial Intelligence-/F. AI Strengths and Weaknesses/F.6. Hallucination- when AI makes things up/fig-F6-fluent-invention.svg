@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>From a question the model cannot answer to a confident invention</title>
+  <desc>A question about a rare or unknown fact finds little trace in the model, which generates the most plausible-looking answer. Training and scoring pushes towards answering rather than abstaining. The fluent, specific text then stays consistent with its own invented detail, so the user cannot tell it from a true answer.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="35.0" y="118.0" width="190" height="64" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="130" y="145.9" text-anchor="middle" font-size="14" fill="#000000">Question about a</text>
+  <text x="130" y="163.9" text-anchor="middle" font-size="14" fill="#000000">rare or unknown fact</text>
+  <rect x="265.0" y="118.0" width="190" height="64" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="360" y="145.9" text-anchor="middle" font-size="14" fill="#000000">Little or no trace</text>
+  <text x="360" y="163.9" text-anchor="middle" font-size="14" fill="#000000">in the model's weights</text>
+  <rect x="495.0" y="118.0" width="190" height="64" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="590" y="145.9" text-anchor="middle" font-size="14" fill="#FFFFFF">Model generates the most</text>
+  <text x="590" y="163.9" text-anchor="middle" font-size="14" fill="#FFFFFF">plausible-looking answer</text>
+  <rect x="780.0" y="118.0" width="160" height="64" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="860" y="145.9" text-anchor="middle" font-size="14" fill="#000000">Training and scoring</text>
+  <text x="860" y="163.9" text-anchor="middle" font-size="14" fill="#000000">reward an answer</text>
+  <rect x="495.0" y="298.0" width="190" height="64" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="590" y="325.9" text-anchor="middle" font-size="14" fill="#000000">Fluent, specific,</text>
+  <text x="590" y="343.9" text-anchor="middle" font-size="14" fill="#000000">confident text</text>
+  <rect x="265.0" y="298.0" width="190" height="64" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="360" y="325.9" text-anchor="middle" font-size="14" fill="#000000">Later words stay consistent</text>
+  <text x="360" y="343.9" text-anchor="middle" font-size="14" fill="#000000">with the invented detail</text>
+  <rect x="35.0" y="298.0" width="190" height="64" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="130" y="325.9" text-anchor="middle" font-size="14" fill="#000000">User cannot tell it</text>
+  <text x="130" y="343.9" text-anchor="middle" font-size="14" fill="#000000">from a true answer</text>
+  <line x1="230.0" y1="150.0" x2="260.0" y2="150.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="460.0" y1="150.0" x2="490.0" y2="150.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="775.0" y1="150.0" x2="690.0" y2="150.0" stroke="#222222" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <text x="740" y="142" text-anchor="middle" font-size="14" fill="#111111">pushes</text>
+  <text x="740" y="162" text-anchor="middle" font-size="14" fill="#111111">towards</text>
+  <line x1="590.0" y1="187.0" x2="590.0" y2="293.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="490.0" y1="330.0" x2="460.0" y2="330.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="260.0" y1="330.0" x2="230.0" y2="330.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <text x="480" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">From a question the model cannot answer to a confident invention</text>
+</svg>

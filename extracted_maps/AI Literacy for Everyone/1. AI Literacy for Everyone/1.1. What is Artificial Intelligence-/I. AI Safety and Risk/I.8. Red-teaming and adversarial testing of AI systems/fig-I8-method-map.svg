@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Where red-teaming methods sit on expertise and scale</title>
+  <desc>A two-by-two chart. The horizontal axis runs from low to high depth of expert judgement; the vertical axis runs from few to many attempts. Automated generation sits high on attempts and low on depth, expert manual testing high on depth and low on attempts, quick developer checks in the lower left, and a combined programme in the upper right.</desc>
+  <text x="480" y="46" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">Where red-teaming methods sit on expertise and scale</text>
+  <rect x="160" y="110" width="360" height="165" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <rect x="520" y="110" width="360" height="165" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <rect x="160" y="275" width="360" height="165" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <rect x="520" y="275" width="360" height="165" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="340" y="146" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Automated generation</text>
+  <text x="340" y="176" text-anchor="middle" font-size="15" fill="#111111">Many cases run cheaply</text>
+  <text x="340" y="198" text-anchor="middle" font-size="15" fill="#111111">Finds what it can imagine</text>
+  <text x="700" y="146" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Combined programme</text>
+  <text x="700" y="176" text-anchor="middle" font-size="15" fill="#111111">Experts design the harms;</text>
+  <text x="700" y="198" text-anchor="middle" font-size="15" fill="#111111">automation runs them at scale</text>
+  <text x="340" y="311" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Quick developer checks</text>
+  <text x="340" y="341" text-anchor="middle" font-size="15" fill="#111111">Known prompts before release</text>
+  <text x="340" y="363" text-anchor="middle" font-size="15" fill="#111111">Misses unfamiliar attacks</text>
+  <text x="700" y="311" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Expert manual testing</text>
+  <text x="700" y="341" text-anchor="middle" font-size="15" fill="#111111">Subtle, domain-specific attacks</text>
+  <text x="700" y="363" text-anchor="middle" font-size="15" fill="#111111">Slow and costly to run</text>
+  <text x="340" y="468" text-anchor="middle" font-size="16" fill="#111111">Low depth of expert judgement</text>
+  <text x="700" y="468" text-anchor="middle" font-size="16" fill="#111111">High depth of expert judgement</text>
+  <text x="130" y="275" text-anchor="middle" font-size="16" fill="#111111" transform="rotate(-90 130 275)">Number of attempts</text>
+  <text x="112" y="130" text-anchor="end" font-size="14" fill="#111111">Many</text>
+  <text x="112" y="440" text-anchor="end" font-size="14" fill="#111111">Few</text>
+  <text x="480" y="504" text-anchor="middle" font-size="14" fill="#111111">Schematic placement of methods; not measured. Mature programmes combine methods across the upper half.</text>
+</svg>

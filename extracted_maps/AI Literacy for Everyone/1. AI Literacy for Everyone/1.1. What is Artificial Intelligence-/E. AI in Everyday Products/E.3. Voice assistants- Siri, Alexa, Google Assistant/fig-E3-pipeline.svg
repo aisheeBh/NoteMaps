@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The classic voice-assistant pipeline, from sound to spoken reply</title>
+  <desc>Six stages in order: wake-word detection on the device, speech recognition from sound to text, language understanding of intent and slots, dialogue management deciding the next step, fulfilment carrying out the action, and text-to-speech speaking the reply. When dialogue management needs more detail it asks a question through text-to-speech.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="46" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">The classic voice pipeline, from sound to spoken reply</text>
+
+  <rect x="20" y="110" width="200" height="74" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="120" y="142" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Sound in the room</text>
+  <text x="120" y="164" text-anchor="middle" font-size="14" fill="#000000">microphone input</text>
+
+  <rect x="260" y="110" width="200" height="74" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="360" y="142" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">1. Wake-word detection</text>
+  <text x="360" y="164" text-anchor="middle" font-size="14" fill="#000000">on the device</text>
+
+  <rect x="500" y="110" width="200" height="74" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="600" y="142" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">2. Speech recognition</text>
+  <text x="600" y="164" text-anchor="middle" font-size="14" fill="#000000">sound to text</text>
+
+  <rect x="740" y="110" width="200" height="74" rx="8" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="840" y="142" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">3. Understanding</text>
+  <text x="840" y="164" text-anchor="middle" font-size="14" fill="#FFFFFF">intent and slots</text>
+
+  <rect x="740" y="300" width="200" height="74" rx="8" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="840" y="332" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">4. Dialogue management</text>
+  <text x="840" y="354" text-anchor="middle" font-size="14" fill="#FFFFFF">what to do next</text>
+
+  <rect x="500" y="300" width="200" height="74" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="600" y="332" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">5. Fulfilment</text>
+  <text x="600" y="354" text-anchor="middle" font-size="14" fill="#000000">timer, music, answer</text>
+
+  <rect x="260" y="300" width="200" height="74" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="360" y="332" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">6. Text-to-speech</text>
+  <text x="360" y="354" text-anchor="middle" font-size="14" fill="#000000">spoken reply</text>
+
+  <line x1="220" y1="147" x2="260" y2="147" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="460" y1="147" x2="500" y2="147" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="700" y1="147" x2="740" y2="147" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="840" y1="184" x2="840" y2="300" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="740" y1="337" x2="700" y2="337" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="500" y1="337" x2="460" y2="337" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M840 374 V430 H360 V374" fill="none" stroke="#222222" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="600" y="454" text-anchor="middle" font-size="14" fill="#111111">When more detail is needed, the assistant asks a question aloud.</text>
+</svg>

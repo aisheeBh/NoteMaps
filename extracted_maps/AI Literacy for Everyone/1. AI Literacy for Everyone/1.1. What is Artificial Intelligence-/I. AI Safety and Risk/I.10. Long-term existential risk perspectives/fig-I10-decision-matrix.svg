@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Decision matrix for risks with uncertain probability and possibly extreme severity</title>
+  <desc>A two-by-two matrix. Columns are moderate and existential severity; rows are unlikely and likely. Unlikely and moderate: monitor and prepare. Unlikely and existential: cheap precautions, research and escalation triggers. Likely and moderate: act now with proven measures. Likely and existential: highest priority.</desc>
+  <text x="480" y="46" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">Deciding under uncertainty: probability and severity</text>
+  <text x="370" y="104" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Moderate severity</text>
+  <text x="710" y="104" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Existential severity</text>
+  <text x="120" y="205" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Unlikely</text>
+  <text x="120" y="375" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Likely</text>
+  <rect x="200" y="120" width="340" height="170" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="370" y="170" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Monitor and prepare</text>
+  <text x="370" y="196" text-anchor="middle" font-size="15" fill="#111111">Watch for signs of change;</text>
+  <text x="370" y="218" text-anchor="middle" font-size="15" fill="#111111">act if the evidence shifts</text>
+  <rect x="540" y="120" width="340" height="170" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="710" y="170" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Cheap precautions</text>
+  <text x="710" y="196" text-anchor="middle" font-size="15" fill="#111111">Fund research that reduces</text>
+  <text x="710" y="218" text-anchor="middle" font-size="15" fill="#111111">the uncertainty; set triggers</text>
+  <rect x="200" y="290" width="340" height="170" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="370" y="340" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Act now with proven measures</text>
+  <text x="370" y="366" text-anchor="middle" font-size="15" fill="#111111">Monitoring, incident reporting</text>
+  <text x="370" y="388" text-anchor="middle" font-size="15" fill="#111111">and review of outcomes</text>
+  <rect x="540" y="290" width="340" height="170" fill="#F6CACA" stroke="#8B0000" stroke-width="3" stroke-dasharray="3 3"/>
+  <text x="710" y="340" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Highest priority</text>
+  <text x="710" y="366" text-anchor="middle" font-size="15" fill="#111111">Accept substantial cost to</text>
+  <text x="710" y="388" text-anchor="middle" font-size="15" fill="#111111">reduce the risk, with review</text>
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#111111">Schematic decision matrix. Where a real risk sits depends on the evidence available.</text>
+</svg>

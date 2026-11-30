@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The path from raw data to a recognised pattern</title>
+  <desc>Raw input is turned into features either by hand-crafted rules chosen by experts or by learned features discovered from data; both feed a learned pattern linking features to outcomes, which is trained on many labelled examples and produces a decision.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="25.0" y="234.0" width="170" height="72" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="110" y="265.9" text-anchor="middle" font-size="14" font-weight="bold" fill="#000000">Raw input</text>
+  <text x="110" y="283.9" text-anchor="middle" font-size="14" fill="#000000">pixels, sound, transactions</text>
+  <rect x="260.0" y="134.0" width="200" height="72" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="360" y="165.9" text-anchor="middle" font-size="14" font-weight="bold" fill="#000000">Hand-crafted features</text>
+  <text x="360" y="183.9" text-anchor="middle" font-size="14" fill="#000000">chosen by experts</text>
+  <rect x="260.0" y="334.0" width="200" height="72" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="360" y="365.9" text-anchor="middle" font-size="14" font-weight="bold" fill="#000000">Learned features</text>
+  <text x="360" y="383.9" text-anchor="middle" font-size="14" fill="#000000">discovered from data</text>
+  <rect x="500.0" y="230.0" width="200" height="80" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="600" y="265.9" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">Learned pattern linking</text>
+  <text x="600" y="283.9" text-anchor="middle" font-size="14" fill="#FFFFFF">features to outcomes</text>
+  <rect x="770.0" y="230.0" width="170" height="80" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="855" y="265.9" text-anchor="middle" font-size="14" fill="#000000">Decision: category,</text>
+  <text x="855" y="283.9" text-anchor="middle" font-size="14" fill="#000000">score or probability</text>
+  <rect x="500.0" y="422.0" width="200" height="56" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="600" y="454.9" text-anchor="middle" font-size="14" fill="#000000">Many labelled examples</text>
+  <line x1="199.6" y1="234.1" x2="265.4" y2="207.9" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="199.6" y1="305.9" x2="265.4" y2="332.1" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="451.0" y1="207.9" x2="499.4" y2="228.1" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="451.0" y1="332.1" x2="499.4" y2="311.9" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="600.0" y1="417.0" x2="600.0" y2="315.0" stroke="#222222" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <text x="612" y="378" text-anchor="start" font-size="14" fill="#111111">trains</text>
+  <line x1="705.0" y1="270.0" x2="765.0" y2="270.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <text x="480" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">The path from raw data to a recognised pattern</text>
+</svg>

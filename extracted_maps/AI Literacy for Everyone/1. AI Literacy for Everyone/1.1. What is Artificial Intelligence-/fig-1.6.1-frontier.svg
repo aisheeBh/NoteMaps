@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#F6CACA"/><path d="M0 5H10" stroke="#8B0000" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The jagged technological frontier</title>
+  <desc>Two regions separated by an irregular boundary. Tasks that look equally hard to people fall on either side: inside the boundary AI performs reliably, outside it AI performance is unreliable. Each region has labelled example tasks.</desc>
+
+  <text x="40" y="60" font-size="20" font-weight="bold" fill="#111111">Tasks that look equally hard to people</text>
+
+  <rect x="40" y="90" width="440" height="390" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="60" y="126" font-size="18" font-weight="bold" fill="#111111">Inside the frontier</text>
+  <text x="60" y="150" font-size="14" fill="#111111">AI performs reliably: use it, with checks</text>
+
+  <rect x="480" y="90" width="440" height="390" fill="url(#lines)" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <rect x="552" y="108" width="330" height="56" fill="#FFFFFF"/>
+  <text x="566" y="132" font-size="18" font-weight="bold" fill="#111111">Outside the frontier</text>
+  <text x="566" y="154" font-size="14" fill="#111111">AI performs unreliably: keep judgement</text>
+
+  <polyline points="480,90 520,170 468,226 540,276 490,336 560,390 500,450 520,480" fill="none" stroke="#111111" stroke-width="3"/>
+
+  <circle cx="150" cy="230" r="8" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <rect x="162" y="214" width="190" height="30" fill="#FFFFFF" stroke="none"/>
+  <text x="166" y="235" font-size="14" fill="#111111">Draft product text</text>
+
+  <circle cx="250" cy="330" r="8" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <rect x="262" y="314" width="180" height="30" fill="#FFFFFF" stroke="none"/>
+  <text x="266" y="335" font-size="14" fill="#111111">Summarise interviews</text>
+
+  <circle cx="170" cy="420" r="8" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <rect x="182" y="404" width="160" height="30" fill="#FFFFFF" stroke="none"/>
+  <text x="186" y="425" font-size="14" fill="#111111">Routine code</text>
+
+  <circle cx="640" cy="230" r="8" fill="#FFFFFF" stroke="#8B0000" stroke-width="2.5"/>
+  <rect x="652" y="214" width="210" height="30" fill="#FFFFFF" stroke="none"/>
+  <text x="656" y="235" font-size="14" fill="#111111">Strategic recommendation</text>
+
+  <circle cx="770" cy="330" r="8" fill="#FFFFFF" stroke="#8B0000" stroke-width="2.5"/>
+  <rect x="782" y="314" width="150" height="30" fill="#FFFFFF" stroke="none"/>
+  <text x="786" y="335" font-size="14" fill="#111111">Novel risk call</text>
+
+  <circle cx="660" cy="430" r="8" fill="#FFFFFF" stroke="#8B0000" stroke-width="2.5"/>
+  <rect x="672" y="414" width="240" height="30" fill="#FFFFFF" stroke="none"/>
+  <text x="676" y="435" font-size="14" fill="#111111">Unfamiliar legal question</text>
+
+  <text x="40" y="516" font-size="14" fill="#111111">Schematic; the positions of the tasks are illustrative, not measured.</text>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>Screening a candidate feature before a model may use it</title>
+<desc>A candidate feature passes four checks in turn: known at prediction time, measured reliably, lawful and fair, and improving results on held-back data. Passing all four means the feature is used. Failing a check leads to a rejection, fix or review, labelled with its reason: leakage, unreliable measurement, illegitimate or proxy use, or added complexity without value.</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M0 0L10 5L0 10z" fill="#222222"/>
+</marker>
+</defs>
+<text x="480" y="80" text-anchor="middle" font-size="22" fill="#111111">Screening a candidate feature before use</text>
+
+<rect x="20" y="170" width="128" height="90" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+<text x="84" y="213" text-anchor="middle" font-size="14" fill="#FFFFFF">Candidate</text>
+<text x="84" y="233" text-anchor="middle" font-size="14" fill="#FFFFFF">feature</text>
+
+<rect x="178" y="170" width="128" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="242" y="201" text-anchor="middle" font-size="14" fill="#111111">Known at</text>
+<text x="242" y="219" text-anchor="middle" font-size="14" fill="#111111">prediction</text>
+<text x="242" y="239" text-anchor="middle" font-size="14" fill="#111111">time?</text>
+
+<rect x="336" y="170" width="128" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="400" y="210" text-anchor="middle" font-size="14" fill="#111111">Measured reliably</text>
+<text x="400" y="232" text-anchor="middle" font-size="14" fill="#111111">and consistently?</text>
+
+<rect x="494" y="170" width="128" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="558" y="210" text-anchor="middle" font-size="14" fill="#111111">Lawful and fair</text>
+<text x="558" y="232" text-anchor="middle" font-size="14" fill="#111111">for this decision?</text>
+
+<rect x="652" y="170" width="128" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="716" y="201" text-anchor="middle" font-size="14" fill="#111111">Improves results</text>
+<text x="716" y="219" text-anchor="middle" font-size="14" fill="#111111">on held-back</text>
+<text x="716" y="239" text-anchor="middle" font-size="14" fill="#111111">data?</text>
+
+<rect x="810" y="170" width="128" height="90" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="874" y="210" text-anchor="middle" font-size="14" fill="#111111">Use the</text>
+<text x="874" y="232" text-anchor="middle" font-size="14" fill="#111111">feature</text>
+
+<line x1="148" y1="215" x2="176" y2="215" stroke="#111111" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="306" y1="215" x2="334" y2="215" stroke="#111111" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="464" y1="215" x2="492" y2="215" stroke="#111111" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="622" y1="215" x2="650" y2="215" stroke="#111111" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="780" y1="215" x2="808" y2="215" stroke="#111111" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="321" y="205" text-anchor="middle" font-size="14" fill="#111111">yes</text>
+<text x="479" y="205" text-anchor="middle" font-size="14" fill="#111111">yes</text>
+<text x="637" y="205" text-anchor="middle" font-size="14" fill="#111111">yes</text>
+<text x="795" y="205" text-anchor="middle" font-size="14" fill="#111111">yes</text>
+
+<rect x="178" y="350" width="128" height="90" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="242" y="381" text-anchor="middle" font-size="14" fill="#111111">Reject:</text>
+<text x="242" y="401" text-anchor="middle" font-size="14" fill="#111111">leakage</text>
+
+<rect x="336" y="350" width="128" height="90" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="400" y="388" text-anchor="middle" font-size="14" fill="#111111">Fix or reject:</text>
+<text x="400" y="410" text-anchor="middle" font-size="14" fill="#111111">unreliable</text>
+
+<rect x="494" y="350" width="128" height="90" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="558" y="381" text-anchor="middle" font-size="14" fill="#111111">Reject or review:</text>
+<text x="558" y="401" text-anchor="middle" font-size="14" fill="#111111">illegitimate</text>
+<text x="558" y="421" text-anchor="middle" font-size="14" fill="#111111">or proxy</text>
+
+<rect x="652" y="350" width="128" height="90" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="716" y="381" text-anchor="middle" font-size="14" fill="#111111">Drop: adds</text>
+<text x="716" y="401" text-anchor="middle" font-size="14" fill="#111111">complexity,</text>
+<text x="716" y="421" text-anchor="middle" font-size="14" fill="#111111">not value</text>
+
+<line x1="242" y1="260" x2="242" y2="348" stroke="#111111" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="400" y1="260" x2="400" y2="348" stroke="#111111" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="558" y1="260" x2="558" y2="348" stroke="#111111" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="716" y1="260" x2="716" y2="348" stroke="#111111" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="250" y="312" font-size="14" fill="#111111">no</text>
+<text x="408" y="312" font-size="14" fill="#111111">no</text>
+<text x="566" y="312" font-size="14" fill="#111111">no</text>
+<text x="724" y="312" font-size="14" fill="#111111">no</text>
+</svg>

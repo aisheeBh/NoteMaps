@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>How AI lowers the cost of tailored deception</title>
+  <desc>A chain of five steps: an attacker picks a target, public details are gathered, a model writes a tailored message, the message is sent to many people, and some recipients are deceived. The third step, where generation happens, is drawn with an accent dashed border and labelled as the AI step. Below, a comparison contrasts skilled effort for each message before generation with a fraction of a cent per message with generation. Schematic.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">How AI lowers the cost of tailored deception</text>
+
+  <rect x="30" y="150" width="160" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="110" y="184" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Attacker picks</text>
+  <text x="110" y="206" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">a target</text>
+
+  <rect x="215" y="150" width="160" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="295" y="184" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Public details</text>
+  <text x="295" y="206" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">gathered</text>
+
+  <rect x="400" y="150" width="160" height="90" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="480" y="184" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Model writes a</text>
+  <text x="480" y="206" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">tailored message</text>
+
+  <rect x="585" y="150" width="160" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="665" y="184" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Message sent</text>
+  <text x="665" y="206" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">to many people</text>
+
+  <rect x="770" y="150" width="160" height="90" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="850" y="184" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Some recipients</text>
+  <text x="850" y="206" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">are deceived</text>
+
+  <line x1="191" y1="195" x2="213" y2="195" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="376" y1="195" x2="398" y2="195" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="561" y1="195" x2="583" y2="195" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="746" y1="195" x2="768" y2="195" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <text x="480" y="134" text-anchor="middle" font-size="14" font-weight="bold" fill="#7A5200">AI step</text>
+
+  <rect x="30" y="320" width="430" height="80" rx="6" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="245" y="352" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Before generation</text>
+  <text x="245" y="378" text-anchor="middle" font-size="14" fill="#111111">skilled effort for each message</text>
+
+  <rect x="500" y="320" width="430" height="80" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="715" y="352" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">With generation</text>
+  <text x="715" y="378" text-anchor="middle" font-size="14" fill="#111111">a fraction of a cent per message</text>
+
+  <text x="480" y="442" text-anchor="middle" font-size="15" fill="#111111">Defences that rely on tailored deception being rare weaken as generation becomes cheap.</text>
+
+  <text x="480" y="500" text-anchor="middle" font-size="13" fill="#333333">Schematic: the steps are simplified, and the cost comparison reflects the reported figures for one study.</text>
+</svg>

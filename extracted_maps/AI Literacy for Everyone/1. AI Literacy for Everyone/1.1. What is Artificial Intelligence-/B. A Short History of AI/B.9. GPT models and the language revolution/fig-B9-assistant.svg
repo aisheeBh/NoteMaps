@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>From raw text to a helpful assistant</title>
+  <desc>Top row: a huge text collection, pre-training to predict the next token, and a base model that is fluent but unfocused. The base model is instruction-tuned on example answers, then reinforcement learning, guided by a reward model trained on human rankings, produces an assistant model.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">From raw text to a helpful assistant</text>
+  <rect x="45" y="100" width="240" height="80" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="165.0" y="135.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Huge text collection</text>
+  <text x="165.0" y="155.2" text-anchor="middle" font-size="15" fill="#111111">web, books, code</text>
+  <rect x="360" y="100" width="240" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480.0" y="135.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Pre-training:</text>
+  <text x="480.0" y="155.2" text-anchor="middle" font-size="15" fill="#111111">predict the next token</text>
+  <rect x="675" y="100" width="240" height="80" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="795.0" y="135.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Base model:</text>
+  <text x="795.0" y="155.2" text-anchor="middle" font-size="15" fill="#111111">fluent but unfocused</text>
+  <path d="M285 140 L360 140" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M600 140 L675 140" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M795 180 L795 240" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="675" y="240" width="240" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="795.0" y="275.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Instruction tuning:</text>
+  <text x="795.0" y="295.2" text-anchor="middle" font-size="15" fill="#111111">learn from example answers</text>
+  <path d="M675 280 L600 280" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="360" y="240" width="240" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480.0" y="275.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Reinforcement learning:</text>
+  <text x="480.0" y="295.2" text-anchor="middle" font-size="15" fill="#111111">towards preferred answers</text>
+  <path d="M360 280 L285 280" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="45" y="240" width="240" height="80" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="165.0" y="275.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Assistant model</text>
+  <text x="165.0" y="295.2" text-anchor="middle" font-size="15" fill="#111111">such as ChatGPT</text>
+  <rect x="45" y="380" width="240" height="80" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="165.0" y="415.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Human rankings</text>
+  <text x="165.0" y="435.2" text-anchor="middle" font-size="15" fill="#111111">of model answers</text>
+  <rect x="360" y="380" width="240" height="80" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="480.0" y="415.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Reward model</text>
+  <text x="480.0" y="435.2" text-anchor="middle" font-size="15" fill="#111111">predicts preferences</text>
+  <path d="M285 420 L360 420" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M480 380 L480 322" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+</svg>

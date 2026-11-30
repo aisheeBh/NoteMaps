@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Main international milestones in AI governance, 2019 to 2026</title>
+  <desc>A horizontal timeline with eight milestones alternating above and below the line: OECD principles (2019), NIST framework (January 2023), Bletchley Declaration (November 2023), EU AI Act entry into force (August 2024), International AI Safety Report (January 2025), UK institute renamed (February 2025), US institute renamed (June 2025), and the UN panel's preliminary report (July 2026).</desc>
+  <text x="480" y="46" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">Main international milestones in AI governance</text>
+  <line x1="60" y1="290" x2="900" y2="290" stroke="#222222" stroke-width="3"/>
+  <circle cx="120" cy="290" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="225" cy="290" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="330" cy="290" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="435" cy="290" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="540" cy="290" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="645" cy="290" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="750" cy="290" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="840" cy="290" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <line x1="120" y1="240" x2="120" y2="280" stroke="#222222" stroke-width="1.5"/>
+  <text x="120" y="168" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">2019</text>
+  <text x="120" y="190" text-anchor="middle" font-size="15" fill="#111111">OECD AI Principles</text>
+  <text x="120" y="210" text-anchor="middle" font-size="15" fill="#111111">adopted</text>
+  <line x1="225" y1="300" x2="225" y2="340" stroke="#222222" stroke-width="1.5"/>
+  <text x="225" y="362" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">January 2023</text>
+  <text x="225" y="384" text-anchor="middle" font-size="15" fill="#111111">NIST AI Risk Management</text>
+  <text x="225" y="404" text-anchor="middle" font-size="15" fill="#111111">Framework 1.0</text>
+  <line x1="330" y1="240" x2="330" y2="280" stroke="#222222" stroke-width="1.5"/>
+  <text x="330" y="168" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">November 2023</text>
+  <text x="330" y="190" text-anchor="middle" font-size="15" fill="#111111">Bletchley Declaration</text>
+  <text x="330" y="210" text-anchor="middle" font-size="15" fill="#111111">28 countries and EU</text>
+  <line x1="435" y1="300" x2="435" y2="340" stroke="#222222" stroke-width="1.5"/>
+  <text x="435" y="362" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">August 2024</text>
+  <text x="435" y="384" text-anchor="middle" font-size="15" fill="#111111">EU AI Act enters</text>
+  <text x="435" y="404" text-anchor="middle" font-size="15" fill="#111111">into force</text>
+  <line x1="540" y1="240" x2="540" y2="280" stroke="#222222" stroke-width="1.5"/>
+  <text x="540" y="168" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">January 2025</text>
+  <text x="540" y="190" text-anchor="middle" font-size="15" fill="#111111">International AI Safety</text>
+  <text x="540" y="210" text-anchor="middle" font-size="15" fill="#111111">Report published</text>
+  <line x1="645" y1="300" x2="645" y2="340" stroke="#222222" stroke-width="1.5"/>
+  <text x="645" y="362" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">February 2025</text>
+  <text x="645" y="384" text-anchor="middle" font-size="15" fill="#111111">UK institute renamed</text>
+  <text x="645" y="404" text-anchor="middle" font-size="15" fill="#111111">AI Security Institute</text>
+  <line x1="750" y1="240" x2="750" y2="280" stroke="#222222" stroke-width="1.5"/>
+  <text x="750" y="168" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">June 2025</text>
+  <text x="750" y="190" text-anchor="middle" font-size="15" fill="#111111">US institute renamed</text>
+  <text x="750" y="210" text-anchor="middle" font-size="15" fill="#111111">Center for AI Standards</text>
+  <line x1="840" y1="300" x2="840" y2="340" stroke="#222222" stroke-width="1.5"/>
+  <text x="840" y="362" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">July 2026</text>
+  <text x="840" y="384" text-anchor="middle" font-size="15" fill="#111111">UN panel releases</text>
+  <text x="840" y="404" text-anchor="middle" font-size="15" fill="#111111">preliminary report</text>
+  <text x="480" y="480" text-anchor="middle" font-size="14" fill="#111111">Milestones are spaced evenly and are not drawn to scale. Dates are of publication, entry into force or announcement.</text>
+</svg>

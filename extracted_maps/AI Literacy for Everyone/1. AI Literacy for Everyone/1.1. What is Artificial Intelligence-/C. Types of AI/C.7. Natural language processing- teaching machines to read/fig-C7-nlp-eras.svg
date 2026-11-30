@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Four eras of natural language processing</title>
+  <desc>Four successive eras from rule-based systems in the 1950s to 1980s, through statistical methods and neural networks, to large language models from 2020 onwards.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Four eras of natural language processing</text>
+  <rect x="25" y="170" width="190" height="170" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="120.0" y="233.7" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">RULES</text>
+  <text x="120.0" y="252.1" text-anchor="middle" font-size="14" fill="#111111">1950s to 1980s</text>
+  <text x="120.0" y="270.3" text-anchor="middle" font-size="14" fill="#111111">grammars, dictionaries,</text>
+  <text x="120.0" y="288.5" text-anchor="middle" font-size="14" fill="#111111">ELIZA, SHRDLU</text>
+  <rect x="265" y="170" width="190" height="170" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="360.0" y="233.7" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">STATISTICS</text>
+  <text x="360.0" y="252.1" text-anchor="middle" font-size="14" fill="#111111">late 1980s to 2000s</text>
+  <text x="360.0" y="270.3" text-anchor="middle" font-size="14" fill="#111111">probabilities from</text>
+  <text x="360.0" y="288.5" text-anchor="middle" font-size="14" fill="#111111">large text collections</text>
+  <rect x="505" y="170" width="190" height="170" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="600.0" y="233.7" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">NEURAL</text>
+  <text x="600.0" y="252.1" text-anchor="middle" font-size="14" fill="#FFFFFF">2013 to 2019</text>
+  <text x="600.0" y="270.3" text-anchor="middle" font-size="14" fill="#FFFFFF">embeddings, seq2seq,</text>
+  <text x="600.0" y="288.5" text-anchor="middle" font-size="14" fill="#FFFFFF">BERT</text>
+  <rect x="745" y="170" width="190" height="170" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="840.0" y="233.1" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">LARGE LANGUAGE</text>
+  <text x="840.0" y="252.6" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">MODELS</text>
+  <text x="840.0" y="271.0" text-anchor="middle" font-size="14" fill="#111111">2020 onwards</text>
+  <text x="840.0" y="289.2" text-anchor="middle" font-size="14" fill="#111111">one model, many tasks</text>
+  <path d="M 215.0 255.0 L 265.0 255.0" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M 455.0 255.0 L 505.0 255.0" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M 695.0 255.0 L 745.0 255.0" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="240" y="378.0" text-anchor="middle" font-size="14" fill="#111111">real language</text>
+  <text x="240" y="396.2" text-anchor="middle" font-size="14" fill="#111111">defeats rules</text>
+  <text x="480" y="378.0" text-anchor="middle" font-size="14" fill="#111111">learned representations</text>
+  <text x="480" y="396.2" text-anchor="middle" font-size="14" fill="#111111">beat counted ones</text>
+  <text x="720" y="378.0" text-anchor="middle" font-size="14" fill="#111111">scale and</text>
+  <text x="720" y="396.2" text-anchor="middle" font-size="14" fill="#111111">pretraining</text>
+</svg>

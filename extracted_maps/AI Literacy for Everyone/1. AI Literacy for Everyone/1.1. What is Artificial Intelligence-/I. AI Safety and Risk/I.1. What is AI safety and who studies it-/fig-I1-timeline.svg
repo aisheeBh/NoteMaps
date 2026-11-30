@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Milestones in the institutional development of AI safety</title>
+  <desc>A horizontal timeline from 2016 to November 2025 with seven selected events, placed alternately above and below the line: Concrete Problems in AI Safety (2016), the NIST AI Risk Management Framework 1.0 (January 2023), a Center for AI Safety statement (May 2023), the Bletchley Declaration and the UK AI Safety Institute (November 2023), the EU AI Act entering into force (August 2024), the International AI Safety Report at the Paris summit (February 2025), and the Second Key Update (November 2025). Selected events only; not a complete record.</desc>
+  <text x="480" y="38" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Milestones in AI safety, 2016 to 2025</text>
+
+  <line x1="50" y1="280" x2="910" y2="280" stroke="#000000" stroke-width="3"/>
+
+  <line x1="100" y1="210" x2="100" y2="271" stroke="#222222" stroke-width="2"/>
+  <circle cx="100" cy="280" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <rect x="20" y="112" width="160" height="98" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="100" y="134" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">2016</text>
+  <text x="100" y="155" text-anchor="middle" font-size="14" fill="#111111">Concrete Problems</text>
+  <text x="100" y="174" text-anchor="middle" font-size="14" fill="#111111">in AI Safety lists</text>
+  <text x="100" y="193" text-anchor="middle" font-size="14" fill="#111111">core research problems</text>
+
+  <line x1="227" y1="289" x2="227" y2="345" stroke="#222222" stroke-width="2"/>
+  <circle cx="227" cy="280" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <rect x="147" y="345" width="160" height="98" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="227" y="367" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">January 2023</text>
+  <text x="227" y="388" text-anchor="middle" font-size="14" fill="#111111">NIST AI Risk</text>
+  <text x="227" y="407" text-anchor="middle" font-size="14" fill="#111111">Management Framework</text>
+  <text x="227" y="426" text-anchor="middle" font-size="14" fill="#111111">1.0, voluntary</text>
+
+  <line x1="353" y1="210" x2="353" y2="271" stroke="#222222" stroke-width="2"/>
+  <circle cx="353" cy="280" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <rect x="273" y="112" width="160" height="98" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="353" y="134" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">May 2023</text>
+  <text x="353" y="155" text-anchor="middle" font-size="14" fill="#111111">Center for AI Safety</text>
+  <text x="353" y="174" text-anchor="middle" font-size="14" fill="#111111">statement signed by</text>
+  <text x="353" y="193" text-anchor="middle" font-size="14" fill="#111111">hundreds of leaders</text>
+
+  <line x1="480" y1="289" x2="480" y2="345" stroke="#222222" stroke-width="2"/>
+  <circle cx="480" cy="280" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <rect x="400" y="345" width="160" height="98" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="367" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">November 2023</text>
+  <text x="480" y="388" text-anchor="middle" font-size="14" fill="#111111">Bletchley Declaration;</text>
+  <text x="480" y="407" text-anchor="middle" font-size="14" fill="#111111">UK AI Safety Institute</text>
+  <text x="480" y="426" text-anchor="middle" font-size="14" fill="#111111">established</text>
+
+  <line x1="607" y1="210" x2="607" y2="271" stroke="#222222" stroke-width="2"/>
+  <circle cx="607" cy="280" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <rect x="527" y="112" width="160" height="98" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="607" y="134" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">August 2024</text>
+  <text x="607" y="155" text-anchor="middle" font-size="14" fill="#111111">EU AI Act enters</text>
+  <text x="607" y="174" text-anchor="middle" font-size="14" fill="#111111">into force</text>
+
+  <line x1="733" y1="289" x2="733" y2="345" stroke="#222222" stroke-width="2"/>
+  <circle cx="733" cy="280" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <rect x="653" y="345" width="160" height="98" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="733" y="367" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">February 2025</text>
+  <text x="733" y="388" text-anchor="middle" font-size="14" fill="#111111">International AI</text>
+  <text x="733" y="407" text-anchor="middle" font-size="14" fill="#111111">Safety Report</text>
+  <text x="733" y="426" text-anchor="middle" font-size="14" fill="#111111">presented in Paris</text>
+
+  <line x1="860" y1="210" x2="860" y2="271" stroke="#222222" stroke-width="2"/>
+  <circle cx="860" cy="280" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <rect x="780" y="112" width="160" height="98" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="860" y="134" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">November 2025</text>
+  <text x="860" y="155" text-anchor="middle" font-size="14" fill="#111111">Second Key Update</text>
+  <text x="860" y="174" text-anchor="middle" font-size="14" fill="#111111">to the International</text>
+  <text x="860" y="193" text-anchor="middle" font-size="14" fill="#111111">Report</text>
+
+  <text x="480" y="500" text-anchor="middle" font-size="13" fill="#333333">Selected events only; dates are those of publication, signature or entry into force.</text>
+</svg>

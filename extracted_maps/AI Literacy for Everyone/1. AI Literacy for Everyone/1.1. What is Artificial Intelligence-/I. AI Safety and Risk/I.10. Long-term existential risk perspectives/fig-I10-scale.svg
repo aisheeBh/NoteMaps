@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>A scale from individual harms to existential risk</title>
+  <desc>Three zones from left to right: individual and local harms, catastrophic harms from which society can recover, and existential outcomes that permanently remove humanity's potential. An arrow above shows that harms grow larger and less reversible from left to right.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="46" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">A scale from individual harms to existential risk</text>
+  <line x1="60" y1="108" x2="900" y2="108" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="480" y="98" text-anchor="middle" font-size="16" fill="#111111">Harm grows larger and less reversible</text>
+  <rect x="50" y="130" width="280" height="250" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="190" y="166" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Individual and local</text>
+  <text x="190" y="200" text-anchor="middle" font-size="15" fill="#111111">A wrongful rejection of a</text>
+  <text x="190" y="220" text-anchor="middle" font-size="15" fill="#111111">job applicant; a failed</text>
+  <text x="190" y="240" text-anchor="middle" font-size="15" fill="#111111">service for one town</text>
+  <text x="190" y="290" text-anchor="middle" font-size="15" fill="#111111">Recoverable by the</text>
+  <text x="190" y="310" text-anchor="middle" font-size="15" fill="#111111">person and institution</text>
+  <text x="190" y="330" text-anchor="middle" font-size="15" fill="#111111">involved</text>
+  <rect x="340" y="130" width="280" height="250" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="166" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Catastrophic</text>
+  <text x="480" y="200" text-anchor="middle" font-size="15" fill="#111111">Large loss of life or</text>
+  <text x="480" y="220" text-anchor="middle" font-size="15" fill="#111111">infrastructure across a</text>
+  <text x="480" y="240" text-anchor="middle" font-size="15" fill="#111111">country or region</text>
+  <text x="480" y="290" text-anchor="middle" font-size="15" fill="#111111">Serious, but society can</text>
+  <text x="480" y="310" text-anchor="middle" font-size="15" fill="#111111">still rebuild and correct</text>
+  <text x="480" y="330" text-anchor="middle" font-size="15" fill="#111111">course</text>
+  <rect x="630" y="130" width="280" height="250" rx="8" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="770" y="166" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Existential</text>
+  <text x="770" y="200" text-anchor="middle" font-size="15" fill="#111111">Extinction, or a permanent</text>
+  <text x="770" y="220" text-anchor="middle" font-size="15" fill="#111111">loss of humanity's ability</text>
+  <text x="770" y="240" text-anchor="middle" font-size="15" fill="#111111">to shape its future</text>
+  <text x="770" y="290" text-anchor="middle" font-size="15" fill="#111111">No second attempt is</text>
+  <text x="770" y="310" text-anchor="middle" font-size="15" fill="#111111">possible once the outcome</text>
+  <text x="770" y="330" text-anchor="middle" font-size="15" fill="#111111">is locked in</text>
+  <text x="480" y="440" text-anchor="middle" font-size="16" fill="#111111">Recoverability is the dividing line between the middle and right zones.</text>
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#111111">Schematic. Zones are conceptual and do not show measured probabilities or sizes of harm.</text>
+</svg>

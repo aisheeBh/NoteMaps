@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Ten warning conditions grouped by the weakness behind each</title>
+  <desc>Five groups lead from the question of when not to rely without something more: the cost of error is high, the output cannot be checked, the system is outside its competence, human qualities are required, or someone may be manipulating it. Each group lists the numbered warning conditions it covers, one to ten.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Ten warning conditions, grouped by their weakness</text>
+
+  <rect x="30" y="226" width="210" height="100" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="135" y="262" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">Do not rely without</text>
+  <text x="135" y="282" text-anchor="middle" font-size="15" fill="#FFFFFF">something more when:</text>
+
+  <rect x="310" y="81" width="230" height="50" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="425" y="111" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Cost of error is high</text>
+
+  <rect x="310" y="155" width="230" height="50" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="425" y="185" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Output cannot be checked</text>
+
+  <rect x="310" y="259" width="230" height="50" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="425" y="289" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Outside its competence</text>
+
+  <rect x="310" y="358" width="230" height="50" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="425" y="388" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Human qualities required</text>
+
+  <rect x="310" y="422" width="230" height="50" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="425" y="452" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Someone may manipulate it</text>
+
+  <rect x="600" y="76" width="330" height="60" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="615" y="101" font-size="14" fill="#111111">1. High stakes, hard to undo</text>
+  <text x="615" y="121" font-size="14" fill="#111111">9. Sensitive data, or output shared</text>
+
+  <rect x="600" y="150" width="330" height="60" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="615" y="175" font-size="14" fill="#111111">2. No way to check the output</text>
+  <text x="615" y="195" font-size="14" fill="#111111">3. You lack the expertise to judge it</text>
+
+  <rect x="600" y="224" width="330" height="120" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="615" y="259" font-size="14" fill="#111111">4. Precise, rare or recent facts</text>
+  <text x="615" y="279" font-size="14" fill="#111111">5. Novel or unusual situation</text>
+  <text x="615" y="299" font-size="14" fill="#111111">6. Common sense or context needed</text>
+  <text x="615" y="319" font-size="14" fill="#111111">10. Unknown fit for your group or setting</text>
+
+  <rect x="600" y="358" width="330" height="50" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="615" y="388" font-size="14" fill="#111111">7. Human presence, empathy or accountability</text>
+
+  <rect x="600" y="422" width="330" height="50" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="615" y="452" font-size="14" fill="#111111">8. Untrusted content or adversarial setting</text>
+
+  <g stroke="#222222" stroke-width="2.5" fill="none" marker-end="url(#arrow)">
+    <path d="M240 276 L310 106"/>
+    <path d="M240 276 L310 180"/>
+    <path d="M240 276 L310 284"/>
+    <path d="M240 276 L310 383"/>
+    <path d="M240 276 L310 447"/>
+    <path d="M540 106 H600"/>
+    <path d="M540 180 H600"/>
+    <path d="M540 284 H600"/>
+    <path d="M540 383 H600"/>
+    <path d="M540 447 H600"/>
+  </g>
+</svg>

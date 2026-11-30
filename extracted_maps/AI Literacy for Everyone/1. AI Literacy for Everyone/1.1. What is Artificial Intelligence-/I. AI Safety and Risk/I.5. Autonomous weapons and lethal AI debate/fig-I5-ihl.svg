@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Three IHL principles</title>
+  <desc>Three columns, one for distinction, proportionality and precaution. Each shows the question an attack must answer and why a machine may struggle with it.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="45" font-size="22" font-weight="bold" text-anchor="middle" fill="#111111">Three IHL principles and the judgement each requires</text>
+  <rect x="40" y="90" width="280" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="180.0" y="126.7" font-size="19" font-weight="bold" text-anchor="middle" fill="#111111">Distinction</text>
+  <rect x="40" y="170" width="280" height="140" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="180.0" y="212.2" font-size="15" text-anchor="middle" fill="#111111">Is the target a combatant</text>
+  <text x="180.0" y="234.2" font-size="15" text-anchor="middle" fill="#111111">or military objective, and</text>
+  <text x="180.0" y="256.2" font-size="15" text-anchor="middle" fill="#111111">not a civilian or civilian</text>
+  <text x="180.0" y="278.2" font-size="15" text-anchor="middle" fill="#111111">object?</text>
+  <rect x="40" y="340" width="280" height="115" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="180.0" y="380.8" font-size="15" text-anchor="middle" fill="#111111">Context such as surrender,</text>
+  <text x="180.0" y="402.8" font-size="15" text-anchor="middle" fill="#111111">injury or civilian status can</text>
+  <text x="180.0" y="424.8" font-size="15" text-anchor="middle" fill="#111111">change within seconds.</text>
+  <rect x="340" y="90" width="280" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480.0" y="126.7" font-size="19" font-weight="bold" text-anchor="middle" fill="#111111">Proportionality</text>
+  <rect x="340" y="170" width="280" height="140" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480.0" y="212.2" font-size="15" text-anchor="middle" fill="#111111">Is the expected harm to</text>
+  <text x="480.0" y="234.2" font-size="15" text-anchor="middle" fill="#111111">civilians excessive compared</text>
+  <text x="480.0" y="256.2" font-size="15" text-anchor="middle" fill="#111111">with the concrete and direct</text>
+  <text x="480.0" y="278.2" font-size="15" text-anchor="middle" fill="#111111">military advantage?</text>
+  <rect x="340" y="340" width="280" height="115" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="480.0" y="380.8" font-size="15" text-anchor="middle" fill="#111111">A value judgement that is</text>
+  <text x="480.0" y="402.8" font-size="15" text-anchor="middle" fill="#111111">hard to reduce to measurable</text>
+  <text x="480.0" y="424.8" font-size="15" text-anchor="middle" fill="#111111">inputs and weighed in context.</text>
+  <rect x="640" y="90" width="280" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="780.0" y="126.7" font-size="19" font-weight="bold" text-anchor="middle" fill="#111111">Precaution</text>
+  <rect x="640" y="170" width="280" height="140" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="780.0" y="212.2" font-size="15" text-anchor="middle" fill="#111111">Has the target been verified,</text>
+  <text x="780.0" y="234.2" font-size="15" text-anchor="middle" fill="#111111">the least harmful means chosen</text>
+  <text x="780.0" y="256.2" font-size="15" text-anchor="middle" fill="#111111">and the attack halted if it</text>
+  <text x="780.0" y="278.2" font-size="15" text-anchor="middle" fill="#111111">proves to be wrong?</text>
+  <rect x="640" y="340" width="280" height="115" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="780.0" y="369.8" font-size="15" text-anchor="middle" fill="#111111">Verification depends on</text>
+  <text x="780.0" y="391.8" font-size="15" text-anchor="middle" fill="#111111">information the system may</text>
+  <text x="780.0" y="413.8" font-size="15" text-anchor="middle" fill="#111111">not have, and on changes</text>
+  <text x="780.0" y="435.8" font-size="15" text-anchor="middle" fill="#111111">made late in an attack.</text>
+  <text x="480" y="500" font-size="13" text-anchor="middle" fill="#333333">Schematic summary of the principles; not a legal test.</text>
+</svg>
