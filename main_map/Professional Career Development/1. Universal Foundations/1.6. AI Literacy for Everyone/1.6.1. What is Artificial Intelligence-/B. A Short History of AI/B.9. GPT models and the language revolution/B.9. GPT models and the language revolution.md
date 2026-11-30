@@ -41,35 +41,7 @@ For most of AI's history, language was the problem that would not yield. Program
 
 **Figure 1.** The lineage of language models.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    S["Shannon: English as<br/>a statistical process, 1948"]
-    N["n-gram models<br/>speech and translation"]
-    B["Neural language model<br/>Bengio and colleagues, 2003"]
-    W["Word embeddings<br/>word2vec, 2013"]
-    Q["Sequence-to-sequence<br/>and attention, 2014"]
-    T["Transformer<br/>2017"]
-    G["GPT series<br/>from 2018"]
-    E["BERT and other<br/>encoder models, 2018"]
-    C["Chat assistants<br/>from 2022"]
-
-    S --> N --> B --> W --> Q ==> T
-    T ==> G
-    T --> E
-    G ==> C
-
-    class T core
-    class G key
-    class E key
-    class S,N,B,W,Q detail
-    class C good
-```
+![Figure 1. The lineage of language models.](fig-B9-lineage.svg)
 
 ---
 
@@ -187,34 +159,7 @@ flowchart TD
 
 **Figure 3.** From raw text to a helpful assistant.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    D["Huge text collection<br/>web, books, code"]
-    P["Pre-training:<br/>predict the next token"]
-    B["Base model:<br/>fluent but unfocused"]
-    I["Instruction tuning:<br/>learn from example answers"]
-    H["Human rankings<br/>of model answers"]
-    R["Reward model"]
-    L["Reinforcement learning<br/>towards preferred answers"]
-    A["Assistant model<br/>such as ChatGPT"]
-
-    D ==> P ==> B ==> I ==> L ==> A
-    H --> R
-    R -.-> L
-
-    class D detail
-    class P,I,L key
-    class B detail
-    class H,R accent
-    class A good
-```
+![Figure 3. From raw text to a helpful assistant.](fig-B9-assistant.svg)
 
 ### Case study: The launch of ChatGPT (30 November 2022)
 
@@ -253,24 +198,7 @@ flowchart TD
 
 **Figure 4.** The GPT story, 2017–2025.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111','cScale0':'#BCD5EE','cScale1':'#FFE6A8','cScale2':'#D3ECD3','cScale3':'#F2F2F2','cScaleLabel0':'#000000','cScaleLabel1':'#000000','cScaleLabel2':'#000000','cScaleLabel3':'#000000'}}}%%
-timeline
-    title From a research paper to a mass technology
-    2017-2018 : Transformer architecture
-              : GPT-1 shows pre-training works
-              : BERT from Google
-    2019-2020 : GPT-2 and the staged-release debate
-              : Scaling laws
-              : GPT-3 and in-context learning
-    2021-2022 : Codex powers code assistants
-              : InstructGPT and RLHF
-              : ChatGPT launched
-    2023-2025 : GPT-4 accepts images
-              : GPT-4o speaks and listens
-              : Reasoning models
-              : GPT-5
-```
+![Figure 4. The GPT story, 2017–2025.](fig-B9-timeline.svg)
 
 ---
 
