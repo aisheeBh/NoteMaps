@@ -42,7 +42,7 @@ The workshop did not appear from nothing. Between 1943 and 1955 several lines of
   - A general-purpose machine invited the question of whether "general-purpose thinking" could be programmed.
 - **Early game programs**
   - Christopher Strachey wrote a draughts (checkers) program for the Ferranti Mark 1 in the early 1950s.
-  - Arthur Samuel at IBM began a checkers program that improved by playing.
+  - Arthur Samuel at IBM began a checkers program that improved by playing — work he described in 1959 as "machine learning".
 - **Learning machines**
   - At a 1955 computer conference in Los Angeles, a session on "learning machines" included papers by Oliver Selfridge on pattern recognition and by Allen Newell on chess.
 
