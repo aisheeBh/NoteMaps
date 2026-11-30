@@ -146,8 +146,8 @@ A doctor in the 1970s types into a terminal: the patient has a fever, a stiff ne
 - **Developer:** John McDermott at Carnegie Mellon University, for Digital Equipment Corporation (DEC).
 - **Task:** configure orders for VAX computers — choosing and arranging the cabinets, cables, boards and components a customer's order needed.
 - **Why it was needed:** orders were highly varied; human configurers made frequent errors, leading to delays and costly field fixes.
-- **Growth:** from several hundred rules at launch to many thousands by the late 1980s.
-- **Results:** DEC reported very large savings — figures of around $25 million a year were widely quoted in the mid-1980s — and far higher configuration accuracy.
+- **Growth:** the rule base grew to many thousands of rules by the late 1980s (sources give counts from about 2,500 to over 10,000, depending on date).
+- **Results:** DEC's savings were reported as "tens of millions of dollars each year" in secondary accounts.
 - **Costs:** a dedicated team was needed simply to maintain the rules as products changed.
 - **Conclusion:** expert systems could pay for themselves in narrow, well-defined, high-volume tasks — and they needed continuous upkeep.
 
