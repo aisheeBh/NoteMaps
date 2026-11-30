@@ -24,8 +24,9 @@
   <text x="660.0" y="147.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Word embeddings</text>
   <text x="660.0" y="167.2" text-anchor="middle" font-size="15" fill="#111111">word2vec, 2013</text>
   <rect x="765" y="110" width="150" height="84" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
-  <text x="840.0" y="147.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Sequence-to-sequence</text>
-  <text x="840.0" y="167.2" text-anchor="middle" font-size="15" fill="#111111">and attention, 2014</text>
+  <text x="840.0" y="137.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Sequence-to-</text>
+  <text x="840.0" y="157.2" text-anchor="middle" font-size="15" fill="#111111">sequence and</text>
+  <text x="840.0" y="177.2" text-anchor="middle" font-size="15" fill="#111111">attention, 2014</text>
   <path d="M195 152 L225 152" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
   <path d="M375 152 L405 152" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
   <path d="M555 152 L585 152" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
