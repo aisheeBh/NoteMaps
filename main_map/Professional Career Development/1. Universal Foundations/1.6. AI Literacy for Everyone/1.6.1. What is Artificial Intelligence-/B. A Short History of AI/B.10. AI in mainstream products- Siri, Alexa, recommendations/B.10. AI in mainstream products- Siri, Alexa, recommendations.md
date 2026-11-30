@@ -100,10 +100,10 @@ A bookshop records which of four customers bought three books. *Illustrative fig
 
 ### Recommendations become the product
 
-- **Netflix (streaming, from 2007)** — company researchers wrote in 2015 that most hours watched came from recommendations rather than search.
+- **Netflix (streaming, from 2007)** — the company has stated publicly that most of what members watch comes from its recommendations rather than from search.
 - **YouTube (2010s)** — moved to deep-neural-network recommendations optimised for viewing time; recommended videos came to account for most viewing.
 - **Spotify** — personalised playlists such as Discover Weekly (2015) blended collaborative filtering with audio analysis.
-- **Social media feeds** — Facebook's News Feed (2006) moved to algorithmic ranking; TikTok's "For You" feed, which reached global audiences from 2018, made recommendation the whole experience.
+- **Social media feeds** — Facebook's News Feed, launched in 2006, was later ranked by algorithm; TikTok's "For You" feed, which reached global audiences from 2018, made recommendation the whole experience.
 
 > **Watch out:** figures such as "a third of Amazon's sales come from recommendations" or "80% of Netflix viewing comes from recommendations" are **widely repeated**. They originate in company statements or consultancy estimates and are hard to verify independently; they should be treated as indications of scale, not precise facts.
 
@@ -121,31 +121,7 @@ A bookshop records which of four customers bought three books. *Illustrative fig
 
 **Figure 2.** The feedback loop at the heart of a recommendation feed.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    U["User behaviour:<br/>clicks, views, skips,<br/>watch time"]
-    D["Behavioural data<br/>collected"]
-    M["Model trained to<br/>predict engagement"]
-    F["Personalised feed<br/>or suggestions"]
-    O["Business goal:<br/>time spent, purchases"]
-    R["Risks: filter bubbles,<br/>extreme content,<br/>compulsive use"]
-
-    U ==> D ==> M ==> F ==> U
-    O -.-> M
-    F -.-> R
-
-    class M core
-    class D,F key
-    class U detail
-    class O detail
-    class R caution
-```
+![Figure 2. The feedback loop at the heart of a recommendation feed.](fig-B10-feedback-loop.svg)
 
 | | Content-based | Collaborative filtering | Deep-learning recommenders |
 |---|---|---|---|
@@ -190,29 +166,7 @@ flowchart TD
 
 **Figure 3.** What happens when a voice assistant answers "What is the weather tomorrow?".
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    W["Wake word detected<br/>on the device"]
-    A["Speech recognition:<br/>audio to text"]
-    N["Language understanding:<br/>intent = weather,<br/>date = tomorrow"]
-    S["Service call:<br/>weather data for<br/>the user's location"]
-    G["Response generation:<br/>a template sentence"]
-    T["Speech synthesis:<br/>text to voice"]
-    O["Spoken answer"]
-
-    W ==> A ==> N ==> S ==> G ==> T ==> O
-
-    class N core
-    class A,S,T key
-    class W,G detail
-    class O good
-```
+![Figure 3. What happens when a voice assistant answers "What is the weather tomorrow?".](fig-B10-voice-pipeline.svg)
 
 > **Key point:** the assistants of the 2010s were **pipelines of separate components**, with language understanding mapping requests to a fixed set of **intents**. Anything outside the list produced "Sorry, I don't know that one" — very different from the open-ended language models that followed.
 
@@ -283,26 +237,7 @@ flowchart TD
 
 **Figure 4.** AI arrives in consumer products, 1997–2018.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111','cScale0':'#F2F2F2','cScale1':'#BCD5EE','cScale2':'#FFE6A8','cScale3':'#D3ECD3','cScaleLabel0':'#000000','cScaleLabel1':'#000000','cScaleLabel2':'#000000','cScaleLabel3':'#000000'}}}%%
-timeline
-    title From invisible helpers to talking devices
-    1997-2003 : Clippy and desktop dictation
-              : PageRank search
-              : Amazon item-to-item recommendations
-              : Bayesian spam filters
-    2006-2010 : Google Translate
-              : Netflix Prize
-              : Siri app and Apple acquisition
-    2011-2014 : Siri on iPhone 4S
-              : Google Now
-              : Deep-learning speech recognition
-              : Amazon Echo and Alexa
-    2015-2018 : Smart Reply and photo search
-              : Google Assistant
-              : Neural translation in products
-              : Face unlock on phones
-```
+![Figure 4. AI arrives in consumer products, 1997–2018.](fig-B10-timeline.svg)
 
 ### Case study: The Duplex demonstration (2018)
 
@@ -318,7 +253,7 @@ timeline
 ### Public failures
 
 - **Microsoft Tay (March 2016)** — a chatbot designed to learn from conversations on Twitter was manipulated by users into posting offensive messages and was withdrawn within about a day.
-- **Mislabelled photos (2015)** — a photo service's automatic labelling applied an offensive label to images of Black people; the company apologised and removed the label category, highlighting bias in training data.
+- **Mislabelled photos (2015)** — a photo service's automatic labelling applied an offensive label to images of Black people; the company apologised and removed the offending labels, highlighting bias in training data.
 - **Lesson:** consumer AI operates **in public, at scale and among adversarial users**; failures that would be minor in a laboratory become reputational crises.
 
 ---
