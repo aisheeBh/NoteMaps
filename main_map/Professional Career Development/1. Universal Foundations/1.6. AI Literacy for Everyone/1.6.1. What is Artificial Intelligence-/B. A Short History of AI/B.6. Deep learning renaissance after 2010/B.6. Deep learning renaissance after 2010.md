@@ -54,36 +54,7 @@ The renaissance happened because three conditions arrived together.
 
 **Figure 1.** Three ingredients that came together around 2010.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    D["DATA<br/>web, phones, cameras,<br/>labelled datasets"]
-    C["COMPUTE<br/>graphics processors,<br/>cloud data centres"]
-    A["ALGORITHMS<br/>ReLU, dropout,<br/>better initialisation"]
-    D1["ImageNet, speech corpora,<br/>web text"]
-    C1["CUDA programming, 2007;<br/>GPU training from 2009"]
-    A1["Back-propagation, 1986,<br/>finally works at depth"]
-    DL["Deep learning<br/>renaissance"]
-    R["Breakthroughs in speech,<br/>vision, translation"]
-
-    D1 --> D
-    C1 --> C
-    A1 --> A
-    D ==> DL
-    C ==> DL
-    A ==> DL
-    DL ==> R
-
-    class DL core
-    class D,C,A key
-    class D1,C1,A1 detail
-    class R good
-```
+![Figure 1. Three ingredients that came together around 2010](fig-B6-three-ingredients.svg)
 
 ### Data
 
@@ -214,25 +185,7 @@ flowchart TD
 
 **Figure 4.** Milestones of the deep learning renaissance, 2006–2018.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111','cScale0':'#BCD5EE','cScale1':'#FFE6A8','cScale2':'#D3ECD3','cScale3':'#F2F2F2','cScaleLabel0':'#000000','cScaleLabel1':'#000000','cScaleLabel2':'#000000','cScaleLabel3':'#000000'}}}%%
-timeline
-    title From unfashionable to dominant
-    2006-2009 : Deep belief nets revive interest
-              : CUDA makes GPUs programmable
-              : GPU training shown to be far faster
-    2010-2012 : ReLU and dropout
-              : Deep networks transform speech recognition
-              : AlexNet wins ImageNet
-              : Google Brain learns cats from video
-    2013-2015 : Word2vec and attention
-              : Google acquires DeepMind
-              : GANs and Atari-playing networks
-              : ResNet trains over 150 layers
-    2016-2018 : Neural machine translation in products
-              : Transformer architecture
-              : Turing Award to Bengio, Hinton and LeCun
-```
+![Figure 4. Milestones of the deep learning renaissance, 2006-2018](fig-B6-renaissance-timeline.svg)
 
 ---
 
@@ -301,34 +254,7 @@ timeline
 
 **Figure 5.** How deep-learning research moved from universities into industry.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    U["University groups<br/>Toronto, Montreal, NYU,<br/>Stanford, IDSIA"]
-    S["Start-ups<br/>DNNresearch, DeepMind"]
-    B["Corporate laboratories<br/>Google, Facebook,<br/>Microsoft, Baidu"]
-    R["Resources: data,<br/>GPU clusters, salaries"]
-    O["Open tools and papers<br/>TensorFlow, PyTorch,<br/>preprints"]
-    G["Gap in computing power<br/>between academia and industry"]
-
-    U == "people and ideas" ==> S
-    S == "acquisitions" ==> B
-    U == "hiring and joint posts" ==> B
-    R ==> B
-    B --> O
-    O -.-> U
-    B --> G
-
-    class B core
-    class U,S key
-    class R,O detail
-    class G caution
-```
+![Figure 5. How deep-learning research moved from universities into industry](fig-B6-industry-move.svg)
 
 ### Open tools
 
