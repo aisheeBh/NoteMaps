@@ -124,7 +124,7 @@ The boom became a matter of national competitiveness after Japan announced an am
 
 **Study card — The Alvey Programme (1983–1988)**
 
-- **Origin:** a 1982 committee chaired by the civil servant John Alvey recommended a national programme in advanced information technology, in response to Japan.
+- **Origin:** a 1982 committee chaired by John Alvey recommended a national programme in advanced information technology, in response to Japan.
 - **Scale:** about 350 million pounds, shared between government and industry.
 - **Areas:** chip design, software engineering, human–computer interfaces and **intelligent knowledge-based systems** — a phrase chosen partly to avoid the term "AI", still tainted in Britain after the Lighthill report.
 - **Results:** revived UK university research and collaboration with industry; few lasting commercial products.
