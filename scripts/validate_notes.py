@@ -54,7 +54,7 @@ US_SPELLINGS = re.compile(
     r"\b(organiz\w*|behavior\w*|colors?\b|colored|center(s|ed)?\b|analyz\w*|optimiz\w*|"
     r"recogniz\w*|realiz\w*|prioritiz\w*|summariz\w*|minimiz\w*|maximiz\w*|emphasiz\w*|"
     r"utiliz\w*|favor\w*|honor\w*|labor\b|modeling|modeled|labeled|labeling|traveling|"
-    r"defense|catalog\b|gray\b|memoriz\w*|categoriz\w*|conceptualiz\w*|generaliz\w*|"
+    r"defense|catalog\b|(?<!Mary )gray\b|memoriz\w*|categoriz\w*|conceptualiz\w*|generaliz\w*|"
     r"specializ\w*|standardiz\w*|visualiz\w*|characteriz\w*|internaliz\w*|criticiz\w*|"
     r"apologiz\w*|familiariz\w*|mobiliz\w*|stabiliz\w*|hypothesiz\w*|theoriz\w*)",
     re.I)
