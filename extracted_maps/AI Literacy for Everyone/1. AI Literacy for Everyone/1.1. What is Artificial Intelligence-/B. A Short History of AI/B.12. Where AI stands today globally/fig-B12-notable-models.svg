@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
   <rect width="100%" height="100%" fill="#FFFFFF"/>
   <title>Notable AI models from the United States and China, 2025</title>
-  <desc>Bar chart of notable AI models in 2025: United States about 50, China about 30, as counted in Stanford's 2026 AI Index.</desc>
+  <desc>Bar chart of notable AI models in 2025: United States about 50, China about 30, as counted in the AI Index 2026 chapter PDF (its web page gives 59 and 35).</desc>
   <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Notable AI models from the United States and China, 2025</text>
   <line x1="150" y1="440" x2="810" y2="440" stroke="#222222" stroke-width="2"/>
   <line x1="150" y1="170" x2="150" y2="440" stroke="#222222" stroke-width="2"/>
@@ -24,5 +24,5 @@
   <rect x="535" y="278.0" width="150" height="162.0" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
   <text x="610" y="268.0" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">about 30</text>
   <text x="610" y="470" text-anchor="middle" font-size="16" fill="#111111">China</text>
-  <text x="480" y="510" text-anchor="middle" font-size="14" font-style="italic" fill="#222222">Approximate counts as reported in Stanford's 2026 AI Index (Epoch AI data); other counts differ.</text>
+  <text x="480" y="510" text-anchor="middle" font-size="14" font-style="italic" fill="#222222">AI Index 2026 chapter PDF counts (Epoch AI data); its web page gives 59 (US) and 35 (China).</text>
 </svg>

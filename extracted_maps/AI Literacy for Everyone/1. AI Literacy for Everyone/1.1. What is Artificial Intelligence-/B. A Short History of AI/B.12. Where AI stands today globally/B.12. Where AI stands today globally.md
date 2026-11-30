@@ -102,7 +102,7 @@ A survey of 1,000 large firms reports that 78% "use AI". *Illustrative figures.*
 
 - **Biology** — DeepMind and the European Bioinformatics Institute released predicted structures for over 200 million proteins in 2022 — nearly every protein known to science — freely to researchers.
 - **Weather** — machine-learning forecasting models from Google DeepMind, Huawei, Nvidia and others matched or beat traditional physics-based forecasts on many measures from 2023; in 2025 the European Centre for Medium-Range Weather Forecasts began running an AI forecasting system operationally alongside its physics-based model.
-- **Medicine** — the US Food and Drug Administration authorised 223 AI-enabled medical devices in 2023, up from six in 2015, according to the 2025 AI Index — most in radiology.
+- **Medicine** — the US Food and Drug Administration authorised about 220 AI-enabled medical devices in 2023 (counts vary by source), up from six in 2015 — most in radiology.
 - **Mathematics and computing** — AI systems found improved algorithms for some computational problems and assisted mathematicians with proofs.
 
 > **Watch out:** device authorisations and published results show **what has been approved or reported**, not how much patients benefit. Evidence of improved outcomes in routine care is still thinner than evidence of accuracy in tests.
@@ -194,8 +194,8 @@ A survey of 1,000 large firms reports that 78% "use AI". *Illustrative figures.*
 
 ![Figure 3. Notable AI models from the United States and China, 2025](fig-B12-notable-models.svg)
 
-- **United States** — produced the largest number of notable models in 2025 (about 50 by the AI Index's count), with the deepest investment and most large laboratories.
-- **China** — about 30 notable models in 2025; by early 2026 the gap between the best US and Chinese models was reported to be small on leading comparisons.
+- **United States** — produced the largest number of notable models in 2025 (about 50 in the AI Index chapter PDF; its web page gives 59), with the deepest investment and most large laboratories.
+- **China** — about 30 notable models in 2025 (35 on the AI Index web page); by early 2026 the gap between the best US and Chinese models was reported to be small on leading comparisons.
 - **Europe** — fewer notable models in this count, but strong research, open-weight developers such as Mistral, and the world's most comprehensive AI law.
 - **Industry dominance** — more than 90% of notable models now come from companies rather than universities, reversing the pattern of the field's first decades.
 
