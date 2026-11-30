@@ -35,33 +35,7 @@ In 1985 an expert system's rules were written by a knowledge engineer interviewi
 
 **Figure 1.** The streams that formed machine learning in the 1980s and 1990s.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    N["Connectionism<br/>back-propagation, 1986"]
-    T["Learning symbolic rules<br/>decision trees"]
-    P["Probabilistic reasoning<br/>Bayesian networks, HMMs"]
-    S["Statistical learning theory<br/>PAC, VC, SVMs"]
-    R["Reinforcement learning<br/>TD and Q-learning"]
-    ML["Machine learning<br/>as a unified discipline"]
-    U["Deployed systems:<br/>cheques, fraud, speech, spam"]
-
-    N --> ML
-    T --> ML
-    P --> ML
-    S --> ML
-    R --> ML
-    ML ==> U
-
-    class ML core
-    class N,T,P,S,R key
-    class U good
-```
+![Figure 1. The streams that formed machine learning in the 1980s and 1990s](fig-B4-ml-streams.svg)
 
 ---
 
@@ -140,36 +114,7 @@ Not all learning was neural. Symbolic AI researchers developed methods that lear
 
 **Figure 3.** A decision tree of the kind learned automatically from historical cases (illustrative).
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    Q1{"Missed payments<br/>in last year?"}
-    Q2{"Repayment under<br/>a third of income?"}
-    Q3{"Years with<br/>current employer?"}
-    A1["Low risk:<br/>approve"]
-    A2["Medium risk:<br/>refer to officer"]
-    A3["High risk:<br/>decline"]
-    A4["Medium risk:<br/>refer to officer"]
-
-    Q1 -- "none" --> Q2
-    Q1 -- "two or more" --> A3
-    Q1 -- "one" --> Q3
-    Q2 -- "yes" --> A1
-    Q2 -- "no" --> A2
-    Q3 -- "three or more" --> A4
-    Q3 -- "under three" --> A3
-
-    class Q1 core
-    class Q2,Q3 key
-    class A1 good
-    class A2,A4 key
-    class A3 caution
-```
+![Figure 3. A decision tree of the kind learned automatically from historical cases (illustrative)](fig-B4-decision-tree.svg)
 
 > **Key point:** an expert-system rule base and a learned tree can look identical. The difference is **where the rules came from** — an interview with an expert, or an algorithm searching historical data.
 
@@ -284,32 +229,7 @@ flowchart TD
 
 **Figure 5.** Two ways of building an intelligent system.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    subgraph RULES["Expert-system route, 1970s and 1980s"]
-        E1["Expert"] --> E2["Knowledge engineer<br/>writes rules"] --> E3["Rule base"]
-    end
-    subgraph LEARN["Learning route, 1990s onwards"]
-        L1["Historical examples<br/>with known outcomes"] --> L2["Learning algorithm"] --> L3["Model"]
-        L4["Held-out test data"] -.-> L3
-    end
-    C["New case"]
-    D["Decision"]
-
-    C --> E3 ==> D
-    C --> L3 ==> D
-
-    class E2,L2 key
-    class E3,L3 core
-    class E1,L1,L4,C detail
-    class D good
-```
+![Figure 5. Two ways of building an intelligent system](fig-B4-two-routes.svg)
 
 | | Expert-system development | Machine-learning development |
 |---|---|---|
@@ -397,26 +317,7 @@ A filter is trained on a user's mail: 400 spam and 600 legitimate messages. It e
 
 **Figure 6.** Key developments in machine learning, 1982–2001.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111','cScale0':'#BCD5EE','cScale1':'#FFE6A8','cScale2':'#D3ECD3','cScale3':'#F2F2F2','cScaleLabel0':'#000000','cScaleLabel1':'#000000','cScaleLabel2':'#000000','cScaleLabel3':'#000000'}}}%%
-timeline
-    title Machine learning comes of age
-    1982-1986 : Hopfield networks
-              : PAC learning theory
-              : CART decision trees
-              : Back-propagation paper and PDP volumes
-    1987-1990 : NETtalk and UCI datasets
-              : Bayesian networks book
-              : Q-learning
-              : Convolutional networks read digits
-    1991-1996 : Vanishing gradient analysed
-              : Support vector machines
-              : TD-Gammon and AdaBoost
-    1997-2001 : LSTM networks
-              : MNIST and LeNet-5
-              : Bayesian spam filtering
-              : Random forests
-```
+![Figure 6. Key developments in machine learning, 1982-2001](fig-B4-ml-timeline.svg)
 
 ---
 
