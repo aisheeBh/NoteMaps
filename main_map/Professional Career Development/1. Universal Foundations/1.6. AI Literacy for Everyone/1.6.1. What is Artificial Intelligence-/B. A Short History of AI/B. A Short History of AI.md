@@ -35,23 +35,7 @@ The history of artificial intelligence is a story of brilliant ideas, false dawn
 
 **Figure 1.** Three broad paradigms in the history of AI, 1943–2026.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111','cScale0':'#F2F2F2','cScale1':'#BCD5EE','cScale2':'#FFE6A8','cScale3':'#D3ECD3','cScaleLabel0':'#000000','cScaleLabel1':'#000000','cScaleLabel2':'#000000','cScaleLabel3':'#000000'}}}%%
-timeline
-    title Rules, then statistics, then learned representations at scale
-    1943-1956 : Foundations
-              : Logic, computation, artificial neurons
-              : The field is named
-    1956-1990 : Knowledge written by hand
-              : Search, logic and rules
-              : Two cycles of boom and disappointment
-    1990-2012 : Learning from data
-              : Probability and statistical learning
-              : Quiet deployment in products
-    2012-2026 : Deep learning at scale
-              : Perception, games, language
-              : Generative AI and global competition
-```
+![Figure 1. Three broad paradigms in the history of AI, 1943-2026](fig-B-paradigm-timeline.svg)
 
 ---
 
@@ -95,29 +79,7 @@ The history can be read as three overlapping answers to one question: **where sh
 
 **Figure 2.** The recurring swing between hand-built knowledge and learning.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    R["Hand-built knowledge<br/>rules, logic, symbols"]
-    RL["Limit reached:<br/>brittle, costly to maintain,<br/>no common sense"]
-    L["Learning from data<br/>statistics, neural networks"]
-    LL["Limit reached:<br/>data-hungry, opaque,<br/>confident errors"]
-    H["Hybrid systems:<br/>learned models plus<br/>search, rules and tools"]
-
-    R ==> RL ==> L ==> LL
-    LL -.-> H
-    RL -.-> H
-    H -. "both traditions<br/>contribute" .-> R
-
-    class R,L key
-    class RL,LL caution
-    class H good
-```
+![Figure 2. The recurring swing between hand-built knowledge and learning](fig-B-rules-learning-pendulum.svg)
 
 > **Key point:** each paradigm ran into a limit that the other was better placed to address. The present direction — learned models combined with explicit reasoning, retrieval and tools — reflects lessons from both.
 
@@ -141,37 +103,7 @@ flowchart TD
 
 **Figure 3.** How the engines of progress reinforce one another.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-
-    C["Computing power"]
-    D["Data"]
-    A["Algorithms and ideas"]
-    P["People and institutions"]
-    K["Capability"]
-    U["Use in products<br/>and services"]
-    M["Money: public,<br/>corporate, venture"]
-
-    C ==> K
-    D ==> K
-    A ==> K
-    P --> A
-    K ==> U ==> M
-    M --> C
-    M --> P
-    U -. "more data" .-> D
-
-    class K core
-    class C,D,A key
-    class P detail
-    class U good
-    class M detail
-```
+![Figure 3. How the engines of progress reinforce one another](fig-B-engines-of-progress.svg)
 
 ### Computing power: the long acceleration
 
@@ -275,7 +207,7 @@ flowchart TD
 - **Military funding** — from the 1960s the US military's advanced research agency funded the leading laboratories, shaping their priorities; military goals also drove programmes in the 1980s.
 - **National programmes** — Japan's Fifth Generation project, Britain's Alvey programme and Europe's research frameworks in the 1980s; national AI strategies across the world from the late 2010s.
 - **Corporate laboratories** — from Bell Labs and IBM in the early decades to Google, Microsoft, Meta, OpenAI, Anthropic, DeepMind, Baidu, Alibaba and others today; by the mid-2020s companies produced the great majority of notable AI models.
-- **Geography** — the United States has led throughout; Britain, Canada and Japan played important roles; China rose rapidly from the 2010s to near parity in model performance by 2026.
+- **Geography** — the United States has led throughout; Britain, Canada and Japan played important roles; China rose rapidly from the 2010s to become a major centre of AI research and model building.
 
 | Era | Main funders | Main builders | Main geography |
 |---|---|---|---|
@@ -320,38 +252,7 @@ Machine translation is the one application that runs through every era of AI his
 
 **Figure 6.** Machine translation through the paradigms of AI.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-
-    G["1954: selected-sentence<br/>demonstration"]
-    A["1966: review finds it<br/>slower, worse, dearer"]
-    N["1970s: narrow rule-based<br/>successes, e.g. weather"]
-    S["1990s: statistical<br/>translation from<br/>parallel text"]
-    W["2006: free web<br/>translation"]
-    NM["2016: neural machine<br/>translation"]
-    L["2020s: general<br/>language models"]
-    R["Still needed: expert<br/>review for high stakes"]
-
-    G ==> A
-    A --> N
-    A ==> S
-    S ==> W ==> NM ==> L
-    L -.-> R
-
-    class G detail
-    class A caution
-    class N detail
-    class S,W key
-    class NM key
-    class L core
-    class R good
-```
+![Figure 6. Machine translation through the paradigms of AI](fig-B-translation-arc.svg)
 
 ---
 
@@ -367,37 +268,7 @@ flowchart TD
 
 **Figure 7.** Testing an AI claim against the lessons of history.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    C["An AI claim"]
-    Q1{"Shown in real use,<br/>not only a demo?"}
-    Q2{"Better than the current<br/>method, all costs counted?"}
-    Q3{"Task bounded and<br/>clearly measured?"}
-    Q4{"Timeline backed by<br/>comparable past cases?"}
-    T["Credible: adopt narrowly<br/>and keep measuring"]
-    S["Sceptical: pilot,<br/>measure, re-scope"]
-
-    C ==> Q1
-    Q1 == "yes" ==> Q2
-    Q2 == "yes" ==> Q3
-    Q3 == "yes" ==> Q4
-    Q4 == "yes" ==> T
-    Q1 -- "no" --> S
-    Q2 -- "no" --> S
-    Q3 -- "no" --> S
-    Q4 -- "no" --> S
-
-    class C core
-    class Q1,Q2,Q3,Q4 key
-    class T good
-    class S caution
-```
+![Figure 7. Testing an AI claim against the lessons of history](fig-B-claim-test.svg)
 
 ### Worked example (illustrative): testing a five-year prediction
 
