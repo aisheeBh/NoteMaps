@@ -105,8 +105,8 @@ Elsewhere, a sceptical manager refuses to let staff use AI at all — and watche
 
 - **Setting:** about 5,000 customer-support agents at a software company, given access to an AI tool that suggested responses during chats.
 - **Results:**
-  - productivity (issues resolved per hour) rose by about **14 %** on average;
-  - the gain was about **34 %** for the least experienced and lowest-skilled agents, with little effect for the most experienced;
+  - productivity (issues resolved per hour) rose by about **14 %** on average (the 2023 working-paper version; a 2024 revision reports 15 %);
+  - the gain was about **34 %** for the least experienced and lowest-skilled agents (2023 version), with little effect for the most experienced;
   - customer sentiment improved and staff turnover fell.
 - **Significance:** a realistic, sizeable gain — concentrated among novices, on a well-suited task, with humans still handling every conversation.
 
