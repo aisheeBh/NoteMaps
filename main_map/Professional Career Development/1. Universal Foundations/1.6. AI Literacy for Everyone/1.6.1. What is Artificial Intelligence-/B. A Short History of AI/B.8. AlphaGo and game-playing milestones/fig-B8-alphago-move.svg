@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>How AlphaGo chose a move</title>
+  <desc>Two training inputs: 30 million expert positions feed the policy network, and self-play games train both the policy and value networks. At play time, the policy network narrows the moves, the value network judges positions, and Monte Carlo tree search explores lines to choose a move.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">How AlphaGo chose a move</text>
+  <rect x="40" y="80" width="180" height="70" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="130.0" y="110.2" text-anchor="middle" font-size="15" fill="#111111">30 million positions</text>
+  <text x="130.0" y="130.2" text-anchor="middle" font-size="15" fill="#111111">from expert games</text>
+  <rect x="680" y="80" width="240" height="70" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="800.0" y="110.2" text-anchor="middle" font-size="15" fill="#111111">Self-play games</text>
+  <text x="800.0" y="130.2" text-anchor="middle" font-size="15" fill="#111111">against earlier versions</text>
+  <rect x="40" y="200" width="240" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="160.0" y="235.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Policy network:</text>
+  <text x="160.0" y="255.2" text-anchor="middle" font-size="15" fill="#111111">which moves look promising</text>
+  <rect x="680" y="200" width="240" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="800.0" y="235.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Value network:</text>
+  <text x="800.0" y="255.2" text-anchor="middle" font-size="15" fill="#111111">who is likely to win</text>
+  <path d="M130 150 L130 200" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M800 150 L800 200" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+  <path d="M680 115 L250 115 L250 200" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+  <rect x="330" y="340" width="280" height="80" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="470.0" y="355.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">Monte Carlo tree search</text>
+  <text x="470.0" y="375.2" text-anchor="middle" font-size="15" fill="#FFFFFF">explores promising lines</text>
+  <text x="470.0" y="395.2" text-anchor="middle" font-size="15" fill="#FFFFFF">policy narrows the moves</text>
+  <text x="470.0" y="415.2" text-anchor="middle" font-size="15" fill="#FFFFFF">value judges positions</text>
+  <rect x="40" y="340" width="240" height="80" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="160.0" y="375.2" text-anchor="middle" font-size="15" fill="#111111">Current board</text>
+  <text x="160.0" y="395.2" text-anchor="middle" font-size="15" fill="#111111">position</text>
+  <rect x="700" y="340" width="220" height="80" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="810.0" y="385.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Chosen move</text>
+  <path d="M280 380 L330 380" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M280 240 L360 240 L360 340" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M680 240 L470 240 L470 340" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M610 380 L700 380" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="480" y="470" text-anchor="middle" font-size="14" font-style="italic" fill="#222222">Simplified schematic: the networks are trained before the program plays.</text>
+</svg>

@@ -2,7 +2,7 @@
 
 On 10 March 2016, in the second game of a match in Seoul, a computer program placed a stone on the fifth line of a Go board — move 37 — and professional commentators assumed it was a mistake. No strong human player would have chosen it. The move turned out to be decisive, and the program, AlphaGo, beat Lee Sedol, one of the best players of his generation, by four games to one.
 
-Games had been a proving ground for artificial intelligence since the 1950s; Go was the one most experts thought machines would not master for another decade.
+Games had been a proving ground for artificial intelligence since the 1950s; Go was the one that many experts expected to stay out of reach for years.
 
 > **Definition — Game-playing AI:** programs that play games of strategy, such as chess, Go or poker, by searching possible future moves, evaluating positions and, in modern systems, learning from experience.
 
@@ -66,36 +66,7 @@ The program (MAX) has two moves, A and B. The opponent (MIN) then has two replie
 
 **Figure 1.** A two-level game tree evaluated by minimax.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    R["MAX to move<br/>value 3: choose A"]
-    A["After move A<br/>MIN picks min of 3 and 12<br/>value 3"]
-    B["After move B<br/>MIN picks min of 2 and 8<br/>value 2"]
-    A1["Reply A1: score 3"]
-    A2["Reply A2: score 12"]
-    B1["Reply B1: score 2"]
-    B2["Reply B2: score 8<br/>can be pruned"]
-
-    R == "move A" ==> A
-    R -- "move B" --> B
-    A --> A1
-    A --> A2
-    B --> B1
-    B -.-> B2
-
-    class R core
-    class A good
-    class B key
-    class A1,A2,B1 detail
-    class B2 muted
-```
+![Figure 1. A two-level game tree evaluated by minimax.](fig-B8-minimax.svg)
 
 1. **Under move A**, the opponent will choose the reply worst for MAX: min(3, 12) = **3**.
 2. **Under move B**, the opponent will choose min(2, 8) = **2**.
@@ -111,7 +82,7 @@ flowchart TD
 ![Figure 2. The size of four games and when machines beat the best humans](fig-B8-game-complexity.svg)
 
 - **Noughts and crosses** — a few thousand positions; solved by hand.
-- **Draughts (checkers)** — about 10²⁰ positions.
+- **Draughts (checkers)** — about 5 × 10²⁰ positions.
 - **Chess** — around 10⁴⁰ to 10⁵⁰ legal positions; Shannon estimated about 10¹²⁰ possible games.
 - **Go** — about 2 × 10¹⁷⁰ legal positions on a 19 × 19 board, far more than the number of atoms in the observable universe (about 10⁸⁰).
 
@@ -209,37 +180,7 @@ flowchart TD
 
 **Figure 3.** How AlphaGo chose a move.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    H["30 million positions<br/>from expert human games"]
-    SP["Self-play games<br/>against earlier versions"]
-    PN["Policy network:<br/>which moves look promising"]
-    VN["Value network:<br/>who is likely to win"]
-    P["Current board position"]
-    T["Monte Carlo tree search:<br/>explore promising lines"]
-    M["Chosen move"]
-
-    H --> PN
-    SP -.-> PN
-    SP -.-> VN
-    P ==> T
-    PN == "narrows the moves" ==> T
-    VN == "judges positions" ==> T
-    T ==> M
-
-    class T core
-    class PN,VN key
-    class H,P detail
-    class SP accent
-    class M good
-```
+![Figure 3. How AlphaGo chose a move.](fig-B8-alphago-move.svg)
 
 ### Case study: AlphaGo versus Lee Sedol, Seoul, March 2016
 
@@ -272,29 +213,7 @@ flowchart TD
 
 **Figure 4.** The AlphaGo family, from human data to learned rules.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    A1["AlphaGo, 2015-16<br/>human games plus self-play"]
-    A2["AlphaGo Master, 2017<br/>beats Ke Jie 3-0"]
-    A3["AlphaGo Zero, 2017<br/>no human games"]
-    A4["AlphaZero, 2017-18<br/>chess, shogi and Go"]
-    A5["MuZero, 2019-20<br/>learns the rules too"]
-    S["Methods carried into science:<br/>AlphaFold protein structures"]
-
-    A1 ==> A2 ==> A3 ==> A4 ==> A5
-    A3 -.-> S
-
-    class A1,A2 key
-    class A3 core
-    class A4,A5 key
-    class S good
-```
+![Figure 4. The AlphaGo family, from human data to learned rules.](fig-B8-alphago-family.svg)
 
 ---
 
@@ -327,24 +246,7 @@ flowchart TD
 
 **Figure 5.** Major game-playing milestones, 1952–2022.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111','cScale0':'#F2F2F2','cScale1':'#BCD5EE','cScale2':'#FFE6A8','cScale3':'#D3ECD3','cScaleLabel0':'#000000','cScaleLabel1':'#000000','cScaleLabel2':'#000000','cScaleLabel3':'#000000'}}}%%
-timeline
-    title Seventy years of machines at play
-    1952-1992 : Samuel's self-improving checkers
-              : TD-Gammon learns backgammon
-    1994-2011 : Chinook world title in draughts
-              : Deep Blue beats Kasparov
-              : Checkers solved
-              : Watson wins Jeopardy
-    2013-2017 : Atari games from pixels
-              : AlphaGo beats Lee Sedol
-              : AlphaGo Zero and AlphaZero
-              : Libratus wins at poker
-    2019-2022 : Pluribus, AlphaStar, OpenAI Five
-              : MuZero learns the rules
-              : CICERO negotiates in Diplomacy
-```
+![Figure 5. Major game-playing milestones, 1952–2022.](fig-B8-milestones.svg)
 
 ---
 
