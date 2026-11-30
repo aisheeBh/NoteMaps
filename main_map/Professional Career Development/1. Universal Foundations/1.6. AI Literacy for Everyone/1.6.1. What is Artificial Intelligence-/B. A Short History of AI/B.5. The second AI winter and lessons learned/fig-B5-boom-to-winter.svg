@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>From boom to winter, 1980 to 1995</title>
+  <desc>A vertical timeline in four periods. 1980 to 1983: XCON in use at DEC; Japan launches the Fifth Generation project; Strategic Computing, Alvey and MCC begin. 1984 to 1986: the AI winter warning at the AAAI meeting; expert-system start-ups and LISP machine sales peak. 1987 to 1990: the LISP machine market collapses; DARPA cuts Strategic Computing AI work; expert systems prove costly to maintain. 1991 to 1995: the Fifth Generation project ends; Symbolics enters bankruptcy; machine learning grows under other names.</desc>
+
+  <!-- spine -->
+  <path d="M180 40 L180 420" fill="none" stroke="#1F3B5C" stroke-width="3"/>
+
+  <!-- 1980 to 1983 -->
+  <circle cx="180" cy="60" r="8" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="30" y="66" font-size="17" font-weight="bold" fill="#111111">1980 to 1983</text>
+  <rect x="200" y="40" width="720" height="80" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="215" y="62" font-size="14" fill="#000000">XCON in use at DEC</text>
+  <text x="215" y="82" font-size="14" fill="#000000">Japan launches the Fifth Generation project</text>
+  <text x="215" y="102" font-size="14" fill="#000000">Strategic Computing, Alvey and MCC begin</text>
+
+  <!-- 1984 to 1986 -->
+  <circle cx="180" cy="160" r="8" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="30" y="166" font-size="17" font-weight="bold" fill="#111111">1984 to 1986</text>
+  <rect x="200" y="140" width="720" height="60" rx="4" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="215" y="162" font-size="14" fill="#000000">AI winter warning at the AAAI meeting</text>
+  <text x="215" y="182" font-size="14" fill="#000000">Expert-system start-ups and LISP machine sales peak</text>
+
+  <!-- 1987 to 1990 -->
+  <circle cx="180" cy="240" r="8" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="30" y="246" font-size="17" font-weight="bold" fill="#111111">1987 to 1990</text>
+  <rect x="200" y="220" width="720" height="80" rx="4" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="215" y="242" font-size="14" fill="#000000">LISP machine market collapses</text>
+  <text x="215" y="262" font-size="14" fill="#000000">DARPA cuts Strategic Computing AI work</text>
+  <text x="215" y="282" font-size="14" fill="#000000">Expert systems prove costly to maintain</text>
+
+  <!-- 1991 to 1995 -->
+  <circle cx="180" cy="340" r="8" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="30" y="346" font-size="17" font-weight="bold" fill="#111111">1991 to 1995</text>
+  <rect x="200" y="320" width="720" height="80" rx="4" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="215" y="342" font-size="14" fill="#000000">Fifth Generation project ends</text>
+  <text x="215" y="362" font-size="14" fill="#000000">Symbolics enters bankruptcy</text>
+  <text x="215" y="382" font-size="14" fill="#000000">Machine learning grows under other names</text>
+</svg>

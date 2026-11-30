@@ -27,7 +27,7 @@ Within four years specialised AI computers could not find buyers, start-ups were
 - **Tools to build them**
   - Expert-system "shells" let companies add their own rules to a ready-made inference engine.
 - **Rapid growth**
-  - Large corporations set up AI groups; start-ups sold software, consulting and hardware; one widely used estimate puts the AI industry's growth from a few million dollars in 1980 to billions of dollars by 1988.
+  - Large corporations set up AI groups, and start-ups sold software, consulting and hardware.
 
 > **Definition — Knowledge-based system:** a program whose behaviour comes mainly from an explicit store of domain knowledge (facts and rules) — the broader category that includes expert systems.
 
@@ -56,7 +56,7 @@ The boom became a matter of national competitiveness after Japan announced an am
 
 ### The warning
 
-- At the 1984 AAAI meeting, **Roger Schank** and **Marvin Minsky** — both veterans of the first winter — warned that enthusiasm had run far ahead of capability and that a collapse would follow.
+- At the 1984 AAAI meeting, **Roger Schank** and **Marvin Minsky** warned that enthusiasm had run far ahead of capability and that a collapse would follow.
 - They used the phrase **"AI winter"**, by analogy with "nuclear winter", a term then current in public debate.
 - The talk is usually cited as the origin of the expression.
 
@@ -66,22 +66,7 @@ The boom became a matter of national competitiveness after Japan announced an am
 
 **Figure 1.** From boom to winter, 1980–1995.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111','cScale0':'#D3ECD3','cScale1':'#FFE6A8','cScale2':'#F6CACA','cScale3':'#BCD5EE','cScaleLabel0':'#000000','cScaleLabel1':'#000000','cScaleLabel2':'#000000','cScaleLabel3':'#000000'}}}%%
-timeline
-    title Boom, warning, collapse and quiet recovery
-    1980-1983 : XCON in use at DEC
-              : Japan launches Fifth Generation project
-              : Strategic Computing, Alvey and MCC begin
-    1984-1986 : AI winter warning at AAAI meeting
-              : Expert-system start-ups and LISP machine sales peak
-    1987-1990 : LISP machine market collapses
-              : DARPA cuts Strategic Computing AI work
-              : Expert systems prove costly to maintain
-    1991-1995 : Fifth Generation project ends
-              : Symbolics enters bankruptcy
-              : Machine learning grows under other names
-```
+![Figure 1. From boom to winter, 1980-1995](fig-B5-boom-to-winter.svg)
 
 ### The hardware market vanished
 
@@ -139,7 +124,7 @@ timeline
 
 **Study card — The Alvey Programme (1983–1988)**
 
-- **Origin:** a 1982 committee chaired by the civil servant John Alvey recommended a national programme in advanced information technology, in response to Japan.
+- **Origin:** a 1982 committee chaired by John Alvey recommended a national programme in advanced information technology, in response to Japan.
 - **Scale:** about 350 million pounds, shared between government and industry.
 - **Areas:** chip design, software engineering, human–computer interfaces and **intelligent knowledge-based systems** — a phrase chosen partly to avoid the term "AI", still tainted in Britain after the Lighthill report.
 - **Results:** revived UK university research and collaboration with industry; few lasting commercial products.
@@ -153,42 +138,7 @@ timeline
 
 **Figure 3.** How the second boom turned into a winter.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    S["Early successes<br/>such as XCON"]
-    J["Japan's Fifth<br/>Generation project"]
-    H["Corporate and<br/>national hype"]
-    I["Heavy investment:<br/>start-ups, LISP machines,<br/>national programmes"]
-    C1["Cheaper general<br/>computers catch up"]
-    C2["Rule bases costly<br/>and brittle"]
-    C3["Systems do not fit<br/>company IT"]
-    C4["Government goals<br/>not met"]
-    W["Second AI winter:<br/>closures, cuts, stigma"]
-
-    S --> H
-    J --> H
-    H ==> I
-    I --> C1
-    I --> C2
-    I --> C3
-    I --> C4
-    C1 ==> W
-    C2 ==> W
-    C3 ==> W
-    C4 ==> W
-
-    class S,J detail
-    class H key
-    class I key
-    class C1,C2,C3,C4 caution
-    class W core
-```
+![Figure 3. How the second boom turned into a winter](fig-B5-winter-causes.svg)
 
 ### Comparing the two winters
 
@@ -310,37 +260,7 @@ flowchart TD
 
 **Figure 5.** Questions that test an AI investment against the lessons of the second winter.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    P["Proposed AI system"]
-    Q1{"Measured on<br/>representative cases?"}
-    Q2{"Lifetime cost<br/>counted, including upkeep?"}
-    Q3{"Fits existing<br/>tools and workflow?"}
-    Q4{"Improves from data,<br/>or needs hand edits?"}
-    G["Invest in a<br/>narrow, measured use"]
-    X["Redesign before<br/>investing"]
-
-    P ==> Q1
-    Q1 == "yes" ==> Q2
-    Q2 == "yes" ==> Q3
-    Q3 == "yes" ==> Q4
-    Q4 == "learns, or edits budgeted" ==> G
-    Q1 -- "no" --> X
-    Q2 -- "no" --> X
-    Q3 -- "no" --> X
-    Q4 -- "unbudgeted edits" --> X
-
-    class P core
-    class Q1,Q2,Q3,Q4 key
-    class G good
-    class X caution
-```
+![Figure 5. Questions that test an AI investment against the lessons of the second winter](fig-B5-investment-tests.svg)
 
 ### Warning signs, then and now
 
@@ -391,7 +311,7 @@ A distributor builds an expert system to quote complex orders in 1985. The table
 - **Result:**
   - genuine research advances in parallel logic programming;
   - but the special machines had no commercial market, conventional processors improved faster and the AI applications did not materialise;
-  - the project ended in 1992 and its software was released freely.
+  - the project ended in 1992.
 - **Lesson:** a coherent, well-funded national vision can still fail if it **bets on one technical approach** — here, logic programming on special hardware — just as the field and the market move elsewhere.
 
 ### Case study (illustrative): avoiding a "local winter" with a generative-AI programme

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Questions that test an AI investment against the lessons of the second winter</title>
+  <desc>A proposed AI system passes through four questions in order: is it measured on representative cases; is its lifetime cost counted, including upkeep; does it fit existing tools and workflow; does it improve from data or need hand edits. A yes at each step leads on, and the last yes leads to investing in a narrow, measured use. Any no, including unbudgeted hand edits, leads to redesigning before investing.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- main path (vertical) -->
+  <rect x="40" y="40" width="280" height="50" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="180" y="71" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Proposed AI system</text>
+
+  <rect x="40" y="115" width="280" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="180" y="141" text-anchor="middle" font-size="15" fill="#000000">Measured on</text>
+  <text x="180" y="161" text-anchor="middle" font-size="15" fill="#000000">representative cases?</text>
+
+  <rect x="40" y="200" width="280" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="180" y="226" text-anchor="middle" font-size="15" fill="#000000">Lifetime cost counted,</text>
+  <text x="180" y="246" text-anchor="middle" font-size="15" fill="#000000">including upkeep?</text>
+
+  <rect x="40" y="285" width="280" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="180" y="311" text-anchor="middle" font-size="15" fill="#000000">Fits existing tools</text>
+  <text x="180" y="331" text-anchor="middle" font-size="15" fill="#000000">and workflow?</text>
+
+  <rect x="40" y="370" width="280" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="180" y="396" text-anchor="middle" font-size="15" fill="#000000">Improves from data, or</text>
+  <text x="180" y="416" text-anchor="middle" font-size="15" fill="#000000">needs hand edits?</text>
+
+  <rect x="40" y="455" width="280" height="60" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="180" y="481" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Invest in a narrow,</text>
+  <text x="180" y="501" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">measured use</text>
+
+  <path d="M180 90 L180 115" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M180 175 L180 200" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M180 260 L180 285" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M180 345 L180 370" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M180 430 L180 455" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <text x="196" y="192" font-size="14" fill="#111111">yes</text>
+  <text x="196" y="277" font-size="14" fill="#111111">yes</text>
+  <text x="196" y="362" font-size="14" fill="#111111">yes</text>
+  <text x="196" y="447" font-size="14" fill="#111111">learns, or edits budgeted</text>
+
+  <!-- redesign -->
+  <rect x="560" y="225" width="340" height="70" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="730" y="254" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Redesign before investing</text>
+  <text x="730" y="278" text-anchor="middle" font-size="14" fill="#000000">(any no, including unbudgeted edits)</text>
+
+  <path d="M320 145 L560 240" fill="none" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3" marker-end="url(#arrow)"/>
+  <path d="M320 230 L560 255" fill="none" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3" marker-end="url(#arrow)"/>
+  <path d="M320 315 L560 275" fill="none" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3" marker-end="url(#arrow)"/>
+  <path d="M320 400 L560 285" fill="none" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3" marker-end="url(#arrow)"/>
+
+  <text x="420" y="178" font-size="14" fill="#111111">no</text>
+  <text x="420" y="222" font-size="14" fill="#111111">no</text>
+  <text x="420" y="290" font-size="14" fill="#111111">no</text>
+  <text x="380" y="394" font-size="14" fill="#111111">unbudgeted edits</text>
+</svg>
