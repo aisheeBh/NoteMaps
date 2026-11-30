@@ -20,7 +20,7 @@ In 1958 a newspaper report on a new learning machine suggested it would one day 
 ### Money and confidence, 1956–1973
 
 - **Generous, flexible funding**
-  - From 1963 the US Advanced Research Projects Agency (ARPA) gave large grants to MIT, Carnegie Mellon and Stanford with few conditions — in effect, funding people rather than projects.
+  - From 1963 the US Advanced Research Projects Agency (ARPA) gave large grants, mainly to MIT and Stanford, with few conditions — in effect, funding people rather than projects.
   - In Britain, Edinburgh, Sussex and Essex built strong groups with research-council support.
 - **Impressive demonstrations**
   - Programs proved theorems, solved algebra problems, played checkers and conversed in narrow worlds.
