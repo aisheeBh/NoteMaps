@@ -20,7 +20,7 @@ In 1958 a newspaper report on a new learning machine suggested it would one day 
 ### Money and confidence, 1956–1973
 
 - **Generous, flexible funding**
-  - From 1963 the US Advanced Research Projects Agency (ARPA) gave large grants to MIT, Carnegie Mellon and Stanford with few conditions — in effect, funding people rather than projects.
+  - From 1963 the US Advanced Research Projects Agency (ARPA) gave large grants, mainly to MIT and Stanford, with few conditions — in effect, funding people rather than projects.
   - In Britain, Edinburgh, Sussex and Essex built strong groups with research-council support.
 - **Impressive demonstrations**
   - Programs proved theorems, solved algebra problems, played checkers and conversed in narrow worlds.
@@ -132,35 +132,7 @@ In 1958 a newspaper report on a new learning machine suggested it would one day 
 
 **Figure 2.** Lighthill's classification of AI research and his verdict on each part.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    R["AI research as<br/>Lighthill saw it, 1973"]
-    A["A: Advanced Automation<br/>practical applications"]
-    B["B: Building Robots<br/>the bridge between A and C"]
-    C["C: Computer-based<br/>nervous-system research"]
-    VA["Verdict: modest progress,<br/>no better than engineering"]
-    VB["Verdict: failure,<br/>promises not met"]
-    VC["Verdict: worthwhile<br/>as science"]
-
-    R ==> A
-    R ==> B
-    R ==> C
-    A --> VA
-    B --> VB
-    C --> VC
-
-    class R core
-    class A,B,C key
-    class VA key
-    class VB caution
-    class VC good
-```
+![Figure 2. Lighthill's classification of AI research and his verdict on each part](fig-B3-lighthill-categories.svg)
 
 ### The televised debate
 
@@ -241,23 +213,7 @@ flowchart TD
 
 **Figure 3.** The first AI winter, 1954–1980.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111','cScale0':'#BCD5EE','cScale1':'#FFE6A8','cScale2':'#F6CACA','cScale3':'#D3ECD3','cScaleLabel0':'#000000','cScaleLabel1':'#000000','cScaleLabel2':'#000000','cScaleLabel3':'#000000'}}}%%
-timeline
-    title Promise, review and retreat
-    1954-1963 : Georgetown-IBM translation demonstration
-              : Perceptron and its newspaper publicity
-              : ARPA begins large flexible AI grants
-    1966-1972 : ALPAC report on machine translation
-              : Minsky and Papert publish Perceptrons
-              : Mansfield Amendment narrows military research
-              : ARPA renamed DARPA
-    1973-1976 : Lighthill report and televised debate
-              : UK cuts AI support
-              : DARPA speech programme not renewed
-    1977-1980 : Funding low, research continues
-              : Expert systems show commercial promise
-```
+![Figure 3. The first AI winter, 1954-1980](fig-B3-promise-to-retreat.svg)
 
 ---
 
@@ -284,33 +240,7 @@ timeline
 
 **Figure 4.** How inflated expectations turned into funding cuts.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    D["Impressive demos<br/>on toy problems"]
-    P["Bold public promises"]
-    F["Generous funding"]
-    S["Attempts to scale<br/>to real problems"]
-    W["Walls hit: combinations,<br/>small computers,<br/>missing knowledge"]
-    G["Gap between promise<br/>and delivery"]
-    V["Critical reviews:<br/>ALPAC, Lighthill"]
-    C["Funding cuts and<br/>loss of reputation"]
-
-    D ==> P ==> F ==> S ==> W ==> G ==> V ==> C
-    C -. "researchers learn<br/>to promise less" .-> P
-
-    class D,F detail
-    class P key
-    class S detail
-    class W,G caution
-    class V key
-    class C core
-```
+![Figure 4. How inflated expectations turned into funding cuts](fig-B3-funding-cycle.svg)
 
 ### Comparing the two great reviews
 
