@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Technique families of AI and how they nest</title>
+  <desc>Artificial intelligence at the top branches by solid arrows into symbolic AI and machine learning. Machine learning branches into classical machine learning and deep learning, and deep learning leads to foundation models. Reinforcement learning is drawn as a paradigm below classical and deep learning, linked by dashed arrows. Hybrid systems are fed by dashed arrows from symbolic AI and from machine learning.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- central concept -->
+  <rect x="370" y="70" width="220" height="60" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="106" text-anchor="middle" font-size="18" font-weight="bold" fill="#FFFFFF">Artificial intelligence</text>
+
+  <!-- solid hierarchy arrows -->
+  <path d="M400 130 L175 190" fill="none" stroke="#000000" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M480 130 L480 190" fill="none" stroke="#000000" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M450 260 L420 320" fill="none" stroke="#000000" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M510 260 L620 320" fill="none" stroke="#000000" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M710 352 L740 352" fill="none" stroke="#000000" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- symbolic AI (muted, older tradition) -->
+  <rect x="60" y="190" width="230" height="70" rx="6" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="175" y="218" text-anchor="middle" font-size="16" font-weight="bold" fill="#222222">Symbolic AI</text>
+  <text x="175" y="240" text-anchor="middle" font-size="14" fill="#222222">rules, logic, search</text>
+
+  <!-- machine learning -->
+  <rect x="370" y="190" width="220" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="218" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Machine learning</text>
+  <text x="480" y="240" text-anchor="middle" font-size="14" fill="#000000">patterns from data</text>
+
+  <!-- classical ML -->
+  <rect x="330" y="320" width="180" height="64" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="420" y="346" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Classical ML</text>
+  <text x="420" y="366" text-anchor="middle" font-size="14" fill="#000000">trees, linear, ensembles</text>
+
+  <!-- deep learning -->
+  <rect x="530" y="320" width="180" height="64" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="620" y="346" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Deep learning</text>
+  <text x="620" y="366" text-anchor="middle" font-size="14" fill="#000000">neural networks</text>
+
+  <!-- foundation and generative models -->
+  <rect x="740" y="320" width="180" height="64" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="830" y="346" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Foundation models</text>
+  <text x="830" y="366" text-anchor="middle" font-size="14" fill="#000000">broad pretraining</text>
+
+  <!-- hybrid systems (accent) -->
+  <rect x="60" y="430" width="230" height="60" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="175" y="456" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Hybrid systems</text>
+  <text x="175" y="478" text-anchor="middle" font-size="14" fill="#000000">combine the above</text>
+
+  <!-- reinforcement learning (accent, cross-cutting paradigm) -->
+  <rect x="400" y="430" width="240" height="76" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="520" y="456" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Reinforcement learning</text>
+  <text x="520" y="476" text-anchor="middle" font-size="14" fill="#000000">a paradigm used with</text>
+  <text x="520" y="494" text-anchor="middle" font-size="14" fill="#000000">classical and deep methods</text>
+
+  <!-- dashed cross-cutting arrows -->
+  <path d="M440 430 L420 384" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <path d="M600 430 L620 384" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <path d="M175 260 L175 430" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <path d="M370 225 L312 225 L312 460 L290 460" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="183" y="345" font-size="14" fill="#111111">combines</text>
+  <text x="304" y="400" text-anchor="end" font-size="14" fill="#111111">combines</text>
+</svg>

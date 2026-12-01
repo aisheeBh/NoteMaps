@@ -18,7 +18,7 @@ Ask five people what "type" of AI a robotaxi is and five answers come back: "nar
 ### One label, many meanings
 
 - "AI" itself has shifted meaning: in the 1980s it usually meant hand-written expert systems; in the 2010s, machine learning; since 2022, often generative chatbots.
-- **The "AI effect"** — a phrase associated with the computer scientist John McCarthy and others — describes how techniques stop being called AI once they become routine.
+- **The "AI effect"** — describes how techniques stop being called AI once they become routine.
   - *e.g.* route planning, spell-checking and optical character recognition were once flagship AI problems; today they are "just software".
 
 > **Watch out:** "it isn't really AI" is often a statement about **familiarity**, not about technique. Classification should rest on what a system does and how it works, not on how novel it feels.
@@ -32,32 +32,7 @@ Ask five people what "type" of AI a robotaxi is and five answers come back: "nar
 
 **Figure 1.** Six independent questions for classifying any AI system.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-
-    S["An AI system"]
-    Q1["CAPABILITY<br/>how broad and how good?"]
-    Q2["TECHNIQUE<br/>how was it built?"]
-    Q3["TASK AND MODALITY<br/>what does it perceive<br/>or produce?"]
-    Q4["ROLE<br/>predict, generate<br/>or act?"]
-    Q5["AUTONOMY<br/>how independently<br/>does it operate?"]
-    Q6["RISK AND CONTEXT<br/>who could be harmed,<br/>and how?"]
-
-    S ==> Q1
-    S ==> Q2
-    S ==> Q3
-    S ==> Q4
-    S ==> Q5
-    S ==> Q6
-
-    class S core
-    class Q1,Q2,Q3 key
-    class Q4,Q5,Q6 detail
-```
+![Figure 1. Six independent questions for classifying any AI system](fig-C-six-questions.svg)
 
 > **Mnemonic — "CATRAR — Can A Taxonomy Really Avoid Risk?":** Capability, Approach (technique), Task and modality, Role, Autonomy, Risk.
 
@@ -95,41 +70,7 @@ flowchart TD
 
 **Figure 2.** The technique families of AI and how they nest.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    AI["Artificial intelligence"]
-    SY["Symbolic AI<br/>rules, logic, search"]
-    ML["Machine learning<br/>patterns from data"]
-    CL["Classical ML<br/>trees, linear, ensembles"]
-    DL["Deep learning<br/>neural networks"]
-    FM["Foundation and<br/>generative models"]
-    RL["Reinforcement learning<br/>a paradigm across<br/>classical and deep"]
-    HY["Hybrid systems<br/>combine the above"]
-
-    AI ==> SY
-    AI ==> ML
-    ML ==> CL
-    ML ==> DL
-    DL ==> FM
-    RL -.-> CL
-    RL -.-> DL
-    SY -.-> HY
-    ML -.-> HY
-
-    class AI core
-    class SY muted
-    class ML key
-    class CL,DL detail
-    class FM detail
-    class RL,HY accent
-```
+![Figure 2. The technique families of AI and how they nest](fig-C-technique-families.svg)
 
 > **Watch out:** the common picture of nested circles — AI containing machine learning containing deep learning — is correct as far as it goes, but it omits symbolic AI, hides that reinforcement learning is a **paradigm** rather than a layer, and suggests that inner circles are "more advanced". For tabular business data, a decision tree may beat a deep network.
 
@@ -271,37 +212,7 @@ A hospital is considering a sepsis early-warning system that monitors patients' 
 
 **Figure 6.** Profiling a system across axes turns a vague label into specific questions.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    L["Vague label:<br/>an AI sepsis tool"]
-    P1["Narrow, one task<br/>ask: tested where?"]
-    P2["Tree ensemble plus rules<br/>ask: explainable alerts?"]
-    P3["Predictive adviser<br/>ask: who acts on alerts?"]
-    P4["High-risk context<br/>ask: what regulation?"]
-    Q["Specific evaluation plan<br/>local validation,<br/>alert volume, monitoring"]
-    X["Without a profile:<br/>judged by brand<br/>and impressiveness"]
-
-    L ==> P1
-    L ==> P2
-    L ==> P3
-    L ==> P4
-    P1 ==> Q
-    P2 ==> Q
-    P3 ==> Q
-    P4 ==> Q
-    L -.-> X
-
-    class L core
-    class P1,P2,P3,P4 key
-    class Q good
-    class X caution
-```
+![Figure 6. Profiling a system across axes turns a vague label into specific questions](fig-C-profile-axes.svg)
 
 ### Types of AI in everyday professional work
 
@@ -374,7 +285,7 @@ Most professionals already work alongside several types of AI at once, often wit
 
 ### Names follow fashions
 
-- **1956 — "artificial intelligence"**, coined for the Dartmouth workshop proposal; the founders' ambition was general.
+- **1955–56 — "artificial intelligence"**, coined in the proposal for the 1956 Dartmouth workshop; the founders' ambition was general.
 - **1970s–80s — "expert systems"** and **"knowledge-based systems"** became the commercial face of AI; "AI" and "rules" were nearly synonymous.
 - **Late 1980s–90s** — after the collapse of the expert-systems market, researchers often avoided the label "AI", preferring "machine learning", "pattern recognition", "data mining" or "intelligent systems".
 - **2006 onwards — "deep learning"** gained currency as Geoffrey Hinton and colleagues showed how to train many-layered networks; after 2012 it dominated.
