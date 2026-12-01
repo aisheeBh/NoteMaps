@@ -24,30 +24,7 @@ In a fulfilment centre, squat orange robots slide under shelving units and carry
 
 **Figure 1.** The sense–think–act cycle repeats many times a second.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    W["The physical world<br/>objects, people, terrain"]
-    S["SENSE<br/>cameras, LiDAR, radar,<br/>encoders, touch"]
-    P["PERCEIVE AND LOCATE<br/>what is where,<br/>where am I"]
-    PL["PLAN<br/>choose a path<br/>or a grasp"]
-    C["CONTROL<br/>turn the plan into<br/>motor commands"]
-    A["ACT<br/>motors, wheels,<br/>grippers"]
-
-    W ==> S ==> P ==> PL ==> C ==> A
-    A == "changes" ==> W
-    C -. "feedback: compare<br/>intended and actual" .-> S
-
-    class W detail
-    class S,A key
-    class P,PL core
-    class C good
-```
+![Figure 1. The sense–think–act cycle repeats many times a second.](fig-C8-sense-think-act.svg)
 
 ### Sensors
 
@@ -204,40 +181,7 @@ The **SAE J3016** standard, first published in 2014 by the engineering body SAE 
 
 **Figure 5.** Two ways of building a robot's control system.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    subgraph MOD["Classical modular stack"]
-        M1["Sensors"]
-        M2["Perception module"]
-        M3["Localisation and map"]
-        M4["Planner"]
-        M5["Controller"]
-        M1 ==> M2 ==> M3 ==> M4 ==> M5
-    end
-    subgraph VLA["Learned end-to-end policy"]
-        V1["Camera images plus<br/>an instruction in words"]
-        V2["Vision-language-action<br/>model"]
-        V3["Motor commands"]
-        V1 ==> V2 ==> V3
-    end
-    SAFE["Safety layer:<br/>speed and force limits,<br/>emergency stop<br/>rules, not learned"]
-
-    M5 -.-> SAFE
-    V3 -.-> SAFE
-
-    class M2,M3,M4 key
-    class M1,M5 detail
-    class V2 core
-    class V1,V3 detail
-    class SAFE caution
-```
+![Figure 5. Two ways of building a robot's control system.](fig-C8-control-architectures.svg)
 
 | | Classical modular stack | Learned end-to-end policy |
 |---|---|---|
@@ -364,7 +308,7 @@ A distribution centre scores candidate tasks from 1 (poor) to 3 (good) on four f
 ### Case study: robotaxis at scale
 
 - **Situation:** Waymo, part of Alphabet, began fully driverless public service in Phoenix in 2020 and expanded city by city.
-- **Scale by 2026:** according to the company, paid driverless rides in more than a dozen US cities exceeded half a million a week by the autumn of 2026, from a fleet of several thousand vehicles.
+- **Scale by 2026:** by March 2026 the company reported about half a million paid driverless rides a week across ten US cities, from a fleet of a few thousand vehicles.
 - **Safety evidence:** analyses published by Waymo researchers, comparing millions of driverless miles with human benchmarks for the same roads, reported substantially fewer injury-causing crashes.
 - **Setbacks in the sector:** in October 2023 a robotaxi operated by a rival company, Cruise, dragged a pedestrian — who had first been struck by a human-driven car — about six metres after stopping; California suspended its permit, and its parent company later ended the robotaxi business.
 - **Caveats:**
@@ -375,34 +319,7 @@ A distribution centre scores candidate tasks from 1 (poor) to 3 (good) on four f
 
 **Figure 6.** Layers of safety around a physical AI system.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    D["Design: bounded<br/>operational domain"]
-    T["Testing: simulation,<br/>closed tracks, staged rollout"]
-    R["Runtime monitors:<br/>speed, force, geofence"]
-    F["Fallback: safe stop,<br/>remote assistance"]
-    H["Human oversight<br/>with real authority"]
-    I["Incident investigation<br/>and open reporting"]
-    G["Safe operation"]
-
-    D ==> T ==> R ==> F ==> G
-    H -.-> R
-    H -.-> F
-    G -. "every incident" .-> I
-    I -. "lessons feed back" .-> D
-
-    class D,T key
-    class R,F caution
-    class H core
-    class I key
-    class G good
-```
+![Figure 6. Layers of safety around a physical AI system.](fig-C8-safety-layers.svg)
 
 ### Responsibility
 
