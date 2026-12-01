@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="100%" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
   <rect width="100%" height="100%" fill="#FFFFFF"/>
   <title>A layered defence against spam</title>
   <desc>Incoming mail passes through five stages: connection checks, authentication, reputation, content models and personal signals. Each stage removes part of the unwanted mail, so that only a small remainder reaches the final decision of inbox, junk folder, warning or rejection.</desc>
@@ -19,6 +19,7 @@
       <path d="M0 0L10 5L0 10z" fill="#222222"/>
     </marker>
   </defs>
+  <g transform="translate(0,-16)">
   <text x="480" y="40" text-anchor="middle" font-size="22" fill="#111111" font-weight="bold">Defence in layers: cheap checks first, detailed checks last</text>
   <rect x="60" y="80" width="640" height="64" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
   <text x="380" y="107.25" text-anchor="middle" font-size="15" fill="#000000" font-weight="bold">1. Connection checks</text>
@@ -59,5 +60,6 @@
   <line x1="546" y1="424" x2="748" y2="424" stroke="#222222" stroke-width="1.5" stroke-dasharray="6 4"/>
   <rect x="756.3" y="414" width="177.4" height="22" fill="#FFFFFF" stroke="#666666" stroke-width="1"/>
   <text x="845" y="429" text-anchor="middle" font-size="14" fill="#111111">individual fine-tuning</text>
-  <text x="480" y="544" text-anchor="middle" font-size="13" fill="#333333">Schematic; the share of mail removed at each stage differs between providers and over time.</text>
+  </g>
+  <text x="480" y="526" text-anchor="middle" font-size="14" fill="#333333">Schematic; the share of mail removed at each stage differs between providers and over time.</text>
 </svg>

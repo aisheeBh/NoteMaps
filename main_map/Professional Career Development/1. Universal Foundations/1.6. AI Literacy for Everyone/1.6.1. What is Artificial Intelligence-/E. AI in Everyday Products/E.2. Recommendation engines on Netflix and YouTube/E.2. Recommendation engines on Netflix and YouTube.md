@@ -22,7 +22,7 @@ Two people open the same streaming service on the same evening and see two diffe
   - A streaming service may hold thousands of films and series; a video platform receives many hours of new video every minute.
   - A person can look at only a few dozen titles before giving up.
 - **The cost of failing to choose**
-  - Netflix researchers have described a typical member as losing interest after browsing for a minute or two without finding something to watch — after which the risk grows that they will do something else, or eventually cancel.
+  - Netflix researchers Carlos Gomez-Uribe and Neil Hunt (2015) reported that a typical member loses interest after about 60 to 90 seconds of browsing without choosing — after which the risk grows that they will leave.
 - **The long tail**
   - Most items in a large catalogue are rarely watched; a few are watched enormously.
   - Recommendation can connect niche items to the specific people who would enjoy them.
@@ -62,8 +62,8 @@ Two people open the same streaming service on the same evening and see two diffe
 | Main use today | Corrections and strong signals | The main training data for most services |
 
 - **Netflix's change of scale**
-  - Netflix replaced its five-star ratings with a simple thumbs up or down in 2017, and later added a "two thumbs up" option for strong approval.
-  - The company explained that people rated documentaries highly but watched light comedies — what they *said* and what they *did* diverged, and behaviour predicted viewing better.
+  - In April 2017 Netflix replaced its five-star ratings with thumbs up or down, saying members were confused by stars, which resembled public averages, when its stars were personal predictions.
+  - The company reported that its testing of the thumbs system produced a large rise in rating activity.
 - **YouTube's signals**
   - Clicks, watch time, likes and dislikes, shares, subscriptions, comments, "Not interested" and "Don't recommend channel", plus short satisfaction surveys shown to a sample of viewers.
 
@@ -76,39 +76,7 @@ Two people open the same streaming service on the same evening and see two diffe
 
 **Figure 1.** The signals a video recommendation engine learns from and the decisions it makes.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    subgraph IN["What the engine observes"]
-        E1["Explicit: thumbs,<br/>Not interested"]
-        E2["Implicit: plays, watch time,<br/>skips, searches"]
-        E3["Context: time, device,<br/>recent viewing"]
-        E4["Item data: genre, cast,<br/>language, length"]
-    end
-    M["Recommendation models"]
-    subgraph OUT["What it decides"]
-        O1["Which titles to show"]
-        O2["In which order and row"]
-        O3["With which artwork"]
-    end
-
-    E1 --> M
-    E2 ==> M
-    E3 --> M
-    E4 --> M
-    M ==> O1
-    M --> O2
-    M --> O3
-
-    class M core
-    class E1,E2,E3,E4 key
-    class O1,O2,O3 good
-```
+![Figure 1. The signals a video recommendation engine learns from and the decisions it makes.](fig-E2-signals-decisions.svg)
 
 ---
 
@@ -241,46 +209,14 @@ A service cannot score every one of billions of videos for every viewer every ti
 
 **Figure 4.** Exploration and exploitation: a recommender must keep learning while it serves.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    S["Slot on the screen"]
-    D{"Exploit or explore?"}
-    X["Exploit: show a title<br/>the model is confident about"]
-    Y["Explore: show a less<br/>certain title"]
-    R["Observe response:<br/>played, ignored, finished"]
-    U["Update the model"]
-    N["Too little exploration:<br/>narrow, repetitive screens"]
-
-    S ==> D
-    D -- "most of the time" --> X
-    D -- "sometimes" --> Y
-    X ==> R
-    Y ==> R
-    R ==> U
-    U -.-> D
-    X -.-> N
-
-    class S key
-    class D core
-    class X good
-    class Y accent
-    class R,U key
-    class N caution
-```
+![Figure 4. Exploration and exploitation: a recommender must keep learning while it serves.](fig-E2-explore-exploit.svg)
 
 ### Testing changes on real viewers
 
 - **Offline evaluation** — test a new model on historical data: would it have ranked highly the titles people actually went on to watch?
   - Cheap and fast, but history reflects what the **old** system chose to show.
 - **Online A/B testing** — show the new model to a random share of members and compare long-term outcomes with the rest.
-  - Netflix has described judging changes by effects on **retention** (whether members keep subscribing) and engagement over weeks, not by click rates.
+  - For a subscription service the decisive outcome is **retention** (whether members keep subscribing), which is usually measured over weeks rather than by click rates.
 - **Interleaving** — mixing results from two models in a single list and seeing which model's items are chosen; detects differences with fewer users.
 
 | | Offline evaluation | Online A/B test |
@@ -321,28 +257,7 @@ flowchart TD
 
 **Figure 5.** The popularity loop: recommendations can make the popular more popular unless the system corrects for it.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    A["Item is watched a lot"]
-    B["Model learns it is<br/>a safe recommendation"]
-    C["Item shown to<br/>more people"]
-    D["Even more viewing data"]
-    E["Niche and new items<br/>rarely shown"]
-    F["Corrections: exploration,<br/>diversity rules,<br/>new-item boosts"]
-
-    A ==> B ==> C ==> D ==> A
-    C -.-> E
-    F -. "counteracts" .-> C
-
-    class A,B,C,D key
-    class E caution
-    class F accent
-```
+![Figure 5. The popularity loop: recommendations can make the popular more popular unless the system corrects for it.](fig-E2-popularity-loop.svg)
 
 ### Rules and rights
 
@@ -370,33 +285,7 @@ flowchart TD
 
 **Figure 6.** Decisions that shape a recommender, from goals to safeguards.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    G["Long-term goal:<br/>value to viewers and business"]
-    O["Objectives and weights:<br/>engagement, satisfaction"]
-    D["Data and bias corrections"]
-    M["Models: retrieval,<br/>ranking, re-ranking"]
-    S["Safeguards: diversity,<br/>safety, user controls"]
-    T["Evaluation: offline,<br/>then A/B tests"]
-    R["Recommendations<br/>people value"]
-
-    G ==> O ==> M
-    D --> M
-    M ==> S ==> R
-    T -.-> O
-    R -.-> T
-
-    class G core
-    class O,M key
-    class D,S,T detail
-    class R good
-```
+![Figure 6. Decisions that shape a recommender, from goals to safeguards.](fig-E2-design-decisions.svg)
 
 ### Case study (illustrative): the learning platform that optimised the wrong thing
 
@@ -475,7 +364,7 @@ flowchart TD
 
 1. Matching each person with the few items they would value from a catalogue too large to browse, within limited attention. YouTube has billions of videos and constant new uploads, so without filtering almost nothing could be found; a small shop's catalogue can be browsed.
 2. Explicit: thumbs up, "Not interested" — clear but sparse and sometimes aspirational. Implicit: watch time, skips — abundant but ambiguous (stopping may not mean dislike).
-3. Few members rated, and ratings reflected what people felt they *should* like rather than what they watched; a simpler signal was used more and behaviour predicted viewing better.
+3. Netflix said members were confused by stars, which looked like public averages although they were personal predictions. Thumbs were simpler, and its testing reported a large increase in rating activity.
 4. An embedding is a list of numbers placing a person or item in a shared space so that closeness means similarity. A latent factor is one hidden dimension of that space, discovered from patterns rather than labelled by people.
 5. 0.5 × 0.6 + (−0.4) × (−0.5) = 0.30 + 0.20 = 0.50 — positive, suggesting a reasonable match (the two vectors point in a similar direction).
 6. New members have no history → ask for a few liked titles at sign-up and use popularity and context. New titles have no viewers → place them using content features (genre, cast, description, the video itself) and give them some exploratory exposure.

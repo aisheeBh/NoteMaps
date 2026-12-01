@@ -33,18 +33,7 @@ At midnight a customer asks an airline's chat assistant to change a flight; with
 
 **Figure 1.** Generations of automated customer service.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111','cScale0':'#F2F2F2','cScale1':'#BCD5EE','cScale2':'#FFE6A8','cScale3':'#D3ECD3','cScaleLabel0':'#000000','cScaleLabel1':'#000000','cScaleLabel2':'#000000','cScaleLabel3':'#000000'}}}%%
-timeline
-    title From menus to agents
-    1980s onwards : Telephone menus press 1 for billing
-    2000s-2010s : Scripted website chatbots
-                : Decision trees and buttons
-    Mid-2010s : Intent-based virtual agents
-              : Messaging apps and voice assistants
-    2023 onwards : Language-model agents grounded in company knowledge
-                 : Agents that take actions in company systems
-```
+![Figure 1. Generations of automated customer service.](fig-E12-service-generations.svg)
 
 ---
 
@@ -66,60 +55,13 @@ timeline
 
 **Figure 2.** The architecture of a language-model customer-service agent.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    C["Customer message"]
-    U["Understanding:<br/>intent, details, sentiment"]
-    K["Retrieve policies, help<br/>articles, customer record"]
-    L["Language model drafts<br/>a grounded answer"]
-    T["Tools: check order,<br/>change booking, refund"]
-    G["Guardrails: policy checks,<br/>limits, confirmations"]
-    R["Reply to customer"]
-    H["Human agent<br/>with full context"]
-
-    C ==> U ==> K ==> L
-    L --> T
-    T --> L
-    L ==> G ==> R
-    G -. "blocked, uncertain<br/>or upset customer" .-> H
-    U -. "asks for a human" .-> H
-
-    class C detail
-    class U,K key
-    class L core
-    class T key
-    class G accent
-    class R good
-    class H good
-```
+![Figure 2. The architecture of a language-model customer-service agent.](fig-E12-agent-architecture.svg)
 
 ### A transaction, step by step
 
 **Figure 3.** A refund request handled by a virtual agent, with a limit that triggers human approval.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-sequenceDiagram
-    participant C as Customer
-    participant A as Virtual agent
-    participant O as Order system
-    participant H as Human agent
-    C->>A: My parcel arrived damaged, I want a refund
-    A->>C: Sorry to hear that. Please confirm the order number
-    C->>A: Order 48213
-    A->>O: Look up order 48213 for this verified customer
-    O-->>A: Delivered yesterday, value 240 pounds
-    Note over A: Policy refunds above 100 pounds need human approval
-    A->>H: Hand over with order, photos and summary
-    H-->>C: Refund approved, confirmation sent
-```
+![Figure 3. A refund request handled by a virtual agent, with a limit that triggers human approval.](fig-E12-refund-sequence.svg)
 
 - **Verification first** — before revealing account details or acting, the agent confirms identity (logged-in session, one-time code).
 - **Limits** — automated actions are capped (refund value, number of changes); larger or unusual actions go to people.
@@ -150,7 +92,7 @@ Organisations that deploy virtual agents well begin by sorting customer contacts
 ### Security in service channels
 
 - **Social engineering** — fraudsters have long tried to talk human agents into resetting passwords or changing contact details; bots must be designed so that **no conversation alone** can bypass identity checks.
-- **Voice cloning** — in 2023 a journalist reported using an AI-generated copy of his own voice to pass a bank's voice-recognition check on its telephone line, illustrating that "my voice is my password" systems can be defeated by synthetic speech; banks have since combined voice with other factors.
+- **Voice cloning** — in 2023 a journalist reported that an AI-generated copy of their own voice had passed a bank's voice-recognition check on its telephone line, illustrating that "my voice is my password" systems can be defeated by synthetic speech; banks have since combined voice with other factors.
 - **Data leakage** — a bot connected to customer records must check identity before revealing anything, and must not be tricked into revealing other customers' information or its own hidden instructions.
 
 > **Watch out:** a friendly, capable voice on the phone is no longer evidence of a human — or of the organisation it claims to be. Customers receiving unexpected calls "from the bank" should hang up and call back on a known number, whether the voice sounds human or not.
@@ -231,38 +173,7 @@ A utility company receives 100,000 chat contacts a month. A human-handled chat c
 
 **Figure 4.** When a virtual agent should hand over to a person.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    M["Customer message"]
-    Q1{"Asks for a human?"}
-    Q2{"Distress, vulnerability<br/>or safety risk?"}
-    Q3{"Action beyond the<br/>agent's limits?"}
-    Q4{"Answer grounded in<br/>approved sources?"}
-    Q5{"Two failed attempts<br/>to understand?"}
-    B["Agent replies"]
-    H["Hand over to a person<br/>with full context"]
-
-    M ==> Q1
-    Q1 -- "yes" --> H
-    Q1 -- "no" --> Q2
-    Q2 -- "yes" --> H
-    Q2 -- "no" --> Q3
-    Q3 -- "yes" --> H
-    Q3 -- "no" --> Q4
-    Q4 -- "no" --> H
-    Q4 -- "yes" --> Q5
-    Q5 -- "yes" --> H
-    Q5 -- "no" --> B
-
-    class M,Q1,Q2,Q3,Q4,Q5 key
-    class B good
-    class H caution
-```
+![Figure 4. When a virtual agent should hand over to a person.](fig-E12-handover-decision.svg)
 
 ---
 
@@ -311,7 +222,7 @@ Not all service AI faces the customer. **Agent assist** tools listen to or read 
 ## Rules on Disclosure and Responsibility
 
 - **Disclosure that one is talking to a machine**
-  - The EU AI Act requires that people be informed when they are interacting with an AI system, unless it is obvious, with these transparency duties applying from 2026.
+  - The EU AI Act requires that people be informed when they are interacting with an AI system, unless it is obvious, with these transparency duties applying from August 2026.
   - California has required since 2019 that bots used to sell goods or influence votes disclose that they are bots.
 - **Responsibility for what bots say** — as the Air Canada decision showed, consumer and contract law treat statements by an organisation's bot as statements by the organisation.
 - **Financial services** — regulators such as the UK Financial Conduct Authority expect firms to deliver good outcomes for customers, including those who are vulnerable, whatever channel they use.
@@ -416,7 +327,7 @@ Not all service AI faces the customer. **Agent assist** tools listen to or read 
 9. The customer asks for a person; distress or vulnerability; an action beyond limits; no grounded answer available; repeated failures to understand (also complaints and legal issues).
 10. Thousands of support agents gained access to an AI assistant in stages; resolutions per hour rose about 14% on average and about 34% for novices, little for experts; sentiment and retention improved. Assistance can lift quality, especially for newer staff, favouring human-plus-AI designs.
 11. Headline claims are company statements made early; quality problems can emerge later, and a hybrid model with human access may be needed.
-12. EU AI Act: people must be told they are interacting with AI unless obvious (from 2026). California: bots used to sell or influence votes must disclose they are bots.
+12. EU AI Act: people must be told they are interacting with AI unless obvious (from August 2026). California: bots used to sell or influence votes must disclose they are bots.
 13. Risks: invented rates or eligibility rules, misleading advice, failing vulnerable customers, regulatory breaches, data leakage, manipulation. Safeguards: grounding in approved current documents; no personalised advice beyond defined limits; clear disclosure; escalation to qualified advisers; verification before account details; adversarial testing; logging and review; compliance sign-off.
 14. Most suitable: tracking a parcel (simple information) and changing a delivery address (simple transaction, after verification). Less suitable: disputing a bill (needs judgement; collect details, then a human decides). Least suitable: reporting a bereavement (emotional, vulnerable situation; route promptly to a trained person).
 

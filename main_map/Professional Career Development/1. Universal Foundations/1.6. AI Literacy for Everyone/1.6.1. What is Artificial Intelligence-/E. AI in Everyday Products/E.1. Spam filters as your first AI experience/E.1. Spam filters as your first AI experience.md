@@ -131,42 +131,7 @@ A filter has learned the word frequencies below from a training collection in wh
 
 **Figure 1.** How a learning spam filter is trained, makes a decision and improves from user feedback.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    T["Labelled examples:<br/>spam and ham"]
-    M["Trained model"]
-    N["New incoming message"]
-    S["Spam probability<br/>for example 0.95"]
-    D{"Above the<br/>threshold?"}
-    I["Inbox"]
-    J["Junk folder"]
-    F["User marks<br/>spam or not spam"]
-
-    T ==> M
-    N ==> M
-    M ==> S ==> D
-    D -- "no" --> I
-    D -- "yes" --> J
-    I -.-> F
-    J -.-> F
-    F -. "new labels" .-> T
-
-    class M core
-    class T,S key
-    class N detail
-    class D accent
-    class I good
-    class J caution
-    class F detail
-```
+![Figure 1. How a learning spam filter is trained, makes a decision and improves from user feedback.](fig-E1-trained-filter.svg)
 
 ### Three generations of filtering
 
@@ -225,7 +190,7 @@ E-mail was designed in an era of trust: any server could claim to send mail from
   - It turns sender identity into a **reliable feature**: once a domain is authenticated, its history of good or bad behaviour can be trusted.
   - Without it, a spammer could borrow the reputation of a bank simply by typing the bank's address.
 - **The 2024 bulk-sender rules**
-  - From February 2024 Google and Yahoo required organisations sending large volumes of mail to their users to authenticate it, to offer one-click unsubscribing and to keep the rate at which recipients report their mail as spam low (Google set the ceiling at 0.3%).
+  - From February 2024 Google and Yahoo required organisations sending large volumes of mail to their users to authenticate it, to offer one-click unsubscribing and to keep the rate at which recipients report their mail as spam low (Google asked senders to stay below 0.3% and to aim for 0.1%).
   - The change forced many companies to fix e-mail settings that had been neglected for years.
 
 > **Watch out:** authentication proves **who** sent a message, not that it is **safe**. A criminal can register a look-alike domain (for example, replacing the letter "m" with "rn"), authenticate it perfectly and send phishing from it. That is why reputation and content checks still matter.
@@ -233,7 +198,7 @@ E-mail was designed in an era of trust: any server could claim to send mail from
 ### Learning at the scale of billions
 
 - **Deep learning**
-  - In 2019 Google reported that adding a deep-learning model built with its TensorFlow software let Gmail block around 100 million additional spam messages a day — types that were hard to catch, such as image-based messages and mail from newly created domains.
+  - In February 2019 Google reported that new machine-learning protections built with its open-source TensorFlow software let Gmail block around 100 million additional spam messages a day — types that were hard to catch, such as image-based messages and mail from newly created domains.
   - In 2023 Google described a new text-processing component designed to resist character-level tricks (look-alike letters, deliberate misspellings, inserted invisible characters), reporting improved detection and fewer false alarms.
 - **Reported performance**
   - Google has long stated that Gmail blocks more than 99.9% of spam, phishing and malware.
@@ -248,30 +213,7 @@ E-mail was designed in an era of trust: any server could claim to send mail from
 
 **Figure 3.** Collective feedback: reports from early recipients protect everyone else.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    C["New spam campaign<br/>sent to millions"]
-    E["Early recipients<br/>see it in the inbox"]
-    R["Some click<br/>Report spam"]
-    A["Signals aggregated<br/>across the service"]
-    U["Model and reputation<br/>scores updated"]
-    L["Later copies<br/>diverted to junk"]
-
-    C ==> E ==> R ==> A ==> U ==> L
-    C -.-> L
-
-    class C caution
-    class E,R detail
-    class A,U key
-    class L good
-```
+![Figure 3. Collective feedback: reports from early recipients protect everyone else.](fig-E1-collective-feedback.svg)
 
 ---
 
@@ -357,8 +299,8 @@ Unlike a weather forecast, a spam filter faces an opponent who studies it and ch
 **Study card — Lowd and Meek (2005), "Good word attacks on statistical spam filters"**
 
 - **Question:** how easily can a spammer slip past a learned filter by adding words typical of legitimate mail?
-- **Design:** the researchers simulated attackers adding "good" words to spam messages and tested naive Bayes and other statistical filters, including attackers who could probe the filter to find the most effective words.
-- **Results:** adding a modest number of well-chosen words let a large share of spam evade the filters; retraining the filters on examples containing such words restored much of their performance.
+- **Design:** the researchers added "good" words to spam messages and tested naive Bayes and maximum-entropy statistical filters, in a passive attack (no feedback from the filter) and an active attack (using test messages to find effective words).
+- **Results:** in the passive case, about 150 added words let half of the blocked spam pass; in the active case, about 30 words were enough. The active attacks were more effective but harder to carry out. Frequent retraining was reported to mitigate the effect.
 - **Conclusion:** learned filters can be attacked by anyone who can observe their decisions, and defences must include **regular retraining** — an early, influential demonstration of **adversarial machine learning**.
 
 > **Definition — Adversarial machine learning:** the study of how machine-learning systems can be deceived or corrupted by deliberately crafted inputs, and how to defend them.
@@ -367,26 +309,7 @@ Unlike a weather forecast, a spam filter faces an opponent who studies it and ch
 
 **Figure 5.** The arms race between filter designers and spammers never reaches an end point.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    A["Filter learns to catch<br/>current spam patterns"]
-    B["Spammers see their<br/>delivery rate fall"]
-    C["Spammers invent a new trick:<br/>images, look-alike letters,<br/>hacked accounts"]
-    D["New spam slips through<br/>concept drift"]
-    E["Users report it;<br/>new labelled examples"]
-    F["Filter retrained"]
-
-    A ==> B ==> C ==> D ==> E ==> F ==> A
-
-    class A,F good
-    class B,E key
-    class C,D caution
-```
+![Figure 5. The arms race between filter designers and spammers never reaches an end point.](fig-E1-arms-race.svg)
 
 ### Generative AI on both sides
 
@@ -435,29 +358,7 @@ A spam filter is a small, familiar system that displays almost every important p
 
 **Figure 6.** The general pattern of everyday AI, as seen in a spam filter.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    D["Data:<br/>past messages and labels"]
-    F["Features:<br/>words, links, sender history"]
-    M["Model:<br/>learned scoring function"]
-    S["Score:<br/>probability of spam"]
-    P["Policy set by people:<br/>threshold and actions"]
-    O["Outcome for the user"]
-
-    D ==> F ==> M ==> S ==> P ==> O
-    O -. "feedback becomes data" .-> D
-
-    class M core
-    class D,F,S key
-    class P accent
-    class O detail
-```
+![Figure 6. The general pattern of everyday AI, as seen in a spam filter.](fig-E1-everyday-pattern.svg)
 
 > **Remember:** data → features → model → score → **human-set policy** → outcome → feedback. The model computes; people decide what the score should **mean** in action.
 

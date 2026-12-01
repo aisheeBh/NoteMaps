@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>How a photo library is organised automatically after a picture is taken</title>
+  <desc>A new photo with its time and location is analysed in several ways at once. Object and scene labels are attached; faces are detected and turned into embeddings, then clustered into people; text in the image is read. The user can name a cluster, which corrects the grouping. The labels, clusters and text all feed a searchable library, which also builds memories.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="46" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">How a photo library organises itself</text>
+
+  <rect x="380" y="90" width="200" height="60" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480" y="116" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">New photo</text>
+  <text x="480" y="136" text-anchor="middle" font-size="14" fill="#000000">with time and location</text>
+
+  <rect x="30" y="210" width="200" height="60" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="130" y="236" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Object and scene labels</text>
+  <text x="130" y="256" text-anchor="middle" font-size="14" fill="#000000">dog, beach, receipt</text>
+
+  <rect x="290" y="210" width="190" height="60" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="385" y="236" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Faces detected</text>
+  <text x="385" y="256" text-anchor="middle" font-size="14" fill="#000000">and embedded</text>
+
+  <rect x="530" y="210" width="190" height="60" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="625" y="236" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Text read</text>
+  <text x="625" y="256" text-anchor="middle" font-size="14" fill="#000000">from the image</text>
+
+  <rect x="290" y="330" width="190" height="60" rx="8" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="385" y="356" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Faces clustered</text>
+  <text x="385" y="376" text-anchor="middle" font-size="14" fill="#FFFFFF">into people</text>
+
+  <rect x="530" y="330" width="190" height="60" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="625" y="356" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">User names a cluster</text>
+  <text x="625" y="376" text-anchor="middle" font-size="14" fill="#000000">for example Grandma</text>
+
+  <rect x="230" y="440" width="400" height="60" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="430" y="466" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Searchable library and memories</text>
+  <text x="430" y="486" text-anchor="middle" font-size="14" fill="#000000">for example dog beach 2019</text>
+
+  <line x1="430" y1="150" x2="130" y2="210" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="450" y1="150" x2="385" y2="210" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="510" y1="150" x2="625" y2="210" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="385" y1="270" x2="385" y2="330" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="530" y1="360" x2="480" y2="360" stroke="#222222" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <path d="M130 270 V470 H230" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="385" y1="390" x2="385" y2="440" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M720 240 H900 V470 H630" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+</svg>

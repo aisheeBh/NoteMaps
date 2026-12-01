@@ -1,6 +1,6 @@
 # E.9. Social media feed curation algorithms
 
-A person opens a social app for "just a minute" on the bus. The first post is from a close friend's wedding, the second a video from a stranger about sourdough, the third a heated argument about politics with thousands of comments. None of these was the newest post available — hundreds of more recent ones were passed over. A **feed-ranking system** chose these three, in this order, from thousands of candidates, predicting what this person would stop for, react to and share.
+A person opens a social app for "just a minute" on the bus. The first post is from a close friend's wedding, the second a video from a stranger about sourdough, the third a heated argument about politics with thousands of comments. None of these was the newest post available — many more recent ones were passed over. A **feed-ranking system** chose these three, in this order, from a large pool of candidates, predicting what this person would stop for, react to and share.
 
 > **Definition — Feed curation (feed ranking):** the automated selection and ordering of posts shown to each user of a social platform, based on predictions of how they will respond.
 
@@ -54,7 +54,7 @@ A person opens a social app for "just a minute" on the bus. The first post is fr
 | Experience | Personal news from known people | Entertaining stream from strangers |
 | Main risk | Echo chambers among friends | Rapid pull towards whatever holds attention |
 
-- **Convergence** — during the early 2020s most large platforms moved towards interest-based recommendation, filling feeds with "suggested" posts from accounts the user did not follow.
+- **Convergence** — during the early 2020s many large platforms moved towards interest-based recommendation, filling feeds with "suggested" posts from accounts the user did not follow.
 
 ---
 
@@ -63,7 +63,7 @@ A person opens a social app for "just a minute" on the bus. The first post is fr
 ### The pipeline
 
 1. **Inventory** — all posts the user could be shown: from followed accounts, groups, pages and the wider platform.
-2. **Candidate generation** — a few thousand candidates selected by fast methods (recent posts from close connections, posts similar to past engagement, trending posts).
+2. **Candidate generation** — a large pool of candidates selected by fast methods (recent posts from close connections, posts similar to past engagement, trending posts).
 3. **Integrity filtering** — removal of content that breaks rules; **demotion** of borderline or low-quality content.
 4. **Ranking** — models predict the user's likely responses to each candidate.
 5. **Value model** — predictions are combined into a single score using weights chosen by the company.
@@ -71,37 +71,7 @@ A person opens a social app for "just a minute" on the bus. The first post is fr
 
 **Figure 2.** The feed-ranking pipeline from all available posts to the screen.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    I["Inventory:<br/>all eligible posts"]
-    C["Candidate generation:<br/>a few thousand"]
-    F["Integrity filters:<br/>remove or demote"]
-    P["Predict responses:<br/>like, comment, share,<br/>watch, hide, report"]
-    V["Value model:<br/>weighted combination"]
-    M["Mixing: diversity,<br/>adverts, freshness"]
-    S["Feed on screen"]
-    W["Weights chosen<br/>by the company"]
-
-    I ==> C ==> F ==> P ==> V ==> M ==> S
-    W -.-> V
-
-    class I detail
-    class C key
-    class F caution
-    class P core
-    class V key
-    class W accent
-    class M key
-    class S good
-```
+![Figure 2. The feed-ranking pipeline from all available posts to the screen.](fig-E9-pipeline.svg)
 
 ### Predicting many responses
 
@@ -206,29 +176,7 @@ Full-screen short-video feeds learn a new user's tastes within minutes, which is
 
 **Figure 4.** The engagement feedback loop between creators, users and ranking.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    C["Creators post content"]
-    U["Users react: comments,<br/>shares, viewing"]
-    R["Ranking learns which<br/>posts draw reactions"]
-    D["Reactive posts<br/>distributed widely"]
-    L["Creators learn what<br/>gets reach and copy it"]
-    N["Counterweights: negative signals,<br/>quality ratings, integrity rules"]
-
-    C ==> U ==> R ==> D ==> L ==> C
-    N -. "dampens" .-> R
-
-    class C,U key
-    class R key
-    class D,L caution
-    class N good
-```
+![Figure 4. The engagement feedback loop between creators, users and ranking.](fig-E9-feedback-loop.svg)
 
 ### Case study: "Meaningful social interactions" at Facebook (2018–2021)
 
@@ -304,24 +252,7 @@ flowchart TD
 
 **Figure 5.** Where content falls when judged by engagement and by value to the viewer.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111','quadrant1Fill':'#FFFFFF','quadrant2Fill':'#F2F2F2','quadrant3Fill':'#FFFFFF','quadrant4Fill':'#F2F2F2','quadrant1TextFill':'#000000','quadrant2TextFill':'#000000','quadrant3TextFill':'#000000','quadrant4TextFill':'#000000','quadrantPointFill':'#000000','quadrantPointTextFill':'#000000','quadrantXAxisTextFill':'#000000','quadrantYAxisTextFill':'#000000','quadrantTitleFill':'#000000','quadrantInternalBorderStrokeFill':'#333333','quadrantExternalBorderStrokeFill':'#333333'}}}%%
-quadrantChart
-    title Engagement versus value to the viewer
-    x-axis Low engagement --> High engagement
-    y-axis Low value --> High value
-    quadrant-1 Win-win
-    quadrant-2 Valuable but overlooked
-    quadrant-3 Rightly ignored
-    quadrant-4 Engaging but harmful or empty
-    Friend news: [0.62, 0.85]
-    Local event notice: [0.25, 0.72]
-    Long expert explainer: [0.35, 0.80]
-    Rage bait: [0.88, 0.15]
-    Clickbait list: [0.72, 0.25]
-    Spam post: [0.12, 0.08]
-    Funny pet video: [0.80, 0.55]
-```
+![Figure 5. Where content falls when judged by engagement and by value to the viewer.](fig-E9-engagement-value-quadrant.svg)
 
 ---
 
@@ -351,29 +282,7 @@ quadrantChart
 
 **Figure 6.** Choosing a goal before choosing a metric for social media work.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    G["Real goal: residents informed,<br/>customers served, staff hired"]
-    O["Outcome measures:<br/>sign-ups, awareness, applications"]
-    C["Content that serves<br/>the outcome"]
-    E["Engagement as a<br/>secondary signal only"]
-    X["Engagement as the goal:<br/>drift to provocation"]
-
-    G ==> O ==> C
-    C --> E
-    E -.-> X
-
-    class G core
-    class O,C key
-    class E good
-    class X caution
-```
+![Figure 6. Choosing a goal before choosing a metric for social media work.](fig-E9-goal-metric.svg)
 
 ---
 

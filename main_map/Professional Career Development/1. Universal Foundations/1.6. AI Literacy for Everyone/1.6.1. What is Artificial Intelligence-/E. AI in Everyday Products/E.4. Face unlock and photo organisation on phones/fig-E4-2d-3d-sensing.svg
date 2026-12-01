@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="100%" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
   <rect width="100%" height="100%" fill="#FFFFFF"/>
   <title>Two-dimensional and three-dimensional face sensing</title>
   <desc>Left: a 2D system uses the ordinary front camera to capture a flat image of the face; a printed photograph produces a similar flat image, so older 2D systems could be fooled. Right: a 3D system projects thousands of infrared dots and reads their distortion to build a depth map; a flat photograph produces an undistorted, flat pattern and is rejected.</desc>
@@ -228,5 +228,5 @@
   <text x="710" y="386.25" text-anchor="middle" font-size="15" fill="#000000">flat photo rejected</text>
   <text x="710" y="430" text-anchor="middle" font-size="15" fill="#111111">Works in the dark using infrared;</text>
   <text x="710" y="450" text-anchor="middle" font-size="15" fill="#111111">masks are very hard to make</text>
-  <text x="480" y="525" text-anchor="middle" font-size="13" fill="#333333">Schematic; real dot projectors use tens of thousands of dots and invisible infrared light.</text>
+  <text x="480" y="524" text-anchor="middle" font-size="14" fill="#333333">Schematic; real dot projectors use tens of thousands of dots and invisible infrared light.</text>
 </svg>

@@ -6,7 +6,7 @@ Before breakfast an ordinary person has relied on a dozen AI systems: the phone 
 
 **Why it matters**
 
-- **Scale** — these are the most widely used AI systems in existence; small error rates touch millions of people.
+- **Scale** — these are among the most widely used AI systems anywhere; small error rates touch very large numbers of people.
 - **Invisibility** — because they rarely announce themselves, people seldom judge them consciously, trusting or distrusting them without understanding.
 - **Influence** — they decide what people see, pay, read, watch and are offered, and sometimes whether a payment, a journey or a message goes through.
 - **Professional relevance** — almost every organisation now builds, buys, configures or depends on such systems, and is accountable for what they do in its name.
@@ -34,8 +34,8 @@ The common core is simple: a model **predicts** something, and the product **act
 
 **Study card — Public awareness of AI in daily life (Pew Research Center, 2023)**
 
-- **Design:** a survey of more than 11,000 US adults asked whether each of six everyday examples — such as a fitness tracker analysing exercise and sleep, product recommendations based on past purchases, a music service suggesting songs, and an e-mail service sorting spam — used artificial intelligence.
-- **Results:** most respondents recognised at least some examples, but only **about three in ten** correctly identified all six; awareness was higher among people with more education and income.
+- **Design:** a survey of 11,004 US adults (December 2022) asked whether each of six everyday examples used artificial intelligence: wearable fitness trackers analysing exercise and sleep, product recommendations based on past purchases, customer service chatbots, security cameras that recognise faces, music playlist recommendations, and email services that sort spam.
+- **Results:** only **30%** correctly identified all six. Fitness trackers were the most often recognised (68% correct); spam sorting was the least (51%). Awareness rose sharply with education (14% of adults with a high school diploma or less answered all six correctly, against 53% of those with a postgraduate degree) and income (15% of lower-income adults, against 52% of upper-income adults).
 - **Conclusion:** large parts of the public do not recognise the AI they use routinely, which limits their ability to question, control or benefit from it.
 
 ### Why prediction moved into products
@@ -77,35 +77,7 @@ Whatever the product, the same chain appears.
 
 **Figure 1.** The common anatomy of everyday AI products.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    D["Data: behaviour,<br/>sensors, text, images"]
-    F["Features"]
-    M["Model produces<br/>a score"]
-    P["Policy set by people:<br/>thresholds, limits, priorities"]
-    A["Action the user<br/>experiences"]
-    O["Objective chosen by<br/>the organisation"]
-    B["Feedback and<br/>real outcomes"]
-
-    D ==> F ==> M ==> P ==> A ==> B
-    B -. "becomes new data" .-> D
-    O -.-> M
-    O -.-> P
-
-    class D,F detail
-    class M core
-    class P accent
-    class A good
-    class O accent
-    class B key
-```
+![Figure 1. The common anatomy of everyday AI products.](fig-E-anatomy.svg)
 
 - **Two human choices dominate** — the **objective** the model is trained to serve and the **policy** that turns its scores into actions. A brilliant model attached to a poor objective or a careless threshold produces a poor product.
 - **The model is rarely alone** — products combine learned models with hand-written rules, databases, business logic and human review.
@@ -143,35 +115,7 @@ A model becomes very good at whatever it is asked to maximise. In everyday produ
 
 **Figure 2.** How a business model flows into an AI product's behaviour.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    B["Business model:<br/>how the company earns"]
-    M["Measurable proxy:<br/>clicks, minutes, sales"]
-    T["Model trained to<br/>maximise the proxy"]
-    U["Product behaviour<br/>users experience"]
-    G["Intended value:<br/>helpful, satisfying"]
-    H["Unintended harm when<br/>proxy and value diverge"]
-    C["Counterweights: satisfaction<br/>signals, rules, regulation"]
-
-    B ==> M ==> T ==> U
-    U --> G
-    U -.-> H
-    C -. "corrects" .-> T
-
-    class B core
-    class M,T key
-    class U key
-    class G good
-    class H caution
-    class C accent
-```
+![Figure 2. How a business model flows into an AI product's behaviour.](fig-E-business-model.svg)
 
 > **Definition — Proxy metric:** a measurable quantity used in place of the true goal because the goal itself is hard to measure — for example, viewing time as a proxy for enjoyment.
 
@@ -250,7 +194,7 @@ A recurring design choice is **how much the product does on its own**. Suggestin
 - **Results:** after seeing an algorithm err, people were less likely to use it than a human forecaster who had erred more — even when the algorithm was more accurate overall.
 - **Conclusion:** people can **under-trust** algorithms after visible mistakes.
 
-**Study card — Algorithm appreciation (Harvard Business School and partners, 2019)**
+**Study card — Algorithm appreciation (Logg, Minson and Moore, 2019)**
 
 - **Design:** participants estimated quantities and could revise using advice labelled as coming from an algorithm or from other people.
 - **Results:** in many tasks people gave **more** weight to advice when told it came from an algorithm — though experts in the domain discounted it more.
@@ -267,7 +211,7 @@ A recurring design choice is **how much the product does on its own**. Suggestin
 | Personal data | Lawful basis, transparency, access, deletion, objection to profiling, safeguards on solely automated decisions with significant effects | EU and UK General Data Protection Regulation |
 | Online platforms | Transparency of recommender systems, a non-profiled feed option on the largest platforms, risk assessments, researcher access | EU Digital Services Act |
 | AI systems | Duties to tell people they are interacting with AI or seeing AI-generated content; stricter rules for high-risk uses | EU AI Act |
-| Consumers | Bans on misleading practices, fake reviews and drip pricing; disclosure of personalised prices | EU and UK consumer law |
+| Consumers | Bans on misleading practices, fake reviews and drip pricing (hidden mandatory fees added later) | EU consumer law; UK Digital Markets, Competition and Consumers Act 2024 |
 | Sector regulators | Safety and validation of medical software; fair treatment in finance; payment security | Medical-device regulators; financial conduct authorities |
 
 - **The principle across regimes** — organisations remain responsible for what their AI does in their name; a chatbot's wrong answer or a pricing algorithm's collusion is the company's conduct.
@@ -290,26 +234,7 @@ A recurring design choice is **how much the product does on its own**. Suggestin
 
 **Figure 5.** Six questions for judging any everyday AI product.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    P["1. Purpose:<br/>for what, for whom?"]
-    O["2. Objective:<br/>what is optimised?"]
-    D["3. Data:<br/>collected, inferred, shared?"]
-    E["4. Errors:<br/>which, how costly, to whom?"]
-    C["5. Control:<br/>adjust, undo, reach a human?"]
-    A["6. Accountability:<br/>who answers, under which rules?"]
-    J["Informed judgement:<br/>use, adjust, limit or avoid"]
-
-    P ==> O ==> D ==> E ==> C ==> A ==> J
-
-    class P,O,D,E,C,A key
-    class J good
-```
+![Figure 5. Six questions for judging any everyday AI product.](fig-E-six-questions.svg)
 
 ### Worked example (illustrative): applying the six questions to two features
 

@@ -25,40 +25,7 @@ A navigation app solves three distinct problems, each with its own methods.
 
 **Figure 1.** From raw data to a recommended route and arrival time.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    subgraph MAP["1. Mapping"]
-        I["Imagery, surveys,<br/>volunteer edits"]
-        G["Road network graph"]
-    end
-    subgraph TRAF["2. Traffic"]
-        L["Live speeds from<br/>phones and sensors"]
-        H["Historical patterns"]
-        P["Predicted speeds<br/>for each road and time"]
-    end
-    subgraph ROUTE["3. Routing"]
-        R["Search for the<br/>fastest route"]
-        E["Route and ETA"]
-    end
-
-    I ==> G
-    L ==> P
-    H ==> P
-    G ==> R
-    P ==> R
-    R ==> E
-
-    class I,L,H detail
-    class G,P key
-    class R core
-    class E good
-```
+![Figure 1. From raw data to a recommended route and arrival time.](fig-E6-pipeline.svg)
 
 ---
 
@@ -115,34 +82,7 @@ flowchart TD
 
 **Figure 2.** How individual phone positions become road speeds while protecting identity.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    A["Noisy GPS positions<br/>from many phones"]
-    B["Map matching:<br/>which road is each on?"]
-    C["Filter: walkers, cyclists,<br/>parked phones, buses"]
-    D{"Enough devices<br/>on this segment?"}
-    E["Aggregated speed<br/>for the segment"]
-    F["Hold back or use<br/>history only"]
-    X["Risk: traces can<br/>reveal home and work"]
-
-    A ==> B ==> C ==> D
-    D -- "yes" --> E
-    D -- "no" --> F
-    A -.-> X
-
-    class A detail
-    class B,C key
-    class D key
-    class E good
-    class F detail
-    class X caution
-```
+![Figure 2. How individual phone positions become road speeds while protecting identity.](fig-E6-sensing.svg)
 
 ---
 
@@ -175,15 +115,15 @@ A journey of 40 minutes reaches its last road 40 minutes from now. The speed on 
 
 **Study card — DeepMind and Google Maps, traffic prediction with graph neural networks (2020)**
 
-- **Problem:** Google Maps' ETAs were already accurate for the large majority of journeys (the company said over 97% of trips), but the remaining errors were frustrating and costly, especially where traffic was about to change.
+- **Problem:** Google Maps' ETAs were already accurate for most journeys, but the remaining errors were frustrating and costly, especially where traffic was about to change.
 - **Design:**
   - the road network was divided into **"supersegments"** — groups of adjacent road segments that share significant traffic volume;
   - a graph neural network predicted travel time through each supersegment, using live and historical data and the traffic on connected roads;
   - special training techniques were needed to make the model learn reliably across very different cities.
-- **Results:** DeepMind reported that, compared with the previous system, the approach reduced the share of inaccurate ETAs substantially in cities around the world — by more than 50% in places such as Taichung, and significantly in Berlin, Jakarta, São Paulo, Sydney, Tokyo and Washington DC.
+- **Results:** DeepMind reported that, compared with the previous system, the approach reduced the share of inaccurate ETAs substantially in cities around the world — by as much as 50% in some cities, and substantially in others, including Berlin, Jakarta, São Paulo, Sydney, Tokyo and Washington DC.
 - **Conclusion:** modelling the **network structure** — how roads influence one another — improved forecasts of traffic minutes ahead, particularly where conditions were changing.
 
-> **Watch out:** "97% accurate" depends on what counts as accurate (within how many minutes or what percentage) and on which journeys are counted; such figures come from the company and are not directly comparable between providers.
+> **Watch out:** accuracy claims depend on what counts as accurate (within how many minutes or what percentage) and on which journeys are counted; such figures come from the company and are not directly comparable between providers.
 
 ### Measuring ETA quality
 
@@ -286,39 +226,15 @@ Unlike a weather forecast, a traffic forecast **changes the thing it predicts**.
 
 **Figure 5.** Route guidance changes the traffic it predicts.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    J["Main road congested"]
-    P["App predicts side road<br/>is faster"]
-    R["Many drivers rerouted"]
-    S["Side road and<br/>residential streets fill"]
-    N["New prediction:<br/>side road now slow"]
-    H["Residents face noise,<br/>danger, blocked streets"]
-    B["Better: spread drivers,<br/>respect road hierarchy"]
-
-    J ==> P ==> R ==> S ==> N
-    N -.-> P
-    S -.-> H
-    B -. "moderates" .-> R
-
-    class J,P,R,N key
-    class S,H caution
-    class B good
-```
+![Figure 5. Route guidance changes the traffic it predicts.](fig-E6-feedback-loop.svg)
 
 ### Case study: Leonia, New Jersey (2017–2018)
 
 - **Situation:** Leonia, a small town near the George Washington Bridge into New York City, lies beside some of the most congested approach roads in the United States.
 - **Problem:** navigation apps routed commuters through Leonia's residential streets to save minutes on the way to the bridge. Residents reported queues outside their homes, difficulty leaving driveways and concerns about emergency-vehicle access.
 - **Action:** in late 2017 the town introduced rules closing many local streets to non-residents during rush hours, with fines, and asked app providers to reflect the closures.
-- **Response and controversy:** the rules drew legal challenge on the grounds that public roads must remain open to all; a state court ruled against the closures in 2019, and they were ended.
-- **Wider pattern:** neighbourhoods in many cities reported similar effects; some installed traffic calming or turn restrictions so that routing algorithms would no longer favour their streets.
+- **Response and controversy:** in spring 2018 the New Jersey attorney general's office called the closures legally invalid, and the borough agreed to stop enforcing them. A Superior Court judge ruled against the ordinance later that year, on the ground that the required state transport approval had not been obtained, and the legal dispute continued on appeal.
+- **Wider pattern:** neighbourhoods in other places have reported similar effects, and some have used traffic calming or turn restrictions to discourage through traffic.
 - **Lesson:** optimising each individual's journey can impose **costs on people who are not users** of the app. Routing at scale is a public-policy question as well as a technical one.
 
 ### Manipulation and false data
@@ -338,7 +254,7 @@ flowchart TD
 - **Movement data are revealing** — a few location points over time can identify a person: where they sleep, where they work, which clinic or place of worship they visit.
 - **Anonymisation is hard** — researchers have repeatedly shown that "anonymous" location traces can be re-identified by matching them with other information.
 - **Aggregation is the main defence** — combining many devices, discarding the start and end of journeys, and publishing only segment speeds.
-- **Real exposure: the fitness heat map (2018)** — a fitness-tracking company published a global "heat map" of its users' exercise routes. Analysts noticed that it revealed the layout of military bases in conflict zones, where foreign soldiers jogged with fitness trackers. The company changed its privacy settings; armed forces revised rules on personal devices.
+- **Real exposure: the fitness heat map (2018)** — a fitness-tracking company published a global "heat map" of its users' exercise routes. Analysts noticed that it revealed the layout of military bases in conflict zones, where foreign soldiers jogged with fitness trackers.
 - **User controls** — location history settings, the option to pause or delete history, and per-app location permissions ("while using", "approximate location").
 
 > **In practice:** organisations that track their own vehicles or staff for scheduling must tell employees what is collected, limit use to the stated purpose, avoid tracking outside working hours and keep data only as long as needed — requirements of data-protection law in many countries.
@@ -376,35 +292,7 @@ flowchart TD
 
 **Figure 6.** Deciding how far to trust an ETA for an important journey.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    Q1{"Departing now or<br/>later today?"}
-    Q2{"Peak hour, bad weather<br/>or major event?"}
-    Q3{"Are the last steps unseen:<br/>parking, security, stairs?"}
-    A1["Recheck the ETA<br/>close to departure"]
-    A2["Add a generous buffer;<br/>consider public transport"]
-    A3["Add time for the<br/>final stretch"]
-    A4["Trust the ETA with<br/>a small margin"]
-
-    Q1 -- "later" --> A1
-    Q1 -- "now" --> Q2
-    A1 --> Q2
-    Q2 -- "yes" --> A2
-    Q2 -- "no" --> Q3
-    A2 --> Q3
-    Q3 -- "yes" --> A3
-    Q3 -- "no" --> A4
-
-    class Q1,Q2,Q3 key
-    class A1,A3 accent
-    class A2 accent
-    class A4 good
-```
+![Figure 6. Deciding how far to trust an ETA for an important journey.](fig-E6-trust-eta.svg)
 
 ---
 
@@ -459,13 +347,13 @@ flowchart TD
 1. Mapping (surveys, imagery read by computer vision, volunteers, movement traces); traffic estimation and prediction (phone locations, road sensors, fleets, reports, history, events); routing (the road graph plus predicted travel times).
 2. Noisy GPS positions are matched to the most likely road (map matching); non-car traces are filtered; speeds from enough devices on the same segment are combined into one anonymised estimate (aggregation).
 3. The last roads will be reached in 40 minutes, when conditions may differ — rush hour building, events ending, incidents clearing — so the ETA must forecast speeds for the time of arrival on each road.
-4. A GNN predicting travel times on "supersegments" using connected roads' traffic reduced inaccurate ETAs substantially (over 50% in some cities). Congestion propagates through connected roads, so modelling the graph captures how traffic will spread.
+4. A GNN predicting travel times on "supersegments" using connected roads' traffic reduced inaccurate ETAs substantially (by as much as half in some cities). Congestion propagates through connected roads, so modelling the graph captures how traffic will spread.
 5. |30 − 25| ÷ 30 ≈ 16.7%.
 6. It starts at the origin and repeatedly takes the closest junction not yet settled, updating the best-known times of its neighbours, until the destination is settled; the recorded path is the fastest.
 7. H→A→O takes 17 minutes; H→B→A→C→O takes 14 because B→A is quick and A→C→O (7) beats A→O (9). With A→C at 10, the route via C costs 7 + 10 + 3 = 20, so H→B→A→O at 16 becomes best.
 8. It adds an estimate of the remaining distance to the goal, steering the search towards the destination so far fewer junctions are explored.
 9. Drivers follow the forecast; if many are sent to the same alternative, it becomes congested, making the forecast wrong and possibly creating new problems.
-10. Apps routed commuters through a small town's residential streets near a major bridge; the town closed streets to non-residents at peak times, but a court ruled against the ordinance. Optimising individuals' trips can impose costs on non-users; routing is a public-policy issue.
+10. Apps routed commuters through a small town's residential streets near a major bridge; the town closed streets to non-residents at peak times, but the attorney general called the closures invalid and a court ruled against the ordinance. Optimising individuals' trips can impose costs on non-users; routing is a public-policy issue.
 11. Ninety-nine phones moving slowly in a cart made empty streets appear jammed, rerouting real drivers. Inferences from devices can be gamed and need plausibility checks.
 12. A few points (home, work, regular visits) are unique to individuals and can be matched with other data. Example: a 2018 fitness heat map revealed the layout of military bases through soldiers' running routes.
 13. Causes: schedules built on current rather than time-dependent travel times; unrealistic time for parking, entry and handover; delays accumulating along the day; no buffer. Remedies: time-dependent predictions, visit and access times learned from records, growing buffers, live ETA updates to clients.

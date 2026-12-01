@@ -29,21 +29,7 @@ A person types "Running lste, see you in 10" with one thumb on a crowded train. 
 
 **Figure 1.** From a smartphone keyboard's beginnings to neural language models.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111','cScale0':'#F2F2F2','cScale1':'#BCD5EE','cScale2':'#FFE6A8','cScale3':'#D3ECD3','cScaleLabel0':'#000000','cScaleLabel1':'#000000','cScaleLabel2':'#000000','cScaleLabel3':'#000000'}}}%%
-timeline
-    title Typing assistance on phones
-    1990s : T9 on keypad phones guesses words from key sequences
-          : Word-processor spell checkers and autocorrect
-    2007-2010 : Touch-screen keyboards with autocorrect
-              : Gesture typing by swiping across keys
-              : Third-party predictive keyboards
-    2014-2018 : Suggestion bars on major phone keyboards
-              : Neural network prediction
-              : Federated learning for keyboard models
-    2023 onwards : Transformer language models in phone keyboards
-                 : Whole-phrase and generative suggestions
-```
+![Figure 1. From a smartphone keyboard's beginnings to neural language models.](fig-E5-timeline.svg)
 
 ### T9: prediction before touch screens
 
@@ -120,37 +106,7 @@ The person typed "Running lste". The "s" key sits next to "a" on a QWERTY keyboa
 
 **Figure 3.** How a keyboard decides whether to correct a word, suggest alternatives or leave it unchanged.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    W["Word typed,<br/>space bar pressed"]
-    P{"In the person's<br/>dictionary or<br/>previously undone?"}
-    Q{"Likely a mistake?"}
-    R{"One candidate<br/>clearly best?"}
-    L["Leave unchanged"]
-    S["Show alternatives<br/>in suggestion bar"]
-    C["Correct automatically;<br/>backspace undoes"]
-
-    W ==> P
-    P -- "yes" --> L
-    P -- "no" --> Q
-    Q -- "no" --> L
-    Q -- "yes" --> R
-    R -- "no" --> S
-    R -- "yes" --> C
-
-    class W key
-    class P,Q,R core
-    class L muted
-    class S accent
-    class C good
-```
+![Figure 3. How a keyboard decides whether to correct a word, suggest alternatives or leave it unchanged.](fig-E5-correct-decision.svg)
 
 ---
 
@@ -196,7 +152,7 @@ flowchart TD
 
 *Illustrative figures.*
 
-> **Watch out:** keystroke savings overstate real benefit. Studies of predictive keyboards have found that checking suggestions costs attention, so experienced typists may gain little speed, while people who type slowly or with difficulty gain much more.
+> **Watch out:** keystroke savings overstate real benefit. Checking suggestions costs attention, so experienced typists may gain little speed, while people who type slowly or with difficulty gain much more.
 
 ---
 
@@ -255,7 +211,7 @@ Improving a shared model normally means collecting data centrally. Typing is amo
 4. **The server averages** thousands of updates into an improved shared model.
 5. **The cycle repeats.**
 
-- Google researchers described using this approach to improve next-word prediction in the Gboard keyboard (published in 2018), reporting better prediction than a model trained on centrally collected data from other sources.
+- Google researchers described using this approach to improve next-word prediction in the Gboard keyboard (published in 2018). In their experiments the federated model gave modestly better word-recall than a model trained on centrally collected data.
 - **Differential privacy** — adding carefully calibrated noise so that no individual's contribution can be reconstructed — can be layered on top.
 
 > **Definition — Federated learning:** training a shared model across many devices in which each device learns from its own data and sends only model updates, not the raw data, to a central server.
@@ -264,35 +220,7 @@ Improving a shared model normally means collecting data centrally. Typing is amo
 
 **Figure 5.** Federated learning improves the keyboard model without collecting what people type.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    S["Server:<br/>shared keyboard model"]
-    P1["Phone A trains on<br/>its own typing"]
-    P2["Phone B trains on<br/>its own typing"]
-    P3["Phone C trains on<br/>its own typing"]
-    A["Encrypted updates<br/>combined and averaged"]
-    T["Typed text stays<br/>on each phone"]
-
-    S ==> P1
-    S ==> P2
-    S ==> P3
-    P1 == "update only" ==> A
-    P2 == "update only" ==> A
-    P3 == "update only" ==> A
-    A ==> S
-    P1 -.-> T
-
-    class S core
-    class P1,P2,P3 key
-    class A good
-    class T muted
-```
+![Figure 5. Federated learning improves the keyboard model without collecting what people type.](fig-E5-federated.svg)
 
 > **Watch out:** federated learning reduces what is collected but is not a perfect privacy guarantee on its own — researchers have shown that model updates can sometimes leak information about training data, which is why secure aggregation and differential privacy are added.
 
@@ -309,14 +237,14 @@ flowchart TD
 
 ### Errors with consequences
 
-- **Embarrassment** — the famous replacement of a common expletive with "ducking" became a running joke; Apple said in 2023 that its new keyboard model would learn when a user genuinely meant to swear.
-- **Names erased** — autocorrect and spell-checkers have routinely "corrected" names such as Siobhan, Dhruv or Nikhil into other words; campaigns in the United Kingdom have asked technology companies to add more names from diverse backgrounds to their dictionaries.
+- **Embarrassment** — the famous replacement of a common expletive with "ducking" became a running joke;
+- **Names erased** — autocorrect and spell-checkers have routinely "corrected" names such as Siobhan, Dhruv or Nikhil into other words. Names from many cultures are among the most often affected.
 - **Meaning reversed** — "can" corrected to "can't", or "now" to "not", flips a message; drug names corrected into other drug names are a hazard in clinical notes.
 
 | | False correction | Missed correction |
 |---|---|---|
 | What happens | A correct word is replaced with another | A real typo is left in place |
-| Example | "Dhruv" → "Drive"; "dosage of Zyrtec" → "dosage of Zantac" | "Meeting at 3 in teh boardroom" |
+| Example | "Dhruv" → "Drive"; a drug name replaced by a similar-looking one | "Meeting at 3 in teh boardroom" |
 | Who notices | Often only the reader — the writer may not look back | The reader, who usually understands anyway |
 | Typical cost | Lost meaning, offence, clinical or legal error | Minor loss of polish |
 | Design response | Act only when confident; learn from undo | Suggest rather than act |
@@ -332,7 +260,7 @@ flowchart TD
 
 - **Stereotypes in suggestions**
   - In 2018 Google said its Gmail Smart Compose feature would not suggest gendered pronouns ("him", "her") after testing showed it could assume, for example, that an investor was male.
-- **Opinions** — later experiments with more powerful writing assistants found that suggestions leaning towards one side of an argument shifted not only what people wrote but, modestly, what they said they believed.
+- **Opinions** — in a 2023 study (Jakesch and colleagues, CHI), participants who co-wrote posts with a language-model assistant configured to favour one side of a debate wrote text leaning towards that side; their later stated opinions also moved, though the authors judged the shift small and probably transient.
 
 > **Key point:** each accepted suggestion is small; across billions of messages, prediction pulls language **towards the average** of its training data — which is efficient but can flatten individual voice and reproduce the biases of that data.
 
@@ -373,31 +301,7 @@ flowchart TD
 
 **Figure 6.** Matching the level of automatic action to the cost of an error.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    Q{"How costly is a<br/>wrong word here?"}
-    L["Low: casual messages"]
-    M["Medium: client e-mails,<br/>reports"]
-    H["High: drug names, doses,<br/>contracts, figures"]
-    A1["Autocorrect on;<br/>suggestions on"]
-    A2["Autocorrect on;<br/>reread names and numbers"]
-    A3["Autocorrect off; validated<br/>lists; read back"]
-
-    Q --> L --> A1
-    Q --> M --> A2
-    Q --> H --> A3
-
-    class Q key
-    class L,A1 good
-    class M,A2 accent
-    class H,A3 caution
-```
+![Figure 6. Matching the level of automatic action to the cost of an error.](fig-E5-stakes-actions.svg)
 
 ---
 

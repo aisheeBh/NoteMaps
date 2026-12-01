@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Engagement versus value to the viewer</title>
+  <desc>A two-by-two chart. The horizontal axis runs from low to high engagement and the vertical axis from low to high value to the viewer. Top right holds win-win content such as friend news. Top left holds valuable but overlooked content such as an expert explainer. Bottom left holds content rightly ignored, such as spam. Bottom right holds content that is engaging but harmful or empty, such as rage bait and clickbait.</desc>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Engagement versus value to the viewer</text>
+
+  <rect x="480" y="100" width="330" height="170" fill="#D3ECD3"/>
+  <rect x="150" y="100" width="330" height="170" fill="#BCD5EE"/>
+  <rect x="150" y="270" width="330" height="170" fill="#FFFFFF"/>
+  <rect x="480" y="270" width="330" height="170" fill="#F6CACA"/>
+  <rect x="150" y="100" width="660" height="340" fill="none" stroke="#333333" stroke-width="1.5"/>
+  <line x1="480" y1="100" x2="480" y2="440" stroke="#333333" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <line x1="150" y1="270" x2="810" y2="270" stroke="#333333" stroke-width="1.5" stroke-dasharray="6 4"/>
+
+  <text x="800" y="124" text-anchor="end" font-size="16" font-weight="bold" fill="#111111">Win-win</text>
+  <text x="162" y="124" text-anchor="start" font-size="16" font-weight="bold" fill="#111111">Valuable but overlooked</text>
+  <text x="162" y="318" text-anchor="start" font-size="16" font-weight="bold" fill="#111111">Rightly ignored</text>
+  <text x="800" y="318" text-anchor="end" font-size="16" font-weight="bold" fill="#111111">Engaging but harmful or empty</text>
+
+  <circle cx="559" cy="151" r="7" fill="#1F3B5C"/>
+  <text x="571" y="156" text-anchor="start" font-size="14" fill="#111111">Friend news</text>
+
+  <circle cx="381" cy="168" r="7" fill="#1F3B5C"/>
+  <text x="381" y="150" text-anchor="middle" font-size="14" fill="#111111">Long expert explainer</text>
+
+  <circle cx="315" cy="195" r="7" fill="#1F3B5C"/>
+  <text x="303" y="200" text-anchor="end" font-size="14" fill="#111111">Local event notice</text>
+
+  <circle cx="678" cy="253" r="7" fill="#1F3B5C"/>
+  <text x="690" y="258" text-anchor="start" font-size="14" fill="#111111">Funny pet video</text>
+
+  <circle cx="625" cy="355" r="7" fill="#1F3B5C"/>
+  <text x="637" y="360" text-anchor="start" font-size="14" fill="#111111">Clickbait list</text>
+
+  <circle cx="731" cy="389" r="7" fill="#1F3B5C"/>
+  <text x="719" y="394" text-anchor="end" font-size="14" fill="#111111">Rage bait</text>
+
+  <circle cx="229" cy="413" r="7" fill="#1F3B5C"/>
+  <text x="241" y="418" text-anchor="start" font-size="14" fill="#111111">Spam post</text>
+
+  <text x="150" y="470" text-anchor="start" font-size="16" fill="#111111">Low</text>
+  <text x="480" y="492" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Engagement</text>
+  <text x="810" y="470" text-anchor="end" font-size="16" fill="#111111">High</text>
+
+  <text x="142" y="112" text-anchor="end" font-size="16" fill="#111111">High</text>
+  <text x="142" y="444" text-anchor="end" font-size="16" fill="#111111">Low</text>
+  <text x="118" y="270" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111" transform="rotate(-90 118 270)">Value to the viewer</text>
+
+  <text x="480" y="522" text-anchor="middle" font-size="14" fill="#333333">Illustrative positions for schematic content; not measured.</text>
+</svg>

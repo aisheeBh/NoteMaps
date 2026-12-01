@@ -64,5 +64,5 @@
   <text x="765" y="123" text-anchor="middle" font-size="14" fill="#111111">no walking rhythm</text>
   <rect x="139.8" y="62" width="440.4" height="25" fill="#FFFFFF" stroke="#1F3B5C" stroke-width="1"/>
   <text x="360" y="78" text-anchor="middle" font-size="15" fill="#111111">8 steps counted: regular peaks about twice a second</text>
-  <text x="480" y="525" text-anchor="middle" font-size="13" fill="#333333">Schematic; not real sensor data. Real step counters combine three axes and further checks.</text>
+  <text x="480" y="526" text-anchor="middle" font-size="14" fill="#333333">Schematic; not real sensor data. Real step counters combine three axes and further checks.</text>
 </svg>

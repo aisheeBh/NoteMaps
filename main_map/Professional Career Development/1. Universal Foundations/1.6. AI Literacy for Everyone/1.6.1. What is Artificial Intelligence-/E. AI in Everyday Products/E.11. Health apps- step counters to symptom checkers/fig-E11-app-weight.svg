@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Deciding how much weight to give a health app's output</title>
+  <desc>An app output or alert is checked in order. Severe or worrying symptoms now lead to urgent care whatever the app says. A regulated medical feature that raises an alert leads to discussion with a clinician for confirmation. A wellness feature is tested for a consistent trend over weeks: a consistent trend is used as motivation and a rough guide, while a single reading is treated as noise.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Deciding how much weight to give a health app's output</text>
+
+  <rect x="20" y="230" width="160" height="80" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="100" y="264" text-anchor="middle" font-size="16" fill="#111111">App output</text>
+  <text x="100" y="288" text-anchor="middle" font-size="16" fill="#111111">or alert</text>
+
+  <rect x="250" y="230" width="160" height="80" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="330" y="264" text-anchor="middle" font-size="16" fill="#111111">Severe or worrying</text>
+  <text x="330" y="288" text-anchor="middle" font-size="16" fill="#111111">symptoms now?</text>
+
+  <rect x="480" y="230" width="160" height="80" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="560" y="264" text-anchor="middle" font-size="16" fill="#111111">Regulated medical</text>
+  <text x="560" y="288" text-anchor="middle" font-size="16" fill="#111111">feature?</text>
+
+  <rect x="710" y="230" width="160" height="80" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="790" y="264" text-anchor="middle" font-size="16" fill="#111111">Consistent trend</text>
+  <text x="790" y="288" text-anchor="middle" font-size="16" fill="#111111">over weeks?</text>
+
+  <rect x="250" y="80" width="160" height="90" rx="4" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="330" y="112" text-anchor="middle" font-size="16" fill="#000000">Seek urgent care,</text>
+  <text x="330" y="134" text-anchor="middle" font-size="16" fill="#000000">whatever the</text>
+  <text x="330" y="156" text-anchor="middle" font-size="16" fill="#000000">app says</text>
+
+  <rect x="480" y="80" width="160" height="90" rx="4" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="560" y="112" text-anchor="middle" font-size="16" fill="#111111">Discuss with a</text>
+  <text x="560" y="134" text-anchor="middle" font-size="16" fill="#111111">clinician for</text>
+  <text x="560" y="156" text-anchor="middle" font-size="16" fill="#111111">confirmation</text>
+
+  <rect x="710" y="80" width="160" height="90" rx="4" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="790" y="118" text-anchor="middle" font-size="16" fill="#000000">Use as motivation</text>
+  <text x="790" y="142" text-anchor="middle" font-size="16" fill="#000000">and rough trend</text>
+
+  <rect x="710" y="380" width="160" height="90" rx="4" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="790" y="418" text-anchor="middle" font-size="16" fill="#222222">Treat single</text>
+  <text x="790" y="442" text-anchor="middle" font-size="16" fill="#222222">readings as noise</text>
+
+  <line x1="180" y1="270" x2="248" y2="270" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="330" y1="230" x2="330" y2="172" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="338" y="206" text-anchor="start" font-size="14" fill="#111111">yes</text>
+  <line x1="410" y1="270" x2="478" y2="270" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="444" y="262" text-anchor="middle" font-size="14" fill="#111111">no</text>
+  <line x1="560" y1="230" x2="560" y2="172" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="568" y="206" text-anchor="start" font-size="14" fill="#111111">yes, alert</text>
+  <line x1="640" y1="270" x2="708" y2="270" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="674" y="238" text-anchor="middle" font-size="14" fill="#111111">no,</text>
+  <text x="674" y="256" text-anchor="middle" font-size="14" fill="#111111">wellness</text>
+  <line x1="790" y1="230" x2="790" y2="172" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="798" y="206" text-anchor="start" font-size="14" fill="#111111">yes</text>
+  <line x1="790" y1="310" x2="790" y2="378" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="798" y="348" text-anchor="start" font-size="14" fill="#111111">no</text>
+</svg>

@@ -54,31 +54,7 @@ Behind a one-second exchange sit six stages. Until the arrival of large language
 
 **Figure 1.** The classic voice-assistant pipeline, from sound to spoken reply.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    S["Sound in the room"]
-    W["1. Wake-word detection<br/>on the device"]
-    A["2. Speech recognition<br/>sound to text"]
-    N["3. Language understanding<br/>intent and slots"]
-    D["4. Dialogue management<br/>what to do next"]
-    F["5. Fulfilment<br/>timer, music, answer"]
-    T["6. Text-to-speech<br/>spoken reply"]
-
-    S ==> W ==> A ==> N ==> D ==> F ==> T
-    D -. "needs more detail:<br/>ask a question" .-> T
-
-    class S detail
-    class W,A key
-    class N,D core
-    class F key
-    class T good
-```
+![Figure 1. The classic voice-assistant pipeline, from sound to spoken reply.](fig-E3-pipeline.svg)
 
 ### 1. Listening for the wake word
 
@@ -153,9 +129,9 @@ The system hears: "remind me to call a dentist for".
 **Study card — Racial disparities in speech recognition (Stanford University, published in PNAS, 2020)**
 
 - **Question:** do commercial speech-recognition systems perform equally well for different groups of speakers in the United States?
-- **Design:** recorded interviews with Black speakers and with white speakers were transcribed by five leading commercial speech-recognition services, and the transcripts were compared with human transcriptions.
-- **Results:** all five systems made substantially more errors for Black speakers — the average word error rate was roughly 0.35 for Black speakers against roughly 0.19 for white speakers.
-- **Explanation offered:** differences in pronunciation and speech patterns that were under-represented in the systems' training data, rather than in vocabulary.
+- **Design:** sociolinguistic interviews with African American and white speakers were transcribed by five leading commercial speech-recognition services, and the transcripts were compared with human transcriptions.
+- **Results:** all five systems made substantially more errors for African American speakers — the average word error rate was about 0.35 for Black speakers against about 0.19 for white speakers, roughly double.
+- **Explanation offered:** the authors linked the gap mainly to the acoustic model, reflecting pronunciation and speech patterns that were under-represented in the systems' training data.
 - **Conclusion:** speech systems that work well "on average" can fail some groups systematically; diverse training data and evaluation by group are needed.
 
 ### 3. Understanding what is wanted
@@ -192,21 +168,7 @@ The text "set an alarm for seven tomorrow" must become an instruction a computer
 
 **Figure 4.** Dialogue management for an incomplete request.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-stateDiagram-v2
-    [*] --> Listening
-    Listening --> Understanding: request heard
-    Understanding --> MissingSlot: intent known, detail missing
-    MissingSlot --> Listening: ask, for example For what time?
-    Understanding --> Confirming: consequential action
-    Confirming --> Acting: user says yes
-    Confirming --> [*]: user says no
-    Understanding --> Acting: everything known
-    Understanding --> Fallback: intent not recognised
-    Fallback --> [*]: offer web results or apologise
-    Acting --> [*]: speak result
-```
+![Figure 4. Dialogue management for an incomplete request.](fig-E3-dialogue-states.svg)
 
 ### 5 and 6. Acting and replying
 
@@ -219,22 +181,7 @@ stateDiagram-v2
 
 **Figure 5.** One request, step by step, across the device and the cloud.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-sequenceDiagram
-    participant U as User
-    participant D as Speaker device
-    participant C as Assistant cloud
-    participant S as Heating service
-    U->>D: Alexa, set the heating to 20 degrees
-    Note over D: Wake word detected on the device
-    D->>C: Audio after the wake word
-    Note over C: Speech to text, intent and slots
-    C->>S: Set temperature 20 C, living room
-    S-->>C: Done
-    C-->>D: Reply audio, Heating set to 20
-    D-->>U: Heating set to 20 degrees
-```
+![Figure 5. One request, step by step, across the device and the cloud.](fig-E3-request-sequence.svg)
 
 ### Recognising who is speaking
 
@@ -300,7 +247,7 @@ From 2023 onwards the companies began rebuilding their assistants around **large
 
 - **Direction of travel**
   - Phone makers have added dedicated neural chips so that more speech recognition and simple requests run locally.
-  - Large generative features have pulled processing back towards the cloud. In 2025, for example, Amazon withdrew an option on some Echo devices that had let users keep their voice requests from being sent to the cloud, saying its new generative features required cloud processing.
+  - Large generative features, which need very large models, have pulled processing back towards the cloud.
 - **Hybrid designs** — simple requests handled locally; complex ones sent to servers, sometimes with privacy protections around the data.
 
 ---
@@ -316,7 +263,7 @@ From 2023 onwards the companies began rebuilding their assistants around **large
 - **Problem:** many users had not understood from privacy policies that people, not only machines, might hear their recordings.
 - **Actions by the companies:**
   - Apple suspended the programme, then made human review **opt-in** and stopped retaining audio by default.
-  - Google paused human review in Europe and later asked users to opt in.
+  - Google paused human review and later made it opt-in.
   - Amazon added settings to opt out of human review and to delete recordings automatically.
 - **Aftermath:** legal disputes continued for years; in early 2025 Apple agreed to pay $95 million to settle a US class action over unintended Siri recordings, without admitting wrongdoing. In 2023 Amazon paid $25 million to settle US government allegations that it had kept children's Alexa recordings in breach of children's privacy law.
 - **Lesson:** improving AI needs data, and checking data often needs people. Users' trust depends on being **told clearly** who can hear what, and on **meaningful choices** — not on technical fine print.
@@ -330,7 +277,7 @@ From 2023 onwards the companies began rebuilding their assistants around **large
 - **Voice profiles** — let the assistant recognise household members; they are also biometric data.
 - **Guest and child settings** — restrict purchases, explicit content and personal results.
 
-> **In practice:** in a home office, mute or remove smart speakers during confidential calls; many employers' information-security policies require it, and client contracts may forbid recording devices near sensitive discussions.
+> **In practice:** in a home office, mute or remove smart speakers during confidential calls; some employers' security policies restrict smart speakers near confidential work, and client contracts may forbid recording devices near sensitive discussions.
 
 ### Security risks
 
@@ -340,36 +287,7 @@ From 2023 onwards the companies began rebuilding their assistants around **large
 
 **Figure 6.** Weighing convenience against privacy when deciding where to use a voice assistant.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    Q1{"Are confidential or<br/>intimate conversations<br/>likely nearby?"}
-    Q2{"Can recordings be<br/>reviewed, deleted<br/>and kept from humans?"}
-    Q3{"Do the tasks need<br/>personal data or<br/>purchases?"}
-    A1["Mute, move or<br/>remove the device"]
-    A2["Use with auto-delete<br/>and review opt-out"]
-    A3["Add voice profiles,<br/>PINs, confirmations"]
-    A4["Use for low-risk tasks:<br/>timers, music, weather"]
-
-    Q1 -- "yes" --> A1
-    Q1 -- "no" --> Q2
-    Q2 -- "yes" --> Q3
-    Q2 -- "no" --> A1
-    Q3 -- "yes" --> A3
-    Q3 -- "no" --> A4
-    A3 --> A2
-    A4 --> A2
-
-    class Q1,Q2,Q3 key
-    class A1 caution
-    class A2 core
-    class A3,A4 good
-```
+![Figure 6. Weighing convenience against privacy when deciding where to use a voice assistant.](fig-E3-convenience-privacy.svg)
 
 ---
 
@@ -418,7 +336,7 @@ flowchart TD
 - **How can recognition be made fair across accents, dialects and speech differences?**
   - Including people with speech impairments and speakers of under-represented languages.
 - **What business model sustains voice assistants?**
-  - Several companies have reported that their assistants made little money; generative upgrades are partly an attempt to change that.
+  - Press reports have described voice-assistant businesses that made little money; generative upgrades are partly an attempt to change that.
 
 ---
 

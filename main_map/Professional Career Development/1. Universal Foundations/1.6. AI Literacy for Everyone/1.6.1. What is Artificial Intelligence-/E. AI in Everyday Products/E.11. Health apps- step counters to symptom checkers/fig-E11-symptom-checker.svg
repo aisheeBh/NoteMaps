@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>How a symptom checker moves from questions to triage</title>
+  <desc>The main symptom, age and sex lead to a check for red-flag symptoms such as chest pain, breathing difficulty or stroke signs. If a red flag is present, the advice is to call an ambulance now. If not, adaptive questions about duration, severity and history lead to ranked possible conditions, and then to one of three triage outcomes: urgent same-day care, a routine visit to a doctor, or self-care with safety-net advice.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">How a symptom checker moves from questions to triage</text>
+
+  <rect x="25" y="230" width="170" height="80" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="110" y="266" text-anchor="middle" font-size="16" fill="#111111">Main symptom,</text>
+  <text x="110" y="288" text-anchor="middle" font-size="16" fill="#111111">age and sex</text>
+
+  <rect x="240" y="230" width="190" height="80" rx="4" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="335" y="256" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Red-flag symptoms?</text>
+  <text x="335" y="278" text-anchor="middle" font-size="14" fill="#FFFFFF">chest pain, breathing,</text>
+  <text x="335" y="297" text-anchor="middle" font-size="14" fill="#FFFFFF">stroke signs</text>
+
+  <rect x="240" y="90" width="190" height="80" rx="4" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="335" y="122" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Emergency:</text>
+  <text x="335" y="146" text-anchor="middle" font-size="16" fill="#000000">call an ambulance now</text>
+
+  <rect x="500" y="230" width="190" height="80" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="595" y="256" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Adaptive questions</text>
+  <text x="595" y="278" text-anchor="middle" font-size="14" fill="#111111">duration, severity,</text>
+  <text x="595" y="297" text-anchor="middle" font-size="14" fill="#111111">history</text>
+
+  <rect x="740" y="230" width="190" height="80" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="835" y="264" text-anchor="middle" font-size="16" fill="#111111">Ranked possible</text>
+  <text x="835" y="288" text-anchor="middle" font-size="16" fill="#111111">conditions</text>
+
+  <rect x="250" y="400" width="200" height="70" rx="4" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="350" y="428" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Urgent:</text>
+  <text x="350" y="450" text-anchor="middle" font-size="16" fill="#111111">same-day care</text>
+
+  <rect x="480" y="400" width="200" height="70" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="580" y="428" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Routine:</text>
+  <text x="580" y="450" text-anchor="middle" font-size="16" fill="#111111">see a doctor</text>
+
+  <rect x="710" y="400" width="220" height="70" rx="4" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="820" y="428" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Self-care with</text>
+  <text x="820" y="450" text-anchor="middle" font-size="16" fill="#000000">safety-net advice</text>
+
+  <line x1="195" y1="270" x2="238" y2="270" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="335" y1="230" x2="335" y2="172" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="343" y="206" text-anchor="start" font-size="14" fill="#111111">yes</text>
+  <line x1="430" y1="270" x2="498" y2="270" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="464" y="262" text-anchor="middle" font-size="14" fill="#111111">no</text>
+  <line x1="690" y1="270" x2="738" y2="270" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <line x1="835" y1="310" x2="350" y2="398" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="835" y1="310" x2="580" y2="398" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="835" y1="310" x2="820" y2="398" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <text x="480" y="508" text-anchor="middle" font-size="14" fill="#333333">Simplified. Real tools ask far more questions and cover many more conditions.</text>
+</svg>

@@ -1,6 +1,6 @@
 # E.8. Search engines and AI-ranked results
 
-Someone types "jaguar top speed" into a search box. In about a quarter of a second the engine has decided that they mean the animal rather than the car, corrected nothing because nothing was misspelt, considered billions of stored pages, selected a few thousand candidates, ranked them and placed ten on the screen with a highlighted answer at the top. The person sees a list. Behind it is one of the largest and longest-running applications of artificial intelligence in the world.
+Someone types "jaguar top speed" into a search box. In a fraction of a second the engine has decided that they mean the animal rather than the car, corrected nothing because nothing was misspelt, searched a stored index of a very large number of pages, and selected thousands of candidates, ranked them and placed ten on the screen with a highlighted answer at the top. The person sees a list. Behind it is one of the largest and longest-running applications of artificial intelligence in the world.
 
 > **Definition — Search engine:** a system that collects and indexes information (such as web pages) and, in response to a query, retrieves and ranks the items most likely to satisfy the person's need.
 
@@ -27,38 +27,7 @@ Someone types "jaguar top speed" into a search box. In about a quarter of a seco
 
 **Figure 1.** The stages of web search, from crawling to the results page.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    subgraph BEFORE["Before anyone searches"]
-        W["The web:<br/>billions of pages"]
-        C["1. Crawling"]
-        X["2. Indexing"]
-    end
-    subgraph DURING["During one search, under a second"]
-        Q["3. Query understanding"]
-        R["4. Retrieval:<br/>thousands of candidates"]
-        K["5. Ranking"]
-        S["Results page"]
-    end
-
-    W ==> C ==> X
-    Q ==> R
-    X ==> R
-    R ==> K ==> S
-
-    class W detail
-    class C,X key
-    class Q key
-    class R key
-    class K core
-    class S good
-```
+![Figure 1. The stages of web search, from crawling to the results page.](fig-E8-stages.svg)
 
 > **Key point:** almost all the heavy work — crawling and indexing — happens **before** anyone searches. The query itself triggers only lookup, scoring and assembly, which is why results arrive in a fraction of a second.
 
@@ -124,37 +93,7 @@ Queries are short, ambiguous and often misspelt. A large share of the AI in sear
 
 **Figure 3.** How an engine interprets a short, ambiguous query before retrieving anything.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    Q["Typed: jagaur top speed"]
-    S["Spelling: jaguar"]
-    E{"Which jaguar?"}
-    A["Animal"]
-    B["Car maker"]
-    T["Sports team"]
-    I["Intent: informational,<br/>wants a number"]
-    O["Interpreted query:<br/>maximum running speed<br/>of the jaguar animal"]
-
-    Q ==> S ==> E
-    E -- "top speed plus<br/>popularity" --> A
-    E -.-> B
-    E -.-> T
-    A ==> I ==> O
-
-    class Q detail
-    class S key
-    class E core
-    class A good
-    class B,T detail
-    class I key
-    class O good
-```
+![Figure 3. How an engine interprets a short, ambiguous query before retrieving anything.](fig-E8-query-interpretation.svg)
 
 ---
 
@@ -187,7 +126,7 @@ flowchart TD
 
 ### Human quality raters
 
-- **Who they are** — Google, for example, employs many thousands of contracted **search quality raters** worldwide.
+- **Who they are** — Google, for example, employs or contracts a large number of **search quality raters** worldwide.
 - **What they do** — rate results for sample queries against published guidelines: does the page meet the need? Is it trustworthy?
 - **E-E-A-T** — the guidelines ask raters to consider **Experience, Expertise, Authoritativeness and Trustworthiness**, with extra scrutiny for "Your Money or Your Life" topics such as health, finance and safety.
 - **Their role** — ratings do not directly change any page's position; they are used to **evaluate** proposed changes to the ranking systems and to train models.
@@ -257,7 +196,7 @@ Relevance grades: 3 = perfect, 2 = good, 1 = fair, 0 = useless.
   - Researchers at Northeastern University measured personalisation of Google web search in 2013 by comparing results for real accounts with those for fresh, identical control accounts. On average, around a tenth of results differed because of personalisation, mostly attributable to being signed in and to location; personalisation was strongest for topics such as politics, news and local businesses.
 - **The "filter bubble" in search**
   - The worry that personalised search hides opposing views has been widely voiced since about 2011.
-  - Measurement studies have generally found that **query choice** — the words people choose to search with — shapes results far more than personalisation does. People who search "is climate change a hoax" and "climate change evidence" receive very different pages, whoever they are.
+  - Several measurement studies have found that **query choice** — the words people choose to search with — shapes results far more than personalisation does. People who search "is climate change a hoax" and "climate change evidence" receive very different pages, whoever they are.
 
 > **Watch out:** "everyone's Google is different" overstates the case for most queries. **Location** and the **wording of the query** usually matter much more than an individual profile — which means a person can steer their own results simply by choosing neutral search terms.
 
@@ -319,24 +258,7 @@ The same techniques power many other search boxes, each with its own difficultie
 
 **Figure 5.** The cycle of manipulation and response that shapes ranking systems.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    S["Ranking relies on a signal:<br/>words, links, clicks"]
-    M["Manipulators fake the signal:<br/>stuffing, link farms,<br/>mass-produced pages"]
-    Q["Results quality falls;<br/>raters and users notice"]
-    U["Engine updates ranking:<br/>new signals, spam models"]
-
-    S ==> M ==> Q ==> U ==> S
-
-    class S key
-    class M,Q caution
-    class U good
-```
+![Figure 5. The cycle of manipulation and response that shapes ranking systems.](fig-E8-manipulation-cycle.svg)
 
 > **Key point:** every visible ranking signal becomes a **target** once people know about it. This is why engines keep their exact methods confidential — and why critics find them hard to hold to account.
 
@@ -381,35 +303,7 @@ flowchart TD
 
 **Figure 6.** Judging a search result before relying on it.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    R["A result or summary<br/>answers the question"]
-    Q1{"Sponsored or<br/>generated summary?"}
-    Q2{"Who published it,<br/>and when?"}
-    Q3{"Do independent<br/>sources agree?"}
-    U["Use it"]
-    C["Open the sources<br/>and verify"]
-    X["Do not rely on it;<br/>search further"]
-
-    R ==> Q1
-    Q1 -- "yes" --> C
-    Q1 -- "no" --> Q2
-    C --> Q2
-    Q2 -- "reputable, current" --> Q3
-    Q2 -- "unknown or old" --> X
-    Q3 -- "yes" --> U
-    Q3 -- "no" --> X
-
-    class R,Q1,Q2,Q3 key
-    class U good
-    class C key
-    class X caution
-```
+![Figure 6. Judging a search result before relying on it.](fig-E8-judging-result.svg)
 
 ---
 

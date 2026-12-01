@@ -30,34 +30,7 @@ A person glances at their phone and it opens. Later they type "dog beach" into t
 
 **Figure 1.** From an image to a decision: the four steps of face recognition.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    I["Camera image"]
-    D["1. Detect the face"]
-    A["2. Align: eyes, nose,<br/>mouth to standard pose"]
-    R["3. Neural network computes<br/>face embedding"]
-    C{"4. Close enough to<br/>stored embedding?"}
-    Y["Match: unlock<br/>or group together"]
-    N["No match:<br/>ask for passcode"]
-
-    I ==> D ==> A ==> R ==> C
-    C -- "yes" --> Y
-    C -- "no" --> N
-
-    class I detail
-    class D,A key
-    class R core
-    class C key
-    class Y good
-    class N caution
-```
+![Figure 1. From an image to a decision: the four steps of face recognition.](fig-E4-steps.svg)
 
 ### Verification and identification
 
@@ -117,7 +90,7 @@ A face system has a false-match rate of 1 in 1,000,000 per comparison.
   - Apple's **Face ID**, introduced with the iPhone X in 2017, projects a pattern of more than 30,000 invisible infrared dots onto the face and reads their distortion with an infrared camera to build a depth map.
   - An infrared "flood" light lets it work in darkness.
   - Depth makes a flat photograph useless as a spoof.
-- **Other approaches** — some phones combined infrared cameras with radar for detecting an approaching hand; recent phones have improved 2D systems with better neural models and secure processing.
+- **Other approaches** — recent phones have improved 2D systems with better neural models and secure processing.
 
 **Figure 2.** Two-dimensional and three-dimensional face sensing compared.
 
@@ -154,36 +127,7 @@ A face system has a false-match rate of 1 in 1,000,000 per comparison.
 
 **Figure 3.** The face template stays inside the phone's secure hardware; apps receive only a yes or no.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    S["Face sensors:<br/>infrared camera and dots"]
-    subgraph SE["Secure hardware inside the phone"]
-        T["Encrypted face template"]
-        M["Matching"]
-    end
-    OS["Operating system"]
-    APP["Banking or payment app"]
-    CL["Company servers:<br/>template not sent"]
-
-    S ==> M
-    T --> M
-    M == "yes or no" ==> OS
-    OS == "authenticated" ==> APP
-    T -. "never sent" .-> CL
-
-    class S detail
-    class T,M core
-    class OS key
-    class APP good
-    class CL muted
-```
+![Figure 3. The face template stays inside the phone's secure hardware; apps receive only a yes or no.](fig-E4-secure-template.svg)
 
 ### Legal and practical risks of face unlock
 
@@ -209,39 +153,7 @@ flowchart TD
 
 **Figure 4.** How a photo library is organised automatically after pictures are taken.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    P["New photo with<br/>time and location"]
-    O["Object and scene labels<br/>dog, beach, receipt"]
-    F["Faces detected<br/>and embedded"]
-    X["Text read<br/>from the image"]
-    C["Faces clustered<br/>into people"]
-    U["User names a cluster:<br/>Grandma"]
-    S["Searchable library:<br/>dog beach 2019"]
-    M["Memories:<br/>trips and anniversaries"]
-
-    P ==> O
-    P ==> F
-    P --> X
-    F ==> C
-    U -.-> C
-    O ==> S
-    C ==> S
-    X --> S
-    S --> M
-
-    class P detail
-    class O,F,X key
-    class C core
-    class U detail
-    class S,M good
-```
+![Figure 4. How a photo library is organised automatically after pictures are taken.](fig-E4-library-organisation.svg)
 
 ### Grouping faces without names
 
@@ -335,7 +247,7 @@ Much of the AI in a phone's camera works before a photograph is even saved.
 
 - **Biometric data are specially protected** in many jurisdictions — under the EU General Data Protection Regulation, biometric data used to identify a person are a "special category" requiring an explicit legal basis.
 - **Illinois Biometric Information Privacy Act (2008)** — requires informed written consent before collecting biometric identifiers.
-  - Facebook agreed to pay $650 million (approved in 2021) to settle a class action over its automatic face-tagging suggestions; Google settled a similar case over its photo service in 2022.
+  - Facebook agreed to pay $650 million (approved in 2021) to settle a class action over its automatic face-tagging suggestions; Google agreed to a $100 million settlement in 2022 over its Google Photos face grouping.
 - **Facebook shut down its face-recognition tagging system in 2021**, saying it would delete more than a billion face templates.
 - **Identification of strangers** — companies that scraped online photos to build search databases for police have been fined or ordered to stop by regulators in several countries.
 
@@ -354,35 +266,7 @@ Much of the AI in a phone's camera works before a photograph is even saved.
 
 **Figure 6.** Choosing an appropriate unlock and identity method by risk.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    Q1{"Look-alike twin, sibling<br/>or child in the household?"}
-    Q2{"Phone has 3D or<br/>certified secure face unlock?"}
-    Q3{"Risk of being compelled<br/>or coerced to unlock?"}
-    A1["Prefer fingerprint<br/>or strong passcode"]
-    A2["Face unlock for apps<br/>and payments"]
-    A3["Face unlock for screen only;<br/>passcode for banking"]
-    A4["Know the quick-disable<br/>shortcut; consider passcode"]
-
-    Q1 -- "yes" --> A1
-    Q1 -- "no" --> Q2
-    Q2 -- "yes" --> Q3
-    Q2 -- "no" --> A3
-    Q3 -- "yes" --> A4
-    Q3 -- "no" --> A2
-
-    class Q1,Q2,Q3 key
-    class A1 accent
-    class A2 good
-    class A3 accent
-    class A4 caution
-```
+![Figure 6. Choosing an appropriate unlock and identity method by risk.](fig-E4-method-choice.svg)
 
 ### Case study (illustrative): face clock-in at a retail chain
 

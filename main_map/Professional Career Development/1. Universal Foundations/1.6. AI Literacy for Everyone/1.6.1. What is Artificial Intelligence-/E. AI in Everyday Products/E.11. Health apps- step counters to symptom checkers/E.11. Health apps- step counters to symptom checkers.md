@@ -8,7 +8,7 @@ A watch buzzes: "You've reached 8,000 steps." That night it records "6 h 40 min 
 
 **Why it matters**
 
-- **Hundreds of millions of people use them** to count steps, track sleep, monitor heart rhythm, log periods and check symptoms.
+- **Very large numbers of people use them** to count steps, track sleep, monitor heart rhythm, log periods and check symptoms.
 - **They range from games to medical devices.** A step goal and a heart-rhythm alert look alike on a screen but carry very different evidence and regulation.
 - **They raise the stakes of AI errors.** False reassurance can delay care; false alarms cause anxiety and unnecessary appointments.
 - **They collect some of the most sensitive data there is** — bodies, moods, sexual and reproductive health.
@@ -35,32 +35,7 @@ A watch buzzes: "You've reached 8,000 steps." That night it records "6 h 40 min 
 
 **Figure 1.** How a wearable turns raw sensor signals into health figures.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    S["Raw signals: movement,<br/>reflected light, location"]
-    F["Filtering: remove noise,<br/>arm swings, car vibration"]
-    X["Features: rhythm, peaks,<br/>intensity, variability"]
-    M["Models trained on<br/>labelled reference data"]
-    O["Outputs: steps, heart rate,<br/>sleep stages, alerts"]
-    E["Errors: unusual movement,<br/>loose fit, skin and tattoos"]
-
-    S ==> F ==> X ==> M ==> O
-    E -.-> F
-    E -.-> M
-
-    class S detail
-    class F,X key
-    class M core
-    class O good
-    class E caution
-```
+![Figure 1. How a wearable turns raw sensor signals into health figures.](fig-E11-sensor-pipeline.svg)
 
 ### Counting steps
 
@@ -91,7 +66,7 @@ flowchart TD
 - **Design:** 60 volunteers wore seven popular wrist devices while sitting, walking, running and cycling in a laboratory; heart rate was compared with an electrocardiogram and energy expenditure with measurements of breathing gases.
 - **Results:**
   - most devices measured **heart rate** with errors of only a few per cent in most conditions;
-  - **energy expenditure** was poorly estimated by all devices — none achieved an error below about 20%, and some were far worse.
+  - **energy expenditure** was poorly estimated by all devices — errors were large for every device.
 - **Conclusion:** the same device can be reasonably accurate on one measure and unreliable on another; calorie figures deserve particular caution.
 
 | Output | Typical reliability of consumer wearables | Main reasons for error |
@@ -147,7 +122,7 @@ flowchart TD
 
 **Study card — The Apple Heart Study (Stanford University, published in the New England Journal of Medicine, 2019)**
 
-- **Design:** 419,297 people in the United States who owned an Apple Watch enrolled through an app between 2017 and 2019; the watch checked for irregular pulse; those notified were offered a telemedicine consultation and an ECG patch to wear for up to a week.
+- **Design:** 419,297 people in the United States who owned an Apple Watch enrolled through a smartphone app in the late 2010s; the watch checked for irregular pulse; those notified were offered a telemedicine consultation and an ECG patch to wear for up to a week.
 - **Results:**
   - 0.52% of participants received a notification;
   - among those who returned an ECG patch, about a third (34%) showed AF during the patch recording;
@@ -184,41 +159,7 @@ A watch feature screens 10,000 users for a condition present in 1% of them. It h
 
 **Figure 4.** Screening 10,000 people for an uncommon condition: most alerts are false alarms.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    P["10,000 users screened"]
-    C["100 have the condition"]
-    N["9,900 do not"]
-    TP["90 alerted:<br/>true positives"]
-    FN["10 missed:<br/>false reassurance"]
-    FP["198 alerted:<br/>false alarms"]
-    TN["9,702 correctly<br/>not alerted"]
-    A["288 alerts in total:<br/>only about 31% are real"]
-
-    P ==> C
-    P ==> N
-    C --> TP
-    C --> FN
-    N --> FP
-    N --> TN
-    TP ==> A
-    FP ==> A
-
-    class P core
-    class C,N key
-    class TP good
-    class FN caution
-    class FP caution
-    class TN muted
-    class A key
-```
+![Figure 4. Screening 10,000 people for an uncommon condition: most alerts are false alarms.](fig-E11-screening-ppv.svg)
 
 > **In practice:** clinicians treat a wearable alert as a **reason to investigate**, not a diagnosis. For users, the right response to an alert is to seek confirmation; the right response to *no* alert is not to assume all is well if symptoms are present.
 
@@ -278,39 +219,7 @@ flowchart TD
 
 **Figure 5.** The structure of a symptom checker's consultation.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    A["Main symptom, age, sex"]
-    R{"Red-flag symptoms?<br/>chest pain, breathing,<br/>stroke signs"}
-    Q["Adaptive questions:<br/>duration, severity, history"]
-    M["Ranked possible<br/>conditions"]
-    E["Emergency: call<br/>an ambulance now"]
-    T1["Urgent: same-day care"]
-    T2["Routine: see a doctor"]
-    T3["Self-care with<br/>safety-net advice"]
-
-    A ==> R
-    R -- "yes" --> E
-    R -- "no" --> Q ==> M
-    M --> T1
-    M --> T2
-    M --> T3
-
-    class A key
-    class R core
-    class Q,M key
-    class E caution
-    class T1 accent
-    class T2 key
-    class T3 good
-```
+![Figure 5. The structure of a symptom checker's consultation.](fig-E11-symptom-checker.svg)
 
 ### How accurate are they?
 
@@ -377,38 +286,7 @@ flowchart TD
 
 **Figure 6.** Deciding how much weight to give a health app's output.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    O["App output or alert"]
-    Q1{"Severe or worrying<br/>symptoms now?"}
-    Q2{"Regulated medical<br/>feature?"}
-    Q3{"Consistent trend<br/>over weeks?"}
-    E["Seek urgent care,<br/>whatever the app says"]
-    C["Discuss with a clinician<br/>for confirmation"]
-    T["Use as motivation<br/>and rough trend"]
-    I["Treat single readings<br/>as noise"]
-
-    O ==> Q1
-    Q1 -- "yes" --> E
-    Q1 -- "no" --> Q2
-    Q2 -- "yes, alert" --> C
-    Q2 -- "no, wellness" --> Q3
-    Q3 -- "yes" --> T
-    Q3 -- "no" --> I
-
-    class O key
-    class Q1,Q2,Q3 key
-    class E caution
-    class C accent
-    class T good
-    class I key
-```
+![Figure 6. Deciding how much weight to give a health app's output.](fig-E11-app-weight.svg)
 
 ### For health and care professionals
 
@@ -469,7 +347,7 @@ flowchart TD
 
 1. Accelerometer (steps, activity, falls); optical PPG sensor (heart rate, rhythm, sleep); GPS (distance, pace); barometer (floors). Also gyroscope and electrical ECG sensor.
 2. Measure acceleration; smooth; detect peaks; accept peaks fitting a walking rhythm over several steps; classify activity. Fails when pushing a pram (arm still) or when gesturing without walking.
-3. Most devices measured heart rate within a few per cent; none estimated energy expenditure with error below about 20%.
+3. Most devices measured heart rate within a few per cent; all estimated energy expenditure poorly, with large errors.
 4. From 1965 Japanese pedometer marketing. Studies show benefits levelling off around 6,000–8,000 steps for older adults and 8,000–10,000 for younger adults.
 5. They observe people's steps and later deaths; people who walk more may differ in other ways (health, wealth), so cause cannot be proven despite adjustment.
 6. 419,297 watch owners; 0.52% notified; about a third of those returning patches had AF on the patch; notifications agreed with AF when they coincided in most cases (PPV ≈ 0.84). Limitations: low patch return, self-selected young sample, intermittent AF, no outcome data.

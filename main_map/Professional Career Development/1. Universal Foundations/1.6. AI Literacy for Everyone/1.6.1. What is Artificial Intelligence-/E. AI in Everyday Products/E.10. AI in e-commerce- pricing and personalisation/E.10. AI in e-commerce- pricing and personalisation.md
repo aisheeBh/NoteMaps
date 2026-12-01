@@ -31,33 +31,7 @@ Two colleagues look up the same pair of headphones on the same shopping site dur
 
 **Figure 1.** The personalisation loop in an online shop.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    B["Shopper behaviour:<br/>searches, views, basket,<br/>purchases, returns"]
-    P["Shopper profile and<br/>predicted preferences"]
-    M["Models: ranking,<br/>recommendations, offers"]
-    O["Business goals:<br/>sales, margin, stock"]
-    S["Personalised shop:<br/>results, banners, coupons"]
-    A["Purchase, abandon<br/>or return"]
-
-    B ==> P ==> M ==> S ==> A
-    A -.-> B
-    O -.-> M
-
-    class M core
-    class B detail
-    class P key
-    class O accent
-    class S key
-    class A good
-```
+![Figure 1. The personalisation loop in an online shop.](fig-E10-personalisation-loop.svg)
 
 ### What the models predict
 
@@ -85,36 +59,7 @@ flowchart TD
 
 **Figure 2.** What a dynamic-pricing engine takes into account.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    D1["Demand forecast:<br/>season, events, trends"]
-    D2["Competitors'<br/>current prices"]
-    D3["Stock level and<br/>replenishment time"]
-    D4["Cost and<br/>target margin"]
-    D5["Price sensitivity<br/>estimates"]
-    E["Pricing engine"]
-    R["Rules and limits:<br/>floors, ceilings, law"]
-    P["Price shown"]
-
-    D1 --> E
-    D2 --> E
-    D3 --> E
-    D4 --> E
-    D5 --> E
-    R -.-> E
-    E ==> P
-
-    class D1,D2,D3,D4,D5 detail
-    class E core
-    class R accent
-    class P good
-```
+![Figure 2. What a dynamic-pricing engine takes into account.](fig-E10-pricing-engine.svg)
 
 ### Price sensitivity and the revenue-maximising price
 
@@ -139,7 +84,7 @@ A retailer's model estimates weekly sales of a phone case at five prices. The ca
 1. **Revenue** is highest at **£10** (£8,200).
 2. **Profit** is highest at **£12** (£5,120) — fewer cases sold, but each earns more.
 3. **The objective decides the price:** a retailer seeking market share might choose £8–£10; one seeking profit, £12.
-4. **Uncertainty:** the predicted sales are estimates; the engine typically **tests** nearby prices on a small share of traffic or over short periods to refine them.
+4. **Uncertainty:** the predicted sales are estimates; the engine can **test** nearby prices on a small share of traffic or over short periods to refine them.
 
 **Figure 3.** Revenue and profit at different prices in the worked example.
 
@@ -207,7 +152,7 @@ Much retail AI never touches the price label but shapes what is available at all
 
 - **Steering rather than pricing (2012)** — a travel site was reported to show users of Apple Mac computers more expensive hotel options higher in search results, because data suggested they spent more; the prices of individual hotels were the same for everyone.
 - **Location-based prices (2012)** — newspaper analysis found that an office-supplies retailer's website showed different prices to visitors depending on their estimated location, apparently related to distance from rival shops; customers in some areas paid more.
-- **"Surveillance pricing" (2025)** — the US Federal Trade Commission published initial findings from a study of companies that offer pricing tools to retailers. Staff found that such intermediaries could use detailed personal information — location, browsing and purchase history, even mouse movements and items left in baskets — to tailor prices, promotions and product offers to individuals.
+- **"Surveillance pricing" (2025)** — the US Federal Trade Commission published initial findings from a study of companies that offer pricing tools to retailers. Staff found that such intermediaries could use detailed personal information — location, browsing and purchase history, among other data — to tailor prices, promotions and product offers to individuals.
 
 > **Definition — Surveillance pricing:** a term used by some regulators for setting individualised prices using personal data gathered about the consumer.
 
@@ -250,30 +195,7 @@ Competition law forbids rivals from agreeing to fix prices. Algorithms raise a n
 
 **Figure 5.** How two pricing algorithms can settle on high prices without communicating.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    A["Seller A's algorithm<br/>raises price"]
-    B["Seller B's algorithm<br/>observes and follows"]
-    H["Both earn more<br/>at high prices"]
-    C["If A cuts its price,<br/>B undercuts sharply"]
-    L["Algorithms learn that<br/>cutting prices does not pay"]
-    X["Customers pay more;<br/>no agreement ever made"]
-
-    A ==> B ==> H ==> L
-    C -.-> L
-    L ==> X
-
-    class A,B key
-    class H accent
-    class C accent
-    class L key
-    class X caution
-```
+![Figure 5. How two pricing algorithms can settle on high prices without communicating.](fig-E10-collusion.svg)
 
 - **Shared pricing software** — a further concern arises when many competitors use the **same** pricing provider, which may pool their data.
   - In 2024 the US Department of Justice and several states sued a company providing rent-setting software to landlords, alleging that it enabled landlords to share non-public data and align rents; the company disputed the claims.
@@ -299,7 +221,7 @@ flowchart TD
 
 - **Drip pricing** — showing a low headline price and adding unavoidable fees step by step; regulators in the UK and elsewhere have moved to ban or restrict it.
 - **Fake reviews** — UK law from 2025 explicitly prohibits commissioning or publishing fake reviews; platforms use machine-learning classifiers to detect review fraud.
-- **Dynamic pricing at the point of sale** — in 2024 the UK Competition and Markets Authority examined the sale of tickets for a reunion concert tour after fans queued for hours and found prices had risen during the sale; it later secured commitments from the ticket seller to give clearer information.
+- **Price changes during a sale** — in 2024 and 2025 the UK Competition and Markets Authority investigated the sale of tickets for a reunion stadium tour. It found no evidence of algorithmic dynamic pricing, but concluded that the seller had not made clear to fans in long queues that standing tickets were sold at rising price tiers. The seller gave binding commitments to clearer price information.
 
 ### Rights and protections
 
@@ -324,35 +246,7 @@ flowchart TD
 
 **Figure 6.** Checks before deploying an automated pricing or personalisation change.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    S["Proposed pricing or<br/>personalisation change"]
-    Q1{"Would customers<br/>accept it if they<br/>saw how it works?"}
-    Q2{"Does it rely on<br/>sensitive data or proxies?"}
-    Q3{"Could it align prices<br/>with competitors?"}
-    Q4{"Guardrails and<br/>monitoring in place?"}
-    G["Deploy and monitor<br/>outcomes by group"]
-    X["Redesign or<br/>seek legal review"]
-
-    S ==> Q1
-    Q1 -- "yes" --> Q2
-    Q1 -- "no" --> X
-    Q2 -- "no" --> Q3
-    Q2 -- "yes" --> X
-    Q3 -- "no" --> Q4
-    Q3 -- "yes" --> X
-    Q4 -- "yes" --> G
-    Q4 -- "no" --> X
-
-    class S,Q1,Q2,Q3,Q4 key
-    class G good
-    class X caution
-```
+![Figure 6. Checks before deploying an automated pricing or personalisation change.](fig-E10-deployment-checks.svg)
 
 ### Case study (illustrative): the loyalty penalty
 
@@ -428,7 +322,7 @@ flowchart TD
 5. Models learn from past prices, so they have little evidence about untried prices; engines run small, controlled price tests to learn demand.
 6. Time-based: off-peak fares. Demand-based: hotel prices rising for a festival. Segment: student discounts. Personalised: a discount or price set from an individual's data.
 7. First degree: each pays their maximum; second: prices vary by quantity or version chosen; third: prices vary by group. Data about individuals allow estimates of willingness to pay, moving towards the first degree.
-8. Pricing intermediaries could use granular personal data — location, browsing, purchase history, mouse movements, abandoned baskets — to tailor prices and offers; they served many retail clients.
+8. Pricing intermediaries could use granular personal data, such as location, browsing and purchase history, to tailor prices and offers.
 9. Steering changes what is shown first (a travel site ranking pricier hotels higher for Mac users); personalised pricing changes the price itself for the same item (location-based prices on an office-supplies site).
 10. Sellers agreed to fix poster prices and used algorithms to implement the agreement; there was a human agreement, so ordinary price-fixing law applied.
 11. Reinforcement-learning agents learned to sustain above-competitive prices with punishment of price cuts, without communication. Caveats: stylised markets, very long learning times, uncertain real-world prevalence.

@@ -58,32 +58,13 @@ A person buys coffee in Leeds at 8:10. At 8:14 their card number is used to buy 
 
 **Figure 1.** A card authorisation and the points at which fraud is scored.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-sequenceDiagram
-    participant C as Cardholder
-    participant M as Merchant
-    participant A as Acquirer
-    participant N as Card network
-    participant I as Issuing bank
-    C->>M: Pays with card or card details
-    Note over M: Merchant may run its own fraud check
-    M->>A: Authorisation request
-    A->>N: Forward request
-    Note over N: Network-level risk score
-    N->>I: Request plus network score
-    Note over I: Bank's fraud model scores the payment
-    I-->>N: Approve, decline or require extra check
-    N-->>A: Response
-    A-->>M: Response
-    M-->>C: Payment accepted or challenged
-```
+![Figure 1. A card authorisation and the points at which fraud is scored.](fig-E7-authorisation.svg)
 
 - **Several layers of scoring**
   - **Merchants** and their payment providers check orders (especially online) before sending them.
   - **Card networks** see patterns across many banks and countries — for example, a merchant suddenly receiving cards from a recent breach.
   - **Issuing banks** know the customer's own history and make the final decision.
-- **Time limit** — the bank's decision must be returned within a small fraction of the time the whole payment takes; the model typically has milliseconds to tens of milliseconds.
+- **Time limit** — the bank's decision must be returned within a small fraction of the time the whole payment takes; the model has only a small fraction of a second.
 
 ---
 
@@ -113,35 +94,7 @@ A fraud model receives a transaction and computes many **features** — measurab
 
 **Figure 2.** How transaction details, customer history and network intelligence combine into a fraud score and a decision.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    T["This transaction:<br/>amount, merchant, channel"]
-    H["Customer history:<br/>usual places, amounts, times"]
-    V["Velocity:<br/>recent attempts and spend"]
-    D["Device and location"]
-    N["Network intelligence:<br/>compromised merchants, devices"]
-    M["Fraud model"]
-    S["Risk score 0 to 999"]
-    P["Bank policy:<br/>score bands and actions"]
-
-    T --> M
-    H --> M
-    V --> M
-    D --> M
-    N --> M
-    M ==> S ==> P
-
-    class T,H,V,D,N detail
-    class M core
-    class S key
-    class P accent
-```
+![Figure 2. How transaction details, customer history and network intelligence combine into a fraud score and a decision.](fig-E7-features.svg)
 
 ### Rules and models together
 
@@ -164,7 +117,7 @@ flowchart TD
 
 ### Fraud is a needle in a haystack
 
-- **Class imbalance** — fraudulent transactions are a tiny share of all transactions, typically well under 1 in 100 and often closer to 1 in 1,000 or fewer.
+- **Class imbalance** — fraudulent transactions are a tiny share of all transactions, usually a small fraction of one per cent of payments, so the imbalance is extreme.
   - A widely used public research dataset of European card transactions from 2013 contains 492 frauds among 284,807 transactions — about 0.17%.
 - **Consequence 1** — a model that labels **everything** genuine is "over 99.8% accurate" and useless. Accuracy is the wrong measure.
 - **Consequence 2** — even a very good model produces **many false alarms** relative to real fraud, because genuine transactions are so numerous.
@@ -244,11 +197,11 @@ Banks and merchants track several measures together, because each captures a dif
   - **Missing labels** — some fraud is never reported (the customer does not notice); some genuine transactions are disputed falsely (**first-party** or "friendly" fraud).
   - **Selection bias** — declined transactions never complete, so the bank never learns whether they were really fraud.
 
-**Study card — "Credit card fraud detection: a realistic modelling" (Université libre de Bruxelles with a European payment processor, published 2018)**
+**Study card — Dal Pozzolo and colleagues, realistic credit-card fraud modelling (Université libre de Bruxelles with a European payment processor, 2018)**
 
 - **Question:** how should fraud models be trained when, in practice, only a few transactions are checked by investigators quickly, while most labels arrive much later through disputes?
-- **Design:** used streams of real card transactions over time from a European processor; compared ways of training on the two kinds of label — quick, sparse **investigator feedback** and large, **delayed** labels.
-- **Results:** treating the two sources separately and combining the resulting models improved the precision of the alerts sent to investigators, compared with mixing all labels together.
+- **Design:** used a real stream of card transactions (more than 75 million over about three years) from a European processor; the learning strategy handled the two kinds of label — quick, sparse **investigator feedback** and large, **delayed** labels — and was built to cope with class imbalance and concept drift.
+- **Results:** the authors report that the strategy performed better on this realistic stream than simpler approaches that mix all labels together.
 - **Conclusion:** fraud detection is not a standard "train once" problem; it is a **stream** with delayed, biased labels and **concept drift**, and models must be designed and evaluated as such.
 
 > **Definition — Concept drift:** a change over time in the patterns relating inputs to outcomes — here, new fraud methods and new customer habits — that makes a trained model less accurate.
@@ -274,24 +227,7 @@ Banks and merchants track several measures together, because each captures a dif
 
 **Figure 5.** Fraud moves to wherever defences are weakest.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    F1["Counterfeit cards<br/>from copied stripes"]
-    D1["Chip and PIN"]
-    F2["Online card-not-present<br/>fraud grows"]
-    D2["One-time codes, app approval,<br/>machine-learning scoring"]
-    F3["Scams that trick customers<br/>into paying themselves"]
-    D3["Payee checks, scam warnings,<br/>behavioural signals"]
-
-    F1 ==> D1 ==> F2 ==> D2 ==> F3 ==> D3
-
-    class F1,F2,F3 caution
-    class D1,D2,D3 good
-```
+![Figure 5. Fraud moves to wherever defences are weakest.](fig-E7-displacement.svg)
 
 ---
 
@@ -368,33 +304,7 @@ When a criminal persuades a customer to make a payment — pretending to be the 
 
 **Figure 6.** Responding to a suspicious payment request at work.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    R["Request to pay or<br/>change bank details"]
-    Q1{"Urgent, secret or<br/>a new account?"}
-    Q2{"Verified by calling a<br/>known number, not one<br/>in the message?"}
-    Q3{"Second person<br/>approved?"}
-    P["Pay"]
-    S["Stop: report to finance<br/>and security"]
-
-    R ==> Q1
-    Q1 -- "yes" --> Q2
-    Q1 -- "no" --> Q3
-    Q2 -- "no" --> S
-    Q2 -- "yes, genuine" --> Q3
-    Q3 -- "yes" --> P
-    Q3 -- "no" --> S
-
-    class R key
-    class Q1,Q2,Q3 key
-    class P good
-    class S caution
-```
+![Figure 6. Responding to a suspicious payment request at work.](fig-E7-decision.svg)
 
 ---
 
@@ -453,7 +363,7 @@ flowchart TD
 6. Most flagged transactions are genuine; a quick confirmation lets real customers continue while stopping most fraudsters, reducing the cost of false alarms.
 7. A requirement to confirm many payments with two independent factors; risk scores allow low-risk payments to be exempt, so only riskier ones are challenged.
 8. Disputes and chargebacks come weeks later; some fraud is never noticed or reported; declined transactions never reveal whether they were fraud; some disputes are false.
-9. Train separately on quick investigator feedback and on delayed dispute labels, then combine — because the two label streams differ in timing and bias, and fraud is a drifting stream.
+9. It proposed handling the quick investigator feedback and the delayed dispute labels as separate sources, rather than mixing them, because the two differ in timing and reliability and fraud is a drifting stream.
 10. Counterfeit and lost/stolen fraud in shops fell; fraud migrated to card-not-present channels and to countries still accepting magnetic stripes, later shifting to scams.
 11. The genuine customer authenticates on their own device. Signals: new payee, unusual amount, recipient account linked to mules, hesitation, active phone call during the session, coached behaviour.
 12. People with irregular patterns — travellers, shift workers, migrants, new customers. They face more inconvenience and exclusion for reasons unrelated to fraud, and explanations are limited.

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="100%" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
   <rect width="100%" height="100%" fill="#FFFFFF"/>
   <title>Everyday AI along one customer journey</title>
   <desc>Five boxes in a row show stages of an online shopping journey: search and discovery with ranking and recommendations; product page with personalised offers and dynamic price; checkout with fraud screening; delivery with route and arrival-time prediction; and support with a chatbot and human handoff. Beneath them a single bar lists shared outcome measures: complaints, repeat contacts, declined good orders, returns and repeat purchases.</desc>
@@ -53,5 +53,5 @@
   <text x="480" y="340.1" text-anchor="middle" font-size="16" fill="#000000" font-weight="bold">Shared customer-outcome measures</text>
   <text x="480" y="361.1" text-anchor="middle" font-size="16" fill="#000000">complaints · repeat contacts · declined good orders · returns · repeat purchases</text>
   <text x="480" y="430" text-anchor="middle" font-size="15" fill="#111111" font-weight="bold">Each system has its own metric; the customer experiences them together.</text>
-  <text x="480" y="500" text-anchor="middle" font-size="13" fill="#333333">Schematic; based on the illustrative retailer case study.</text>
+  <text x="480" y="496" text-anchor="middle" font-size="14" fill="#333333">Schematic; based on the illustrative retailer case study.</text>
 </svg>
