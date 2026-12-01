@@ -43,39 +43,7 @@ A bank's fraud defence pairs a learned risk score with hand-written rules that r
 
 **Figure 1.** Learned and symbolic components contribute complementary strengths to a hybrid system.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    subgraph L["Learned components"]
-        L1["Perceive<br/>images, speech, text"]
-        L2["Intuit<br/>promising options"]
-    end
-    subgraph S["Symbolic components"]
-        S1["Reason exactly<br/>logic, arithmetic"]
-        S2["Enforce constraints<br/>rules, limits"]
-    end
-    subgraph H["People"]
-        H1["Judge values,<br/>exceptions, accountability"]
-    end
-    O["Hybrid system:<br/>flexible and reliable"]
-
-    L1 ==> O
-    L2 ==> O
-    S1 ==> O
-    S2 ==> O
-    H1 -.-> O
-
-    class L1,L2 key
-    class S1,S2 accent
-    class H1 detail
-    class O good
-```
+![Figure 1. Learned and symbolic components contribute complementary strengths to a hybrid system.](fig-C11-learned-symbolic.svg)
 
 ---
 
@@ -108,35 +76,7 @@ flowchart TD
 
 **Figure 2.** Retrieval-augmented generation: a search system supplies sources, a language model writes from them, and checks follow.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    Q["User question<br/>can I claim this expense?"]
-    R["Retriever<br/>searches the policy library"]
-    D["Top passages<br/>from the current policy"]
-    LM["Language model<br/>writes an answer<br/>from the passages"]
-    C{"Checks<br/>cited? in scope?<br/>rules satisfied?"}
-    A["Answer with<br/>citations"]
-    H["Escalate to<br/>a person"]
-
-    Q ==> R ==> D ==> LM ==> C
-    Q ==> LM
-    C -- "pass" --> A
-    C -- "fail" --> H
-
-    class R key
-    class D detail
-    class LM core
-    class C key
-    class A good
-    class H caution
-```
+![Figure 2. Retrieval-augmented generation: a search system supplies sources, a language model writes from them, and checks follow.](fig-C11-rag.svg)
 
 ### Tool use
 
@@ -204,31 +144,7 @@ flowchart TD
 
 **Figure 3.** The AlphaGeometry loop: intuition proposes, deduction verifies.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    P["Geometry problem<br/>premises and goal"]
-    SE["Symbolic engine<br/>deduces all that follows"]
-    Q{"Goal proved?"}
-    LM["Language model<br/>proposes a new point<br/>or line"]
-    PR["Checked proof<br/>every step verifiable"]
-
-    P ==> SE ==> Q
-    Q -- "yes" --> PR
-    Q -- "no, stuck" --> LM
-    LM -. "extended diagram" .-> SE
-
-    class P key
-    class SE core
-    class LM accent
-    class Q key
-    class PR good
-```
+![Figure 3. The AlphaGeometry loop: intuition proposes, deduction verifies.](fig-C11-alphageometry.svg)
 
 ### Formal proof and the 2024–25 olympiads
 
@@ -323,38 +239,7 @@ A finance team processes 10,000 supplier invoices a month. The design:
 
 **Figure 4.** The invoice pipeline: learned extraction, rule validation, retrieval and human review.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    IN["10,000 invoices"]
-    EX["Learned extraction"]
-    G{"High confidence?"}
-    RU{"Validation rules<br/>PO, amount, bank,<br/>VAT all pass?"}
-    PAY["7,680 paid<br/>automatically"]
-    RAG["Retrieve contract<br/>clauses for reviewer"]
-    HR["2,320 to<br/>human review"]
-    AU["Monthly audit sample<br/>of automatic payments"]
-
-    IN ==> EX ==> G
-    G -- "yes: 8,000" --> RU
-    G -- "no: 2,000" --> RAG
-    RU -- "yes" --> PAY
-    RU -- "no: 320" --> RAG
-    RAG ==> HR
-    PAY -.-> AU
-
-    class EX core
-    class G,RU key
-    class PAY good
-    class RAG accent
-    class HR,AU caution
-```
+![Figure 4. The invoice pipeline: learned extraction, rule validation, retrieval and human review.](fig-C11-invoice-pipeline.svg)
 
 ### Reliability multiplies
 
