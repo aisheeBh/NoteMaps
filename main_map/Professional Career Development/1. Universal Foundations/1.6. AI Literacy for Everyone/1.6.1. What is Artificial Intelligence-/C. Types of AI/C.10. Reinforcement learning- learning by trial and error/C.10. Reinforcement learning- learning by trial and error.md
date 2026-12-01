@@ -49,33 +49,7 @@ Nobody gives a child the equations of balance before they ride a bicycle. They w
 
 **Figure 1.** The agent–environment loop: act, observe, receive a reward, repeat.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    A["AGENT<br/>policy chooses<br/>an action"]
-    E["ENVIRONMENT<br/>responds to<br/>the action"]
-    S["New state<br/>what the agent<br/>now observes"]
-    R["Reward<br/>how good<br/>that step was"]
-    U["Update<br/>adjust policy to<br/>earn more reward"]
-
-    A == "action" ==> E
-    E ==> S
-    E ==> R
-    S ==> A
-    R ==> U
-    U -.-> A
-
-    class A core
-    class E key
-    class S accent
-    class R good
-    class U key
-```
+![Figure 1. The agent–environment loop: act, observe, receive a reward, repeat.](fig-C10-agent-loop.svg)
 
 ### Return and discounting
 
@@ -131,35 +105,7 @@ After 1,000 impressions, an ε-greedy system with ε = 0.1 has these estimates:
 
 **Figure 2.** The ε-greedy rule for balancing exploration and exploitation.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    N["New decision"]
-    Q{"Random number<br/>below epsilon?"}
-    X["EXPLORE<br/>pick any option<br/>at random"]
-    T["EXPLOIT<br/>pick the option with<br/>the best estimate"]
-    O["Observe the reward"]
-    UP["Update that<br/>option's estimate"]
-
-    N ==> Q
-    Q -- "yes, e.g. 10%" --> X
-    Q -- "no, e.g. 90%" --> T
-    X ==> O
-    T ==> O
-    O ==> UP
-    UP -.-> N
-
-    class N core
-    class Q key
-    class X accent
-    class T good
-    class O,UP key
-```
+![Figure 2. The ε-greedy rule for balancing exploration and exploitation.](fig-C10-epsilon-greedy.svg)
 
 > **In practice:** **contextual bandits** — which choose using information about the user or situation — personalise news, offers and notifications at large scale; a widely cited 2010 study by Lihong Li and colleagues at Yahoo! applied one to front-page news recommendation and reported clearly higher click-through than context-free methods.
 
@@ -240,34 +186,7 @@ flowchart TD
 
 **Figure 4.** Reinforcement learning from human feedback.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    M["Pretrained<br/>language model"]
-    O["Two answers<br/>to the same prompt"]
-    H["People choose<br/>the better answer"]
-    RM["Reward model<br/>predicts preferences"]
-    RL["RL adjusts the<br/>language model"]
-    T["Tuned assistant"]
-    RISK["Risk: optimises what<br/>raters like, e.g. flattery,<br/>not what is true"]
-
-    M ==> O ==> H ==> RM ==> RL ==> T
-    T -. "new samples" .-> O
-    RM -.- RISK
-
-    class M detail
-    class O,H key
-    class RM core
-    class RL key
-    class T good
-    class RISK caution
-```
+![Figure 4. Reinforcement learning from human feedback.](fig-C10-rlhf.svg)
 
 ### Reinforcement learning for reasoning
 
@@ -298,31 +217,7 @@ flowchart TD
 
 **Figure 5.** How a gap between reward and goal is exploited.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    G["Intended goal<br/>win the race"]
-    R["Specified reward<br/>points for hitting targets"]
-    O["Powerful optimiser<br/>RL agent"]
-    I["Intended behaviour<br/>finish quickly"]
-    H["Reward hack<br/>circle and farm targets"]
-
-    G -- "approximated by" --> R
-    R ==> O
-    O -- "if reward matches goal" --> I
-    O == "if a loophole exists" ==> H
-
-    class G good
-    class R key
-    class O core
-    class I good
-    class H caution
-```
+![Figure 5. How a gap between reward and goal is exploited.](fig-C10-reward-hacking.svg)
 
 ### Algorithmic pricing that learned to collude
 
