@@ -10,7 +10,7 @@ An experienced estate agent walks through a flat and names a price within minute
 
 - **Features decide what a model can notice.** A model cannot use information it is not given — and will use whatever it is given, relevant or not.
 - **Labels decide what a model is actually optimising.** A model learns to predict the label as defined, which may differ from what people really care about.
-- **Most serious AI failures trace back here** — to a missing feature, a misleading feature or a label that measured the wrong thing.
+- **Many AI failures trace back here** — to a missing feature, a misleading feature or a label that measured the wrong thing.
 - **They are where human judgement enters.** Choosing features and defining labels are design decisions, not technical details.
 - **Non-specialists can question them.** Asking "what does it look at?" and "what exactly was it trained to predict?" requires no mathematics.
 
@@ -46,40 +46,7 @@ An experienced estate agent walks through a flat and names a price within minute
 
 **Figure 1.** How features and labels flow through training and use.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    subgraph TRAIN["Training"]
-        E1["Past example"]
-        F1["Features:<br/>what is known"]
-        L1["Label:<br/>what happened"]
-        M["Model learns how<br/>features relate to label"]
-    end
-    subgraph USE["Use"]
-        E2["New example"]
-        F2["Same features,<br/>prepared the same way"]
-        P["Predicted label"]
-    end
-
-    E1 --> F1
-    E1 --> L1
-    F1 ==> M
-    L1 ==> M
-    E2 --> F2 ==> P
-    M ==> P
-
-    class E1,E2 detail
-    class F1,F2 key
-    class L1 accent
-    class M core
-    class P good
-```
+![Figure 1. How features and labels flow through training and use](fig-D5-training-flow.svg)
 
 > **Key point:** features describe what is **known at the moment of decision**; the label describes what **turned out to be true**. Keeping that time order straight is one of the most important disciplines in machine learning.
 
@@ -188,7 +155,7 @@ Models compute with numbers, so categories must be encoded.
   - *e.g.* "account closed date" in a model predicting whether an account will close; "treatment given" in a model predicting the diagnosis that prompted it.
   - Produce spectacular test results and useless real predictions.
 - **Spurious features** — correlated with the label in the training data by accident.
-  - *e.g.* a scanner model that learns the brand of hospital equipment because one hospital had sicker patients.
+  - *e.g.* a chest X-ray model that learns which hospital a scan came from, because one hospital's patients had far more pneumonia.
 - **Proxy features** — stand in for something it would be unlawful or unfair to use.
   - *e.g.* postcode or first name acting as a stand-in for ethnicity.
   - Removing a protected characteristic does not stop a model reconstructing it from proxies.
@@ -211,40 +178,7 @@ Models compute with numbers, so categories must be encoded.
 
 **Figure 3.** Checks a candidate feature should pass before a model may use it.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    F["Candidate feature"]
-    Q1{"Known at the moment<br/>of prediction?"}
-    Q2{"Measured reliably<br/>and consistently?"}
-    Q3{"Lawful and fair<br/>for this decision?"}
-    Q4{"Improves results on<br/>held-back data?"}
-    K["Use the feature"]
-    X1["Reject: leakage"]
-    X2["Fix or reject:<br/>unreliable"]
-    X3["Reject or review:<br/>illegitimate or proxy"]
-    X4["Drop: adds<br/>complexity, not value"]
-
-    F ==> Q1
-    Q1 == "yes" ==> Q2
-    Q2 == "yes" ==> Q3
-    Q3 == "yes" ==> Q4
-    Q4 == "yes" ==> K
-    Q1 -- "no" --> X1
-    Q2 -- "no" --> X2
-    Q3 -- "no" --> X3
-    Q4 -- "no" --> X4
-
-    class F core
-    class Q1,Q2,Q3,Q4 key
-    class K good
-    class X1,X2,X3,X4 caution
-```
+![Figure 3. Checks a candidate feature should pass before a model may use it](fig-D5-feature-screening.svg)
 
 ---
 
@@ -279,7 +213,7 @@ Each choice produces a different model, because each label rewards different pat
   - Less money had historically been spent on Black patients with the same level of illness, reflecting unequal access to care.
   - So predicting cost systematically under-estimated their need.
 - **Size of the effect:** the authors estimated that correcting the disparity would raise the share of Black patients automatically identified for extra help from about **18% to about 47%**.
-- **Response:** working with the manufacturer, the researchers showed that changing the label to combine cost with direct measures of health greatly reduced the bias.
+- **Response:** the authors showed that changing the label away from cost removed the racial bias in predicting need.
 - **Conclusion:** the algorithm did exactly what it was trained to do. The problem lay in the **label** — a reasonable-looking proxy that encoded an existing inequality.
 
 > **Key point:** a model optimises the label it is given, not the intention behind it. Every gap between the proxy and the real goal becomes a gap in the model's behaviour.
@@ -299,50 +233,14 @@ Each choice produces a different model, because each label rewards different pat
 
 - **Guidelines** — a written specification telling annotators exactly how to decide, with examples of hard cases.
 - **Annotators** — crowd workers for everyday judgements; trained specialists for expert ones.
-  - *e.g.* the ImageNet collection of photographs was labelled largely through Amazon Mechanical Turk, a crowdsourcing platform.
+  - *e.g.* large photo collections are often labelled through crowdsourcing platforms.
 - **Multiple labels per item** — several annotators label the same example; their answers are combined.
 - **Adjudication** — a senior reviewer settles disagreements.
 - **Quality checks** — hidden test items with known answers; spot audits.
 
 **Figure 4.** A typical annotation process for producing reliable labels.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    G["Written guidelines<br/>with hard-case examples"]
-    P["Pilot round:<br/>measure agreement"]
-    R["Revise unclear<br/>guidelines"]
-    A["Several annotators<br/>label each item"]
-    Q{"Annotators<br/>agree?"}
-    C["Combined label"]
-    J["Expert adjudication"]
-    D["Final labelled dataset<br/>with agreement recorded"]
-    H["Persistent disagreement:<br/>task may be ambiguous"]
-
-    G ==> P
-    P -. "low agreement" .-> R
-    R -.-> G
-    P ==> A ==> Q
-    Q -- "yes" --> C
-    Q -- "no" --> J
-    C ==> D
-    J --> D
-    J -.-> H
-
-    class G core
-    class P,A key
-    class R detail
-    class Q key
-    class C,J detail
-    class D good
-    class H caution
-```
+![Figure 4. A typical annotation process for producing reliable labels](fig-D5-annotation-process.svg)
 
 ### Measuring agreement
 

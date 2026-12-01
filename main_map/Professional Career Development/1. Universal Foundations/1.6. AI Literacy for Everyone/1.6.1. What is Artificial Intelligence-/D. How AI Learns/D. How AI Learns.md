@@ -39,15 +39,15 @@ Nobody wrote down the rules by which a modern AI system recognises a face, trans
 - **Why learning won for many tasks** — the rules for recognising a cat, a voice or a fraudulent pattern are too subtle and numerous to write down, but examples of them are plentiful.
 - **The modern blend** — most real systems combine learned components with hand-written rules, checks and limits.
 
-> **Watch out:** Arthur Samuel's 1959 paper on a checkers-playing program, "Some studies in machine learning using the game of checkers", helped establish the term "machine learning". The definition often attributed to him — "the field of study that gives computers the ability to learn without being explicitly programmed" — does not appear in that paper; it is a later paraphrase.
+> **Watch out:** Arthur Samuel's 1959 paper "Some studies in machine learning using the game of checkers" is a classic early study of a checkers-playing program.
 
 ### Learning as induction
 
 - **Induction** — reasoning from particular examples to general rules.
   - *e.g.* from thousands of past loan outcomes to a rule for predicting new ones.
-- **The philosophical problem** — David Hume argued in the 18th century that no number of past observations logically guarantees the future will resemble the past. Every learning system faces this problem: it bets that patterns in its examples will continue.
+- **The philosophical problem** — David Hume argued that no number of past observations logically guarantees the future will resemble the past. Every learning system faces this problem: it bets that patterns in its examples will continue.
 - **Inductive bias** — because many different rules fit any finite set of examples, a learner must prefer some over others.
-  - Tom Mitchell argued in 1980 that learning is impossible without such biases — assumptions such as "simpler explanations are more likely" or "similar inputs have similar outputs".
+  - Learning needs such assumptions, for example that simpler explanations are more likely, or that similar inputs have similar outputs.
 - **No free lunch** — David Wolpert's theorems in the 1990s showed that, averaged over all conceivable problems, no learning method outperforms any other. A method works well only when its built-in assumptions **match the structure of the problem**.
 
 > **Definition — Inductive bias:** the assumptions a learning method uses to choose among the many rules that fit its training examples — what lets it generalise beyond them.
@@ -73,37 +73,7 @@ Every machine-learning system, from a simple price model to a large language mod
 
 **Figure 1.** The ingredients every learning system combines.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    T["Task and<br/>definition of success"]
-    D["Data:<br/>experience"]
-    R["Representation:<br/>how examples are described"]
-    F["Model family:<br/>possible rules"]
-    O["Objective:<br/>the loss to reduce"]
-    P["Optimisation:<br/>step-by-step adjustment"]
-    M["Learned model"]
-    E["Evaluation on<br/>unseen examples"]
-
-    T ==> O
-    D ==> R ==> P
-    F ==> P
-    O ==> P
-    P ==> M ==> E
-    E -. "revise task, data,<br/>representation or model" .-> T
-
-    class T core
-    class D,R,F,O key
-    class P key
-    class M core
-    class E good
-```
+![Figure 1. The ingredients every learning system combines](fig-D-ingredients.svg)
 
 > **In practice:** when a learned system misbehaves, the cause can be located in one of these ingredients — a badly framed task, unrepresentative data, a misleading feature, a model too simple or too flexible, a loss that rewards the wrong thing, unstable training or a flawed test. Diagnosis means checking each in turn.
 
@@ -119,7 +89,7 @@ What distinguishes the main styles of machine learning is **where the informatio
 - **Rewards (reinforcement learning)** — an agent acts, receives rewards or penalties, and learns which actions lead to the most reward over time.
 - **Human preferences (learning from human feedback)** — people compare or rate outputs, and the system learns to produce what they prefer; widely used to make chat assistants more helpful and safer.
 
-**Figure 2.** Where the learning signal comes from, from most to least human guidance per example.
+**Figure 2.** Where the learning signal comes from, roughly from most to least human guidance per example.
 
 ![Figure 2. Where the learning signal comes from, from most to least human guidance per example](fig-D-learning-signals.svg)
 
@@ -155,11 +125,11 @@ What distinguishes the main styles of machine learning is **where the informatio
   - the **generalisation gap** — between training data and new examples from the same source;
   - the **deployment gap** — between test data and the place, time and conditions of real use.
 
-**Figure 3.** The same model measured on training data, on held-back test data and in real use.
+**Figure 3.** The same model measured on training data, on held-back test data and in real use. *Illustrative figures.*
 
 ![Figure 3. The same model measured on training data, on held-back test data and in real use](fig-D-three-gaps.svg)
 
-> **Watch out:** a reported accuracy figure is a property of a model **and a particular test set**. Researchers who rebuilt the famous ImageNet test set in 2019 by following the original procedure found leading models' accuracy fell by about 11–14 percentage points. Small differences in how data is gathered matter.
+> **Watch out:** a reported accuracy figure is a property of a model **and a particular test set**. Researchers who rebuilt the famous ImageNet test set in 2019 by following the original procedure found leading models' accuracy fell by about 11–14 percentage points on the new set, although later work disputes how much of that gap is real. Small differences in how data is gathered matter.
 
 ---
 
@@ -167,9 +137,9 @@ What distinguishes the main styles of machine learning is **where the informatio
 
 For understanding how AI learns, five moments in its history matter most.
 
-- **1950s — the idea** — Frank Rosenblatt's perceptron (1958) learned to classify simple patterns by adjusting connection weights; Arthur Samuel's checkers program (1959) improved by playing against itself.
+- **1950s — the idea** — Frank Rosenblatt's perceptron (1958) was introduced as a model of pattern recognition; Arthur Samuel's checkers program (1959) was an early learning program.
 - **1980s — training layered networks** — back-propagation, popularised in 1986, made it practical to train networks with hidden layers.
-- **1990s–2000s — the statistical turn** — learning from data, with held-out test sets and measured error rates, became the standard method; it was found that more data often helped more than cleverer algorithms.
+- **1990s–2000s — the statistical turn** — learning from data, with held-out test sets and measured error rates, became the standard method.
 - **2012 onwards — deep learning at scale** — large neural networks trained on large labelled datasets with specialised processors transformed image and speech recognition.
 - **Late 2010s onwards — pre-training and adaptation** — models pre-trained on vast unlabelled collections and then adapted to specific tasks became the dominant pattern; reusing what one model has already learned now underlies most practical systems.
 
@@ -182,11 +152,11 @@ For understanding how AI learns, five moments in its history matter most.
 | | People | Current machine-learning systems |
 |---|---|---|
 | Examples needed for a new concept | Often one or a few | Typically thousands or more, unless built on pre-trained models |
-| Language exposure | Estimates suggest a child hears at most around a hundred million words by early adolescence | Leading language models are trained on trillions of tokens |
+| Language exposure | A child learns language from far less text than large models consume, though exposure estimates vary widely | Leading language models are trained on trillions of tokens |
 | Learning new things without losing old | Generally good, with gradual forgetting | Neural networks can forget abruptly when trained on new data |
 | Using explanations and instructions | Central to learning | Mostly learn from examples; large models can follow instructions in the prompt |
 | Understanding causes | Seek causes and test them | Learn correlations unless designed otherwise |
-| Energy | The human brain runs on roughly 20 watts | Training large models uses vast amounts of electricity |
+| Energy | The human brain runs on a small power budget | Training large models uses vast amounts of electricity |
 | Learning continues during use | Constantly | Usually not — deployed models are fixed until retrained |
 
 - **Brenden Lake and colleagues (2017)** argued that people learn rich concepts from few examples by building causal models, using intuitive physics and psychology, and composing known parts — capacities current machine learning only partly reproduces.
@@ -211,35 +181,7 @@ A learned system passes through a cycle that does not end at launch.
 
 **Figure 4.** The life cycle of a learned AI system.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    S1["Frame the task"]
-    S2["Gather and<br/>check data"]
-    S3["Define answers<br/>and inputs"]
-    S4["Train by<br/>iteration"]
-    S5["Validate and<br/>test honestly"]
-    S6["Deploy for use"]
-    S7["Measure the kinds<br/>of mistake"]
-    S8["Monitor for change"]
-    U["Update, recalibrate<br/>or roll back"]
-
-    S1 ==> S2 ==> S3 ==> S4 ==> S5 ==> S6 ==> S7 ==> S8
-    S8 -- "world has changed" --> U
-    U -.-> S2
-    S5 -. "not good enough" .-> S2
-
-    class S1 core
-    class S2,S3,S4,S5 key
-    class S6 good
-    class S7,S8 key
-    class U accent
-```
+![Figure 4. The life cycle of a learned AI system](fig-D-learning-life-cycle.svg)
 
 > **Remember:** a model's quality is decided long before training — in the framing of the task and the choice of data — and long after it — in testing, monitoring and updating.
 
@@ -258,24 +200,7 @@ flowchart TD
 
 **Figure 5.** The ladder of causation and where most machine learning sits on it.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    L3["Rung 3: Imagining<br/>what would have happened?<br/>needs causal models"]
-    L2["Rung 2: Doing<br/>what happens if we act?<br/>needs experiments or causal models"]
-    L1["Rung 1: Seeing<br/>what goes with what?<br/>where most learned models work"]
-
-    L1 ==> L2 ==> L3
-
-    class L1 core
-    class L2 key
-    class L3 key
-```
+![Figure 5. The ladder of causation and where most machine learning sits on it](fig-D-ladder-of-causation.svg)
 
 > **Example:** a model learns that customers who receive more marketing emails buy more. It cannot tell whether the emails **cause** purchases or whether keen customers simply sign up for more emails. Only an experiment — sending emails to a random half — can separate the two.
 
@@ -335,13 +260,13 @@ A vendor offers a model that "predicts which invoices will be paid late with 94%
 ### Case study: the Netflix Prize
 
 - **Situation:** in October 2006 Netflix offered a prize of one million US dollars to anyone who could improve the accuracy of its film-rating predictions by 10%, measured by the average size of prediction errors (root mean squared error).
-- **Data:** about 100 million ratings from roughly 480,000 customers on about 17,770 films, with customer identities replaced by numbers.
+- **Data:** about 96 million ratings from roughly 480,000 customers on about 17,770 films, with customer identities replaced by numbers.
 - **Honest testing by design:** submissions were scored on a hidden "quiz" set for a public leaderboard, but the prize was decided on a separate hidden "test" set — so that teams could not win simply by tuning to the leaderboard.
-- **What learning achieved:** after almost three years and thousands of teams, the team BellKor's Pragmatic Chaos reached a 10.06% improvement in 2009 by combining hundreds of models; a rival team matched the score but submitted later.
+- **What learning achieved:** after almost three years and thousands of teams, the team BellKor's Pragmatic Chaos reached a 10.06% improvement in 2009 by combining many models; a rival team matched the score but submitted later.
 - **What happened next:**
-  - Netflix reported in 2012 that it had adopted two methods developed early in the competition, but did **not** deploy the winning combination — the additional accuracy did not justify the engineering cost;
+  - Netflix reported in 2012 that it had evaluated the new methods offline, but the extra accuracy did not justify the engineering effort needed to put them into production; the winning combination was **not** deployed;
   - its business had meanwhile shifted towards streaming, where what customers actually watched mattered more than the stars they gave;
-  - researchers Arvind Narayanan and Vitaly Shmatikov showed in 2008 that some customers could be re-identified by matching their ratings with public reviews; after a privacy lawsuit and regulatory concerns, a planned second contest was cancelled in 2010.
+  - researchers Arvind Narayanan and Vitaly Shmatikov showed in 2008 that some customers could be re-identified by matching their ratings with public IMDb reviews; after a privacy lawsuit and regulatory concerns, a planned second contest was cancelled in 2010.
 - **Lessons:**
   - careful separation of test data made the competition's results trustworthy;
   - a better score on a chosen metric is not the same as a better business outcome;
@@ -388,7 +313,7 @@ A vendor offers a model that "predicts which invoices will be paid late with 94%
 - **How can systems learn continuously and safely?**
   - Learning in use risks forgetting, manipulation and feedback loops; robust lifelong learning is unsolved.
 - **What happens when high-quality human data runs out?**
-  - Projections suggest public human-written text may be largely used up within the decade; whether synthetic data and better learning methods can compensate is uncertain.
+  - A 2024 projection by Epoch AI placed the point at which public human-written text is fully used between about 2026 and 2032; whether synthetic data and better learning methods can compensate is uncertain.
 - **Who decides what systems learn to optimise?**
   - Objectives encode values; how organisations and societies should choose and oversee them is an open governance question.
 

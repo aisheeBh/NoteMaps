@@ -112,8 +112,8 @@ A student who memorises the answers to last year's examination paper can score f
 ### How much data is enough to avoid overfitting?
 
 - **What matters is the rare outcome** — a dataset of 20,000 customers with 200 cancellations has, for learning purposes, about 200 informative examples of cancellation.
-- **A famous rule of thumb** — in medical statistics, a 1996 simulation study led by Peter Peduzzi suggested at least **ten outcome events per candidate variable** for logistic regression models; the "ten events per variable" rule spread widely.
-- **Its revision** — later work, notably by Richard Riley and colleagues from 2019 onwards, showed the rule is too simple: the sample needed depends on how common the outcome is, how strong the predictors are and how precise the predictions must be. They proposed calculating the required size for each study instead.
+- **A famous rule of thumb** — in medical statistics, a 1996 simulation study by Peter Peduzzi and colleagues suggested at least **ten outcome events per candidate variable** for logistic regression models; the "ten events per variable" rule spread widely.
+- **Its revision** — later work, notably by Richard Riley and colleagues (BMJ, 2020), argued that the rule is too simple: the sample needed depends on how common the outcome is, how strong the predictors are and how precise the predictions must be. They proposed calculating the required size for each study instead.
 - **For flexible models** — neural networks and large tree ensembles generally need far more examples per variable than simple regression models to avoid overfitting.
 
 > **Formula — Events per variable (illustrative figures):** events per variable = number of cases with the outcome ÷ number of candidate features. A churn dataset with 600 cancellations and 400 candidate features has 600 ÷ 400 = **1.5** — far below even the old rule of thumb, signalling a high risk of overfitting.
@@ -132,43 +132,11 @@ A student who memorises the answers to last year's examination paper can score f
 - **Shortcut learning** — a model finds an easy feature that happens to predict the label in the training data but is irrelevant to the real task.
 - **Why it is a kind of overfitting** — the shortcut is a quirk of how the training data was assembled; it does not hold elsewhere.
 - **Robert Geirhos and colleagues (2020)** gathered many such cases in deep learning and argued that shortcuts are a general tendency: networks pick whatever cue separates the labels most easily.
-- **A deliberate demonstration** — in 2016, Marco Tulio Ribeiro and colleagues purposely trained a classifier on photographs in which every wolf appeared against snow and every husky did not. It learned "snow means wolf", and the researchers used it to test whether people could spot such reasoning with an explanation tool.
+- **A deliberate demonstration** — in 2016, Marco Tulio Ribeiro and colleagues purposely trained a classifier on photographs in which every wolf appeared against snow and every husky did not. It learned "snow means wolf". The authors then used an explanation tool, LIME, to show the cue to volunteers, who judged whether the classifier could be trusted.
 
 **Figure 3.** How a shortcut gets learned and then fails.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    D["Training data assembled<br/>from particular sources"]
-    C["Incidental cue goes with<br/>the label: a scanner, a<br/>background, a watermark"]
-    M["Model learns the cue:<br/>easier than the real pattern"]
-    T["Test data from the<br/>same sources"]
-    H["High accuracy:<br/>cue still present"]
-    N["New site or setting"]
-    F["Accuracy collapses:<br/>cue absent or reversed"]
-    X["Defence: varied sources,<br/>external testing,<br/>inspect what the model uses"]
-
-    D ==> C ==> M
-    M --> T --> H
-    M ==> N ==> F
-    F -.-> X
-    X -.-> D
-
-    class D detail
-    class C caution
-    class M core
-    class T detail
-    class H key
-    class N detail
-    class F caution
-    class X good
-```
+![Figure 3. How a shortcut gets learned and then fails](fig-D7-shortcut.svg)
 
 ### Case study: a pneumonia detector that recognised hospitals
 
@@ -176,10 +144,8 @@ flowchart TD
 - **What looked good:** within the hospital systems used for training, the model performed well.
 - **What went wrong:** performance was markedly worse when it was tested on images from a hospital system it had not seen.
 - **Diagnosis:**
-  - the networks could identify **which hospital system** an X-ray came from almost perfectly, from subtle features of equipment and image processing;
-  - the hospitals had very different rates of pneumonia among their patients;
-  - so "which hospital is this from?" was itself a useful predictor of pneumonia in the training data — a shortcut;
-  - the researchers also found the model could detect features linked to how sick patients were imaged, such as portable scanners used for those too ill to move.
+  - the networks could identify **which hospital system** an X-ray came from with high accuracy, directly from the image;
+  - so "which hospital is this from?" could predict pneumonia in the training data — a shortcut;
 - **Lesson:** a model can achieve high accuracy by learning **where data came from** rather than **what it shows**. Testing on data from new sites is essential before trusting medical AI.
 
 ---
@@ -198,35 +164,11 @@ flowchart TD
   - **Low bias, low variance** — tightly grouped on target: the goal.
   - **High bias, high variance** — scattered and off-target: the worst case.
 - **The link to fitting** — simple models tend to have high bias and underfit; flexible models tend to have high variance and overfit.
-- **Origin of the framing** — a 1992 paper by Stuart Geman, Elie Bienenstock and René Doursat, "Neural networks and the bias/variance dilemma", made the trade-off central to machine learning.
+- **Origin of the framing** — the bias–variance framing became central to machine learning.
 
 **Figure 4.** The four combinations of bias and variance.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    subgraph LOWV["Low variance: stable across samples"]
-        A["High bias, low variance<br/>consistently off target<br/>typical of underfitting"]
-        B["Low bias, low variance<br/>consistently on target<br/>the goal"]
-    end
-    subgraph HIGHV["High variance: unstable across samples"]
-        C["High bias, high variance<br/>scattered and off target<br/>worst case"]
-        D["Low bias, high variance<br/>right on average, scattered<br/>typical of overfitting"]
-    end
-
-    A -- "add flexibility" --> B
-    D -- "add data or constraints" --> B
-
-    class A accent
-    class B good
-    class C caution
-    class D key
-```
+![Figure 4. The four combinations of bias and variance](fig-D7-bias-variance.svg)
 
 > **Formula — Decomposition of prediction error (for squared error):** expected error = bias² + variance + irreducible noise. Example with illustrative figures: a model with bias² = 4, variance = 9 and noise = 2 has expected error 15; a simpler model with bias² = 7, variance = 3 and the same noise has expected error 12 — the "worse" model is better overall.
 
@@ -262,7 +204,7 @@ flowchart TD
 
 - **Ensembles** — train many models and average their predictions; individual quirks cancel out.
 - **Bagging** — train each model on a different random resample of the data.
-- **Random forests** — Leo Breiman (2001) combined many decision trees, each grown on resampled data with random subsets of features; random forests became one of the most reliable methods for tabular data.
+- **Random forests** — Leo Breiman (2001) combined many decision trees, each grown with random subsets of features; random forests became one of the most reliable methods for tabular data.
 
 | Remedy | How it reduces overfitting | Main cost |
 |---|---|---|
@@ -276,36 +218,7 @@ flowchart TD
 
 **Figure 5.** Diagnosing a fitting problem and choosing a remedy.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    S["Compare training and<br/>held-back performance"]
-    Q1{"Training performance<br/>good enough?"}
-    Q2{"Large gap to<br/>held-back performance?"}
-    U["Underfitting"]
-    O["Overfitting"]
-    G["Good fit:<br/>test on new sites"]
-    R1["More flexible model,<br/>better features,<br/>train longer"]
-    R2["More or varied data,<br/>regularise, simplify,<br/>stop earlier, ensemble"]
-
-    S ==> Q1
-    Q1 -- "no" --> U --> R1
-    Q1 -- "yes" --> Q2
-    Q2 -- "yes" --> O --> R2
-    Q2 -- "no" --> G
-
-    class S core
-    class Q1,Q2 key
-    class U,O caution
-    class G good
-    class R1,R2 accent
-```
+![Figure 5. Diagnosing a fitting problem and choosing a remedy](fig-D7-remedies.svg)
 
 ---
 
@@ -317,7 +230,7 @@ flowchart TD
 
 - **Question:** why do huge neural networks, with far more parameters than training examples, generalise at all?
 - **Design:** standard image networks were trained on image collections in which the labels had been **replaced at random**, so there was no real pattern to learn.
-- **Result:** the networks still reached **zero training error** — they memorised every random label — while performance on new images was, of course, no better than chance.
+- **Result:** the networks still fitted the random labels essentially perfectly, while performance on new images was no better than chance.
 - **Implication:** these networks have the capacity to memorise their whole training set. When trained on real labels, they generalise anyway — so classical measures of capacity cannot explain why.
 - **Conclusion:** the authors argued that understanding generalisation in deep learning required "rethinking" the classical picture.
 
@@ -333,7 +246,7 @@ flowchart TD
 ### Memorisation in large language models
 
 - **Verbatim memorisation** — large language models can reproduce passages of their training text word for word.
-- **Nicholas Carlini and colleagues (2021)** extracted hundreds of verbatim sequences from the GPT-2 model, including names, phone numbers and email addresses that appeared in its training data.
+- **Nicholas Carlini and colleagues (2021)** extracted more than 600 verbatim sequences from the GPT-2 model, including names, phone numbers and email addresses that appeared in its training data.
 - **Why it matters**
   - **Privacy** — personal data can leak.
   - **Copyright** — copyrighted text can be regurgitated.
@@ -354,7 +267,7 @@ flowchart TD
 
 - **The practice** — testing a trading strategy on historical prices before using it.
 - **The trap** — trying many strategy variants and keeping the best-performing one on the same history.
-- **The warning** — David Bailey, Jonathan Borwein, Marcos López de Prado and Qiji Jim Zhu showed in 2014 that, with enough variants tried, a strategy with excellent historical results can be found even in purely random price data — and will perform no better than chance afterwards.
+- **The warning** — after trying many configurations on the same history, a backtest can display high simulated performance, and such selected strategies tend to perform poorly out of sample.
 
 ### Case study (illustrative): the campaign model that knew last year too well
 
@@ -458,7 +371,7 @@ flowchart TD
 9. Bias: darts grouped but off target (consistent error) — typical of underfitting. Variance: darts scattered around the target (inconsistent error) — typical of overfitting.
 10. First: 2 + 10 + 3 = 15. Second: 5 + 4 + 3 = 12. The second has lower expected error.
 11. Sum of squared weights = 4 + 1 + 9 = 14; penalty = 0.05 × 14 = 0.70; total = 0.25 + 0.70 = 0.95.
-12. Networks trained on randomly assigned labels reached zero training error, showing they can memorise anything; since they generalise on real labels, classical capacity measures cannot explain deep learning's generalisation.
+12. Networks trained on randomly assigned labels fitted them essentially perfectly, showing they can memorise anything; since they generalise on real labels, classical capacity measures cannot explain deep learning's generalisation.
 13. New-data error falling again as capacity grows beyond the point of fitting training data exactly. It arises in particular conditions (very large models, suitable training, often large data) and does not protect typical business models or small datasets.
 14. How did it perform on data from other banks and later periods? What is the gap between training and held-back performance? How many fraud cases did it learn from? How many models were tried, and was there an untouched test set? Which features drive it, and are they available and stable in our systems? Will it be validated on our own historical data before purchase?
 

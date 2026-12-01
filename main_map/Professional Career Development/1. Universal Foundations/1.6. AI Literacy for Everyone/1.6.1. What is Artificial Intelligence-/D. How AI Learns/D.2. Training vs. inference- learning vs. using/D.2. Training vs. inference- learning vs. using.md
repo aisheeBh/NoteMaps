@@ -36,41 +36,7 @@ A medical student spends years absorbing textbooks, cases and supervised practic
 
 **Figure 1.** The two phases in the life of an AI model.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    subgraph TR["Training: learning"]
-        T1["Large set of<br/>past examples"]
-        T2["Repeated adjustment<br/>of parameters"]
-        T3["Check on examples<br/>held back"]
-    end
-    M["Trained model<br/>parameters frozen"]
-    subgraph IN["Inference: using"]
-        I1["One new input<br/>arrives"]
-        I2["Model computes<br/>an output"]
-        I3["Output used:<br/>decision, answer, image"]
-    end
-    R["Retraining later,<br/>with newer data"]
-
-    T1 ==> T2 ==> T3 ==> M
-    M ==> I2
-    I1 --> I2 ==> I3
-    I3 -. "new data collected" .-> R
-    R -.-> T1
-
-    class T1,T2,T3 key
-    class M core
-    class I1 detail
-    class I2 key
-    class I3 good
-    class R muted
-```
+![Figure 1. The two phases in the life of an AI model](fig-D2-two-phases.svg)
 
 ### The two phases compared
 
@@ -103,7 +69,7 @@ flowchart TD
 ### What comes out
 
 - **A model artefact** — a file, or set of files, holding the final parameter values together with a description of the model's structure.
-  - *e.g.* a fraud model of a few megabytes; a large language model of hundreds of gigabytes.
+  - *e.g.* a small fraud model; a large language model of tens to hundreds of gigabytes.
 - **Records of the process** — which data, which settings and which test results produced this version.
 - **Checkpoints** — snapshots saved during training, so that a long run can resume after a failure or an earlier, better version can be recovered.
 
@@ -113,10 +79,10 @@ flowchart TD
 
 - **Small business models** — a demand forecast or churn model may train in minutes on an ordinary computer.
 - **Image and speech models** — hours to days on specialised processors.
-- **Frontier language models** — weeks to months on many thousands of specialised chips, at a reported cost of tens or hundreds of millions of dollars.
+- **Frontier language models** — weeks to months on many thousands of specialised chips.
 - **Specialised hardware**
-  - **GPUs** (graphics processing units) — designed for video games, found in the late 2000s to suit the repetitive arithmetic of neural networks.
-  - **TPUs** (tensor processing units) — chips designed by Google specifically for machine-learning arithmetic.
+  - **GPUs** (graphics processing units) — designed for video games, shown in 2009 to suit the repetitive arithmetic of neural networks.
+  - **TPUs** (tensor processing units) — chips designed specifically for machine-learning arithmetic.
 
 > **In practice:** because training is expensive and slow, organisations treat each training run like a small project — with a defined dataset, a recorded configuration, an evaluation before release and a version number.
 
@@ -138,20 +104,7 @@ flowchart TD
 
 **Figure 2.** What happens when a user's request reaches a deployed model.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-sequenceDiagram
-    participant U as User
-    participant A as Application
-    participant P as Preparation step
-    participant M as Trained model
-    U->>A: Pays with card in a shop
-    A->>P: Transaction details
-    P->>M: Same variables as in training
-    M-->>A: Fraud score 0.93
-    A-->>U: Payment paused, text sent to confirm
-    Note over M: Parameters unchanged by this request
-```
+![Figure 2. What happens when a user's request reaches a deployed model](fig-D2-request-sequence.svg)
 
 ### Speed: latency and throughput
 
@@ -205,40 +158,7 @@ sequenceDiagram
 
 **Figure 3.** Which kinds of "learning" change a model and which do not.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    Q{"Do the model's<br/>parameters change?"}
-    subgraph YES["Yes: genuine training"]
-        Y1["Initial training"]
-        Y2["Fine-tuning on<br/>new examples"]
-        Y3["Scheduled retraining"]
-    end
-    subgraph NO["No: inference only"]
-        N1["Examples in the prompt:<br/>in-context learning"]
-        N2["Earlier messages in<br/>the same conversation"]
-        N3["Documents fetched<br/>and added to the input"]
-        N4["Saved notes in a<br/>separate memory store"]
-    end
-
-    Q == "yes" ==> Y1
-    Q == "yes" ==> Y2
-    Q == "yes" ==> Y3
-    Q -- "no" --> N1
-    Q -- "no" --> N2
-    Q -- "no" --> N3
-    Q -- "no" --> N4
-
-    class Q core
-    class Y1,Y2,Y3 key
-    class N1,N2,N3 detail
-    class N4 accent
-```
+![Figure 3. Which kinds of "learning" change a model and which do not](fig-D2-what-changes-parameters.svg)
 
 ### The knowledge cut-off
 
@@ -307,7 +227,7 @@ A retailer is choosing between two language models to answer customer queries. I
 
 - **Distillation** — a large "teacher" model trains a smaller "student" model to imitate its outputs.
   - Geoffrey Hinton, Oriol Vinyals and Jeff Dean described the method in 2015.
-  - *e.g.* in 2019 Hugging Face reported that DistilBERT kept about 97% of the language-understanding performance of the BERT model it imitated while being 40% smaller and 60% faster.
+  - *e.g.* in 2019 Hugging Face researchers reported that DistilBERT kept about 97% of the language-understanding performance of the BERT model it imitated while being 40% smaller and 60% faster.
 - **Quantisation** — storing parameters with fewer digits of precision.
   - *e.g.* using 8-bit or 4-bit numbers instead of 32-bit; the model shrinks several-fold with usually small losses in quality.
 - **Pruning** — removing parameters that contribute little.
@@ -321,7 +241,7 @@ A retailer is choosing between two language models to answer customer queries. I
 ### Spending more at inference to think harder
 
 - **The traditional pattern** — invest heavily in training, then make inference as cheap and fast as possible.
-- **The newer pattern** — some language models, beginning with OpenAI's o1 series in September 2024, are designed to spend extra computation at inference time.
+- **The newer pattern** — some language models, beginning with OpenAI's o1 series in 2024, are designed to spend extra computation at inference time.
   - They generate long internal chains of intermediate reasoning before answering.
   - Accuracy on difficult mathematics, science and coding problems improved as more inference computation was allowed.
 - **Consequence** — the cost of a single answer is no longer fixed; harder questions can cost far more and take longer.
@@ -351,39 +271,11 @@ A retailer is choosing between two language models to answer customer queries. I
 - **Hybrid designs** — a small on-device model handles common or private requests; harder ones go to the cloud.
   - *e.g.* a phone detects a wake word locally and sends speech to a server only after it hears it.
 
-> **In practice:** the choice of where to run inference is driven by four questions — **how fast** must answers be, **how private** are the inputs, **how large** must the model be, and **who pays** for each request.
+> **In practice:** the choice of where to run inference turns first on whether the model must work **offline or respond instantly**, then on **how private** the inputs are and **how large** the model must be. **Who pays** for each request is a further consideration that the diagram does not show.
 
 **Figure 6.** Choosing where a model should run at inference time.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    S["A trained model<br/>ready for use"]
-    Q1{"Must it work<br/>without a connection?"}
-    Q2{"Are inputs too private<br/>to leave the device?"}
-    Q3{"Does the task need<br/>a very large model?"}
-    E["Run on the device"]
-    C["Run in the cloud"]
-    H["Hybrid: small model<br/>on device, large in cloud"]
-
-    S ==> Q1
-    Q1 -- "yes" --> E
-    Q1 -- "no" --> Q2
-    Q2 -- "yes" --> Q3
-    Q2 -- "no" --> C
-    Q3 -- "no" --> E
-    Q3 -- "yes" --> H
-
-    class S core
-    class Q1,Q2,Q3 key
-    class E,C good
-    class H accent
-```
+![Figure 6. Choosing where a model should run at inference time](fig-D2-where-inference-runs.svg)
 
 ---
 

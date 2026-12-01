@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Five families of unsupervised learning</title>
+  <desc>Unlabelled data at the top fans out to five families: clustering, anomaly detection, dimensionality reduction, association rules and representation learning. Each family shows the question it answers and an example output beneath it.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" font-size="22" font-weight="bold" fill="#111111" text-anchor="middle">Five families of unsupervised learning</text>
+  <rect x="330" y="70" width="300" height="56" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="104" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Unlabelled data</text>
+  <line x1="480" y1="126" x2="112" y2="190" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="480" y1="126" x2="296" y2="190" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="480" y1="126" x2="480" y2="190" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="480" y1="126" x2="664" y2="190" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="480" y1="126" x2="848" y2="190" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="26" y="190" width="172" height="150" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="112" y="220" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Clustering</text>
+  <text x="112" y="282" font-size="15" fill="#111111" text-anchor="middle">Which items form</text>
+  <text x="112" y="302" font-size="15" fill="#111111" text-anchor="middle">groups?</text>
+  <rect x="210" y="190" width="172" height="150" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="296" y="220" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Anomaly detection</text>
+  <text x="296" y="282" font-size="15" fill="#111111" text-anchor="middle">Which items are</text>
+  <text x="296" y="302" font-size="15" fill="#111111" text-anchor="middle">unusual?</text>
+  <rect x="394" y="190" width="172" height="150" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="220" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Dimensionality</text>
+  <text x="480" y="240" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">reduction</text>
+  <text x="480" y="282" font-size="15" fill="#111111" text-anchor="middle">Can this be</text>
+  <text x="480" y="302" font-size="15" fill="#111111" text-anchor="middle">described</text>
+  <text x="480" y="322" font-size="15" fill="#111111" text-anchor="middle">more simply?</text>
+  <rect x="578" y="190" width="172" height="150" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="664" y="220" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Association</text>
+  <text x="664" y="240" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">rules</text>
+  <text x="664" y="282" font-size="15" fill="#111111" text-anchor="middle">What occurs</text>
+  <text x="664" y="302" font-size="15" fill="#111111" text-anchor="middle">together?</text>
+  <rect x="762" y="190" width="172" height="150" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="848" y="220" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Representation</text>
+  <text x="848" y="240" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">learning</text>
+  <text x="848" y="282" font-size="15" fill="#111111" text-anchor="middle">How can items be</text>
+  <text x="848" y="302" font-size="15" fill="#111111" text-anchor="middle">encoded by meaning?</text>
+  <line x1="112" y1="340" x2="112" y2="370" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="296" y1="340" x2="296" y2="370" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="480" y1="340" x2="480" y2="370" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="664" y1="340" x2="664" y2="370" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="848" y1="340" x2="848" y2="370" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="26" y="370" width="172" height="70" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="112" y="410" font-size="15" fill="#111111" text-anchor="middle">Customer segments</text>
+  <rect x="210" y="370" width="172" height="70" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="296" y="400" font-size="15" fill="#111111" text-anchor="middle">Suspicious</text>
+  <text x="296" y="420" font-size="15" fill="#111111" text-anchor="middle">transactions</text>
+  <rect x="394" y="370" width="172" height="70" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480" y="410" font-size="15" fill="#111111" text-anchor="middle">Maps of complex data</text>
+  <rect x="578" y="370" width="172" height="70" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="664" y="400" font-size="15" fill="#111111" text-anchor="middle">Products bought</text>
+  <text x="664" y="420" font-size="15" fill="#111111" text-anchor="middle">together</text>
+  <rect x="762" y="370" width="172" height="70" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="848" y="400" font-size="15" fill="#111111" text-anchor="middle">Word and image</text>
+  <text x="848" y="420" font-size="15" fill="#111111" text-anchor="middle">embeddings</text>
+  <text x="480" y="484" font-size="15" fill="#111111" text-anchor="middle">Each family starts from the same unlabelled data and answers a different question.</text>
+  <text x="480" y="512" font-size="14" fill="#111111" text-anchor="middle">Example outputs are illustrative.</text>
+</svg>

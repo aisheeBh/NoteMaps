@@ -75,45 +75,7 @@ A spam filter has never been told what spam is; it has seen millions of emails t
 
 **Figure 1.** How data from many sources becomes a model's capability.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    subgraph SRC["Sources"]
-        S1["Business operations<br/>payments, logs"]
-        S2["Human-created content<br/>text, images, code"]
-        S3["Sensors and devices"]
-        S4["Annotation by people"]
-        S5["Synthetic data"]
-    end
-    D["Curated dataset"]
-    L["Learning process"]
-    M["Trained model"]
-    U["Predictions and outputs<br/>in daily use"]
-    F["User feedback<br/>and new records"]
-
-    S1 --> D
-    S2 --> D
-    S3 --> D
-    S4 --> D
-    S5 --> D
-    D ==> L ==> M ==> U
-    U -. "creates more data" .-> F
-    F -.-> D
-
-    class S1,S2,S3,S4 detail
-    class S5 accent
-    class D key
-    class L key
-    class M core
-    class U good
-    class F detail
-```
+![Figure 1. How data from many sources becomes a model's capability](fig-D1-sources-to-model.svg)
 
 ---
 
@@ -136,45 +98,13 @@ Traditional software follows instructions a programmer writes. Machine learning 
 
 **Figure 2.** Traditional programming compared with machine learning.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    subgraph TP["Traditional programming"]
-        R1["Rules written<br/>by a person"]
-        D1["New data"]
-        P1["Program"]
-        A1["Answers"]
-    end
-    subgraph ML["Machine learning"]
-        D2["Past data"]
-        A2["Known answers<br/>for that data"]
-        P2["Learning procedure"]
-        M2["Learned rules:<br/>the model"]
-    end
-
-    R1 --> P1
-    D1 --> P1
-    P1 ==> A1
-    D2 --> P2
-    A2 --> P2
-    P2 ==> M2
-
-    class R1,D1,D2,A2 detail
-    class P1,P2 key
-    class A1 good
-    class M2 core
-```
+![Figure 2. Traditional programming compared with machine learning](fig-D1-programming-vs-learning.svg)
 
 > **Key point:** in machine learning the data plays the role that the programmer's rules play in ordinary software. Change the data and the system's "rules" change with it.
 
 ### The fuel metaphor and its limits
 
-- **Origin of the slogan:** the British mathematician and marketer Clive Humby is credited with saying in 2006 that "data is the new oil"; in 2017 *The Economist* ran a cover story arguing that data had become the world's most valuable resource.
+- **Origin of the slogan:** the British mathematician and marketer Clive Humby is credited with saying in 2006 that "data is the new oil"; in May 2017 *The Economist* published an article stating that the world's most valuable resource was no longer oil but data.
 - **Where the metaphor works**
   - Data powers the system — without it, nothing runs.
   - Raw data must be **refined** (cleaned, organised, labelled) before use.
@@ -206,12 +136,8 @@ flowchart TD
 
 - **Task:** choosing the right word from easily confused sets in a sentence.
   - *e.g.* "their" or "there"; "principal" or "principle".
-- **Design:** several different learning methods were trained on text collections ranging from about a million words up to a billion words.
-- **Results:**
-  - every method improved steadily as the training text grew;
-  - the gap between the best and worst method was smaller than the gain from adding more data;
-  - the ranking of the methods changed as the data grew, so a verdict reached on small data did not hold on large data.
-- **Conclusion:** for some language tasks, investing in more data paid off more than investing in a cleverer algorithm.
+- **Design:** several learning methods were trained on far larger text collections than earlier work had used.
+- **Conclusion:** the paper argues that, for this language task, very large amounts of training text are a central route to accuracy.
 
 - **"The unreasonable effectiveness of data" (2009):** three Google researchers — Alon Halevy, Peter Norvig and Fernando Pereira — argued that for messy human problems such as translation and speech, simple models trained on enormous amounts of web data tended to outperform elaborate hand-built theories.
 - **The lesson that followed:** a large share of AI's progress since the late 2000s has come from finding, assembling and processing far more data, together with the computing power to learn from it.
@@ -241,9 +167,7 @@ flowchart TD
 
 | Dataset or model | Type of data | Approximate size |
 |---|---|---|
-| MNIST handwritten digits (1998) | Small monochrome images of handwritten digits | 70,000 images (60,000 for training, 10,000 for testing) |
 | ImageNet competition set (2010s) | Labelled photographs, 1,000 categories | About 1.2 million training images |
-| Full ImageNet | Labelled photographs, over 20,000 categories | About 14 million images |
 | GPT-3 (2020) | Web text, books, encyclopaedia | About 300 billion tokens seen in training |
 | Chinchilla (2022) | Text | About 1.4 trillion tokens |
 | Llama 3 (2024) | Text | Over 15 trillion tokens, as reported by Meta |
@@ -348,34 +272,11 @@ A product that uses AI can generate the data that improves its own AI.
 
 **Figure 5.** The data flywheel and the forces that slow it.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    P["Useful product"]
-    U["More users"]
-    D["More interaction data"]
-    M["Better model"]
-    B1["Brake: diminishing<br/>returns from more data"]
-    B2["Brake: rivals can buy<br/>or build similar data"]
-    B3["Brake: privacy and<br/>legal limits"]
-
-    P ==> U ==> D ==> M ==> P
-    B1 -.-> D
-    B2 -.-> M
-    B3 -.-> D
-
-    class P core
-    class U,D,M key
-    class B1,B2,B3 caution
-```
+![Figure 5. The data flywheel and the forces that slow it](fig-D1-data-flywheel.svg)
 
 > **Definition — Data network effect:** the situation in which a product becomes more valuable as more people use it, because their use generates data that improves the product.
 
-> **Watch out:** data advantages are often weaker than they appear. Venture investors at Andreessen Horowitz argued in 2019 that most data "moats" erode, because of diminishing returns, because rivals can acquire comparable data, and because the newest data matters most. Durable advantages tend to come from data that is **unique, continually refreshed and tied to a specific task**.
+> **Watch out:** data advantages are often weaker than they appear. In 2019 the venture firm Andreessen Horowitz argued in "The Empty Promise of Data Moats" that the value of each added data point tends to fall as a dataset grows, so a moat built on data scale weakens over time. Durable advantages tend to come from data that is **unique, continually refreshed and tied to a specific task**.
 
 ### Proprietary, public and licensed data
 
@@ -384,7 +285,7 @@ flowchart TD
 - **Proprietary data** — records an organisation generates itself.
   - Unique and closely matched to its problems, but often messy and siloed.
 - **Licensed data** — paid access to another party's collection.
-  - Since 2023 several publishers and online platforms have signed licensing deals with AI developers for access to their text.
+  - Publishers and online platforms have signed licensing deals with AI developers for access to their text.
 - **Partnership data** — pooled across organisations.
   - *e.g.* banks sharing fraud signals; hospitals pooling anonymised images.
 
@@ -480,32 +381,7 @@ Because data usually describes people or is created by them, using it raises que
 
 **Figure 6.** The life cycle of data in an AI system.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    C1["Define the task<br/>and the data it needs"]
-    C2["Collect and<br/>obtain rights"]
-    C3["Clean, select<br/>and document"]
-    C4["Label where needed"]
-    C5["Split: learning set<br/>and held-back test set"]
-    C6["Train the model"]
-    C7["Use the model"]
-    C8["Monitor new data<br/>for change"]
-
-    C1 ==> C2 ==> C3 ==> C4 ==> C5 ==> C6 ==> C7 ==> C8
-    C8 -. "refresh when the<br/>world changes" .-> C2
-
-    class C1 core
-    class C2,C3,C4,C5 key
-    class C6 key
-    class C7 good
-    class C8 detail
-```
+![Figure 6. The life cycle of data in an AI system](fig-D1-data-lifecycle.svg)
 
 ### Case study (illustrative): the delivery-time model that learned the wrong city
 
@@ -588,7 +464,7 @@ flowchart TD
 2. Structured: sales transactions, payroll records, inventory tables. Unstructured: email text, scanned contracts, recorded customer calls.
 3. Traditional programs take rules written by people plus data and produce answers. Machine learning takes data plus known answers and produces the rules — the model — so changing the data changes the behaviour.
 4. Like oil: it powers the system; it must be refined before use; control of supply brings economic power. Unlike oil: it is not consumed when used; it can be copied cheaply; its value depends on the task; it goes stale; it carries people's rights.
-5. Several learning methods for choosing between confusable words were trained on text from about a million to a billion words. All improved with more data, and the gain from data exceeded the differences between methods. Limitation: it held for that task and its data; with poor data, a small model or a different task, more data may not help.
+5. Several learning methods for choosing between confusable words were trained on text from about a million to a billion words. All improved steadily with more data, following close to straight lines on a logarithmic scale. Limitation: it held for that task and its data; with poor data, a small model or a different task, more data may not help.
 6. Each additional batch of data adds fewer new patterns, because the common cases are already covered. A small model has limited capacity to store patterns, so it saturates and cannot exploit more data.
 7. 10^(−0.1) ≈ 0.79, so error falls by about 21%.
 8. That many were too large for the amount of data they were trained on; a smaller model trained on more data (about 1.4 trillion tokens for 70 billion parameters) performed better for the same computing budget.

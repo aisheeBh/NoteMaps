@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="100%" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
   <rect width="100%" height="100%" fill="#FFFFFF"/>
   <title>Words placed in an embedding space</title>
   <desc>A two-dimensional sketch of a word embedding space. Words with related meanings sit near each other, and consistent relationships appear as parallel arrows: man to woman parallels king to queen, and France to Paris parallels Italy to Rome.</desc>
@@ -40,5 +40,5 @@
   <text x="552" y="420" font-size="15" fill="#111111">Same direction twice: France to</text>
   <text x="552" y="440" font-size="15" fill="#111111">Paris, and Italy to Rome</text>
   <text x="480" y="512" font-size="15" fill="#111111" text-anchor="middle">Real embeddings have hundreds of dimensions; this flat sketch keeps only the idea.</text>
-  <text x="480" y="545" font-size="13" fill="#333333" text-anchor="middle">Schematic; positions are not taken from a trained model.</text>
+  <text x="480" y="528" font-size="14" fill="#111111" text-anchor="middle">Schematic; positions are not taken from a trained model.</text>
 </svg>

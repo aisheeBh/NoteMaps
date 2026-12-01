@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Monitoring a training run: what to do next</title>
+  <desc>Watching training loss and held-back loss leads to a sequence of questions. A falling training loss with held-back loss still falling means continue. A flat training loss calls for checking the data and raising the learning rate. An erratic or exploding loss calls for a lower learning rate and rescaled inputs. When held-back loss stops falling, stop and keep the best checkpoint.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="50" font-size="22" font-weight="bold" fill="#111111" text-anchor="middle">Monitoring a training run: what to do next</text>
+
+  <!-- Row A -->
+  <rect x="40" y="100" width="230" height="56" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="155" y="124" font-size="15" fill="#111111" text-anchor="middle">Flat: check data pipeline,</text>
+  <text x="155" y="144" font-size="15" fill="#111111" text-anchor="middle">raise learning rate</text>
+
+  <rect x="390" y="100" width="180" height="56" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="126" font-size="15" fill="#FFFFFF" text-anchor="middle">Watch training and</text>
+  <text x="480" y="144" font-size="15" fill="#FFFFFF" text-anchor="middle">held-back loss</text>
+
+  <rect x="690" y="100" width="230" height="56" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="805" y="133" font-size="15" fill="#111111" text-anchor="middle">Continue training</text>
+
+  <!-- Row B -->
+  <rect x="40" y="220" width="230" height="56" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="155" y="253" font-size="15" fill="#111111" text-anchor="middle">Erratic or exploding?</text>
+
+  <rect x="365" y="220" width="230" height="56" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="253" font-size="15" fill="#111111" text-anchor="middle">Training loss falling?</text>
+
+  <rect x="690" y="220" width="230" height="56" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="805" y="253" font-size="15" fill="#111111" text-anchor="middle">Held-back loss still falling?</text>
+
+  <!-- Row C -->
+  <rect x="40" y="330" width="230" height="56" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="155" y="354" font-size="15" fill="#111111" text-anchor="middle">Erratic: lower learning</text>
+  <text x="155" y="374" font-size="15" fill="#111111" text-anchor="middle">rate, rescale inputs</text>
+
+  <rect x="690" y="330" width="230" height="56" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="805" y="354" font-size="15" fill="#111111" text-anchor="middle">Stop: keep best</text>
+  <text x="805" y="374" font-size="15" fill="#111111" text-anchor="middle">checkpoint</text>
+
+  <!-- Connectors -->
+  <line x1="480" y1="156" x2="480" y2="218" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="365" y1="248" x2="272" y2="248" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="318" y="242" font-size="14" fill="#111111" text-anchor="middle">no</text>
+  <line x1="595" y1="248" x2="688" y2="248" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="641" y="242" font-size="14" fill="#111111" text-anchor="middle">yes</text>
+  <line x1="155" y1="220" x2="155" y2="158" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="165" y="196" font-size="14" fill="#111111">no: flat</text>
+  <line x1="155" y1="276" x2="155" y2="328" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="165" y="306" font-size="14" fill="#111111">yes: erratic</text>
+  <line x1="805" y1="220" x2="805" y2="158" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="815" y="196" font-size="14" fill="#111111">yes</text>
+  <line x1="805" y1="276" x2="805" y2="328" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="815" y="306" font-size="14" fill="#111111">no</text>
+  <line x1="688" y1="128" x2="572" y2="128" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="630" y="120" font-size="14" fill="#111111" text-anchor="middle">keep watching</text>
+</svg>

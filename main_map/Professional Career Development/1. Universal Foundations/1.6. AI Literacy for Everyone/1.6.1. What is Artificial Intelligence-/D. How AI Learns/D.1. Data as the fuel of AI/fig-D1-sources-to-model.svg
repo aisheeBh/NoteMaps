@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>From data sources to predictions in daily use</title>
+  <desc>Five kinds of data source feed one curated dataset. The dataset passes through a learning process to a trained model, which produces predictions in daily use. User feedback and new records flow back into the dataset.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="30" y="50" font-size="22" font-weight="bold" fill="#111111">From data sources to predictions</text>
+
+  <!-- source boxes -->
+  <rect x="30" y="100" width="250" height="50" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="155" y="120" font-size="14" text-anchor="middle" fill="#111111">Business operations</text>
+  <text x="155" y="140" font-size="14" text-anchor="middle" fill="#111111">payments, logs</text>
+
+  <rect x="30" y="180" width="250" height="50" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="155" y="200" font-size="14" text-anchor="middle" fill="#111111">Human-created content</text>
+  <text x="155" y="220" font-size="14" text-anchor="middle" fill="#111111">text, images, code</text>
+
+  <rect x="30" y="260" width="250" height="50" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="155" y="290" font-size="14" text-anchor="middle" fill="#111111">Sensors and devices</text>
+
+  <rect x="30" y="340" width="250" height="50" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="155" y="370" font-size="14" text-anchor="middle" fill="#111111">Annotation by people</text>
+
+  <rect x="30" y="420" width="250" height="50" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="155" y="450" font-size="14" text-anchor="middle" fill="#111111">Synthetic data</text>
+
+  <!-- source arrows into dataset -->
+  <line x1="280" y1="125" x2="318" y2="256" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="280" y1="205" x2="318" y2="260" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="280" y1="285" x2="318" y2="265" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="280" y1="365" x2="318" y2="270" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="280" y1="445" x2="318" y2="275" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- main chain -->
+  <rect x="320" y="230" width="125" height="70" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="382" y="260" font-size="14" text-anchor="middle" fill="#111111">Curated</text>
+  <text x="382" y="280" font-size="14" text-anchor="middle" fill="#111111">dataset</text>
+
+  <rect x="480" y="230" width="125" height="70" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="542" y="260" font-size="14" text-anchor="middle" fill="#111111">Learning</text>
+  <text x="542" y="280" font-size="14" text-anchor="middle" fill="#111111">process</text>
+
+  <rect x="640" y="230" width="125" height="70" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="702" y="260" font-size="14" text-anchor="middle" fill="#FFFFFF">Trained</text>
+  <text x="702" y="280" font-size="14" text-anchor="middle" fill="#FFFFFF">model</text>
+
+  <rect x="800" y="230" width="125" height="70" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="862" y="260" font-size="14" text-anchor="middle" fill="#111111">Predictions</text>
+  <text x="862" y="280" font-size="14" text-anchor="middle" fill="#111111">in daily use</text>
+
+  <line x1="445" y1="265" x2="478" y2="265" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="605" y1="265" x2="638" y2="265" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="765" y1="265" x2="798" y2="265" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- feedback loop -->
+  <rect x="800" y="380" width="125" height="60" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="862" y="405" font-size="14" text-anchor="middle" fill="#111111">User feedback</text>
+  <text x="862" y="425" font-size="14" text-anchor="middle" fill="#111111">and new records</text>
+
+  <line x1="862" y1="300" x2="862" y2="378" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="852" y="345" font-size="14" text-anchor="end" fill="#111111">creates more data</text>
+
+  <path d="M800 410 H385 V302" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="600" y="398" font-size="14" text-anchor="middle" fill="#111111">feeds back into the dataset</text>
+
+  <text x="30" y="515" font-size="14" fill="#111111">Schematic; not drawn from a single dataset.</text>
+</svg>

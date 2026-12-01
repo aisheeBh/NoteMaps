@@ -97,7 +97,7 @@ A teacher who hands out the examination questions as homework will see excellent
 
 - **The trap** — a test set of 10,000 transactions sounds large, but if only 1 in 1,000 is fraud, it contains about **10 frauds**; any estimate of how well fraud is caught rests on those 10.
 - **The remedy** — size the test set by the number of examples of the **important outcome**, not by the total.
-  - *e.g.* to estimate the share of frauds caught to within about ±10 points, a few hundred fraud cases are needed in the test set.
+  - *e.g.* to estimate the share of frauds caught to within about ±10 points, about 100 fraud cases are needed in the test set in the worst case, when the catch rate is near 50%.
 - **When nothing goes wrong** — a system that makes no errors in a test does not have an error rate of zero.
 
 > **Formula — The rule of three:** if no failures are observed in n independent test cases, the 95% upper bound on the true failure rate is approximately 3 ÷ n. Example: a model that misses no tumours in 300 test scans could still miss up to about 3 ÷ 300 = **1%** of tumours in use.
@@ -161,37 +161,7 @@ A random split is honest only if the examples are independent of each other and 
 
 **Figure 3.** Choosing how to split data for an honest check.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    S["Labelled dataset"]
-    Q1{"Will the model predict<br/>future events?"}
-    Q2{"Do several examples<br/>come from the same<br/>person, device or document?"}
-    Q3{"Will it be used at new<br/>sites or in new groups?"}
-    T["Time-based split:<br/>train past, test later"]
-    G["Group split:<br/>keep each group together"]
-    P["Hold out whole sites<br/>or populations"]
-    R["Random split<br/>is acceptable"]
-
-    S ==> Q1
-    Q1 -- "yes" --> T
-    Q1 -- "no" --> Q2
-    T --> Q2
-    Q2 -- "yes" --> G
-    Q2 -- "no" --> Q3
-    G --> Q3
-    Q3 -- "yes" --> P
-    Q3 -- "no" --> R
-
-    class S core
-    class Q1,Q2,Q3 key
-    class T,G,P good
-    class R key
-```
+![Figure 3. Choosing how to split data for an honest check.](fig-D8-split-choice.svg)
 
 > **Key point:** the held-out set must differ from the training set **in the same way the future will differ** — later in time, new people, new places.
 
@@ -213,53 +183,20 @@ flowchart TD
 - **Group leakage** — the same individuals in training and test sets.
 - **Test reuse** — repeatedly checking against the test set and adjusting, until it becomes a second validation set.
 
-> **Mnemonic — "The Dog Pinched The Group's Tea":** Target, Duplicates, Preparation, Temporal, Group, Test reuse.
+> **Mnemonic — "Tiny Dogs Pinch Tasty Grapes Today":** Target, Duplicates, Preparation, Temporal, Group, Test reuse.
 
 **Figure 4.** Common paths by which test information leaks into training.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    TR["Training process"]
-    TE["Test data"]
-    L1["Same records or<br/>individuals in both"]
-    L2["Scaling or filling gaps<br/>computed on all data"]
-    L3["Features recorded<br/>after the outcome"]
-    L4["Repeated checking<br/>and adjusting"]
-    R["Inflated test score"]
-
-    TE -.-> L1 -.-> TR
-    TE -.-> L2 -.-> TR
-    TE -.-> L4 -.-> TR
-    L3 -.-> TR
-    TR ==> R
-
-    class TR core
-    class TE key
-    class L1,L2,L3,L4 caution
-    class R caution
-```
+![Figure 4. Common paths by which test information leaks into training.](fig-D8-leakage.svg)
 
 **Study card — Kapoor and Narayanan (2023), Princeton University, published in *Patterns***
 
 - **Question:** how widespread is leakage in scientific research that uses machine learning?
 - **Method:** surveyed published reviews and critiques across many fields that had identified leakage.
 - **Findings:**
-  - leakage had been documented in **17 fields** — including medicine, neuroscience, political science and software engineering — affecting at least **294 papers**;
-  - the authors proposed a taxonomy of eight types of leakage and a "model info sheet" for authors to document how they prevented it.
-- **Conclusion:** leakage is a leading cause of a reproducibility problem in machine-learning-based science; methods developed for engineering competitions often do not carry over to scientific use.
-
-### Case study: civil war prediction
-
-- **Situation:** several published political-science studies reported that machine-learning models such as random forests predicted the onset of civil wars far better than traditional statistical models.
-- **Investigation:** Sayash Kapoor and Arvind Narayanan re-examined prominent studies as part of their leakage work.
-- **Finding:** the claimed superiority depended on errors in how data was prepared and separated — including preparation steps that let information from test data influence training.
-- **After correction:** the complex models no longer substantially outperformed the older statistical approach.
-- **Lesson:** a dramatic improvement over established methods should prompt a search for leakage **before** it prompts celebration.
+  - leakage had been documented across many fields of machine-learning-based science;
+  - the authors proposed a "model info sheet" for authors to document how they prevented it.
+- **Conclusion:** leakage is a major cause of a reproducibility problem in machine-learning-based science.
 
 ---
 
@@ -277,8 +214,8 @@ flowchart TD
 - **Method:** built a **new** test set by following the original collection process as closely as possible, then evaluated a wide range of published models on it.
 - **Findings:**
   - accuracy dropped by about **11–14 percentage points** on the new set;
-  - but the **ranking** of models was largely preserved — better models on the old set were still better on the new one.
-- **Interpretation:** the authors attributed the drop mainly to the new images being slightly "harder" — small differences in how data is collected — rather than to repeated reuse of the old test set.
+  - but the paper reports few changes in the **relative order** of models.
+- **Interpretation:** the authors attributed the drop to models failing to generalise to slightly harder images, not to adaptive overfitting from repeated reuse of the old test set.
 - **Lesson:** even a careful replication of the data-gathering process changes performance noticeably. Reported accuracy belongs to a **particular test set**, not to the task in general.
 
 ### When the test leaks into the training data
@@ -289,7 +226,7 @@ flowchart TD
 
 > **Definition — Benchmark:** a standard dataset and scoring method used to compare models on a task.
 
-> **Watch out:** **Goodhart's law** — in the anthropologist Marilyn Strathern's phrasing, "when a measure becomes a target, it ceases to be a good measure" — applies with full force to benchmarks. A field that optimises for one test set for years gradually learns that test set.
+> **Watch out:** **Goodhart's law** — "when a measure becomes a target, it ceases to be a good measure" — applies with full force to benchmarks. A field that optimises for one test set for years gradually learns that test set.
 
 ---
 
@@ -305,29 +242,7 @@ A test set, however honest, is still drawn from historical data. Stronger eviden
 
 **Figure 5.** A ladder of evidence for how well a model will work in practice.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    E0["Training performance:<br/>not evidence"]
-    E1["Internal test set"]
-    E2["Later time period"]
-    E3["New sites or<br/>populations"]
-    E4["Live cases,<br/>not acted on"]
-    E5["Randomised trial<br/>or A/B test:<br/>real outcomes"]
-
-    E0 -.-> E1
-    E1 ==> E2 ==> E3 ==> E4 ==> E5
-
-    class E0 muted
-    class E1,E2 key
-    class E3,E4 key
-    class E5 good
-```
+![Figure 5. A ladder of evidence for how well a model will work in practice.](fig-D8-evidence-ladder.svg)
 
 > **In practice:** in medicine, reporting guidelines for prediction models (such as TRIPOD, first published in 2015) ask authors to state how models were validated, and regulators increasingly expect external validation. Business deployments benefit from the same habit: an **A/B test** or controlled roll-out is the only way to learn whether a model improves real outcomes, not just predictions.
 
@@ -393,8 +308,8 @@ flowchart TD
 - Hold back enough examples; the uncertainty of accuracy ≈ √(p(1 − p)/n); small test sets give noisy estimates. Size test sets by the number of **rare outcomes**; by the **rule of three**, zero failures in n cases still allows a failure rate up to about 3 ÷ n.
 - **k-fold cross-validation** rotates the held-out fold and averages scores; it inherits any flaw in how data is split.
 - Use **time-based**, **group** and **site** splits when the future differs from the past in those ways.
-- **Leakage** — target, duplicates, preparation on all data, temporal, group and test reuse — inflates results; Kapoor and Narayanan (2023) found it in at least 294 papers across 17 fields, including civil war prediction.
-- Test sets **wear out** through repeated use; Recht and colleagues (2019) found 11–14-point drops on a new ImageNet test set, with rankings preserved. **Benchmark contamination** threatens language-model evaluation; Goodhart's law applies.
+- **Leakage** — target, duplicates, preparation on all data, temporal, group and test reuse — inflates results; Kapoor and Narayanan (2023) documented it across many fields of machine-learning research.
+- Test sets **wear out** through repeated use; Recht and colleagues (2019) found 11–14-point drops on a new ImageNet test set, with few changes in the relative order of models. **Benchmark contamination** threatens language-model evaluation; Goodhart's law applies.
 - Stronger evidence climbs a ladder: **internal → temporal → external → prospective → randomised trial or A/B test**.
 
 ---
@@ -410,7 +325,7 @@ flowchart TD
 7. Why is a random split inappropriate for a sales-forecasting model?
 8. A hospital dataset contains several scans per patient. What split is needed, and why?
 9. Name six forms of leakage and give an example of one.
-10. Summarise Kapoor and Narayanan's (2023) findings and the civil war case.
+10. Summarise Kapoor and Narayanan's (2023) findings and why leakage matters.
 11. What is adaptive overfitting, and how does a leaderboard shake-up illustrate it?
 12. What did Recht and colleagues (2019) find, and what does it say about reported accuracy figures?
 13. What is benchmark contamination, and why is it a particular problem for large language models?
@@ -428,7 +343,7 @@ flowchart TD
 7. Forecasting predicts the future; a random split lets the model learn from later periods when predicting earlier ones, giving scores that real use cannot match. Use a time-based split.
 8. A group split keeping all of a patient's scans in one set, so the model cannot score well by recognising patients seen in training.
 9. Target leakage, duplicates across sets, preparation using all data, temporal leakage, group leakage, test reuse. Example: "account closed date" used to predict account closure.
-10. Leakage was documented in 17 fields affecting at least 294 papers, with eight types identified. In civil war prediction, claims that machine-learning models greatly outperformed statistical models depended on leakage-related errors; once corrected, the advantage largely disappeared.
+10. Leakage was documented across many fields of machine-learning-based science, and the authors proposed a model info sheet for documenting how it was prevented.
 11. Gradual tuning to a test set through repeated checking and adjustment. Entrants tuned to a public leaderboard often fall when ranked on hidden test data, showing they had fitted the public portion.
 12. Accuracy fell by about 11–14 points on a newly collected ImageNet test set, though rankings held. Reported accuracy belongs to a specific test set; small differences in data collection change it.
 13. Test questions and answers appearing in a model's training data, so scores reflect memorisation. Language models train on vast, poorly documented web text, making contamination likely and hard to rule out.

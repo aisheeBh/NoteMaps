@@ -22,7 +22,7 @@ A satellite navigation system with a ten-year-old map will confidently direct a 
 
 - **Quality is relative to use.** Postcodes accurate to the district are fine for regional sales forecasts and useless for delivery routing.
 - **The same dataset can be good for one model and bad for another.**
-- **Researchers' view** — Richard Wang and Diane Strong's 1996 study of data consumers argued that quality has many dimensions beyond accuracy, as judged by those who use the data.
+- **Researchers' view** — studies of data consumers argue that quality has many dimensions beyond accuracy, as judged by those who use the data.
 
 ### Dimensions of quality
 
@@ -96,39 +96,7 @@ A satellite navigation system with a ten-year-old map will confidently direct a 
 
 **Figure 2.** How different data defects turn into different model failures.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    subgraph DEF["Data defects"]
-        D1["Random errors"]
-        D2["Systematic errors"]
-        D3["Missing for a reason"]
-        D4["Duplicates"]
-        D5["Missing groups<br/>or conditions"]
-        D6["Outdated records"]
-    end
-    subgraph EFF["Model failures"]
-        E1["Lower accuracy ceiling"]
-        E2["Confidently learned<br/>false pattern"]
-        E3["Distorted picture<br/>of some cases"]
-        E4["Over-optimistic<br/>test results"]
-        E5["Poor performance<br/>for some groups"]
-        E6["Decisions fitted to<br/>a past world"]
-    end
-
-    D1 --> E1
-    D2 --> E2
-    D3 --> E3
-    D4 --> E4
-    D5 --> E5
-    D6 --> E6
-
-    class D1,D2,D3,D4,D5,D6 key
-    class E1,E2,E3,E4,E5,E6 caution
-```
+![Figure 2. How different data defects turn into different model failures](fig-D10-defects-failures.svg)
 
 ---
 
@@ -146,9 +114,9 @@ A dataset can be accurate record by record and still be badly wrong as a whole, 
 
 ![Figure 3. Groups under-represented in training data tend to receive higher error rates](fig-D10-representation.svg)
 
-- **A widely cited demonstration** — the 2018 "Gender Shades" study by Joy Buolamwini and Timnit Gebru at MIT found that commercial face-analysis systems classifying gender made errors of up to about 35% for darker-skinned women, compared with under 1% for lighter-skinned men; the systems had been trained and benchmarked on collections dominated by lighter-skinned faces.
+- **A widely cited demonstration** — the 2018 "Gender Shades" study by Joy Buolamwini and Timnit Gebru at the MIT Media Lab found that commercial face-analysis systems classifying gender made errors of up to 34.7% for darker-skinned women, compared with 0.8% for lighter-skinned men; the benchmark collections used to test these systems were dominated by lighter-skinned faces.
 
-> **Key point:** average accuracy can hide failure. A model that is 95% accurate overall may be 99% accurate for the majority and 70% for a minority — and the average will look excellent.
+> **Key point:** average accuracy can hide failure. A model that is 95% accurate overall may be 99% accurate for the majority and 70% for a minority — and the average will look excellent (illustrative).
 
 > **In practice:** report performance **separately for each important group, site and condition**, not only overall. Gaps in subgroup results are often the first visible sign of a representativeness problem in the data.
 
@@ -156,75 +124,40 @@ A dataset can be accurate record by record and still be badly wrong as a whole, 
 
 ## The Evidence on Data Quality
 
-**Study card — Northcutt, Athalye and Mueller (2021), MIT, presented at NeurIPS**
+**Study card — Northcutt, Athalye and Mueller (2021), presented at NeurIPS**
 
 - **Question:** how many labels are wrong in the standard test sets used to compare AI models?
 - **Method:** an algorithm flagged likely errors in ten widely used test sets (images, text, audio); human reviewers checked the flagged items.
 - **Findings:**
-  - an average of about **3.3%** of test labels across the ten datasets were wrong;
-  - about **6%** of the ImageNet validation set — almost 3,000 images — had wrong labels;
+  - an average of at least **3.3%** of test labels across the ten datasets were wrong;
+  - at least **6%** of the ImageNet validation set — about 2,900 images — had wrong labels;
   - with corrected labels, the **ranking** of some models changed — in some cases simpler models outperformed more complex ones that had apparently fitted the original noisy labels.
 - **Conclusion:** even the most scrutinised datasets in AI contain meaningful label errors, and those errors can change which model appears best.
 
-**Study card — Sambasivan and colleagues (2021), Google Research, presented at the CHI conference**
+**Study card — Sambasivan and colleagues (2021), presented at the CHI conference**
 
 - **Title:** "Everyone wants to do the model work, not the data work".
-- **Method:** interviews with 53 AI practitioners in India, East and West Africa and the United States, working on high-stakes applications such as health, conservation and finance.
+- **Method:** interviews with 53 AI practitioners in India, East and West Africa and the USA, working on high-stakes applications.
 - **Key concept:** **data cascades** — compounding problems that start with data issues and surface later as costly failures.
 - **Findings:**
-  - about **92%** of practitioners had experienced at least one data cascade;
-  - cascades were triggered by poor data collection practices, conflicts with domain experts, physical-world changes such as weather or equipment, and inadequate documentation;
-  - data work was undervalued compared with model work, poorly rewarded and often done last.
-- **Conclusion:** data quality problems are less a technical failing than an **organisational** one — a matter of incentives, roles and practices.
+  - 92% of the practitioners interviewed experienced messy, protracted and opaque data cascades;
+  - a common trigger was practitioners making data judgements, such as defining ground truth, outside their domain expertise;
+  - data work was widely seen as undervalued compared with model work.
+- **Conclusion:** the authors frame data quality problems as partly an **organisational** matter, not only a technical one.
 
 > **Definition — Data cascade:** a chain of problems that begins with an upstream data issue and causes compounding, often delayed, failures in a model and its use.
 
 **Figure 4.** How a data cascade starts upstream and surfaces as a costly failure in use.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    subgraph TRG["Triggers"]
-        T1["Poor data<br/>collection practices"]
-        T2["Conflicts with<br/>domain experts"]
-        T3["Physical-world changes:<br/>weather, equipment"]
-        T4["Inadequate<br/>documentation"]
-    end
-    U["Upstream data issue"]
-    H["Unnoticed during<br/>model building"]
-    S["Model passes tests<br/>sharing the same flaw"]
-    F["Failure surfaces in use"]
-    R["Costly rework:<br/>recollect data, retrain"]
-
-    T1 --> U
-    T2 --> U
-    T3 --> U
-    T4 --> U
-    U ==> H ==> S ==> F ==> R
-    R -. "late discovery<br/>multiplies the cost" .-> U
-
-    class T1,T2,T3,T4 detail
-    class U core
-    class H,S key
-    class F,R caution
-```
+![Figure 4. How a data cascade starts upstream and surfaces as a costly failure in use](fig-D10-cascade.svg)
 
 ### Case study: COVID-19 detection from chest images
 
-- **Situation:** in 2020 hundreds of research groups rapidly built machine-learning models to diagnose COVID-19 or predict its course from chest X-rays and CT scans.
-- **Review:** Michael Roberts and colleagues at the University of Cambridge, publishing in *Nature Machine Intelligence* in March 2021, systematically reviewed the published models.
-- **Finding:** of **62** models that passed their initial quality screening, they judged **none** to be of potential clinical use.
-- **Data problems identified:**
-  - **"Frankenstein" datasets** — public collections assembled from other collections, so the same images appeared more than once, sometimes in both training and test data;
-  - **mismatched comparison groups** — in some studies, images of healthy or non-COVID patients came from different sources from the COVID images, so models could learn the source rather than the disease;
-  - one widely used non-COVID set consisted of chest images of **children**, so a model could learn to tell children from adults;
-  - **small samples** and poorly documented origins.
-- **Lesson:** under time pressure, models were built on data whose quality and provenance were not checked. The models measured what the datasets contained — not what doctors needed.
+- **Situation:** in 2020 many research groups rapidly built machine-learning models to diagnose COVID-19 or predict its course from chest X-rays and CT scans.
+- **Review:** Roberts and colleagues, of the University of Cambridge, publishing in *Nature Machine Intelligence* in March 2021, systematically reviewed the published models.
+- **Finding:** of the **62** studies included in their systematic review, they judged **none** to be of potential clinical use, owing to methodological flaws and biases.
+- **Data problems:** the review found methodological flaws in the models it examined, which the authors summarise as common pitfalls.
+- **Lesson:** none of the models was judged fit for clinical use, and the review shows why independent checks of data and methods matter.
 
 ---
 
@@ -273,34 +206,7 @@ flowchart TD
 
 **Figure 5.** A continuous cycle for keeping data fit for an AI system.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    Q["Define quality needed<br/>for this use"]
-    P["Profile the data"]
-    A["Audit labels<br/>and coverage"]
-    F["Fix at source<br/>and clean"]
-    D["Document in<br/>a datasheet"]
-    T["Train and evaluate<br/>by subgroup"]
-    E["Analyse errors:<br/>trace to data"]
-    M["Monitor new data<br/>automatically"]
-
-    Q ==> P ==> A ==> F ==> D ==> T ==> E
-    E -.-> F
-    T ==> M
-    M -. "new problems found" .-> P
-
-    class Q core
-    class P,A,F key
-    class D accent
-    class T,E key
-    class M good
-```
+![Figure 5. A continuous cycle for keeping data fit for an AI system](fig-D10-quality-cycle.svg)
 
 ### Where label errors come from
 
@@ -319,12 +225,12 @@ Large language and image models learn from billions of documents and images gath
 
 - **Filtering** — removing pages that are spam, machine-generated, malformed or in unwanted languages, often using simple quality classifiers.
 - **Deduplication** — removing repeated and near-repeated documents.
-  - A 2021 study by Katherine Lee and colleagues at Google found that common training collections contained many duplicated passages, and that deduplicating them made language models less prone to reproducing memorised text and needed fewer training steps for the same quality.
+  - A study by Katherine Lee and colleagues, posted in 2021 and published at ACL 2022, found that common training collections contained many duplicated passages, and that deduplicating them made language models emit memorised text about ten times less often and reach the same or better accuracy with fewer training steps.
 - **Removing harmful content** — filtering toxic material and personal information, with the risk of also removing legitimate text about sensitive subjects or from particular communities.
 - **Balancing sources** — weighting encyclopaedias, books, code and conversation so that no single source dominates.
 - **Decontamination** — removing benchmark test questions from training data so that evaluations remain honest.
 
-> **Watch out:** automatic filters make their own errors. Filters trained to recognise "high-quality" text have been found to remove disproportionate amounts of dialect and minority-community writing, so quality filtering can quietly reduce representativeness.
+> **Watch out:** automatic filters make their own errors. A quality filter trained to prefer writing that resembles a chosen reference set will favour the kinds of writing that set contains, so filtering can quietly reduce representativeness.
 
 ---
 
@@ -332,7 +238,7 @@ Large language and image models learn from billions of documents and images gath
 
 > **Definition — Data-centric AI:** an approach that improves AI systems mainly by systematically improving the data — its labels, coverage and consistency — while keeping the model largely fixed.
 
-- **The idea** — popularised by Andrew Ng from 2021, who argued that for many practical applications, model architectures had become mature and the main gains now lay in better data.
+- **The idea** — promoted in recent years by several AI researchers, who argue that for many practical applications, model architectures had become mature and the main gains now lay in better data.
 - **Typical moves**
   - make label definitions consistent;
   - fix or remove mislabelled examples;
@@ -425,7 +331,7 @@ A team's model for classifying insurance claim photographs is 82% accurate. It h
 - Dimensions: **accuracy, completeness, consistency, validity, uniqueness, timeliness, representativeness, label correctness, provenance**.
 - **Random errors** blur the signal; **systematic errors** teach false patterns and are not washed out by more data; **missing data** is rarely random; **duplicates** and **placeholder values** mislead models and tests.
 - **Representativeness** decides whom a model serves well; average accuracy can hide subgroup failure, as "Gender Shades" (2018) showed.
-- Evidence: about **3.3%** of labels in ten benchmark test sets were wrong, enough to change model rankings (Northcutt and colleagues, 2021); **92%** of practitioners interviewed had experienced **data cascades** (Sambasivan and colleagues, 2021); of 62 COVID-19 imaging models, none was judged clinically useful, largely because of data problems (Roberts and colleagues, 2021).
+- Evidence: at least **3.3%** of labels in ten benchmark test sets were wrong, enough to change model rankings (Northcutt and colleagues, 2021); many practitioners interviewed described **data cascades** (Sambasivan and colleagues, 2021); of 62 COVID-19 imaging studies, none was judged to be of potential clinical use, owing to methodological flaws and biases (Roberts and colleagues, 2021).
 - Label errors cluster in hard cases, similar categories and periods of change; at web scale, quality is managed by **filtering, deduplication, harmful-content removal, source balancing and decontamination** — filters themselves can reduce representativeness.
 - Improve quality by **profiling**, **auditing labels and coverage**, **fixing at source**, **cleaning**, **documenting with datasheets** and **monitoring** new data.
 - **Data-centric AI** improves data while holding the model fixed; it often beats model changes when errors trace to data.
@@ -458,9 +364,9 @@ A team's model for classifying insurance claim photographs is 82% accurate. It h
 4. Values are often missing for reasons linked to groups or outcomes (e.g. income blank more often for self-employed applicants). Dropping such records removes whole groups and distorts what the model learns.
 5. The model treats the placeholder as a real date and may learn false patterns about "people born in 1900". Treat it as missing and flag it.
 6. The average can conceal much worse performance for minority groups, sites or conditions. Report performance for each important subgroup.
-7. About 3.3% of labels in ten benchmark test sets were wrong (about 6% of ImageNet validation), and correcting them changed model rankings — so "best model" claims can reflect fitting noisy labels.
-8. A compounding chain of failures starting from upstream data issues. Triggers included poor data collection, conflicts with domain experts, physical-world changes and inadequate documentation.
-9. "Frankenstein" datasets with duplicated images across training and test sets; comparison groups from different sources (including children's images), so models learned the source or age rather than disease.
+7. At least 3.3% of labels in ten benchmark test sets were wrong (at least 6% of ImageNet validation), and correcting them changed model rankings — so "best model" claims can reflect fitting noisy labels.
+8. A compounding chain of failures starting from upstream data issues. A common trigger was practitioners making data judgements outside their domain expertise.
+9. methodological flaws in the models examined, summarised by the authors as common pitfalls.
 10. Completeness = 72,000 ÷ 80,000 = 90%. Duplicate rate = 1,600 ÷ 80,000 = 2%.
 11. A structured record of a dataset's motivation, composition, collection, preprocessing, intended and unsuitable uses, distribution and maintenance.
 12. Model-centric changes the model with data fixed; data-centric improves labels, coverage and consistency with the model fixed. Data-centric when error analysis traces mistakes to data; model-centric when data is clean and the model clearly too limited.

@@ -60,16 +60,15 @@ In March 2020, within a few weeks, people stopped commuting, emptied supermarket
 
 ### Case study: Google Flu Trends
 
-- **Idea:** in 2008 Google launched Flu Trends, which estimated influenza activity in the United States from the volume of flu-related search queries; a 2009 paper in *Nature* described a model that tracked official figures from the US Centers for Disease Control and Prevention (CDC) closely and one to two weeks sooner.
-- **What happened:** the model was not adequately updated as the world changed. In the 2012–2013 flu season it estimated more than **double** the proportion of doctor visits for influenza-like illness that the CDC recorded.
-- **Analysis:** David Lazer and colleagues, writing in *Science* in 2014 under the title "The parable of Google Flu", found the system had overestimated flu prevalence in 100 of 108 weeks from August 2011.
+- **Idea:** Google Flu Trends estimated influenza activity in the United States from the volume of flu-related search queries; a 2009 paper in *Nature* reported that the model tracked official figures from the US Centers for Disease Control and Prevention (CDC) closely and produced estimates faster than conventional surveillance reporting.
+- **What happened:** the model was not adequately updated as the world changed. A 2013 report in *Nature* noted that in the 2012–2013 flu season it estimated more than **double** the proportion of doctor visits for influenza-like illness that the CDC recorded.
+- **Analysis:** David Lazer and colleagues, writing in *Science* in 2014 under the title "The Parable of Google Flu: Traps in Big Data Analysis", found that the system had overestimated flu prevalence in 100 of 108 weeks from August 2011.
 - **Causes identified:**
-  - **changing search behaviour** — media coverage of flu prompted searches by people who were not ill;
-  - **changes to the search engine itself** — new features such as suggested searches altered what people typed, so the inputs drifted for reasons unrelated to flu;
-  - **an original model fitted to many search terms** — some correlated with flu season by coincidence, such as winter-related searches;
-  - **infrequent updating** and no routine combination with fresh official data.
-- **Result:** Google stopped publishing the estimates in 2015.
-- **Lesson:** a model built on a changing data source must be **monitored against ground truth and updated**. The authors noted that combining the search signal with recent CDC data would have performed much better.
+  - **changes to the search engine itself** — Google made 86 algorithm changes in June and July 2012 alone, which the model did not account for;
+  - **an original model fitted to many search terms** — some correlated with flu season by coincidence, such as searches for high school basketball, which peak in the same months;
+  - the model was static and was not routinely combined with fresh official data.
+- **Result:** Google stopped publishing the estimates in August 2015.
+- **Lesson:** a model built on a changing data source must be **monitored against ground truth and updated**.
 
 ---
 
@@ -93,53 +92,10 @@ In March 2020, within a few weeks, people stopped commuting, emptied supermarket
 
 > **Formula — Population stability index (PSI):** PSI = Σ (actual share − expected share) × ln(actual share ÷ expected share), summed over bins of a feature or score. Example with illustrative figures: a score's three bins held 30%, 40% and 30% of cases at training and 20%, 40% and 40% now. PSI = (0.20 − 0.30) × ln(0.20 ÷ 0.30) + 0 + (0.40 − 0.30) × ln(0.40 ÷ 0.30) ≈ 0.041 + 0 + 0.029 = **0.07**.
 
-- **Common conventions in credit scoring** — PSI below about 0.1 is read as stable, 0.1–0.25 as a moderate shift worth investigating, above about 0.25 as a significant shift.
-  - These thresholds are industry habits, not statistical laws.
 
 **Figure 2.** A monitoring loop that turns signs of change into decisions.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-
-    M["Deployed model"]
-    W1["Watch inputs"]
-    W2["Watch outputs"]
-    W3["Watch performance<br/>as labels arrive"]
-    W4["Watch pipeline health"]
-    Q{"Change beyond<br/>agreed limits?"}
-    OK["Continue; scheduled<br/>review"]
-    D{"What kind<br/>of change?"}
-    P["Fix the pipeline"]
-    R["Retrain or recalibrate"]
-    H["Pause or add human<br/>review meanwhile"]
-
-    M ==> W1
-    M ==> W2
-    M ==> W3
-    M ==> W4
-    W1 --> Q
-    W2 --> Q
-    W3 --> Q
-    W4 --> Q
-    Q -- "no" --> OK
-    Q -- "yes" --> D
-    D -- "upstream fault" --> P
-    D -- "drift in world" --> R
-    D -- "severe or unclear" --> H
-
-    class M core
-    class W1,W2,W3,W4 key
-    class Q,D detail
-    class OK good
-    class P,R key
-    class H caution
-```
+![Figure 2. A monitoring loop that turns signs of change into decisions](fig-D12-monitoring-loop.svg)
 
 > **Watch out:** input drift does not always hurt performance, and performance can fall without obvious input drift (concept drift). Monitoring inputs gives early warning; only checking against real outcomes confirms a problem.
 
@@ -210,7 +166,7 @@ flowchart TD
 **Study card — McCloskey and Cohen (1989)**
 
 - **Design:** a neural network learned simple arithmetic facts in sequence — first all sums involving 1 ("1 + 1", "1 + 2", …), then all sums involving 2.
-- **Result:** after training on the twos, the network's knowledge of the ones was largely **destroyed** — far more severely than people forget in comparable learning.
+- **Result:** after training on the twos, the network's knowledge of the ones was largely disrupted; a 1989 replication by Hetherington and Seidenberg found that some of it survived.
 - **Conclusion:** because the same connections store everything, adjusting them for new knowledge overwrites old knowledge. Michael McCloskey and Neal Cohen named the problem "catastrophic interference".
 
 **Figure 3.** Catastrophic forgetting, and how replaying old examples prevents it.
@@ -221,8 +177,7 @@ flowchart TD
 
 - **Plasticity** — the ability to learn new things.
 - **Stability** — the ability to keep what is already known.
-- **The dilemma** — a system flexible enough to learn quickly tends to overwrite; a system stable enough to keep everything tends to learn slowly. The neuroscientist Stephen Grossberg framed this trade-off in the 1980s.
-- **How brains may cope** — the "complementary learning systems" theory (James McClelland, Bruce McNaughton and Randall O'Reilly, 1995) proposed that the hippocampus learns new experiences quickly and gradually replays them to the neocortex, which integrates them slowly without overwriting.
+- **The dilemma** — a system flexible enough to learn quickly tends to overwrite; a system stable enough to keep everything tends to learn slowly.
 
 > **Definition — Stability–plasticity dilemma:** the trade-off between a learning system's ability to absorb new information and its ability to retain old information.
 
@@ -238,35 +193,7 @@ flowchart TD
 
 **Figure 4.** Strategies for learning new things without losing old ones.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    N["New data arrives"]
-    X["Naive update on<br/>new data only"]
-    F["Old skills overwritten"]
-    S1["Replay old examples<br/>alongside new"]
-    S2["Protect parameters<br/>important for old tasks"]
-    S3["Add new components;<br/>freeze old ones"]
-    S4["Retrain on old<br/>and new together"]
-    G["New skill learned,<br/>old skills kept"]
-
-    N --> X --> F
-    N ==> S1 ==> G
-    N ==> S2 ==> G
-    N ==> S3 ==> G
-    N ==> S4 ==> G
-
-    class N core
-    class X detail
-    class F caution
-    class S1,S2,S3,S4 key
-    class G detail
-```
+![Figure 4. Strategies for learning new things without losing old ones](fig-D12-forgetting-strategies.svg)
 
 ---
 
@@ -294,10 +221,10 @@ flowchart TD
 - **What happened:** in 2021, during a fast-moving housing market, the company bought many homes at prices higher than it could later sell them for.
 - **Outcome:** in November 2021 Zillow announced it would wind down Zillow Offers. It recorded a write-down of about **304 million dollars** on homes bought in the third quarter of 2021 and planned to cut about a quarter of its workforce.
 - **The company's explanation:** its chief executive said the unpredictability in forecasting home prices "far exceeds what we anticipated".
-- **Interpretation:** predicting prices three to six months ahead in a market changing faster than ever before proved far harder than the models assumed; operational capacity limits and pandemic conditions added to the losses.
+- **Interpretation:** forecasting home prices in a fast-changing market proved far harder than the models assumed.
 - **Lesson:** a model's reliability in a stable period says little about its reliability when conditions shift quickly. Decisions that **commit large sums on forecasts** need monitoring, limits on exposure and the ability to slow down when the world changes.
 
-> **Watch out:** the Zillow case is often described simply as "the algorithm failed". The company's own account points to a mix of forecasting difficulty, rapid market change and operational constraints; the precise contribution of each has not been publicly established.
+> **Watch out:** the Zillow case is often described simply as "the algorithm failed". The company's own account points to forecasting difficulty in a fast-changing market; the precise contribution of each factor has not been publicly established.
 
 ---
 
@@ -316,8 +243,7 @@ flowchart TD
 
 - **Question:** do widely used chatbot models behave consistently over time?
 - **Design:** compared the March 2023 and June 2023 versions of GPT-3.5 and GPT-4 on tasks including mathematics problems, sensitive questions and code generation.
-- **Findings:** behaviour changed substantially between versions on several tasks — some improved, some worsened; for example, the share of directly runnable code generated fell for both models.
-- **Debate:** other researchers argued that some reported declines reflected changes in answer **format** rather than in underlying ability, and questioned parts of the evaluation.
+- **Findings:** behaviour changed substantially between versions on several tasks — some improved, some worsened; for example, GPT-4's accuracy in identifying prime numbers fell from about 84% to about 51% (in the later version of the paper).
 - **Conclusion:** whatever the precise causes, a model accessed as a service can change without users retraining anything; organisations depending on it need to **re-test after updates**.
 
 > **In practice:** organisations building on external models increasingly **pin** a specific model version, keep a standing set of test cases, and re-run them before switching to a new version — treating a model upgrade like any other change to critical software.
@@ -337,41 +263,11 @@ flowchart TD
 
 **Figure 5.** A controlled life cycle for updating a deployed model.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    C["Champion model<br/>in use"]
-    T["Trigger: schedule<br/>or drift alert"]
-    N["Train challenger<br/>on refreshed data"]
-    O["Offline tests,<br/>including old cases"]
-    S["Shadow test<br/>on live cases"]
-    R["Gradual rollout"]
-    Q{"Better and safe<br/>on all checks?"}
-    P["Promote: challenger<br/>becomes champion"]
-    B["Reject or roll back"]
-
-    C --> T ==> N ==> O ==> S ==> R ==> Q
-    Q -- "yes" --> P
-    Q -- "no" --> B
-    P -.-> C
-    B -.-> C
-
-    class C core
-    class T,N,O,S,R key
-    class Q key
-    class P good
-    class B caution
-```
+![Figure 5. A controlled life cycle for updating a deployed model](fig-D12-update-lifecycle.svg)
 
 ### Regulation and accountability
 
-- **Post-market monitoring** — the European Union's AI Act requires providers of high-risk AI systems to monitor their performance after they are placed on the market.
-- **Planned changes in medical devices** — the US Food and Drug Administration has issued guidance on "predetermined change control plans", allowing manufacturers of AI-enabled medical devices to describe in advance how a model will be updated and validated, rather than seeking fresh approval for every change.
+- **Planned changes in medical devices** — the US Food and Drug Administration issued final guidance in December 2024 on "predetermined change control plans" for AI-enabled device software, allowing manufacturers of AI-enabled medical devices to describe in advance how a model will be updated and validated, rather than seeking fresh approval for every change.
 - **Accountability** — when a decision is challenged, the organisation must be able to say **which version** made it and **what that version was trained on**.
 
 ### Case study (illustrative): a demand forecast after a sudden shift
@@ -396,7 +292,7 @@ flowchart TD
 - **Can it be rolled back, and is every version recorded?**
 - **Does it learn from its own decisions, and how are feedback loops prevented?**
 
-> **Mnemonic — "Watchful Managers Quickly Test, Roll back, Learn":** When trained, Monitoring, Quick answers, Triggers and testing, Rollback and records, Learning from own decisions.
+> **Mnemonic — "Trained, Monitored, Quick, Triggers, Rollback, Learning":** the six questions in order — when and on what data it was trained; how it is monitored; how quickly correct answers arrive; what triggers an update and how it is tested; whether it can be rolled back and every version recorded; and whether it learns from its own decisions.
 
 ---
 
@@ -449,7 +345,7 @@ flowchart TD
 1. Continual learning: learning from new data over time while retaining earlier knowledge. Model decay: performance decline as live data diverges from training data. Models stay fixed while customers, tactics, prices and conditions change.
 2. Data drift: more gig-economy applicants in a credit model. Concept drift: fraudsters change tactics so old signals mean something else. Label shift: default rates rise in a recession.
 3. Retraining on corrupted or redefined data teaches the model the fault; repairing the pipeline restores meaningful inputs first.
-4. Flu Trends estimated flu activity from searches; it overestimated flu in 100 of 108 weeks from August 2011 and more than doubled CDC figures in 2012–2013. Causes: media-driven searches, search-engine changes altering inputs, coincidental search terms in the original model and inadequate updating against official data.
+4. Flu Trends estimated flu activity from searches; it overestimated flu in 100 of 108 weeks from August 2011, and a 2013 report noted it had estimated more than double the CDC's proportion of flu-like doctor visits in 2012–2013. Causes: media-driven searches, search-engine changes altering inputs, coincidental search terms in the original model and inadequate updating against official data.
 5. Inputs, outputs, performance and business outcomes (and pipeline health). Correct answers often arrive late — for example, whether a loan defaults may not be known for months.
 6. (0.40 − 0.50) × ln(0.8) + (0.60 − 0.50) × ln(1.2) ≈ 0.0223 + 0.0182 ≈ 0.04 — below 0.1, conventionally read as stable.
 7. Scheduled: fixed intervals, predictable, may react slowly. Triggered: in response to detected drift, responsive but dependent on monitoring and labels. Online: continuous updating, very responsive but hard to test and vulnerable to manipulation and drift.
@@ -458,7 +354,7 @@ flowchart TD
 10. The trade-off between learning new information and retaining old. Methods: replaying old examples during new training; protecting parameters important for old tasks (elastic weight consolidation); adding new components; retraining on combined data.
 11. A 2016 chatbot that learned from Twitter conversations was taught offensive content by coordinated users and taken offline within about a day — illustrating data poisoning and the risk of learning directly from the public.
 12. The model's outputs shape its future training data, so its choices appear confirmed. Predictive policing: patrols sent where crime was recorded record more crime there, reinforcing the prediction regardless of true crime rates.
-13. Forecast reliability in stable periods does not carry over to rapid change; large financial commitments based on forecasts need monitoring, exposure limits and the ability to slow down. The company's own account cites forecasting difficulty, market speed and operational constraints together, so "the algorithm failed" oversimplifies.
+13. Forecast reliability in stable periods does not carry over to rapid change; large financial commitments based on forecasts need monitoring, exposure limits and the ability to slow down. The company's own account cites forecasting difficulty and market speed, so "the algorithm failed" oversimplifies.
 14. Pin a specific model version; keep a standing set of test cases; re-run them before adopting new versions; monitor outputs in use; keep records of which version produced which emails; maintain human review for sensitive cases; plan for deprecation.
 
 ---

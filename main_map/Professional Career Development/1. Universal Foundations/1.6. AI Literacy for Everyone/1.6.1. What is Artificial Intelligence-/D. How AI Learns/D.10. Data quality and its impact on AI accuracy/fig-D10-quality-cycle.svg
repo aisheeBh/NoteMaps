@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>A continuous cycle for keeping data fit for an AI system</title>
+  <desc>Eight steps form a cycle. Define the quality needed for the use, profile the data, audit labels and coverage, fix at source and clean, and document in a datasheet. Then train and evaluate by subgroup, analyse errors and trace them to the data, and monitor new data automatically. Errors point back to the data for fixing, and new problems found by monitoring return to profiling.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" font-size="22" font-weight="bold" fill="#111111" text-anchor="middle">A continuous cycle for keeping data fit for an AI system</text>
+
+  <g stroke="#222222" stroke-width="3" marker-end="url(#arrow)">
+    <line x1="190" y1="138" x2="248" y2="138"/>
+    <line x1="400" y1="138" x2="458" y2="138"/>
+    <line x1="610" y1="138" x2="668" y2="138"/>
+    <line x1="745" y1="176" x2="745" y2="258"/>
+    <line x1="670" y1="298" x2="612" y2="298"/>
+    <line x1="460" y1="298" x2="402" y2="298"/>
+    <line x1="535" y1="336" x2="535" y2="398"/>
+  </g>
+  <path d="M610 438 H880 V138 H820" fill="none" stroke="#222222" stroke-width="2.5" stroke-dasharray="10 6" marker-end="url(#arrow)"/>
+  <text x="735" y="428" font-size="16" fill="#111111" text-anchor="middle">errors point to data</text>
+  <line x1="325" y1="260" x2="325" y2="178" stroke="#222222" stroke-width="2.5" stroke-dasharray="10 6" marker-end="url(#arrow)"/>
+  <text x="340" y="222" font-size="16" fill="#111111">new problems found</text>
+
+  <rect x="40" y="100" width="150" height="76" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="115" y="124" font-size="16" fill="#FFFFFF" text-anchor="middle">Define quality</text>
+  <text x="115" y="143" font-size="16" fill="#FFFFFF" text-anchor="middle">needed for</text>
+  <text x="115" y="162" font-size="16" fill="#FFFFFF" text-anchor="middle">this use</text>
+
+  <rect x="250" y="100" width="150" height="76" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="325" y="134" font-size="16" fill="#111111" text-anchor="middle">Profile</text>
+  <text x="325" y="153" font-size="16" fill="#111111" text-anchor="middle">the data</text>
+
+  <rect x="460" y="100" width="150" height="76" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="535" y="134" font-size="16" fill="#111111" text-anchor="middle">Audit labels</text>
+  <text x="535" y="153" font-size="16" fill="#111111" text-anchor="middle">and coverage</text>
+
+  <rect x="670" y="100" width="150" height="76" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="745" y="134" font-size="16" fill="#111111" text-anchor="middle">Fix at source</text>
+  <text x="745" y="153" font-size="16" fill="#111111" text-anchor="middle">and clean</text>
+
+  <rect x="250" y="260" width="150" height="76" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="325" y="284" font-size="16" fill="#111111" text-anchor="middle">Monitor</text>
+  <text x="325" y="303" font-size="16" fill="#111111" text-anchor="middle">new data</text>
+  <text x="325" y="322" font-size="16" fill="#111111" text-anchor="middle">automatically</text>
+
+  <rect x="460" y="260" width="150" height="76" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="535" y="284" font-size="16" fill="#111111" text-anchor="middle">Train and</text>
+  <text x="535" y="303" font-size="16" fill="#111111" text-anchor="middle">evaluate by</text>
+  <text x="535" y="322" font-size="16" fill="#111111" text-anchor="middle">subgroup</text>
+
+  <rect x="670" y="260" width="150" height="76" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="745" y="294" font-size="16" fill="#111111" text-anchor="middle">Document in</text>
+  <text x="745" y="313" font-size="16" fill="#111111" text-anchor="middle">a datasheet</text>
+
+  <rect x="460" y="400" width="150" height="76" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="535" y="434" font-size="16" fill="#111111" text-anchor="middle">Analyse errors:</text>
+  <text x="535" y="453" font-size="16" fill="#111111" text-anchor="middle">trace to data</text>
+</svg>

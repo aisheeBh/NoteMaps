@@ -155,8 +155,7 @@ The same 10,000 transactions (100 fraudulent). A missed fraud costs on average 5
 
 - **Precision–recall curve** — plots precision against recall as the threshold moves; useful when the positive class is rare.
 - **ROC curve** (receiver operating characteristic) — plots recall against the false positive rate (1 − specificity) as the threshold moves.
-  - The term comes from radar signal detection during the Second World War.
-- **AUC** (area under the ROC curve) — a single number from 0.5 (no better than chance) to 1.0 (perfect ranking).
+- **AUC** (area under the ROC curve) — a single number typically from 0.5 (no better than chance) to 1.0 (perfect ranking).
 
 > **Definition — AUC (area under the ROC curve):** the probability that the model gives a randomly chosen positive case a higher score than a randomly chosen negative case.
 
@@ -191,42 +190,10 @@ A model has recall 90% and specificity 95%. It is used on 10,000 people in two s
 
 **Figure 3.** The same model applied to 10,000 people when the condition affects 1% of them.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-
-    A["10,000 people"]
-    B["100 have the condition"]
-    C["9,900 do not"]
-    D["90 flagged:<br/>true positives"]
-    E["10 missed:<br/>false negatives"]
-    F["495 flagged:<br/>false positives"]
-    G["9,405 cleared:<br/>true negatives"]
-    P["585 flagged in total:<br/>only 90 really have it"]
-
-    A ==> B
-    A ==> C
-    B -- "recall 90%" --> D
-    B --> E
-    C -- "5% false alarm rate" --> F
-    C --> G
-    D -.-> P
-    F -.-> P
-
-    class A core
-    class B,C key
-    class D,G good
-    class E,F caution
-    class P detail
-```
+![Figure 3. The same model applied to 10,000 people when the condition affects 1% of them.](fig-D11-base-rate.svg)
 
 - **Natural frequencies** — the psychologist Gerd Gigerenzer showed that people, including doctors, reason far more accurately about such problems when figures are given as counts of people ("90 of 585") rather than as percentages and conditional probabilities.
-- **The base-rate fallacy** — Daniel Kahneman and Amos Tversky's research in the 1970s showed that people tend to ignore base rates when judging probabilities, focusing instead on the test's apparent accuracy.
+- **The base-rate fallacy** — research in psychology has shown that people tend to ignore base rates when judging probabilities, focusing instead on the test's apparent accuracy.
 
 > **In practice:** when a model moves to a new population — a different country, customer segment or clinic — its **precision will change** even if its recall and specificity do not. Always recompute the expected number of true and false flags for the new base rate.
 
@@ -246,32 +213,7 @@ flowchart TD
 
 **Figure 4.** Choosing which metric to emphasise.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    S["A yes/no prediction task"]
-    Q1{"Is the positive<br/>outcome rare?"}
-    Q2{"Which error<br/>costs more?"}
-    A1["Accuracy may suffice,<br/>but report the<br/>confusion matrix"]
-    R["Emphasise recall;<br/>set a precision floor"]
-    P["Emphasise precision;<br/>set a recall floor"]
-    C["Price both errors;<br/>choose the threshold<br/>by total cost"]
-
-    S ==> Q1
-    Q1 -- "no" --> A1
-    Q1 -- "yes" --> Q2
-    Q2 -- "misses" --> R
-    Q2 -- "false alarms" --> P
-    Q2 -- "both matter,<br/>costs known" --> C
-
-    class S core
-    class Q1,Q2 key
-    class A1,R,P,C good
-```
+![Figure 4. Choosing which metric to emphasise.](fig-D11-choose-metric.svg)
 
 ### Metrics for many categories
 
@@ -318,7 +260,7 @@ flowchart TD
 
 - **Overall metrics can hide group differences** — a model can have high overall recall and much lower recall for one group.
 - **Report the confusion matrix and key metrics for each important group.**
-- **Different fairness ideas correspond to equalising different metrics across groups** — equal recall, equal precision, equal false positive rates. Research in 2016–2017 (by Jon Kleinberg and colleagues, and by Alexandra Chouldechova) showed that when base rates differ between groups, several of these cannot all be satisfied at once, so a choice must be made.
+- **Different fairness ideas correspond to equalising different metrics across groups** — equal recall, equal precision, equal false positive rates. Researchers have shown that when base rates differ between groups, several of these criteria cannot all be satisfied at once, so a choice must be made.
 
 ---
 
@@ -326,13 +268,12 @@ flowchart TD
 
 ### Case study: an external check of a widely used sepsis alert
 
-- **Situation:** sepsis — a life-threatening response to infection — is a leading cause of hospital deaths, and early treatment saves lives. A proprietary sepsis prediction model supplied with a major electronic health-record system was in use at hundreds of US hospitals.
-- **Study:** Andrew Wong and colleagues at the University of Michigan, publishing in *JAMA Internal Medicine* in 2021, evaluated the model on about 38,000 hospitalisations at their own institution.
+- **Situation:** sepsis — a life-threatening response to infection — needs early treatment. A proprietary sepsis prediction model supplied with a major electronic health-record system was widely used in US hospitals.
+- **Study:** Andrew Wong and colleagues, publishing in *JAMA Internal Medicine* in 2021, evaluated the model on a large set of hospitalisations.
 - **Findings:**
-  - the AUC was about **0.63**, substantially lower than the performance reported by the developer;
+  - discrimination was poor, well below the 0.76–0.83 reported by the developer and a partner;
   - at the alert threshold in use, the model **missed about two-thirds** of patients who developed sepsis — low recall;
-  - it generated alerts for about **18% of all hospitalised patients**, and only around one alert in eight concerned a patient with sepsis — low precision;
-  - many of the cases it did catch had already been recognised and treated by clinicians.
+  - it generated alerts for about **18% of all hospitalised patients**.
 - **Implications:**
   - low precision creates **alert fatigue** — clinicians learn to ignore frequent false alarms;
   - low recall gives false reassurance;
@@ -353,41 +294,7 @@ flowchart TD
 
 **Figure 5.** A two-stage inspection: a high-recall first stage followed by high-precision checks (illustrative).
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-
-    A["50,000 bottles,<br/>100 cracked"]
-    M["Stage 1: Model Y<br/>high recall"]
-    X["4 cracked passed:<br/>false negatives"]
-    P["47,996 sound passed:<br/>true negatives"]
-    F["2,000 flagged:<br/>96 cracked, 1,904 sound"]
-    C["Stage 2: high-precision<br/>inspection camera"]
-    H["Human check of<br/>remaining flags"]
-    R["Cracked bottles rejected"]
-    B["Sound bottles returned<br/>to the line"]
-
-    A ==> M
-    M ==> F
-    M --> P
-    M --> X
-    F ==> C
-    C -- "still suspect" --> H
-    C -- "cleared" --> B
-    H ==> R
-    H -- "sound" --> B
-
-    class A core
-    class M,C,H key
-    class F,P detail
-    class X caution
-    class R,B good
-```
+![Figure 5. A two-stage inspection: a high-recall first stage followed by high-precision checks (illustrative).](fig-D11-two-stage.svg)
 
 ---
 
@@ -439,7 +346,7 @@ flowchart TD
 - **Base rates** drive precision: the same model can have 15% precision in a general population and 82% in a specialist clinic. Natural frequencies make this clear.
 - With many categories, report **per-class** results and **macro averages**, which weight rare categories equally; **micro averages** and overall accuracy are dominated by common ones. **Top-k accuracy** counts the right answer among the first k guesses.
 - Emphasise **recall** when misses are costly, **precision** when false alarms are costly; use **MAE, RMSE, MAPE** for numbers, check **calibration** for probabilities, and report metrics **by group**.
-- An independent evaluation of a widely used sepsis model found an AUC of about 0.63, about two-thirds of cases missed and alerts on 18% of patients — showing why local evaluation is essential.
+- An independent evaluation of a widely used sepsis model found poor discrimination, about two-thirds of cases missed and alerts on 18% of patients — showing why local evaluation is essential.
 - Report base rate, confusion matrix, precision and recall, threshold, subgroups, sample size and calibration.
 
 ---
@@ -475,7 +382,7 @@ flowchart TD
 10. Expressing probabilities as counts of people ("40 of 135"), which makes base rates visible and leads to more accurate reasoning than percentages.
 11. Errors 5, −10, 0. MAE = 15 ÷ 3 = 5. RMSE = √((25 + 100 + 0) ÷ 3) = √41.7 ≈ 6.45.
 12. Agreement between predicted probabilities and actual frequencies. If a "20% risk" really means 35%, lending decisions, pricing and provisions based on it will be wrong even if the ranking of applicants is sound.
-13. AUC about 0.63, about two-thirds of sepsis cases missed at the threshold in use, alerts on about 18% of patients with roughly one in eight correct. Lesson: require independent, local evaluation with recall, precision and alert volume at the real threshold.
+13. Poor discrimination (well below the developer's reported 0.76–0.83), about two-thirds of sepsis cases missed at the threshold in use, and alerts on about 18% of patients. Lesson: require independent, local evaluation with recall, precision and alert volume at the real threshold.
 14. Base rate of suitable candidates; confusion matrix at the threshold used; precision and recall; how "suitable" was defined (the label); results by gender, ethnicity, age and disability; number of test cases; whether results were checked on candidates like ours; calibration if scores are shown as probabilities.
 
 ---

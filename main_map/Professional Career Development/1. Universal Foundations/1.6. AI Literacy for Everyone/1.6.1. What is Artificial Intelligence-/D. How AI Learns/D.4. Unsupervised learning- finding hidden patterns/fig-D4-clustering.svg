@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="100%" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
   <rect width="100%" height="100%" fill="#FFFFFF"/>
   <title>Clustering finds groups in unlabelled data</title>
   <desc>Left: unlabelled customers plotted by two measured properties, all drawn alike. Right: after clustering, the same points are assigned to three groups, each drawn with a different marker shape, with a cross marking each group's centre.</desc>
@@ -92,6 +92,6 @@
     <path d="M740 467L749 483L731 483Z" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2.5"/><text x="756" y="481">Group 3</text>
     <path d="M832 476H852M842 466V486" stroke="#111111" stroke-width="3"/><text x="858" y="481">Centre</text>
   </g>
-  <text x="480" y="520" font-size="15" fill="#111111" text-anchor="middle">The algorithm is told only how many groups to find; what each group means must be interpreted by people.</text>
-  <text x="480" y="560" font-size="13" fill="#333333" text-anchor="middle">Illustrative data.</text>
+  <text x="480" y="508" font-size="15" fill="#111111" text-anchor="middle">The algorithm is told only how many groups to find; what each group means must be interpreted by people.</text>
+  <text x="480" y="530" font-size="14" fill="#111111" text-anchor="middle">Illustrative data.</text>
 </svg>

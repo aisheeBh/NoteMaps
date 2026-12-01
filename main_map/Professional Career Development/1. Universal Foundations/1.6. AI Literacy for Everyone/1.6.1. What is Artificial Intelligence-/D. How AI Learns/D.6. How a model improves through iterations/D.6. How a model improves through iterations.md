@@ -29,34 +29,7 @@ A person adjusting an unfamiliar shower turns the tap, feels the water, and turn
 
 **Figure 1.** The training loop by which a model improves.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    S["Start: parameters set<br/>randomly or from earlier learning"]
-    B["Take a batch of<br/>training examples"]
-    P["Predict with<br/>current parameters"]
-    L["Measure the loss:<br/>how wrong, as one number"]
-    G["Work out each parameter's<br/>share of the blame"]
-    U["Nudge every parameter<br/>to reduce the loss"]
-    Q{"Still improving on<br/>held-back examples?"}
-    F["Finished model"]
-
-    S ==> B ==> P ==> L ==> G ==> U ==> Q
-    Q -- "yes: next batch" --> B
-    Q -- "no" --> F
-
-    class S detail
-    class B,P key
-    class L core
-    class G,U key
-    class Q detail
-    class F good
-```
+![Figure 1. The training loop by which a model improves](fig-D6-training-loop.svg)
 
 > **Key point:** nothing in this loop "understands" the task. Improvement emerges entirely from measuring error and reducing it, over and over.
 
@@ -107,7 +80,7 @@ flowchart TD
 
 > **Definition — Gradient descent:** an optimisation method that repeatedly moves parameters a small step in the direction opposite to the gradient, so that the loss decreases.
 
-- **History** — the French mathematician Augustin-Louis Cauchy described the method of steepest descent in 1847; it became the engine of modern machine learning more than a century later.
+- **History** — the method of steepest descent is far older than machine learning; it became central to training models only much later.
 
 > **Formula — Gradient descent update:** new value = old value − learning rate × slope. Example: a parameter at 0.50 with slope +2.0 and learning rate 0.1 becomes 0.50 − 0.1 × 2.0 = **0.30**.
 
@@ -149,7 +122,7 @@ A model predicts y = w × x. The training data are three points: x = 1, 2, 3 wit
 ![Figure 2. How the learning rate decides whether gradient descent crawls, arrives or overshoots](fig-D6-learning-rate.svg)
 
 - **Schedules** — practitioners often start with small steps (a "warm-up"), use larger steps while far from the goal, and shrink the steps later ("decay") to settle precisely.
-- **Adaptive methods** — optimisers such as **momentum** (keep moving in a consistent direction, like a rolling ball) and **Adam** (Diederik Kingma and Jimmy Ba, 2014) adjust step sizes for each parameter automatically. Adam became a default choice for training neural networks.
+- **Adaptive methods** — optimisers such as **momentum** (keep moving in a consistent direction, like a rolling ball) and **Adam** (Diederik Kingma and Jimmy Ba, 2014) adjust step sizes for each parameter automatically. Adam is widely used for training neural networks.
 
 > **Definition — Hyperparameter:** a setting chosen by people before or during training — such as the learning rate, batch size or number of iterations — as opposed to a parameter learned from data.
 
@@ -168,47 +141,20 @@ A model predicts y = w × x. The training data are three points: x = 1, 2, 3 wit
 - **Contribution:** showed how back-propagation of errors could train neural networks with hidden layers — layers between input and output.
 - **Demonstrations:** networks learned internal representations nobody had programmed, such as features of family relationships from examples.
 - **Significance:** made multi-layer networks practical to train; the same principle trains today's largest models.
-- **Context:** related ideas had appeared earlier, notably in work by Paul Werbos in the 1970s, but the 1986 paper brought the method into wide use.
+- **Context:** the method had been discussed before 1986, but the 1986 paper brought it into wide use.
 
 > **Definition — Back-propagation:** a method for calculating, efficiently, how much each parameter in a layered network contributed to the error, so that gradient descent can adjust all of them.
 
 **Figure 3.** The forward and backward sweeps of one training iteration in a layered network.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    I["Input example"]
-    L1["Layer 1"]
-    L2["Layer 2"]
-    L3["Layer 3"]
-    O["Prediction"]
-    E["Loss: compare with<br/>correct answer"]
-    U["All parameters nudged<br/>in proportion to their blame"]
-
-    I == "forward sweep" ==> L1 ==> L2 ==> L3 ==> O ==> E
-    E -. "blame passed back" .-> L3
-    L3 -.-> L2
-    L2 -.-> L1
-    L1 -.-> U
-
-    class I key
-    class L1,L2,L3 key
-    class O core
-    class E caution
-    class U good
-```
+![Figure 3. The forward and backward sweeps of one training iteration in a layered network](fig-D6-forward-backward-sweeps.svg)
 
 ### Batches and epochs
 
 - **Full-batch learning** — compute the slope using every training example before each step.
   - Accurate, but one step may take hours on a large dataset.
 - **Stochastic gradient descent** — estimate the slope from a single random example, or a small random batch, and step immediately.
-  - Rooted in a 1951 method of stochastic approximation by Herbert Robbins and Sutton Monro.
+  - Rooted in older work on stochastic approximation.
   - Each step is noisier, but there are vastly more of them — and the noise can even help escape poor regions.
 - **Mini-batches** — the practical compromise: batches of tens to thousands of examples.
 
@@ -229,7 +175,7 @@ flowchart TD
 **Study card — Krizhevsky, Sutskever and Hinton (2012), the "AlexNet" image network**
 
 - **Task:** classify 1.2 million photographs into 1,000 categories in the ImageNet competition.
-- **Training:** mini-batch gradient descent with momentum; roughly **90 passes** through the training set, taking **five to six days** on two graphics processors.
+- **Training:** mini-batch gradient descent with momentum; many passes through the training set, on two graphics processors.
 - **Model size:** about 60 million parameters.
 - **Result:** a top-5 error rate of about 15%, far ahead of the next entry at about 26%.
 - **Significance:** demonstrated that iterative training of large networks on large data, with suitable hardware, could transform performance — a turning point for deep learning.
@@ -278,38 +224,7 @@ flowchart TD
 
 **Figure 5.** Common decisions while monitoring a training run.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    W["Watch training and<br/>held-back loss"]
-    Q1{"Training loss<br/>falling?"}
-    Q2{"Erratic or<br/>exploding?"}
-    Q3{"Held-back loss<br/>still falling?"}
-    A1["Check data pipeline,<br/>raise learning rate"]
-    A2["Lower learning rate,<br/>rescale inputs"]
-    A3["Continue training"]
-    A4["Stop: keep best<br/>checkpoint"]
-
-    W ==> Q1
-    Q1 -- "no" --> Q2
-    Q2 -- "yes" --> A2
-    Q2 -- "no: flat" --> A1
-    Q1 -- "yes" --> Q3
-    Q3 -- "yes" --> A3
-    Q3 -- "no" --> A4
-    A3 -.-> W
-
-    class W core
-    class Q1,Q2,Q3 key
-    class A1,A2 caution
-    class A3 key
-    class A4 good
-```
+![Figure 5. Common decisions while monitoring a training run](fig-D6-monitoring-decisions.svg)
 
 ### Tuning hyperparameters
 
@@ -336,35 +251,7 @@ Training is an inner loop that adjusts parameters. Around it sits an outer loop,
 
 **Figure 6.** The outer loop of improvement around the inner training loop.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    subgraph INNER["Inner loop: automatic"]
-        T["Training iterations:<br/>predict, measure, adjust"]
-    end
-    E["Evaluate on<br/>held-back data"]
-    A["Analyse errors:<br/>which cases, why?"]
-    I1["Improve data<br/>or labels"]
-    I2["Improve features"]
-    I3["Change model,<br/>loss or settings"]
-
-    T ==> E ==> A
-    A --> I1
-    A --> I2
-    A --> I3
-    I1 -.-> T
-    I2 -.-> T
-    I3 -.-> T
-
-    class T core
-    class E,A key
-    class I1,I2,I3 accent
-```
+![Figure 6. The outer loop of improvement around the inner training loop](fig-D6-outer-loop.svg)
 
 > **Key point:** the inner loop is mechanical and fast; the outer loop is human, slow and where most of the real gains come from. Error analysis — looking closely at actual mistakes — is the most valuable and most neglected step.
 
@@ -441,7 +328,7 @@ A model classifying customer emails into eight topics scores 86% on held-back em
 - **Gradient descent** steps against the **gradient** (slope): new value = old value − learning rate × slope; steps shrink naturally as the slope flattens near the goal.
 - The **learning rate** must be neither too small (slow) nor too large (overshoot); schedules and adaptive optimisers such as **momentum** and **Adam** help.
 - **Back-propagation** (popularised by Rumelhart, Hinton and Williams, 1986) assigns blame to every parameter efficiently.
-- Training uses **mini-batches**; an **epoch** is one full pass; updates = examples ÷ batch size × epochs. AlexNet (2012) trained for about 90 epochs over five to six days.
+- Training uses **mini-batches**; an **epoch** is one full pass; updates = examples ÷ batch size × epochs. AlexNet (2012) was trained on two graphics processors.
 - Stop at **convergence** or, better, by **early stopping** at the best held-back performance; saddle points and plateaus, more than bad local minima, slow large networks.
 - Monitor curves, tune **hyperparameters** by search, and record every run.
 - Around the inner training loop sits the human **outer loop** of evaluation, error analysis and improvement of data, labels, features and models — where most real gains are made.

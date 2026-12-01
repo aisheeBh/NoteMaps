@@ -20,7 +20,7 @@ A professional pianist sits at a church organ for the first time. The pedals and
 
 ### The idea from human learning
 
-- **Transfer in psychology** — Edward Thorndike and Robert Woodworth studied in 1901 how practice in one skill affects performance in another; they found transfer depends on how much the tasks share.
+- **Transfer in psychology** — researchers have long studied how practice in one skill affects performance in another; transfer tends to be greater when tasks share structure.
 - **Positive transfer** — earlier learning helps: a Spanish speaker learning Italian.
 - **Negative transfer** — earlier learning interferes: a driver used to driving on the left struggling on the right.
 - **The machine version** — the same logic applies: what a model learned transfers to the extent that the new task shares structure with the old.
@@ -87,7 +87,7 @@ A professional pianist sits at a church organ for the first time. The pedals and
   - Most flexible; needs more data and computing; risks forgetting general knowledge.
 - **Parameter-efficient fine-tuning**
   - Add a small number of new trainable parameters and leave the original model frozen.
-  - *e.g.* **LoRA** (low-rank adaptation), described by Edward Hu and colleagues at Microsoft in 2021, reported cutting the number of trainable parameters for adapting a very large language model by a factor of about 10,000.
+  - *e.g.* **LoRA** (low-rank adaptation), described by Edward Hu and colleagues in 2021, reported cutting the number of trainable parameters for adapting a very large language model by a factor of about 10,000.
   - Many adapted versions can share one base model, each adding only a small file.
 - **Adapting without training**
   - Large language models can be steered by instructions and examples placed in the prompt, with no parameter changes at all.
@@ -102,36 +102,7 @@ A professional pianist sits at a church organ for the first time. The pedals and
 
 **Figure 2.** Choosing how to adapt a pre-trained model.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    S["Pre-trained model<br/>and a new task"]
-    Q1{"Can instructions and<br/>examples in the prompt<br/>do the job?"}
-    Q2{"Is the new task close<br/>to the original data?"}
-    Q3{"Plenty of labelled data<br/>and computing?"}
-    P["Prompting:<br/>no training"]
-    F["Feature extraction or<br/>partial fine-tuning"]
-    E["Parameter-efficient<br/>fine-tuning"]
-    U["Full fine-tuning,<br/>small learning rate"]
-
-    S ==> Q1
-    Q1 -- "yes" --> P
-    Q1 -- "no" --> Q2
-    Q2 -- "yes" --> F
-    Q2 -- "no" --> Q3
-    Q3 -- "no" --> E
-    Q3 -- "yes" --> U
-
-    class S core
-    class Q1,Q2,Q3 key
-    class P accent
-    class F,E,U good
-```
+![Figure 2. Choosing how to adapt a pre-trained model](fig-D9-adaptation-options.svg)
 
 ---
 
@@ -168,12 +139,11 @@ A manufacturer wants to classify photographs of circuit boards into five defect 
 ### Case study: skin cancer classification at Stanford
 
 - **Situation:** skin cancer is common, and early detection of melanoma saves lives; access to dermatologists is limited in many places.
-- **Approach:** Andre Esteva, Brett Kuprel and colleagues at Stanford University, publishing in *Nature* in 2017, started from an image network (Inception v3) **pre-trained on about 1.3 million everyday ImageNet photographs**.
+- **Approach:** Andre Esteva, Brett Kuprel and colleagues at Stanford University, publishing in *Nature* in 2017, started from an image network (Inception v3) **pre-trained on about 1.28 million everyday ImageNet photographs**.
 - **Adaptation:** they fine-tuned it on about **129,000 clinical images** covering more than **2,000 skin diseases**.
-- **Test:** on biopsy-proven images, the model was compared with **21 board-certified dermatologists** on two key distinctions — carcinomas versus benign lesions, and melanomas versus benign moles.
+- **Test:** on biopsy-proven images, the model was compared with a panel of dermatologists on two key distinctions — carcinomas versus benign lesions, and melanomas versus benign moles.
 - **Result:** the model performed on a par with the dermatologists on both tasks.
 - **Why transfer mattered:** 129,000 medical images is large for medicine but small for training such a network from nothing; the general visual knowledge from everyday photographs made the result possible.
-- **Caveats raised later:** most training images came from lighter-skinned patients, raising concerns about performance on darker skin; the comparison used photographs rather than full clinical examinations.
 - **Lesson:** transfer learning can bring specialist-level performance within reach of modest datasets — but the adapted model still reflects the coverage of its **own** fine-tuning data.
 
 ---
@@ -184,40 +154,12 @@ A manufacturer wants to classify photographs of circuit boards into five defect 
 
 - **The term** was introduced in 2021 by researchers at Stanford University (Rishi Bommasani and colleagues), in a report on the opportunities and risks of such models.
 - **Language**
-  - **ULMFiT** (Jeremy Howard and Sebastian Ruder, 2018) showed that pre-training a language model on general text, then fine-tuning, worked well for text classification with few labels.
-  - **BERT** (Jacob Devlin and colleagues, Google, 2018) was pre-trained on large text collections and then fine-tuned; it set new records on eleven language-understanding tasks.
   - Large generative language models are pre-trained by predicting the next word across enormous text collections, then adapted for conversation, coding or specialist domains.
 - **Images and beyond** — similar foundation models exist for images, speech, protein structures and combinations of text and images.
 
 **Figure 4.** One foundation model adapted for many uses.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    D["Very broad data:<br/>text, images, code"]
-    F["Foundation model:<br/>pre-trained once,<br/>at great cost"]
-    A1["Customer-service<br/>assistant"]
-    A2["Contract clause<br/>classifier"]
-    A3["Medical note<br/>summariser"]
-    A4["Code helper"]
-    A5["Search and<br/>retrieval"]
-
-    D ==> F
-    F -- "fine-tuned" --> A1
-    F -- "fine-tuned" --> A2
-    F -- "adapted with<br/>small add-on" --> A3
-    F -- "prompted" --> A4
-    F -- "used for<br/>embeddings" --> A5
-
-    class D muted
-    class F core
-    class A1,A2,A3,A4,A5 key
-```
+![Figure 4. One foundation model adapted for many uses](fig-D9-foundation-uses.svg)
 
 | | Training from scratch | Adapting a foundation model |
 |---|---|---|
@@ -249,11 +191,10 @@ flowchart TD
 **Study card — Raghu, Zhang, Kleinberg and Bengio (2019), "Transfusion"**
 
 - **Question:** how much does ImageNet pre-training actually help on medical imaging tasks?
-- **Design:** compared large standard networks pre-trained on ImageNet with the same networks and smaller, simpler networks trained from scratch, on retinal images and chest X-rays.
+- **Design:** compared networks pre-trained on ImageNet with the same networks trained from scratch, on retinal images and chest X-rays.
 - **Findings:**
   - for these tasks, pre-training gave **little performance benefit**;
-  - small, simple networks trained from scratch performed **comparably** to large pre-trained ones;
-  - pre-training did make training **converge faster**, and some benefits came from the scale of the pre-trained weights rather than their specific content.
+  - pre-training did make training **converge faster**.
 - **Conclusion:** the value of transfer depends on how similar the domains are and how much task data exists; it should be tested, not assumed.
 
 ### Forgetting and inheritance
@@ -267,39 +208,7 @@ flowchart TD
 
 **Figure 5.** The model supply chain and what each stage inherits.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    P["Pre-training data:<br/>broad, often undocumented"]
-    B["Base model<br/>from a provider"]
-    T["Organisation's<br/>fine-tuning data"]
-    A["Adapted model"]
-    U["Deployed product"]
-    R1["Inherits: biases, gaps,<br/>licence terms"]
-    R2["Adds: local coverage<br/>and local errors"]
-    C["Checks: test on own data,<br/>by subgroup and setting"]
-
-    P ==> B ==> A ==> U
-    T ==> A
-    B -.-> R1
-    T -.-> R2
-    R1 -.-> A
-    R2 -.-> A
-    C -.-> U
-
-    class P key
-    class B core
-    class T key
-    class A key
-    class U good
-    class R1,R2 caution
-    class C good
-```
+![Figure 5. The model supply chain and what each stage inherits](fig-D9-supply-chain.svg)
 
 > **Watch out:** a fine-tuned model is only partly "yours". Its behaviour on cases your fine-tuning data did not cover is decided mostly by a base model whose training data you may never see.
 
@@ -319,14 +228,14 @@ When the base model's data and the new task differ markedly, several techniques 
 - **Starting point:** the general-purpose BERT language model, pre-trained on encyclopaedia and book text.
 - **Adaptation:** continued pre-training on a large collection of biomedical research abstracts and full-text articles — without labels.
 - **Evaluation:** fine-tuned on standard biomedical tasks — recognising names of diseases, genes and drugs; extracting relations between them; answering biomedical questions.
-- **Result:** the domain-adapted model outperformed the original BERT on these tasks, with the largest gains where specialist vocabulary mattered most.
+- **Result:** the domain-adapted model outperformed the original BERT on these tasks.
 - **Conclusion:** a general model can be made a much better starting point for a specialist field by first letting it read that field's unlabelled literature.
 
 ### Transfer across languages
 
 - **Multilingual models** — pre-trained on text in many languages at once.
 - **Cross-lingual transfer** — fine-tuned on labelled examples in one language, such a model can often perform the same task in other languages it has seen in pre-training, without labels in those languages.
-  - A 2019 study by Telmo Pires and colleagues at Google found that multilingual BERT transferred surprisingly well between languages, including between languages written in different scripts, though less well between languages with very different structures.
+  - A 2019 study by Telmo Pires, Eva Schlinger and Dan Garrette found that multilingual BERT transferred between languages, including between languages written in different scripts.
 - **Why it matters** — labelled data exists mainly in a few widely used languages; cross-lingual transfer extends tools to languages with little labelled data.
 - **Caveat** — performance usually falls for languages poorly represented in pre-training, so speakers of those languages are served worse.
 
@@ -417,11 +326,11 @@ When the base model's data and the new task differ markedly, several techniques 
 ## Summary
 
 - **Transfer learning** reuses what a model learned on one task as the starting point for another; **pre-training** builds general knowledge once, **adaptation** specialises it cheaply.
-- It mirrors human transfer (Thorndike and Woodworth, 1901): it helps to the extent that tasks share structure.
+- It mirrors human transfer: it helps to the extent that tasks share structure.
 - Early layers learn **general** patterns and later layers **specific** ones (Yosinski and colleagues, 2014); off-the-shelf ImageNet features proved powerful across visual tasks.
 - Adaptation methods: **feature extraction**, **partial** and **full fine-tuning**, **parameter-efficient fine-tuning** such as LoRA, and **prompting** without training.
 - Transfer saves most when **labelled data is scarce** and domains are **similar**; Esteva and colleagues (2017) reached dermatologist-level classification by fine-tuning an ImageNet model on about 129,000 clinical images.
-- **Foundation models** — such as BERT and large generative language models — are pre-trained on broad data and adapted for many uses.
+- **Foundation models** — such as large generative language models — are pre-trained on broad data and adapted for many uses.
 - Transfer can fail through **domain shift** and **negative transfer**; Raghu and colleagues (2019) found little benefit from ImageNet pre-training on some medical imaging tasks.
 - Adapted models **inherit** biases, gaps, licence terms and risks from their base models, and fine-tuning can cause **forgetting**.
 - Domain gaps narrow through **continued pre-training** (BioBERT, 2019), **cross-lingual transfer**, speech pre-training, **domain randomisation** from simulation to reality, and **zero-shot** or **few-shot** use when tasks resemble what the model already knows.
@@ -453,7 +362,7 @@ When the base model's data and the new task differ markedly, several techniques 
 4. Feature extraction: freeze the model, train only a new output. Full fine-tuning: adjust all parameters for the new task. Parameter-efficient fine-tuning: freeze the model and train a small set of added parameters.
 5. When the task can be described by instructions and a few examples, data or computing for training is unavailable, or flexibility to change the task quickly matters more than peak accuracy.
 6. A network needs many examples to learn basic visual patterns from nothing; 1,500 images are too few, so it learns poorly and overfits.
-7. An ImageNet-pre-trained network was fine-tuned on about 129,000 clinical images and matched 21 dermatologists on two key distinctions. Pre-training supplied general visual knowledge that the medical data alone could not. Caveat: under-representation of darker skin, and photo-based rather than full clinical comparison.
+7. An ImageNet-pre-trained network was fine-tuned on about 129,000 clinical images and matched dermatologists on two key distinctions. Pre-training supplied general visual knowledge that the medical data alone could not. Caveat: performance on the reported test sets does not establish performance in all clinical settings.
 8. A large model pre-trained on broad data and adapted to many tasks. Examples: fine-tuned as a customer-service assistant; used with a small add-on to summarise medical notes.
 9. A difference between training data and new-task data. Small shifts allow most knowledge to transfer; large shifts leave less to reuse and require more adaptation.
 10. Pre-training leading to worse results than starting from scratch, e.g. a sentiment model from product reviews treating "unpredictable" as negative in film reviews, where it is praise.
