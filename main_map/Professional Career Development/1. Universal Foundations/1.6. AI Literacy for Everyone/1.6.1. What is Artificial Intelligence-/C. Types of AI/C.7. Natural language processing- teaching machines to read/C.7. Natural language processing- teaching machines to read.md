@@ -60,32 +60,7 @@ A bank receives forty thousand customer emails a day; software reads each one, r
 
 **Figure 2.** The levels of linguistic analysis, from sound to conversation.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    P["Phonology<br/>sounds"]
-    M["Morphology<br/>word parts"]
-    S["Syntax<br/>sentence structure"]
-    SE["Semantics<br/>literal meaning"]
-    PR["Pragmatics<br/>meaning in context"]
-    D["Discourse<br/>connected text<br/>and conversation"]
-    WK["World knowledge<br/>needed at the<br/>higher levels"]
-
-    P ==> M ==> S ==> SE ==> PR ==> D
-    WK -.-> SE
-    WK -.-> PR
-    WK -.-> D
-
-    class P,M detail
-    class S,SE key
-    class PR,D core
-    class WK accent
-```
+![Figure 2. The levels of linguistic analysis, from sound to conversation.](fig-C7-linguistic-levels.svg)
 
 ---
 
@@ -157,35 +132,7 @@ Message: *"Hi, I was charged twice for order 4471 on 3 March — please refund!"
 
 **Figure 3.** A support message passing through an NLP pipeline.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    IN["Raw message<br/>charged twice for order 4471"]
-    T["Tokenise and normalise"]
-    E["Extract entities<br/>order 4471, 3 March"]
-    C["Classify intent<br/>duplicate charge"]
-    SN["Score sentiment<br/>and urgency"]
-    R["Route to billing team"]
-    DR["Draft reply<br/>for agent approval"]
-
-    IN ==> T ==> E ==> C
-    T --> SN
-    C ==> R
-    SN --> R
-    R ==> DR
-
-    class IN detail
-    class T,E key
-    class C core
-    class SN accent
-    class R,DR good
-```
+![Figure 3. A support message passing through an NLP pipeline.](fig-C7-support-pipeline.svg)
 
 ### Representing words
 
@@ -242,28 +189,7 @@ flowchart TD
 
 **Figure 5.** Four eras of natural language processing.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    R["RULES<br/>1950s to 1980s<br/>grammars, dictionaries,<br/>ELIZA, SHRDLU"]
-    S["STATISTICS<br/>late 1980s to 2000s<br/>probabilities from corpora"]
-    N["NEURAL<br/>2013 to 2019<br/>embeddings, seq2seq, BERT"]
-    L["LARGE LANGUAGE MODELS<br/>2020 onwards<br/>one model, many tasks"]
-
-    R == "variety of real<br/>language defeats rules" ==> S
-    S == "learned representations<br/>beat counted ones" ==> N
-    N == "scale and<br/>pretraining" ==> L
-
-    class R detail
-    class S key
-    class N core
-    class L good
-```
+![Figure 5. Four eras of natural language processing.](fig-C7-nlp-eras.svg)
 
 | | Rule-based NLP | Statistical NLP | Neural NLP | Large language models |
 |---|---|---|---|---|
