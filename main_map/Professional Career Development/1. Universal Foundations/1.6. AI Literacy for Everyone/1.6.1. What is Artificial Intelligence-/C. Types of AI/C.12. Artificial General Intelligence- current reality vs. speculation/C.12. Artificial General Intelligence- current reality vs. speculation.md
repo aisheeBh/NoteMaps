@@ -113,41 +113,7 @@ In 2025 AI systems reached gold-medal standard at the International Mathematical
 
 **Figure 4.** Evaluating a claim that a system is, or is close to, AGI.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    C["Claim: AGI is here<br/>or imminent"]
-    D{"Definition<br/>stated?"}
-    E{"Independent,<br/>reproduced evidence?"}
-    B{"Broad, novel tasks<br/>and reliable?"}
-    L{"Learns new skills<br/>after deployment?"}
-    V["Vague claim:<br/>ask what is meant"]
-    S["Speculation or<br/>marketing: consider only"]
-    P["Partial evidence:<br/>narrow or unreliable"]
-    G["Strong evidence:<br/>take seriously and verify"]
-
-    C ==> D
-    D -- "no" --> V
-    D -- "yes" --> E
-    E -- "no" --> S
-    E -- "yes" --> B
-    B -- "no" --> P
-    B -- "yes" --> L
-    L -- "no" --> P
-    L -- "yes" --> G
-
-    class C core
-    class D,E,B,L key
-    class V,S caution
-    class P accent
-    class G good
-```
+![Figure 4. Evaluating a claim that a system is, or is close to, AGI.](fig-C12-claim-evaluation.svg)
 
 ---
 
@@ -170,37 +136,7 @@ flowchart TD
 
 **Figure 5.** Capabilities widely regarded as missing or immature in current systems.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    NOW["Current frontier systems<br/>broad but jagged"]
-    M1["Efficient learning<br/>of new skills"]
-    M2["Continual learning and<br/>long-term memory"]
-    M3["Consistent reliability<br/>on every attempt"]
-    M4["Physical-world<br/>understanding and action"]
-    M5["Long-horizon planning<br/>over days and weeks"]
-    AGI["General intelligence<br/>as usually defined"]
-
-    NOW --> M1
-    NOW --> M2
-    NOW --> M3
-    NOW --> M4
-    NOW --> M5
-    M1 -.-> AGI
-    M2 -.-> AGI
-    M3 -.-> AGI
-    M4 -.-> AGI
-    M5 -.-> AGI
-
-    class NOW core
-    class M1,M2,M3,M4,M5 caution
-    class AGI good
-```
+![Figure 5. Capabilities widely regarded as missing or immature in current systems.](fig-C12-remaining-gaps.svg)
 
 > **Watch out:** both sides sometimes treat their position as settled. Neither the success of scaling so far nor the persistence of current weaknesses **proves** what will happen next. Informed experts genuinely disagree.
 
@@ -273,41 +209,7 @@ flowchart TD
 
 **Figure 6.** Signals that would distinguish genuine progress towards general intelligence from narrower advances.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    W["Watch for evidence"]
-    S1["Novel-task benchmarks<br/>resist memorisation"]
-    S2["Reliability on<br/>long tasks"]
-    S3["Continual learning<br/>after deployment"]
-    S4["Verified autonomous<br/>research"]
-    S5["Broad economic<br/>effects in data"]
-    S6["Robust physical<br/>everyday tasks"]
-    U["Update beliefs<br/>in proportion"]
-
-    W --> S1
-    W --> S2
-    W --> S3
-    W --> S4
-    W --> S5
-    W --> S6
-    S1 ==> U
-    S2 ==> U
-    S3 ==> U
-    S4 ==> U
-    S5 ==> U
-    S6 ==> U
-
-    class W core
-    class S1,S2,S3 key
-    class S4,S5,S6 detail
-    class U good
-```
+![Figure 6. Signals that would distinguish genuine progress towards general intelligence from narrower advances.](fig-C12-signals.svg)
 
 ### A professional stance
 
