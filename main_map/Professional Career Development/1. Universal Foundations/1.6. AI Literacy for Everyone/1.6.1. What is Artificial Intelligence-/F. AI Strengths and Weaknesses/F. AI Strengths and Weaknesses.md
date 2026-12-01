@@ -75,41 +75,7 @@ A language model drafts a competent legal memo in under a minute, then states th
 
 **Figure 3.** From statistical learning to a capability profile.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    L["Learning statistical patterns<br/>from large data at scale"]
-    S1["Finds subtle, numerous<br/>regularities"]
-    S2["Applies them instantly,<br/>consistently, cheaply"]
-    S3["Handles fluent,<br/>flexible language"]
-    W1["Knows only what the<br/>data contain"]
-    W2["Association without<br/>understanding"]
-    W3["Fixed after training;<br/>optimises a stand-in measure"]
-    P["Capability profile:<br/>strong where data are rich,<br/>well-defined and checkable;<br/>weak elsewhere"]
-
-    L ==> S1
-    L ==> S2
-    L ==> S3
-    L ==> W1
-    L ==> W2
-    L ==> W3
-    S1 --> P
-    S2 --> P
-    S3 --> P
-    W1 --> P
-    W2 --> P
-    W3 --> P
-
-    class L core
-    class S1,S2,S3 good
-    class W1,W2,W3 caution
-    class P key
-```
+![Figure 3. From statistical learning to a capability profile](fig-F-profile-build.svg)
 
 ---
 
@@ -165,37 +131,7 @@ flowchart TD
 
 **Figure 4.** The weaknesses grouped by what they threaten, with the response each calls for.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    W["AI weaknesses"]
-    R["Reliability<br/>will it work when it matters?"]
-    T["Trust and accountability<br/>can it be justified?"]
-    C["Cost<br/>what does it consume?"]
-    R1["Brittleness, missing common sense,<br/>hallucination, adversarial fragility"]
-    T1["Bias, opacity,<br/>privacy exposure"]
-    C1["Energy, water,<br/>hardware, capital"]
-    A1["Response: test the tail, constrain<br/>the domain, check the output"]
-    A2["Response: disaggregated testing,<br/>documentation, access control"]
-    A3["Response: right-size the model,<br/>measure, disclose"]
-
-    W ==> R
-    W ==> T
-    W ==> C
-    R --> R1 -.-> A1
-    T --> T1 -.-> A2
-    C --> C1 -.-> A3
-
-    class W core
-    class R,T,C key
-    class R1,T1,C1 detail
-    class A1,A2,A3 accent
-```
+![Figure 4. The weaknesses grouped by what they threaten, with the response each calls for](fig-F-weakness-groups.svg)
 
 ### How the weaknesses interact
 
@@ -247,29 +183,7 @@ flowchart TD
 
 **Figure 5.** A cycle for building and maintaining a capability profile.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    D["Define the task<br/>and the conditions of use"]
-    B["Build a test set from real,<br/>including rare and hard, cases"]
-    S["Score by slice,<br/>not only overall"]
-    T["Trial in the real workflow,<br/>silently, then supervised"]
-    M["Measure outcomes against<br/>the alternative"]
-    P["Profile: where to trust,<br/>verify or withhold"]
-    W["Monitor in use and<br/>revisit when things change"]
-
-    D ==> B ==> S ==> T ==> M ==> P ==> W
-    W -.-> D
-
-    class D,B,S,T,M key
-    class P good
-    class W accent
-```
+![Figure 5. A cycle for building and maintaining a capability profile](fig-F-profiling-cycle.svg)
 
 ---
 
@@ -336,34 +250,7 @@ flowchart TD
 
 **Figure 6.** Posture follows from the profile: automate, assist or advise only.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    T["Candidate task and<br/>its capability profile"]
-    Q1{"Well defined, data-rich,<br/>checkable, low stakes?"}
-    Q2{"Needs human judgement or<br/>presence, but AI can<br/>prepare or draft?"}
-    A["AUTOMATE<br/>with sampling checks<br/>and a fallback"]
-    B["ASSIST<br/>AI drafts, a person<br/>reviews and decides"]
-    C["ADVISE ONLY<br/>or do not use:<br/>a person decides"]
-
-    T ==> Q1
-    Q1 -- "yes" --> A
-    Q1 -- "no" --> Q2
-    Q2 -- "yes" --> B
-    Q2 -- "no" --> C
-
-    class T core
-    class Q1,Q2 key
-    class A good
-    class B accent
-    class C caution
-```
+![Figure 6. Posture follows from the profile: automate, assist or advise only](fig-F-posture-decision.svg)
 
 ---
 

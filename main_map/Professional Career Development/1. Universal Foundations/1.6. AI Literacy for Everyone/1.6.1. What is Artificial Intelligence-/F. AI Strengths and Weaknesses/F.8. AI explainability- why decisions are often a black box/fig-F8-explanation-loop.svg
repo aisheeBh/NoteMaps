@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Using explanations to test and correct a model</title>
+  <desc>A model produces a prediction, and an explanation shows its main factors. If the factors make sense for the task, the explanation is tested for faithfulness by removing a factor and watching the score; the model is then used with confidence and monitored. If the factors do not make sense, a shortcut or proxy is suspected, the model is retrained or the feature removed, and the loop returns to the prediction.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="38" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Using explanations to test and correct a model</text>
+
+  <!-- top row -->
+  <rect x="40" y="100" width="160" height="80" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <g text-anchor="middle" font-size="14" fill="#FFFFFF">
+    <text x="120" y="134">Model produces</text>
+    <text x="120" y="153">a prediction</text>
+  </g>
+
+  <rect x="250" y="100" width="180" height="80" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <g text-anchor="middle" font-size="14" fill="#111111">
+    <text x="340" y="134">Explanation shows the</text>
+    <text x="340" y="153">main factors</text>
+  </g>
+
+  <polygon points="570,80 660,140 570,200 480,140" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <g text-anchor="middle" font-size="14" fill="#111111">
+    <text x="570" y="134">Do the factors make</text>
+    <text x="570" y="152">sense for the task?</text>
+  </g>
+
+  <rect x="710" y="100" width="210" height="80" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <g text-anchor="middle" font-size="14" fill="#111111">
+    <text x="815" y="126">Test faithfulness:</text>
+    <text x="815" y="144">remove the factor and</text>
+    <text x="815" y="162">watch the score</text>
+  </g>
+
+  <!-- bottom row -->
+  <rect x="710" y="250" width="210" height="70" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <g text-anchor="middle" font-size="14" fill="#111111">
+    <text x="815" y="280">Use with confidence</text>
+    <text x="815" y="298">and keep monitoring</text>
+  </g>
+
+  <rect x="480" y="250" width="180" height="70" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <g text-anchor="middle" font-size="14" fill="#111111">
+    <text x="570" y="280">Suspect a shortcut</text>
+    <text x="570" y="298">or a proxy</text>
+  </g>
+
+  <rect x="250" y="250" width="180" height="70" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <g text-anchor="middle" font-size="14" fill="#111111">
+    <text x="340" y="280">Retrain or remove the</text>
+    <text x="340" y="298">feature, then retest</text>
+  </g>
+
+  <!-- connectors -->
+  <g stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)">
+    <line x1="202" y1="140" x2="248" y2="140"/>
+    <line x1="432" y1="140" x2="478" y2="140"/>
+    <line x1="662" y1="140" x2="708" y2="140"/>
+    <line x1="815" y1="182" x2="815" y2="248"/>
+    <line x1="570" y1="202" x2="570" y2="248"/>
+    <line x1="480" y1="285" x2="432" y2="285"/>
+  </g>
+  <path d="M250 285 L120 285 L120 182" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+
+  <g font-size="14" font-weight="bold" fill="#111111">
+    <text x="684" y="124" text-anchor="middle">yes</text>
+    <text x="584" y="230">no</text>
+  </g>
+
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#111111">Schematic of a review workflow.</text>
+</svg>

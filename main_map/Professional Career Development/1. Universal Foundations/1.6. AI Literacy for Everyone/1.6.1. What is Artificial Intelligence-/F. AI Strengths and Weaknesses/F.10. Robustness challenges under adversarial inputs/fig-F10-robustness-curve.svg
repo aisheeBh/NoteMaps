@@ -7,7 +7,7 @@
       <path d="M0 0L10 5L0 10z" fill="#222222"/>
     </marker>
   </defs>
-  <text x="480" y="38" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Robustness costs some clean accuracy but holds up under attack</text>
+  <text x="480" y="38" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Robustness costs some clean accuracy but holds up better under attack</text>
   <line x1="100" y1="440" x2="900" y2="440" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
   <line x1="100" y1="440" x2="100" y2="70" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
   <text x="500" y="486" text-anchor="middle" font-size="16" fill="#111111">Size of the attacker's change to each input (from none to larger)</text>
@@ -27,5 +27,5 @@
   <text x="482" y="188" font-size="14" fill="#111111">lower at the start, declines slowly;</text>
   <text x="482" y="204" font-size="14" fill="#111111">still falls as attacks strengthen</text>
   <line x1="560" y1="212" x2="520" y2="245" stroke="#1F3B5C" stroke-width="1"/>
-  <text x="480" y="520" text-anchor="middle" font-size="13" fill="#333333">Schematic of the typical pattern; not plotted from a single dataset.</text>
+  <text x="480" y="520" text-anchor="middle" font-size="14" fill="#333333">Schematic of the typical pattern; not plotted from a single dataset.</text>
 </svg>

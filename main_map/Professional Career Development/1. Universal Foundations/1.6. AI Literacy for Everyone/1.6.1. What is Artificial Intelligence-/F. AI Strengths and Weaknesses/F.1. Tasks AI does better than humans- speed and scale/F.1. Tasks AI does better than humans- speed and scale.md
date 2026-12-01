@@ -60,10 +60,9 @@ A card payment is checked for fraud in the fraction of a second between tapping 
 
 ### Physical speed
 
-- **Electronic switching** — modern processor transistors switch billions of times per second.
-- **Neural signalling** — a biological neuron fires at most a few hundred times per second; nerve signals travel at up to roughly 100 metres per second.
-- **Reading and writing** — silent reading of non-fiction runs at roughly 200–300 words per minute for most adults (a 2019 review of reading studies put the average near 240); a model can read and summarise a long report in seconds.
-- **Consequence:** for any task that can be reduced to calculation over symbols, the machine's raw clock speed gives it an advantage of many orders of magnitude.
+- **Electronic switching** — processor clocks run at billions of cycles per second.
+- **Neural signalling** — biological neurons fire far more slowly than electronic circuits switch, and rely on vast parallel connections instead.
+- **Consequence:** for any task that can be reduced to calculation over symbols, the machine's raw clock speed gives it a large advantage in time per step.
 
 > **Watch out:** raw speed does not make a machine "smarter" per step. The human brain performs vast amounts of parallel processing very efficiently; its advantage lies in flexible understanding, not in serial speed.
 
@@ -87,37 +86,7 @@ A card payment is checked for fraud in the fraction of a second between tapping 
 
 **Figure 1.** Why machines win on speed and scale for well-defined tasks.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    H["Fast electronic switching"]
-    P["Parallel hardware and<br/>cheap copies of a model"]
-    E["No fatigue or<br/>attention lapses"]
-    C["Fixed rules give the same<br/>answer to the same input"]
-    M["Near-zero cost<br/>per extra case"]
-    W["Well-defined, repeated task<br/>similar to past data"]
-    A["Speed-and-scale advantage"]
-    R["Risk: errors repeated<br/>at the same scale"]
-
-    H --> A
-    P --> A
-    E --> A
-    C --> A
-    M --> A
-    W == "condition" ==> A
-    A -.-> R
-
-    class A core
-    class H,P,E,C,M key
-    class W good
-    class R caution
-```
+![Figure 1. Why machines win on speed and scale for well-defined tasks.](fig-F1-advantage-map.svg)
 
 ### Consistency: the hidden cost of human noise
 
@@ -128,7 +97,7 @@ flowchart TD
 **Study card — the insurance noise audit (reported by Daniel Kahneman and colleagues, 2016; expanded in *Noise*, 2021)**
 
 - **Design:** an insurance company gave the same realistic case files to many of its own underwriters and asked each to set a premium independently.
-- **Prediction:** executives expected that two randomly chosen underwriters would differ by about 10%.
+- **Prediction:** executives expected that two randomly chosen underwriters would differ by roughly 10%.
 - **Result:** the median difference between two underwriters' premiums was around **55%** — more than five times what the executives expected.
 - **Conclusion:** organisations routinely underestimate how inconsistent their own professionals are. Much of the case for automated scoring rests not on machines being cleverer but on their being **less noisy**.
 
@@ -168,7 +137,7 @@ flowchart TD
 
 - **Fraud detection** — every card payment scored in real time; only a small fraction is held for review.
 - **Spam and malware filtering** — every message or file checked before delivery.
-- **Content moderation** — automated classifiers flag the great majority of policy-breaking material that large platforms remove, with people reviewing borderline and appealed cases.
+- **Content moderation** — automated classifiers detect a large share of the policy-breaking material that large platforms remove, with people reviewing borderline and appealed cases.
 - **Clinical and administrative triage** — sorting incoming referrals, claims or tickets by urgency.
 
 > **Definition — Triage:** sorting a large flow of cases by priority so that scarce expert attention goes where it matters most.
@@ -181,63 +150,31 @@ flowchart TD
 **Study card — Stokes and colleagues (2020), deep learning for antibiotic discovery (MIT and partners, *Cell*)**
 
 - **Design:**
-  - a neural network was trained on roughly 2,300 molecules labelled by whether they inhibited the growth of *E. coli*;
-  - it then scored about 6,000 molecules in a drug-repurposing collection;
-  - finally it scored **more than 100 million** molecules in a large virtual chemical library within days.
+  - a neural network was trained on a small set of molecules labelled by whether they inhibited the growth of *E. coli*;
+  - it then scored a drug-repurposing library, and afterwards **more than 100 million** molecules in a large virtual chemical library, within days.
 - **Results:**
   - it identified a molecule, later named **halicin**, that was structurally unlike existing antibiotics and killed many drug-resistant bacteria in laboratory tests and in mice;
-  - from the 100-million-molecule screen, a small set of top candidates was tested and several showed antibacterial activity.
+  - top-ranked candidates from the large screen were then tested in the laboratory.
 - **Conclusion:** the model did not "understand" biology. Its advantage was the ability to **rank an enormous space cheaply**, so that expensive laboratory work could focus on a handful of promising molecules.
 
-> **Watch out:** a striking discovery in the laboratory is not a medicine. Halicin had not become an approved drug years later; the bottlenecks of toxicity testing and clinical trials remain human-paced.
+> **Watch out:** a striking discovery in the laboratory is not a medicine. Turning a promising molecule into an approved drug requires toxicity testing and clinical trials, which remain human-paced and slow.
 
 **Study card — GNoME, graph networks for materials exploration (Google DeepMind, *Nature*, 2023)**
 
 - **Design:** a model predicted the stability of candidate inorganic crystal structures, generating and filtering candidates in repeated rounds.
-- **Claim:** about **2.2 million** new crystal structures, of which roughly **380,000** were predicted to be the most stable; several hundred matched materials independently made by other laboratories.
-- **Response:** materials chemists questioned how many of the predictions were genuinely new, useful or synthesisable; a companion claim of robot-synthesised novel compounds was also disputed.
+- **Claim:** about **2.2 million** new crystal structures, of which roughly **380,000** were predicted to be the most stable; **736** of the new structures have since been made independently by other laboratories.
+- **Response:** experimental chemists, in a critique published in *Chemistry of Materials*, questioned how many of the predictions were genuinely new, useful or synthesisable; the "stable" label is a computational prediction, not a laboratory result.
 - **Conclusion:** the speed of generating candidates is beyond dispute; how many are **valuable** is a separate, slower question.
 
 > **Watch out:** the scale of the GNoME claim is **contested**. "Millions of predictions" measures the machine's throughput, not the number of discoveries.
 
 **Figure 3.** Machine screening narrows a vast space so that slow human work can focus.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    S1["Over 100 million candidate molecules"]
-    S2["Model scores every candidate<br/>in days"]
-    S3["Top-ranked shortlist<br/>of a few dozen"]
-    S4["Laboratory testing<br/>weeks to months"]
-    S5["One or two promising leads"]
-    S6["Safety testing and<br/>clinical trials, years"]
-
-    S1 ==> S2 ==> S3 ==> S4 ==> S5 ==> S6
-
-    subgraph FAST["Machine-paced"]
-        S2
-    end
-    subgraph SLOW["Human- and biology-paced"]
-        S4
-        S6
-    end
-
-    class S1 muted
-    class S2 core
-    class S3 key
-    class S4,S6 detail
-    class S5 good
-```
+![Figure 3. Machine screening narrows a vast space so that slow human work can focus.](fig-F1-screening-funnel.svg)
 
 ### Real-time decisions
 
-- **Online advertising** — an auction decides which advert to show in roughly a tenth of a second.
+- **Online advertising** — an auction decides which advert to show in a fraction of a second.
 - **Recommendation** — feeds and product lists ranked for each user at the moment of loading.
 - **Network and grid control** — routing traffic or balancing load faster than an operator could react.
 - **Algorithmic trading** — orders placed and cancelled in microseconds.
@@ -267,10 +204,10 @@ flowchart TD
 - **Action:**
   1. the bank built an internal system, named COIN (Contract Intelligence), to read the agreements and extract key data points and clauses;
   2. the system ran on the bank's own computing infrastructure;
-  3. staff were redeployed towards higher-value work, according to the bank.
-- **Result (as reported):** the review work was said to be completed **in seconds**, with fewer errors attributed to the repetitive nature of manual review.
+  3. the bank reported that loan-servicing mistakes, most of them human misreadings of contracts, were reduced.
+- **Result (as reported):** the review work was said to be completed **in seconds**, with fewer errors.
 - **Caveats:**
-  - the figures come from the company and press reports, not independent evaluation;
+  - the 360,000-hour figure is a bank-supplied estimate, and the bank has not published details of the system, so the figures are not independently verified;
   - the task was narrow, highly standardised and repeated thousands of times — ideal ground for speed and scale.
 - **Lesson:** the strongest business cases combine **high volume, standard formats and a well-defined output**. Novel, bespoke or contested contracts still needed lawyers.
 
@@ -392,41 +329,7 @@ flowchart TD
 
 **Figure 5.** A common design for routing high-volume cases between machine and people.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    IN["All incoming cases"]
-    AI["AI system scores<br/>every case"]
-    Q{"Confident and<br/>low stakes?"}
-    AUTO["Handled automatically"]
-    HUM["Expert review"]
-    AUD["Random sample<br/>audited by people"]
-    FIX["Errors found:<br/>correct, retrain, adjust rules"]
-    OUT["Outcome with<br/>route to appeal"]
-
-    IN ==> AI ==> Q
-    Q -- "yes" --> AUTO
-    Q -- "no" --> HUM
-    AUTO --> OUT
-    HUM --> OUT
-    AUTO -.-> AUD
-    AUD -.-> FIX
-    FIX -.-> AI
-
-    class AI core
-    class Q key
-    class AUTO,HUM detail
-    class AUD accent
-    class FIX caution
-    class OUT good
-```
+![Figure 5. A common design for routing high-volume cases between machine and people.](fig-F1-routing.svg)
 
 ### Choosing tasks for automation
 
@@ -544,11 +447,11 @@ flowchart TD
 1. Latency: time for one case (a payment scored in 20 milliseconds). Throughput: cases per period (10,000 invoices an hour). Marginal cost: cost of one more case once the system exists (a fraction of a penny per translation).
 2. Fast electronic switching; parallel hardware and cheap copying of trained models; no fatigue or attention lapses; consistency of fixed rules; near-zero marginal cost.
 3. Training is costly and done once; inference is cheap and repeated millions of times, so the fixed cost is spread across huge volumes and cost per case becomes very low.
-4. Underwriters given identical cases set premiums differing by a median of around 55%, against an expected 10%. Human judgement contains large hidden noise; a consistent system can remove it, which is often the main benefit of automation.
+4. Underwriters given identical cases set premiums differing by a median of around 55%, against an expected roughly 10%. Human judgement contains large hidden noise; a consistent system can remove it, which is often the main benefit of automation.
 5. Noise is scattered inconsistency between decisions that should match; bias is a systematic error in one direction. People at volume tend to be noisy; a fixed system tends to repeat the same systematic error identically across every similar case.
 6. 300,000 ÷ (2.05 − 0.05) = 150,000 cases.
 7. That a trained model could rank over 100 million molecules in days and point laboratory work at promising candidates such as halicin. It did not show understanding of biology, nor produce an approved medicine; later stages remain slow.
-8. Chemists questioned how many of the 2.2 million predicted structures were genuinely new, useful or synthesisable, and a related claim about automated synthesis was disputed. The throughput is real; the number of valuable discoveries is uncertain.
+8. Chemists have questioned how many of the 2.2 million predicted structures are genuinely new, useful or synthesisable, and the stability label is computational. The throughput is real; the number of valuable discoveries is uncertain.
 9. 5,000 errors. Ask what kind of errors, whether they cluster on particular groups, how quickly they are detected, whether they can be reversed and what each costs.
 10. 1 ÷ (0.7 + 0.3 ÷ 20) = 1 ÷ 0.715 ≈ 1.4 times.
 11. When a system generates more items for review than people can genuinely examine, review becomes rubber-stamping. Responses: route only uncertain or high-stakes cases to people; audit a random sample of the rest; give reviewers time and authority to overrule.

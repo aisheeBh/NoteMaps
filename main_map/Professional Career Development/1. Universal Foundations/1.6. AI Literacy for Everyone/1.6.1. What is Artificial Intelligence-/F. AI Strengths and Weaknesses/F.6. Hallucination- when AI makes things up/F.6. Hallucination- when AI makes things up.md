@@ -48,33 +48,7 @@ Ask a chatbot for the birthday of a moderately well-known academic and it may gi
 
 **Figure 1.** Two kinds of hallucination: against the world and against the source.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    H["Hallucination:<br/>fluent but unsupported output"]
-    F["Factuality failure<br/>conflicts with the world"]
-    T["Faithfulness failure<br/>conflicts with the source<br/>or the instructions"]
-    F1["Invented facts and figures"]
-    F2["Invented references<br/>and quotations"]
-    T1["Summary adds or reverses<br/>a claim"]
-    T2["Ignores a stated constraint"]
-
-    H ==> F
-    H ==> T
-    F --> F1
-    F --> F2
-    T --> T1
-    T --> T2
-
-    class H core
-    class F,T key
-    class F1,F2,T1,T2 caution
-```
+![Figure 1. Two kinds of hallucination: against the world and against the source.](fig-F6-two-kinds.svg)
 
 ---
 
@@ -139,40 +113,12 @@ flowchart TD
 
 **Figure 3.** From a question the model cannot answer to a confident invention.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    Q["Question about a<br/>rare or unknown fact"]
-    K["Little or no trace<br/>in the model's weights"]
-    P["Training and scoring reward<br/>an answer over an abstention"]
-    G["Model generates the most<br/>plausible-looking answer"]
-    F["Fluent, specific,<br/>confident text"]
-    C["Later words stay consistent<br/>with the invented detail"]
-    U["User cannot tell it<br/>from a true answer"]
-
-    Q ==> K
-    K ==> G
-    P -. "pushes towards" .-> G
-    G ==> F ==> C ==> U
-
-    class Q detail
-    class K key
-    class P accent
-    class G core
-    class F,C key
-    class U caution
-```
+![Figure 3. From a question the model cannot answer to a confident invention.](fig-F6-fluent-invention.svg)
 
 ### Confidence is not knowledge
 
 - **Fluent text sounds sure** — the model rarely writes the hesitations people use when unsure.
-- **Stated confidence and actual accuracy only partly match** — studies of large models found that they can, to a degree, estimate whether their own answers are right, but the match is imperfect and weaker for unusual questions.
+- **Stated confidence and actual accuracy only partly match** — Kadavath and colleagues (Anthropic, 2022) found that large models can, to a degree, estimate whether their own answers are right, but the match is imperfect and weaker for unusual questions.
 - **Asking "are you sure?"** often produces either a retreat from a correct answer or a doubling-down on a wrong one.
 
 > **Definition — Calibration:** the match between how confident a system sounds and how often it is actually right.
@@ -189,7 +135,7 @@ flowchart TD
 
 - **Scope:** a review of research on unsupported output across tasks — summarisation, dialogue, question answering, translation, image captioning.
 - **Findings:**
-  - hallucination appears in **every** generation task studied;
+  - hallucination was found across the generation tasks the review covered;
   - summarisation and dialogue systems often add unsupported content;
   - causes include noisy data, the way models are trained and the way output is generated;
   - measuring hallucination is itself hard, because it needs reliable comparison against a trusted source.
@@ -262,11 +208,10 @@ flowchart TD
   3. it made errors in simple facts and produced biased or offensive content when prompted;
   4. its output looked like peer-reviewed prose, making errors difficult to detect.
 - **Reaction:** researchers and journalists criticised the release publicly; the demonstration was taken down after about **three days**.
-- **Meta's response:** the company said the model remained available to researchers, and that the demonstration had been intended to gather feedback.
+- **Meta's response:** the demonstration was withdrawn; Meta's Joelle Pineau later said it had been pulled so that people would not be misled by it.
 - **Why it matters:**
   - the system had been framed as a tool for **scientific knowledge**, a domain where precision matters and citations signal reliability;
-  - **scientific style** — equations, structure, references — made fabrication more persuasive;
-  - the episode helped establish the expectation that general-purpose generative tools should carry warnings and safeguards against fabricated facts.
+  - **scientific style** — equations, structure, references — made fabrication more persuasive.
 - **Lesson:** fluency in a specialist style raises trust without raising reliability. A system that sounds like an expert is more dangerous, not less, when it does not know.
 
 > **Watch out:** Meta's stated aims, and the extent to which the criticism was fair, were disputed at the time. The undisputed core is that the demonstration produced fluent, fabricated scientific content and was withdrawn within days.
@@ -292,7 +237,7 @@ flowchart TD
 - **Tool use** — calling a calculator, database or search engine instead of generating the answer from memory.
 - **Constrained answers** — allowing only answers drawn from supplied material, with "not found" as a valid response.
 
-> **Watch out:** grounding **reduces** hallucination but does not remove it. A grounded system can retrieve the wrong passage, misread the right one, or add detail not in the source. Studies of commercial legal and research tools built on retrieval have still found substantial rates of incorrect or unsupported output.
+> **Watch out:** grounding **reduces** hallucination but does not remove it. A grounded system can retrieve the wrong passage, misread the right one, or add detail not in the source. A Stanford study of legal research tools built on retrieval (2024) found that the tools tested hallucinated in 17 per cent or more of queries; the vendors disputed the findings.
 
 ### At the user level
 
@@ -305,35 +250,7 @@ flowchart TD
 
 **Figure 5.** Three layers of defence: the model, the system around it and the user.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    R["Residual risk:<br/>some hallucination always remains"]
-
-    subgraph L1["Layer 1: the model"]
-        A1["Cleaner data"]
-        A2["Training that rewards<br/>honest uncertainty"]
-    end
-    subgraph L2["Layer 2: the system"]
-        B1["Retrieval from trusted sources"]
-        B2["Citations and tool use"]
-    end
-    subgraph L3["Layer 3: the user"]
-        C1["Supply the facts"]
-        C2["Check what matters"]
-    end
-
-    L1 ==> L2 ==> L3 ==> R
-
-    class A1,A2,B1,B2,C1,C2 key
-    class R caution
-```
+![Figure 5. Three layers of defence: the model, the system around it and the user.](fig-F6-three-layers.svg)
 
 ### Comparing approaches
 

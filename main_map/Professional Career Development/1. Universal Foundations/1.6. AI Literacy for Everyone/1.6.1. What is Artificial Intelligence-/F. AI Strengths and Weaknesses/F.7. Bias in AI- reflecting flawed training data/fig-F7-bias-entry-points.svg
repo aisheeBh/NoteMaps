@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Where bias can enter a machine-learning system</title>
+  <desc>A row of six stages from the world and its data through labelling, model design, training and testing, to deployment. A dashed loop returns deployment outputs to data collection. Below each stage a dashed red box names the kind of bias that can enter there: sampling, historical and label, proxy, evaluation and aggregation, and deployment and feedback-loop bias.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="34" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Where bias can enter a machine-learning system</text>
+
+  <!-- feedback loop: deployment outputs return to data collection -->
+  <path d="M865 90 L865 72 L249 72 L249 88" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+  <text x="557" y="62" text-anchor="middle" font-size="14" fill="#111111">Outputs and decisions feed back as new data</text>
+
+  <!-- stage 1: the world (detail) -->
+  <rect x="31" y="90" width="128" height="96" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <g text-anchor="middle" fill="#111111">
+    <text x="95" y="116" font-size="15" font-weight="bold">The world</text>
+    <text x="95" y="134" font-size="14">with its history</text>
+    <text x="95" y="152" font-size="14">and imbalances</text>
+  </g>
+
+  <!-- stage 2: data collection -->
+  <rect x="185" y="90" width="128" height="96" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <g text-anchor="middle" fill="#111111">
+    <text x="249" y="116" font-size="15" font-weight="bold">Data</text>
+    <text x="249" y="134" font-size="15" font-weight="bold">collection</text>
+    <text x="249" y="152" font-size="14">who and what is</text>
+    <text x="249" y="170" font-size="14">recorded</text>
+  </g>
+
+  <!-- stage 3: labelling -->
+  <rect x="339" y="90" width="128" height="96" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <g text-anchor="middle" fill="#111111">
+    <text x="403" y="116" font-size="15" font-weight="bold">Labelling</text>
+    <text x="403" y="152" font-size="14">who decides the</text>
+    <text x="403" y="170" font-size="14">right answer</text>
+  </g>
+
+  <!-- stage 4: model design -->
+  <rect x="493" y="90" width="128" height="96" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <g text-anchor="middle" fill="#111111">
+    <text x="557" y="116" font-size="15" font-weight="bold">Model design</text>
+    <text x="557" y="134" font-size="14">target, features,</text>
+    <text x="557" y="152" font-size="14">and metric</text>
+  </g>
+
+  <!-- stage 5: training and testing -->
+  <rect x="647" y="90" width="128" height="96" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <g text-anchor="middle" fill="#111111">
+    <text x="711" y="116" font-size="15" font-weight="bold">Training and</text>
+    <text x="711" y="134" font-size="15" font-weight="bold">testing</text>
+    <text x="711" y="152" font-size="14">whose cases</text>
+    <text x="711" y="170" font-size="14">are checked</text>
+  </g>
+
+  <!-- stage 6: deployment -->
+  <rect x="801" y="90" width="128" height="96" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <g text-anchor="middle" fill="#111111">
+    <text x="865" y="116" font-size="15" font-weight="bold">Deployment</text>
+    <text x="865" y="134" font-size="14">who uses it,</text>
+    <text x="865" y="152" font-size="14">and where</text>
+  </g>
+
+  <!-- main path between stages -->
+  <g stroke="#222222" stroke-width="3" marker-end="url(#arrow)">
+    <line x1="160" y1="138" x2="183" y2="138"/>
+    <line x1="314" y1="138" x2="337" y2="138"/>
+    <line x1="468" y1="138" x2="491" y2="138"/>
+    <line x1="622" y1="138" x2="645" y2="138"/>
+    <line x1="776" y1="138" x2="799" y2="138"/>
+  </g>
+
+  <!-- bias sources, each dashed red and linked to its stage -->
+  <g stroke="#8B0000" stroke-width="1.5" stroke-dasharray="3 3" marker-end="url(#arrow)">
+    <line x1="249" y1="298" x2="249" y2="188"/>
+    <line x1="403" y1="298" x2="403" y2="188"/>
+    <line x1="557" y1="298" x2="557" y2="188"/>
+    <line x1="711" y1="298" x2="711" y2="188"/>
+    <line x1="865" y1="298" x2="865" y2="188"/>
+  </g>
+  <g fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3">
+    <rect x="185" y="300" width="128" height="74"/>
+    <rect x="339" y="300" width="128" height="74"/>
+    <rect x="493" y="300" width="128" height="74"/>
+    <rect x="647" y="300" width="128" height="74"/>
+    <rect x="801" y="300" width="128" height="74"/>
+  </g>
+  <g text-anchor="middle" fill="#111111" font-size="14">
+    <text x="249" y="324">Sampling and</text>
+    <text x="249" y="342">representation</text>
+    <text x="249" y="360">bias</text>
+    <text x="403" y="333">Historical and</text>
+    <text x="403" y="351">label bias</text>
+    <text x="557" y="333">Measurement and</text>
+    <text x="557" y="351">proxy bias</text>
+    <text x="711" y="333">Evaluation and</text>
+    <text x="711" y="351">aggregation bias</text>
+    <text x="865" y="324">Deployment and</text>
+    <text x="865" y="342">feedback-loop</text>
+    <text x="865" y="360">bias</text>
+  </g>
+
+  <text x="480" y="432" text-anchor="middle" font-size="16" fill="#111111">Bias added at one stage is inherited by every stage after it.</text>
+  <text x="480" y="512" text-anchor="middle" font-size="14" fill="#111111">Schematic of a typical supervised learning pipeline.</text>
+</svg>

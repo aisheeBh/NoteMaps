@@ -1,6 +1,6 @@
 # F.4. AI brittleness: failing on edge cases
 
-An image classifier that labels cows with near-perfect accuracy sees no cow in a photograph of one on a beach, because nearly every cow it learned from stood on grass. A language model solves a school word problem, then fails when one irrelevant sentence is added. Each system worked on the **common case** and failed suddenly on an **uncommon one**.
+An image classifier trained on cow photographs taken mostly on grass can fail to see a cow in a photograph of one on a beach, because nearly every cow it learned from stood on grass. A language model solves a school word problem, then fails when one irrelevant sentence is added. Each system worked on the **common case** and failed suddenly on an **uncommon one**.
 
 > **Definition — Brittleness:** the tendency of an AI system to perform well on inputs like those it was built on but to fail abruptly — often confidently and without warning — on inputs that differ, sometimes only slightly, from them.
 
@@ -8,7 +8,7 @@ An image classifier that labels cows with near-perfect accuracy sees no cow in a
 
 **Why it matters**
 
-- Brittleness is the main reason impressive demonstrations fail to become reliable products.
+- Brittleness is a common reason why impressive demonstrations fail to become reliable products.
 - Failures concentrate in the **rare, unusual, high-stakes** moments — exactly where reliability matters most.
 - Brittle systems fail **without signalling** that they are out of their depth, so people do not know when to step in.
 - Understanding brittleness tells a professional where to test, where to keep human judgement and how to design safe fallbacks.
@@ -93,34 +93,7 @@ An image classifier that labels cows with near-perfect accuracy sees no cow in a
 
 **Figure 3.** How a shortcut learned from typical data produces a confident error on an edge case.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    T["Training data: most cows<br/>photographed on grass"]
-    S["Model learns a shortcut:<br/>green background means cow"]
-    TEST["Test set drawn from<br/>the same kind of photos"]
-    HIGH["High test accuracy"]
-    EDGE["Edge case:<br/>a cow on a beach"]
-    FAIL["Confident wrong answer:<br/>no cow"]
-
-    T ==> S
-    S ==> TEST ==> HIGH
-    S ==> EDGE ==> FAIL
-    HIGH -. "hides the shortcut" .-> FAIL
-
-    class T detail
-    class S core
-    class TEST key
-    class HIGH good
-    class EDGE key
-    class FAIL caution
-```
+![Figure 3. How a shortcut learned from typical data produces a confident error on an edge case.](fig-F4-shortcut-chain.svg)
 
 ### The causes compared
 
@@ -173,7 +146,7 @@ flowchart TD
 - **Results:**
   - accuracy was far lower at new locations than at familiar ones;
   - models had learned features of the **backgrounds** — particular trees, rocks and lighting — as well as of the animals.
-- **Conclusion:** strong performance on test images from familiar locations overstated how the models would perform when moved. The paper's opening example — a cow on a beach that a model failed to recognise — became a standard illustration of brittleness.
+- **Conclusion:** strong performance on test images from familiar locations overstated how the models would perform when moved.
 
 ### Familiar objects, unusual views
 
@@ -181,13 +154,10 @@ flowchart TD
 
 - **Design:**
   - workers photographed household objects in their homes while being told to vary **rotation, background and viewpoint** in controlled ways;
-  - leading object-recognition models, trained on a standard large dataset, were tested on the new images.
-- **Results:** accuracy fell by roughly **40 to 45 percentage points** compared with the standard benchmark.
-- **Conclusion:** benchmark images are biased towards typical views — upright objects, clear backgrounds, centred framing. Real-world variation that people barely notice can halve a model's accuracy.
-
-- **Related findings:**
-  - adding ordinary corruptions such as fog, blur or digital noise to images causes large accuracy drops in many models;
-  - rendering a familiar object such as a school bus in an unusual 3-D pose led classifiers to label it as a punching bag or a snowplough.
+  - object detectors trained on a standard large dataset were tested on the new images.
+- **Results:** detector performance fell by **40 to 45 per cent** relative to their performance on other benchmarks.
+- **Conclusion:** benchmark images are biased towards typical views — upright objects, clear backgrounds, centred framing. Real-world variation that people barely notice can sharply reduce a model's performance.
+- **Related finding:** Hendrycks and Dietterich (ImageNet-C, 2019) showed that ordinary corruptions such as fog, blur and digital noise cause large accuracy drops in many models.
 
 ### Brittleness in language models
 
@@ -203,15 +173,15 @@ flowchart TD
 
 > **Watch out:** the interpretation is **debated**. Some researchers argue that newer reasoning-oriented models are much less affected, and that some drops reflect ambiguity in the added sentences. The finding that small, irrelevant changes can shift answers is well supported; how deep the limitation runs is contested.
 
-> **Example:** a model correctly answers "Oliver picks 44 kiwis on Friday and 58 on Saturday; on Sunday he picks twice Friday's number. How many kiwis does he have?" — but when told "five of Sunday's kiwis were a bit smaller than average", subtracts five, although size does not change the count.
+> **Example (illustrative, adapted from the study's own kind of variant):** a model correctly answers "Oliver picks 44 kiwis on Friday and 58 on Saturday; on Sunday he picks twice Friday's number. How many kiwis does he have?" — but when told "five of Sunday's kiwis were a bit smaller than average", subtracts five, although size does not change the count.
 
 ---
 
 ## Case Study: The Florida Autopilot Crash (May 2016)
 
-- **Situation:** a driver was using a driver-assistance system — which kept a car in its lane and controlled its speed — on a divided highway in Florida.
+- **Situation:** a driver was using a driver-assistance system — which kept a car in its lane and controlled its speed — on a highway in Florida.
 - **Event:**
-  1. a lorry towing a white trailer turned left across the car's path;
+  1. a lorry crossed the car's path without yielding the right of way;
   2. according to the manufacturer, neither the system nor the driver recognised the white side of the trailer against a brightly lit sky;
   3. the car did not brake and passed under the trailer; the driver was killed.
 - **Investigation (US National Transportation Safety Board, 2017):**
@@ -226,36 +196,9 @@ flowchart TD
 
 **Figure 5.** How an edge case and over-reliance combined in the 2016 crash.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
+![Figure 5. How an edge case and over-reliance combined in the 2016 crash.](fig-F4-crash-chain.svg)
 
-    A["System designed for<br/>controlled-access motorways"]
-    B["Used on a road with<br/>crossing traffic"]
-    C["Edge case: white trailer<br/>crossing, bright sky"]
-    D["Not detected:<br/>no braking"]
-    E["Long periods of good<br/>performance"]
-    F["Driver attention low;<br/>weak engagement checks"]
-    G["Fatal crash"]
-
-    A --> B
-    B ==> C ==> D ==> G
-    E -.-> F
-    F ==> G
-    B -. "boundary not enforced" .-> C
-
-    class A detail
-    class B,C key
-    class D,F caution
-    class E detail
-    class G core
-```
-
-- **A later edge case (San Francisco, October 2023):** a driverless taxi stopped after a pedestrian, struck by another car, was thrown into its path — then, misjudging the situation, attempted to pull over and dragged her several metres. California's motor-vehicle regulator suspended the operator's permit to run driverless vehicles. The system had not been designed for a person lying beneath the vehicle.
+- **A later edge case (San Francisco, October 2023):** a driverless taxi stopped after a pedestrian, struck by another car, was thrown into its path — then, misjudging the situation, attempted to pull over and dragged her several metres. California's motor-vehicle regulator suspended the operator's permit to run driverless vehicles.
 
 > **Key point:** both incidents involved situations that were **individually rare but foreseeable in aggregate** — the long tail in action.
 
@@ -282,36 +225,7 @@ flowchart TD
 
 **Figure 6.** Keeping a system within its operating domain and handing over when it leaves it.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    I["New input"]
-    V{"Passes input<br/>checks?"}
-    O{"Within operating<br/>domain and familiar?"}
-    M["Model acts"]
-    H["Hand over to a person<br/>or safe fallback"]
-    L["Log the case for<br/>testing and retraining"]
-
-    I ==> V
-    V -- "yes" --> O
-    V -- "no" --> H
-    O -- "yes" --> M
-    O -- "no" --> H
-    H -.-> L
-    M -.-> L
-
-    class I core
-    class V,O key
-    class M good
-    class H caution
-    class L accent
-```
+![Figure 6. Keeping a system within its operating domain and handing over when it leaves it.](fig-F4-domain-guard.svg)
 
 ### Test the tail deliberately
 
@@ -404,7 +318,7 @@ flowchart TD
 - Causes: **narrow training distributions**, **spurious correlations** and shortcuts, **no causal model**, **poor calibration** and the **closed-world assumption**.
 - **Interpolation** within training data is usually reliable; **extrapolation** beyond it is not.
 - The **long tail** guarantees edge cases at scale: P(at least one) = 1 − (1 − p)ⁿ.
-- Evidence: **camera-trap models** failing at new sites; **ObjectNet** cutting accuracy by about 40–45 points; **GSM-Symbolic** showing language models swayed by irrelevant sentences (interpretation debated).
+- Evidence: **camera-trap models** failing at new sites; **ObjectNet** showing object detectors losing 40–45 per cent of their performance relative to standard benchmarks; **GSM-Symbolic** showing language models swayed by irrelevant sentences (interpretation debated).
 - The **2016 Florida crash** combined an unrecognised edge case, operation outside the design domain and human over-reliance.
 - Manage brittleness with an **operational design domain**, **input checks**, **out-of-distribution detection**, **abstention**, **stress testing** by slice, **ready human fallback** and **learning from every failure**.
 
@@ -437,7 +351,7 @@ flowchart TD
 6. A distribution where common cases are few and rare cases numerous, so rare cases together are frequent. With many cases, even a tiny per-case probability makes at least one occurrence nearly certain.
 7. P = 1 − (1 − 1/500,000)^2,000,000 ≈ 1 − e^−4 ≈ 98%.
 8. Animal classifiers trained on camera-trap images did much worse at new locations because they had learned backgrounds. Test sets from familiar locations overstated real-world performance.
-9. When objects were photographed with varied rotation, background and viewpoint, leading models lost roughly 40–45 percentage points of accuracy; benchmarks over-represent typical views.
+9. When objects were photographed with varied rotation, background and viewpoint, object detectors lost 40–45 per cent of their performance relative to standard benchmarks; benchmarks over-represent typical views.
 10. Grade-school maths problems were varied in names and numbers or given an irrelevant sentence; accuracy shifted and fell sharply with irrelevant information. Debated because newer reasoning models are less affected and some added sentences may be ambiguous.
 11. The system was used outside its design domain (a road with crossing traffic); it did not recognise a white trailer crossing against bright sky; the driver was not attending; driver-engagement monitoring was weak; and use outside the domain was not prevented.
 12. The conditions under which a system is designed to operate safely. State it, enforce it, and monitor live use for drift outside it.

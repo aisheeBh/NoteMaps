@@ -33,7 +33,7 @@ A city launches an official chatbot for small businesses, and journalists find i
 
 - **Background:** in 1954 the psychologist Paul Meehl reviewed studies comparing the predictions of clinicians with those of simple statistical formulas, for outcomes such as academic success or recovery.
 - **Update:** in 2000 William Grove and colleagues combined **136 studies** across psychology and medicine in a meta-analysis.
-- **Result:** mechanical, formula-based prediction was **as accurate as or more accurate than** clinical judgement in the large majority of studies; clinicians were clearly better in very few.
+- **Result:** mechanical, formula-based prediction was **equal to or more accurate than** clinical judgement in most studies; clinical judgement was substantially better in only about 6% to 16% of them. Secondary summaries give different breakdowns (mechanical methods substantially better in roughly 33% to 47%), so the exact percentages should be treated with care.
 - **Interpretation:** human judgement adds noise and inconsistent weighting even when it is informed.
 - **Conclusion:** there are tasks where trusting a well-validated model over expert intuition is the better policy — but notice the conditions: **validated, narrow, structured prediction with clear outcomes**.
 
@@ -41,14 +41,13 @@ A city launches an official chatbot for small businesses, and journalists find i
 
 ### The human–AI pair is not automatically better
 
-**Study card — Agarwal, Moehring, Rajpurkar and Salz (2023), MIT, Harvard, Stanford and collaborators, "Combining human expertise with artificial intelligence: experimental evidence from radiology"**
+**Study card — Agarwal, Moehring, Rajpurkar and Salz (2023), economists at MIT and collaborating institutions, "Combining human expertise with artificial intelligence: experimental evidence from radiology"**
 
-- **Design:** professional radiologists read chest X-rays for signs of disease, with and without the output of an AI system, in an experiment.
+- **Design:** 227 professional radiologists, recruited through teleradiology companies, diagnosed retrospective patient cases, with and without AI predictions.
 - **Results:**
-  - on average, AI assistance **did not improve** radiologists' diagnostic accuracy, even though the AI was more accurate than about three-quarters of the radiologists;
-  - radiologists did **move** towards the AI's predictions, so they were not ignoring it;
-  - accuracy improved when the AI was **confident** and fell when it was **uncertain**;
-  - the radiologists failed to combine the two sources well: they under-weighted the AI and treated it as independent of their own reading.
+  - providing AI predictions **did not uniformly improve** diagnostic quality, whereas providing contextual information did;
+  - radiologists **under-weighted** the AI's predictions and treated their own information and the AI's as statistically independent, which the authors identify as a belief-updating error;
+  - unless such errors can be corrected, the authors suggest that cases are better assigned to humans or to AI alone than to a human assisted by AI.
 - **Conclusion:** human judgement plus AI is not automatically better than either; **how** the output is presented and combined decides the result.
 
 ---
@@ -80,41 +79,7 @@ A city launches an official chatbot for small businesses, and journalists find i
 
 **Figure 1.** The ten warning conditions grouped by the weakness behind each.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    W["Do not rely without<br/>something more when ..."]
-    A["The cost of error is high"]
-    B["The output cannot<br/>be checked"]
-    C["The system is outside<br/>its competence"]
-    D["Human qualities<br/>are required"]
-    E["Someone may be<br/>manipulating it"]
-
-    A1["High stakes, hard to undo<br/>Sensitive data or sharing"]
-    B1["No source or test<br/>You lack the expertise"]
-    C1["Precise, rare or recent facts<br/>Novel situation<br/>Common sense needed<br/>Unknown fit to your group"]
-    D1["Empathy, presence,<br/>accountability"]
-    E1["Untrusted content<br/>Adversarial setting"]
-
-    W ==> A
-    W ==> B
-    W ==> C
-    W ==> D
-    W ==> E
-    A --> A1
-    B --> B1
-    C --> C1
-    D --> D1
-    E --> E1
-
-    class W core
-    class A,B,C,D,E key
-    class A1,B1,C1,D1,E1 caution
-```
+![Figure 1. The ten warning conditions grouped by the weakness behind each.](fig-F12-warning-conditions.svg)
 
 ### The same weakness in different jobs
 
@@ -190,40 +155,7 @@ flowchart TD
 
 **Figure 4.** A decision flow for relying on a specific AI output.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    S["AI output ready to use"]
-    Q1{"Would an undetected error<br/>cause serious or<br/>irreversible harm?"}
-    Q2{"Can I check it cheaply<br/>against a trusted source<br/>or test?"}
-    Q3{"Do I have the expertise<br/>to judge it?"}
-    Q4{"Is the system proven<br/>for this task and setting?"}
-    U["Use, with spot checks"]
-    V["Use as a draft;<br/>verify what matters"]
-    N["Do not rely:<br/>involve a qualified person<br/>or do the task another way"]
-
-    S ==> Q1
-    Q1 -- "no" --> Q4
-    Q1 -- "yes" --> Q2
-    Q2 -- "no" --> N
-    Q2 -- "yes" --> Q3
-    Q3 -- "no" --> N
-    Q3 -- "yes" --> V
-    Q4 -- "yes" --> U
-    Q4 -- "no" --> V
-
-    class S core
-    class Q1,Q2,Q3,Q4 key
-    class U good
-    class V accent
-    class N caution
-```
+![Figure 4. A decision flow for relying on a specific AI output.](fig-F12-decision-flow.svg)
 
 ---
 
@@ -233,8 +165,8 @@ flowchart TD
 - **What was found:** in March 2024 reporters at *The Markup*, with the news site *THE CITY*, tested the chatbot and reported that it confidently gave advice that was **wrong and, if followed, unlawful**. Examples reported included:
   1. that employers could take a portion of workers' tips;
   2. that landlords did not have to accept tenants with housing vouchers;
-  3. that businesses could refuse to accept cash.
-- **City response:** the city said the tool was a pilot, added warnings that it might provide incorrect or incomplete answers and should not be taken as legal advice, and committed to improving it; it kept the service running.
+  3. that businesses could operate as cashless establishments, despite a city ban of 2020 on refusing cash.
+- **City response:** the mayor acknowledged that the tool was "wrong in some areas" and said it had to be fixed; after the reports a warning was added telling users that its answers were not legal or professional advice. The tool stayed online for a time, and in 2026 the new city administration announced plans to shut it down.
 - **What the case shows:**
   1. the tool was used in an area where **errors are costly** — legal compliance — and where users **often cannot tell** that the answer is wrong;
   2. the output had the **authority of an official city website**, raising the reliance users placed on it;
@@ -247,31 +179,7 @@ flowchart TD
 
 **Figure 5.** Why an authoritative-looking answer outran its reliability.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    A["Official government site<br/>signals authority"]
-    B["Fluent, confident answers<br/>to legal questions"]
-    C["Users cannot easily<br/>check the answer"]
-    D["Wrong answer acted on:<br/>unlawful practice, penalties"]
-    E["Disclaimer in small print:<br/>weak counterweight"]
-    F["Better design: answers drawn from<br/>cited rules, refusal when unsure,<br/>route to a human adviser"]
-
-    A ==> B ==> C ==> D
-    E -.-> C
-    F -. "prevents" .-> D
-
-    class A,B detail
-    class C,D caution
-    class E key
-    class F good
-```
+![Figure 5. Why an authoritative-looking answer outran its reliability.](fig-F12-mycity.svg)
 
 ---
 
@@ -405,29 +313,7 @@ flowchart TD
 
 **Figure 6.** Three tiers of use, each with its own level of control.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    P["Policy for AI use"]
-    T1["Tier 1: open use<br/>low stakes, easy to check<br/>drafting, brainstorming"]
-    T2["Tier 2: controlled use<br/>moderate stakes<br/>named reviewer, logging,<br/>approved tools only"]
-    T3["Tier 3: restricted or prohibited<br/>decisions about people, safety,<br/>legal opinions<br/>human decision, AI at most as input"]
-
-    P ==> T1
-    P ==> T2
-    P ==> T3
-
-    class P core
-    class T1 good
-    class T2 accent
-    class T3 caution
-```
+![Figure 6. Three tiers of use, each with its own level of control.](fig-F12-tiers.svg)
 
 ### Worked example (illustrative): classifying uses in a small consultancy
 
@@ -513,7 +399,7 @@ flowchart TD
 
 1. Over-reliance: sending an AI-drafted citation without checking it exists. Under-reliance: overriding a validated clinical alert from habit.
 2. Statistical formulas matched or beat clinical judgement in most of 136 studies. The lesson is limited to narrow, well-defined prediction tasks with validated models and clear outcomes, not open-ended judgement.
-3. AI assistance did not improve radiologists' average accuracy even though the AI outperformed most of them; accuracy rose when the AI was confident and fell when it was uncertain, and radiologists combined the sources poorly.
+3. AI predictions did not uniformly improve radiologists' diagnostic quality, while contextual information did; radiologists under-weighted the AI's predictions and treated their own information as independent of it, so they combined the sources poorly.
 4. Any five of: high stakes and hard to undo; cannot check; lack expertise; precise, rare or recent facts; novel situation; need for common sense or context; need for human presence or accountability; adversarial setting; sensitive data; unknown performance for your group.
 5. Expected harm = 0.08 × 10,000 × 0.60 = 480.
 6. Even with review (95% detection), expected harm of 150 plus the cost of review of 80 exceeded the 100 benefit; checking cost almost as much as drafting.

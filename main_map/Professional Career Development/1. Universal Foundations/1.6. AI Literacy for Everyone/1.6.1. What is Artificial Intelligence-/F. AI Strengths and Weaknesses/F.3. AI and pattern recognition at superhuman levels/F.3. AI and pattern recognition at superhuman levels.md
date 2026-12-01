@@ -1,6 +1,6 @@
 # F.3. AI and pattern recognition at superhuman levels
 
-An eye specialist cannot tell from a photograph of the back of the eye whether it belongs to a man or a woman; a neural network trained on such photographs can, almost every time. A breast-screening programme in Sweden lets software sort mammograms by risk and finds more cancers while radiologists read far fewer images. In each case a machine detects a **pattern** that is real, useful and, for people, hard to see.
+An eye specialist cannot tell from a photograph of the back of the eye whether it belongs to a man or a woman; a neural network trained on such photographs can, with high accuracy. A breast-screening programme in Sweden lets software sort mammograms by risk and finds more cancers while radiologists read far fewer images. In each case a machine detects a **pattern** that is real, useful and, for people, hard to see.
 
 > **Definition — Pattern recognition:** identifying regularities in data and using them to assign new inputs to categories or to predict values.
 
@@ -40,35 +40,7 @@ An eye specialist cannot tell from a photograph of the back of the eye whether i
 
 **Figure 1.** The path from raw data to a recognised pattern.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    IN["Raw input<br/>pixels, sound, transactions"]
-    HF["Hand-crafted features<br/>chosen by experts"]
-    LF["Learned features<br/>discovered from data"]
-    P["Learned pattern linking<br/>features to outcomes"]
-    D["Decision: category,<br/>score or probability"]
-    L["Many labelled examples"]
-
-    IN --> HF
-    IN ==> LF
-    HF --> P
-    LF ==> P
-    L -. "trains" .-> P
-    P ==> D
-
-    class P core
-    class LF key
-    class HF detail
-    class L accent
-    class D good
-```
+![Figure 1. The path from raw data to a recognised pattern.](fig-F3-signal-path.svg)
 
 ### What humans bring to pattern recognition
 
@@ -114,8 +86,7 @@ flowchart TD
 - **Design:** deep-learning models were trained on retinal photographs from around 280,000 patients and tested on separate datasets.
 - **Results:**
   - the models predicted **age** within a few years on average, **smoking status**, **blood pressure** and **sex** — the last with very high accuracy;
-  - eye specialists cannot tell sex from retinal photographs at better than chance.
-- **Follow-up analysis:** highlighting which image regions drove each prediction suggested, for example, that blood vessels mattered for blood-pressure predictions.
+  - eye specialists cannot reliably tell sex from retinal photographs.
 - **Conclusion:** the images contained information that human experts did not know was there. Learned features had found a **genuinely new pattern**.
 
 > **Watch out:** detecting a pattern is not explaining it. The models showed *that* retinal images carry this information; they did not show *why*, and prediction of risk factors is not the same as better patient outcomes.
@@ -225,39 +196,7 @@ flowchart TD
 
 **Figure 3.** Natural frequencies for a screening test at low prevalence.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-
-    ALL["10,000 people screened"]
-    C["60 with the condition"]
-    N["9,940 without"]
-    TP["54 flagged correctly"]
-    FN["6 missed"]
-    FP["497 false alarms"]
-    TN["9,443 correctly cleared"]
-    R["551 positives in total:<br/>only about 1 in 10 is real"]
-
-    ALL ==> C
-    ALL ==> N
-    C --> TP
-    C --> FN
-    N --> FP
-    N --> TN
-    TP -.-> R
-    FP -.-> R
-
-    class ALL core
-    class C,N key
-    class TP,TN good
-    class FN,FP caution
-    class R detail
-```
+![Figure 3. Natural frequencies for a screening test at low prevalence.](fig-F3-natural-frequencies.svg)
 
 ### Levels of evidence
 
@@ -286,13 +225,12 @@ flowchart TD
 - **The AI-supported pathway:**
   1. software gave each examination a **risk score**;
   2. low-risk examinations were read by **one** radiologist;
-  3. high-risk examinations were read by **two**, with the AI's markings available;
-  4. the very highest-risk examinations were flagged for particular attention.
-- **Screening results (published 2025):**
-  - cancer detection rose from about **5.0 to 6.4 per 1,000** women screened — roughly 29% more cancers found;
+  3. high-risk examinations were read by **two**, with the AI's markings available.
+- **Screening results (published 2025, *The Lancet Digital Health*):**
+  - cancer detection rose by roughly **29%** — more cancers found;
   - false positives did not rise;
   - radiologists' screen-reading workload fell by about **44%**.
-- **Interval-cancer results (published afterwards):** cancers diagnosed between screening rounds — the key safety measure — were about **12% lower** in the AI arm (roughly 1.55 against 1.76 per 1,000), meeting the trial's test that AI-supported screening was not worse.
+- **Interval-cancer results (published in *The Lancet*, 2026):** cancers diagnosed between screening rounds — the key safety measure — were nominally lower in the AI arm (about 12% lower: 1.55 against 1.76 per 1,000 women). The difference was not statistically significant; the trial's prespecified test was non-inferiority, that AI-supported screening was not worse, and it was met.
 - **Caveats:**
   - one country, one commercial system, one screening protocol;
   - detecting more cancers can include some slow-growing cancers that would never have caused harm — **overdiagnosis** — which the trial's later analyses must address;
@@ -305,42 +243,13 @@ flowchart TD
 
 **Figure 5.** Risk-based routing of mammograms in an AI-supported screening pathway.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    M["Screening mammogram"]
-    AI["AI assigns a<br/>risk score"]
-    LO["Low risk:<br/>one radiologist reads"]
-    HI["High risk:<br/>two radiologists read,<br/>AI markings shown"]
-    DEC["Recall decision"]
-    OUT["Fewer readings overall,<br/>more cancers detected"]
-
-    M ==> AI
-    AI -- "most examinations" --> LO
-    AI -- "small share" --> HI
-    LO ==> DEC
-    HI ==> DEC
-    DEC --> OUT
-
-    class AI core
-    class LO detail
-    class HI accent
-    class DEC key
-    class OUT good
-```
+![Figure 5. Risk-based routing of mammograms in an AI-supported screening pathway.](fig-F3-masai-routing.svg)
 
 ### Combining people and machines
 
 - **Second reader** — the AI reads independently; disagreements are reviewed.
 - **Triage** — the AI sorts cases by risk so that people focus on the difficult ones, as in MASAI.
 - **Decision referral** — the AI decides only the cases on which it is very confident and refers the rest to people.
-  - A 2022 German study of mammography reported that such a split could improve both sensitivity and specificity compared with radiologists alone.
 - **Concurrent assistance** — the AI's output is shown to the person while they decide.
   - Risk: the person defers to the machine even when it is wrong.
 
@@ -351,38 +260,11 @@ flowchart TD
 | Decision referral | AI on confident cases, person on others | Uses each where strongest | Confident AI errors go unseen |
 | Concurrent assistance | Person, seeing AI output | Fast, familiar | Over-reliance on wrong outputs |
 
-> **Watch out:** experiments with radiologists have found that giving them AI predictions did **not** improve their average accuracy, even when the AI alone was more accurate than most of them — they helped when the AI was confident and were misled when it was uncertain. Superhuman components do not automatically make superhuman teams.
+> **Watch out:** some reader experiments have found that showing clinicians AI predictions did not improve their average accuracy, and that the advice can mislead them when the AI is uncertain. Superhuman components do not automatically make superhuman teams.
 
 **Figure 6.** Decision referral: the machine decides only where it is most reliable.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    C["New case"]
-    S["Model score and<br/>confidence"]
-    Q{"Very confident?"}
-    A["Model decides"]
-    H["Human expert decides,<br/>with full context"]
-    AU["Periodic audit of<br/>model-decided cases"]
-
-    C ==> S ==> Q
-    Q -- "yes" --> A
-    Q -- "no" --> H
-    A -.-> AU
-    AU -. "adjust threshold" .-> Q
-
-    class S core
-    class Q key
-    class A good
-    class H good
-    class AU accent
-```
+![Figure 6. Decision referral: the machine decides only where it is most reliable.](fig-F3-decision-referral.svg)
 
 ### From laboratory to clinic: why superhuman results shrink
 
@@ -446,7 +328,7 @@ flowchart TD
 - Read claims with **WWCDM**: What task, Whom compared, Conditions, Data, Measure.
 - **Sensitivity, specificity, PPV and AUC**; at low prevalence even excellent models produce many **false positives**.
 - Evidence climbs from **benchmarks** to **retrospective**, **reader**, **prospective** studies and **randomised trials**.
-- **MASAI**: AI triage found about 29% more cancers with 44% less reading workload and fewer interval cancers.
+- **MASAI**: AI triage found about 29% more cancers with 44% less reading workload, no rise in false positives, and interval cancers no worse than standard double reading.
 - Human–AI designs (second reader, triage, decision referral, concurrent assistance) have distinct benefits and risks; superhuman parts do not guarantee superhuman teams.
 
 ---
@@ -479,7 +361,7 @@ flowchart TD
 7. Reliance on cues that predict the label in training data but are not the genuine defining features of the category.
 8. 200 have the condition: 190 true positives. 19,800 do not: 10% false positives = 1,980. PPV = 190 ÷ 2,170 ≈ 8.8%.
 9. AUC summarises separation across all thresholds; at low prevalence the chosen threshold may still produce many false positives, overwhelming follow-up services and harming people with unnecessary tests.
-10. A randomised trial of over 100,000 women in Sweden: AI risk-scored examinations; low-risk ones had one reader, high-risk two. Detection rose from about 5.0 to 6.4 per 1,000 without more false positives; reading workload fell about 44%; interval cancers were about 12% lower.
+10. A randomised trial of over 100,000 women in Sweden: AI risk-scored examinations; low-risk ones had one reader, high-risk two. Detection rose by about 29% without more false positives; reading workload fell about 44%; interval cancers were nominally lower (about 12%, not statistically significant) and non-inferior to standard double reading.
 11. Some extra cancers may be slow-growing and never harmful (overdiagnosis), leading to unnecessary treatment; benefit requires fewer deaths or serious illness, which takes years to show.
 12. Triage: AI orders or routes cases and people still decide all of them, saving effort on easy ones but risking less scrutiny of low-risk errors. Decision referral: AI decides confident cases outright and refers the rest, using each where strongest but leaving confident AI errors unseen unless audited.
 13. What task — classifying photographs of lesions, or diagnosing patients? Whom compared — general practitioners, dermatologists, a panel? Conditions — did dermatologists see only photos, without history or touch? Data — from the same clinics and skin types as training, or new ones? Measure — AUC, sensitivity at what specificity, performance across skin tones?

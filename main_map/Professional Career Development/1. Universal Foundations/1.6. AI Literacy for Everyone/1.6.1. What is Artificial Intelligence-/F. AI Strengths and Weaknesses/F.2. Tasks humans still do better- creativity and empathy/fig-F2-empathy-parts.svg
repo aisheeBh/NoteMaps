@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The components of empathy and what a machine can and cannot supply</title>
+  <desc>Empathy has three components: cognitive understanding, affective feeling and compassion. A machine can partly simulate understanding from patterns in text, but it has no felt experience and bears no cost for compassion.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="350.0" y="98.0" width="260" height="64" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="135.6" text-anchor="middle" font-size="16" fill="#FFFFFF">Empathy</text>
+  <rect x="40.0" y="224.0" width="240" height="72" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="160" y="255.9" text-anchor="middle" font-size="14" font-weight="bold" fill="#000000">Cognitive empathy</text>
+  <text x="160" y="273.9" text-anchor="middle" font-size="14" fill="#000000">understanding the other</text>
+  <rect x="360.0" y="224.0" width="240" height="72" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="255.9" text-anchor="middle" font-size="14" font-weight="bold" fill="#000000">Affective empathy</text>
+  <text x="480" y="273.9" text-anchor="middle" font-size="14" fill="#000000">feeling with the other</text>
+  <rect x="680.0" y="224.0" width="240" height="72" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="800" y="255.9" text-anchor="middle" font-size="14" font-weight="bold" fill="#000000">Compassion</text>
+  <text x="800" y="273.9" text-anchor="middle" font-size="14" fill="#000000">caring and acting</text>
+  <rect x="40.0" y="368.0" width="240" height="84" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="160" y="405.9" text-anchor="middle" font-size="14" fill="#000000">Machine: partly simulated</text>
+  <text x="160" y="423.9" text-anchor="middle" font-size="14" fill="#000000">from patterns in text</text>
+  <rect x="360.0" y="368.0" width="240" height="84" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="480" y="405.9" text-anchor="middle" font-size="14" fill="#000000">Machine: absent</text>
+  <text x="480" y="423.9" text-anchor="middle" font-size="14" fill="#000000">no felt experience</text>
+  <rect x="680.0" y="368.0" width="240" height="84" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="800" y="396.9" text-anchor="middle" font-size="14" fill="#000000">Machine: wording only</text>
+  <text x="800" y="414.9" text-anchor="middle" font-size="14" fill="#000000">no cost, stake or</text>
+  <text x="800" y="432.9" text-anchor="middle" font-size="14" fill="#000000">follow-through</text>
+  <line x1="396.6" y1="163.9" x2="253.2" y2="222.1" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="480.0" y1="167.0" x2="480.0" y2="219.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="563.4" y1="163.9" x2="706.8" y2="222.1" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="160.0" y1="301.0" x2="160.0" y2="363.0" stroke="#222222" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <line x1="480.0" y1="301.0" x2="480.0" y2="363.0" stroke="#222222" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <line x1="800.0" y1="301.0" x2="800.0" y2="363.0" stroke="#222222" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <text x="480" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">The components of empathy and what a machine can and cannot supply</text>
+</svg>

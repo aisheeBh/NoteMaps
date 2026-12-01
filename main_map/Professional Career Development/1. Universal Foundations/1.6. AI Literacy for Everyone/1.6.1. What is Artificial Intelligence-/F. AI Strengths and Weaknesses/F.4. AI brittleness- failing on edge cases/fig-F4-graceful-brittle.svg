@@ -31,5 +31,5 @@
   <rect x="640" y="345" width="240" height="40" fill="#FFFFFF" stroke="#1F3B5C" stroke-width="1.5"/>
   <text x="760" y="362" text-anchor="middle" font-size="14" fill="#111111">sudden collapse, while</text>
   <text x="760" y="378" text-anchor="middle" font-size="14" fill="#111111">confidence often stays high</text>
-  <text x="480" y="520" text-anchor="middle" font-size="13" fill="#333333">Schematic; not plotted from a single dataset. Real systems and people vary.</text>
+  <text x="480" y="520" text-anchor="middle" font-size="14" fill="#333333">Schematic; not plotted from a single dataset. Real systems and people vary.</text>
 </svg>

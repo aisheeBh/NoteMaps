@@ -63,33 +63,7 @@ A customer is refused a loan and asks why. The bank's analyst checks the system 
 
 **Figure 1.** Three kinds of opacity: complexity, secrecy and unfamiliarity.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    O["Opacity:<br/>a decision that cannot<br/>be explained"]
-    A["Intrinsic opacity<br/>the model itself is complex"]
-    B["Institutional opacity<br/>the model is kept secret"]
-    C["Expertise opacity<br/>only specialists can read it"]
-    A1["Millions of parameters,<br/>distributed knowledge"]
-    B1["Trade secrets,<br/>vendor confidentiality"]
-    C1["Jargon, code and mathematics<br/>beyond the affected person"]
-
-    O ==> A
-    O ==> B
-    O ==> C
-    A --> A1
-    B --> B1
-    C --> C1
-
-    class O core
-    class A,B,C key
-    class A1,B1,C1 caution
-```
+![Figure 1. Three kinds of opacity: complexity, secrecy and unfamiliarity](fig-F8-opacity-sources.svg)
 
 ### Models along a spectrum
 
@@ -129,7 +103,7 @@ flowchart TD
 
 - **Design:** the researchers introduced **LIME**, a method that explains one prediction by fitting a simple model to the behaviour of the complex model **around that case**, highlighting which parts of the input mattered most.
 - **Test case:** they trained a classifier to separate pictures of **wolves** from pictures of **huskies**, using deliberately biased training photographs in which every wolf was photographed against snow.
-- **Result:** the explanations highlighted **snow** in the background, not the animal. When shown the explanations, many people recognised that the classifier was using a shortcut; without them, most had trusted it.
+- **Result:** the explanations highlighted **snow** in the background, not the animal. When shown the explanations, many people recognised that the classifier was using a shortcut; without them, many had trusted it.
 - **Conclusion:** explanations can reveal when a model is **right for the wrong reason** — useful even when the model's accuracy looks excellent.
 
 > **Definition — Local explanation method:** a technique that describes the reasons for a single prediction, often by showing which input features contributed most to it.
@@ -148,7 +122,7 @@ flowchart TD
 - **Design:** researchers trained different models to predict which hospital patients with pneumonia were at risk of dying, in order to decide who should be admitted.
 - **Finding:** a **rule-based** model learned that patients with **asthma** had a **lower** risk of death — apparently making asthma a reason to send someone home.
 - **Explanation:** in the hospital's records, patients with asthma were routinely sent straight to intensive care, where the aggressive treatment improved their survival. The data showed the effect of the **treatment**, not that asthma was protective.
-- **Why it mattered:** a neural network trained on the same data **probably learned the same pattern**, but its reasoning could not be inspected; the readable model exposed the flaw.
+- **Why it mattered:** a neural network trained on the same data could plausibly have learned the same pattern, but its reasoning could not be inspected; the readable model exposed the flaw.
 - **Conclusion:** accurate predictions can rest on reasons that would be **dangerous if acted on**. Inspectability allowed the flaw to be found and removed.
 
 > **Watch out:** this example is retold from a published account and is widely taught; treat the details as illustrating the lesson about hidden reasons rather than as a precise record.
@@ -166,34 +140,7 @@ flowchart TD
 
 **Figure 2.** Two routes to an explainable system.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    X["Need: reasons for decisions"]
-    I["Route 1: interpretable by design"]
-    P["Route 2: post-hoc explanation<br/>of a complex model"]
-    I1["Model itself is readable:<br/>rules, scorecards, small trees"]
-    I2["Explanation is faithful<br/>by construction"]
-    P1["Tools approximate behaviour:<br/>feature scores, heat maps,<br/>counterfactuals"]
-    P2["Explanation is an approximation<br/>and may mislead"]
-
-    X ==> I
-    X ==> P
-    I --> I1 --> I2
-    P --> P1 --> P2
-
-    class X core
-    class I,P key
-    class I1,P1 detail
-    class I2 good
-    class P2 caution
-```
+![Figure 2. Two routes to an explainable system](fig-F8-two-routes.svg)
 
 ### The main post-hoc tools
 
@@ -268,7 +215,7 @@ flowchart TD
 
 ### The challenge
 
-**Study card — Cynthia Rudin (Duke University), "Stop explaining black box models for high-stakes decisions and use interpretable models instead" (*Nature Machine Intelligence*, 2019)**
+**Study card — Cynthia Rudin (Duke University), "Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead" (*Nature Machine Intelligence*, 2019)**
 
 - **Argument:**
   - for many **structured, tabular** problems — credit, recidivism, medical scores — carefully built interpretable models perform about as well as black boxes;
@@ -279,9 +226,9 @@ flowchart TD
 
 > **Key point:** the trade-off is **real for some tasks and negligible for others**. Before accepting a black box for a high-stakes decision on structured data, ask whether a readable model would do.
 
-**Figure 4.** Interpretability and typical accuracy across kinds of model.
+**Figure 4.** As models grow more flexible, interpretability falls while typical accuracy on images and text rises.
 
-![Figure 4. Interpretability and typical accuracy across kinds of model](fig-F8-spectrum.svg)
+![Figure 4. As models grow more flexible, interpretability falls while typical accuracy on images and text rises](fig-F8-spectrum.svg)
 
 | | Interpretable by design | Black box with post-hoc explanation |
 |---|---|---|
@@ -296,11 +243,11 @@ flowchart TD
 
 ## Case Study: Apple Card Credit Limits (2019–2021)
 
-- **Situation:** in November 2019 the Apple Card, issued by Goldman Sachs, was launched in the United States with credit limits set by an algorithm.
+- **Situation:** in 2019 the Apple Card, issued by Goldman Sachs, was launched in the United States with credit limits set by an algorithm.
 - **Complaint:** a prominent software entrepreneur posted that his credit limit was **twenty times** his wife's, though they shared finances and she had a higher credit score; other couples, including a co-founder of Apple, reported similar disparities.
 - **The explanation problem:** customers who called were reportedly told by staff that the algorithm made the decision and that they could not say why — **"it's the algorithm"** — a response widely criticised.
 - **Response:** Goldman Sachs stated that it did not use gender or related variables in the decision and that two members of one household could receive different limits for legitimate reasons, such as differing credit histories; it said it would review cases.
-- **Regulatory review:** the New York State Department of Financial Services investigated; in March 2021 its report found **no unlawful discrimination** under the fair-lending law, but identified weaknesses in customer service and in how decisions were **explained** to applicants.
+- **Regulatory review:** the New York State Department of Financial Services investigated; in March 2021 its report found **no unlawful discrimination** under the state's fair-lending law, but cited **deficiencies in customer service** and a **perceived lack of transparency** that undermined consumer trust in credit decisions.
 - **What the episode shows:**
   1. a system can be **lawful and still unexplained**;
   2. staff who could not give reasons were left unable to resolve complaints;
@@ -336,35 +283,7 @@ flowchart TD
 
 **Figure 5.** Choosing the right level of explainability for the stakes.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    S{"Does the decision affect<br/>a person's rights, health,<br/>money or liberty?"}
-    L["Low stakes:<br/>performance testing and<br/>spot checks may suffice"]
-    T{"Structured data where a<br/>readable model performs<br/>nearly as well?"}
-    I["Use an interpretable model;<br/>explanation is exact"]
-    B["Use a complex model with<br/>tested post-hoc explanations,<br/>human review and logging"]
-    A["Always: documentation,<br/>appeal route, audit trail"]
-
-    S -- "no" --> L
-    S -- "yes" --> T
-    T -- "yes" --> I
-    T -- "no" --> B
-    I --> A
-    B --> A
-
-    class S,T key
-    class L accent
-    class I good
-    class B caution
-    class A core
-```
+![Figure 5. Choosing the right level of explainability for the stakes](fig-F8-stakes-decision.svg)
 
 ### Case study (illustrative): the claims triage model
 
@@ -380,33 +299,7 @@ flowchart TD
 
 **Figure 6.** Using explanations to test and correct a model.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    P["Model produces<br/>a prediction"]
-    E["Explanation shows the<br/>main factors"]
-    F{"Do the factors make<br/>sense for the task?"}
-    V["Test faithfulness:<br/>remove the factor and<br/>watch the score"]
-    X["Suspect a shortcut<br/>or a proxy"]
-    R["Retrain or remove the<br/>feature, then retest"]
-    OK["Use with confidence<br/>and keep monitoring"]
-
-    P ==> E ==> F
-    F -- "yes" --> V --> OK
-    F -- "no" --> X ==> R
-    R -.-> P
-
-    class P core
-    class E,V key
-    class F key
-    class X caution
-    class R,OK good
-```
+![Figure 6. Using explanations to test and correct a model](fig-F8-explanation-loop.svg)
 
 ---
 
@@ -462,7 +355,7 @@ flowchart TD
 6. What is a counterfactual explanation, and what is one limitation?
 7. Explain the difference between plausible and faithful explanations, with evidence from either the saliency-map or language-model studies.
 8. State Rudin's argument and one counterpoint.
-9. A scorecard needs 60 points; an applicant has 48, with a missed-payment factor worth 0 instead of 20. What is the counterfactual?
+9. A scorecard needs 60 points; an applicant has 42, with two missed payments scoring 0 (the maximum for none is 30). What is the counterfactual?
 10. Why did the Apple Card episode become a story about explanation?
 11. Why can explanations increase over-trust?
 12. Match explanation forms to audiences: affected individual, front-line staff, auditor.
@@ -479,8 +372,8 @@ flowchart TD
 6. The smallest change to an input that would change the outcome ("with 3,000 more income, approved"). Limitation: the change may be unachievable or unfair.
 7. Plausible sounds sensible; faithful reflects what the model did. Saliency-map methods produced similar-looking maps for a randomised model; language models gave reasoning that omitted the biasing feature that actually shifted their answers.
 8. For high-stakes decisions on structured data, interpretable models often match black boxes and post-hoc explanations are unfaithful, so use interpretable models. Counterpoint: for images, speech and language, complex models are far more accurate and have no simple substitute; the claim about structured data is contested.
-9. If the missed-payment factor had earned 20 points, the total would be 68 and the application approved.
-10. Staff could not say why a limit was set, reportedly saying only that the algorithm decided; regulators found no unlawful discrimination but criticised the lack of explanation and customer service.
+9. With no missed payments the factor would score 30, giving 72 and approval.
+10. Staff could not say why a limit was set, reportedly saying only that the algorithm decided; regulators found no unlawful discrimination but cited deficiencies in customer service and a lack of transparency.
 11. An explanation lends the appearance of reasoned justification, so people accept advice more readily, whether or not it is correct.
 12. Individual: plain reasons, what could change the outcome, appeal route. Front-line staff: short reason codes and confidence. Auditor: documentation, test results, logs, model cards.
 13. What data was it trained on and is my population represented? How does performance differ by group and site? Can it show which parts of the image drove the result, and have those explanations been tested for faithfulness? How should uncertain cases be handled? What logs and monitoring exist after deployment?

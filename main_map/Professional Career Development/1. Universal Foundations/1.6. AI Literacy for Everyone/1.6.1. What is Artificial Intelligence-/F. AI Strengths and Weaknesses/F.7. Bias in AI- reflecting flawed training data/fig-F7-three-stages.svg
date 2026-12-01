@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Three stages at which bias can be addressed</title>
+  <desc>Four boxes in a row, left to right: before training, improve data coverage and labels; during training, constrain or reweight the model; after training, adjust thresholds and review borderline cases; then use the system only where its weaknesses are known and managed. A dashed box beneath the first three stages reads throughout: disaggregated evaluation and documentation, with dashed arrows up to each of those stages.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="60" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Three stages at which bias can be addressed</text>
+
+  <!-- main path -->
+  <rect x="40" y="150" width="190" height="110" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <g text-anchor="middle" font-size="14" fill="#111111">
+    <text x="135" y="180" font-weight="bold">Before training:</text>
+    <text x="135" y="198">improve data coverage</text>
+    <text x="135" y="216">and labels</text>
+  </g>
+
+  <rect x="270" y="150" width="190" height="110" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <g text-anchor="middle" font-size="14" fill="#111111">
+    <text x="365" y="180" font-weight="bold">During training:</text>
+    <text x="365" y="198">constrain or reweight</text>
+    <text x="365" y="216">the model</text>
+  </g>
+
+  <rect x="500" y="150" width="190" height="110" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <g text-anchor="middle" font-size="14" fill="#111111">
+    <text x="595" y="180" font-weight="bold">After training:</text>
+    <text x="595" y="198">adjust thresholds, review</text>
+    <text x="595" y="216">borderline cases</text>
+  </g>
+
+  <rect x="730" y="150" width="190" height="110" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <g text-anchor="middle" font-size="14" fill="#111111">
+    <text x="825" y="180" font-weight="bold">Use the system only</text>
+    <text x="825" y="198">where its weaknesses</text>
+    <text x="825" y="216">are known and managed</text>
+  </g>
+
+  <g stroke="#222222" stroke-width="3" marker-end="url(#arrow)">
+    <line x1="232" y1="205" x2="268" y2="205"/>
+    <line x1="462" y1="205" x2="498" y2="205"/>
+    <line x1="692" y1="205" x2="728" y2="205"/>
+  </g>
+
+  <!-- throughout: spans the first three stages -->
+  <rect x="40" y="330" width="650" height="80" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <g text-anchor="middle" font-size="14" fill="#111111">
+    <text x="365" y="357" font-weight="bold">Throughout:</text>
+    <text x="365" y="375">disaggregated evaluation</text>
+    <text x="365" y="393">and documentation</text>
+  </g>
+
+  <g stroke="#7A5200" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)">
+    <line x1="135" y1="328" x2="135" y2="264"/>
+    <line x1="365" y1="328" x2="365" y2="264"/>
+    <line x1="595" y1="328" x2="595" y2="264"/>
+  </g>
+
+  <text x="480" y="490" text-anchor="middle" font-size="14" fill="#111111">Schematic; in practice the three stages are often combined.</text>
+</svg>

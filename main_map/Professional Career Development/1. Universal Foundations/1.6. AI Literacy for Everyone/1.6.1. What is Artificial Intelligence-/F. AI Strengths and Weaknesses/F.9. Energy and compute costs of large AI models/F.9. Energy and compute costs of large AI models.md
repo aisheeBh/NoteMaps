@@ -46,10 +46,10 @@ A single question typed into a chatbot feels weightless. Behind it, a warehouse-
 
 ### Rough scale of training compute
 
-- **Compute counted in FLOPs** — a trillion trillion operations is a "yottaFLOP" scale; frontier training runs are estimated at the order of 10^25 to 10^26 operations.
+- **Compute counted in FLOPs** — a trillion trillion operations is a "yottaFLOP" scale; the largest recent training runs are estimated at around 10^25 operations or more.
 - **Growth has been rapid:**
-  - OpenAI's 2018 analysis found that the compute used in the largest AI training runs had grown roughly **300,000-fold between 2012 and 2018**, a doubling every three to four months;
-  - research by the group Epoch AI has estimated that, across notable models since around 2010, training compute has typically grown **four to five times per year**.
+  - OpenAI's 2018 analysis found that the compute used in the largest AI training runs had grown roughly **300,000-fold between 2012 and 2018**, doubling about every 3.4 months; a later reanalysis by Epoch AI found a slower doubling time of around six months, but still rapid growth;
+  - Epoch AI estimates that training compute for notable models has grown about **four times a year** since 2010, and that frontier models have grown about four to five times a year.
 - **Why:** scaling up model size, data and compute has repeatedly produced predictable gains in capability, encouraging ever larger runs.
 
 **Figure 1.** Training compute of landmark AI systems has grown by many orders of magnitude.
@@ -66,7 +66,7 @@ A single question typed into a chatbot feels weightless. Behind it, a warehouse-
 
 - **Chips** — GPUs and accelerators draw hundreds of watts each; a training cluster may use tens of thousands.
 - **Servers and networking** — memory, storage and the links between chips.
-- **Cooling** — removing heat; can be as much as a quarter to a half of the energy of the computing itself in older facilities, much less in efficient ones.
+- **Cooling** — removing heat; can be a substantial share of the computing energy in older facilities, and much less in efficient ones.
 - **Power conversion and losses** — transformers, backup supplies and distribution.
 - **Embodied costs** — energy and materials to make chips, servers and buildings.
 
@@ -74,51 +74,19 @@ A single question typed into a chatbot feels weightless. Behind it, a warehouse-
 
 > **Definition — Embodied carbon:** the greenhouse-gas emissions caused by making and transporting equipment and constructing buildings, before they are ever switched on.
 
-**Figure 2.** From chip to grid: where the energy of an AI request is used.
+**Figure 2.** From grid to heat: where the energy behind an AI request is used and released.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    G["Electricity grid<br/>fossil, nuclear, renewable mix"]
-    PW["Power conversion<br/>and distribution"]
-    C["Chips: GPUs and<br/>accelerators"]
-    S["Servers, memory,<br/>networking"]
-    H["Heat produced"]
-    CL["Cooling:<br/>air, chilled water, evaporation"]
-    W["Water used, heat released<br/>to the environment"]
-    R["Result:<br/>a response or a trained model"]
-    E["Embodied costs of<br/>chips, servers, buildings"]
-
-    G ==> PW ==> C
-    PW ==> S
-    C ==> R
-    S ==> R
-    C -.-> H
-    S -.-> H
-    H ==> CL ==> W
-    E -.-> C
-
-    class G,E accent
-    class PW,S detail
-    class C,R key
-    class H,CL,W caution
-```
+![Figure 2. From grid to heat: where the energy behind an AI request is used and released](fig-F9-energy-chain.svg)
 
 ### Energy per task varies enormously
 
 **Study card — "Power Hungry Processing" (Alexandra Sasha Luccioni, Yacine Jernite and Emma Strubell, Hugging Face and Carnegie Mellon University, 2024)**
 
-- **Design:** the researchers measured the energy used by many models answering thousands of requests across tasks — text classification, summarisation, question answering, image classification and image generation.
+- **Design:** the researchers measured the energy needed to run 1,000 inferences on a representative benchmark for many models across ten different tasks.
 - **Results:**
-  - average energy per 1,000 requests rose steeply with task complexity: from about **0.002 kilowatt-hours** for simple text classification to nearly **3 kilowatt-hours** for image generation — a gap of more than a thousand-fold;
-  - **general-purpose generative models** used markedly more energy than smaller models fine-tuned for a single task, for the same job;
-  - energy depended on the model's size and the length of the output.
+  - energy per task varied by orders of magnitude, with demanding tasks such as image generation using far more energy than simple text classification;
+  - **general-purpose generative models** used orders of magnitude more energy than task-specific systems for the same tasks, even when parameter counts were controlled;
+  - energy depended on the model and on the length of the output.
 - **Conclusion:** the cost of AI is not one number. **Choice of model and task** changes energy per request by orders of magnitude.
 
 > **Watch out:** these measurements concern particular models and hardware as of 2023; efficiency improves quickly and different studies use different methods, so absolute figures date fast. The pattern — large differences between tasks and model sizes — is the durable finding.
@@ -129,7 +97,7 @@ flowchart TD
 
 - **Design:** the authors estimated the energy and carbon dioxide emitted by training several popular language models, including a large model developed through an extensive architecture search.
 - **Results:**
-  - the extensive search with a large model was estimated to emit around **284 tonnes of carbon dioxide equivalent**, about five times the lifetime emissions of an average American car, including its manufacture;
+  - the extensive search with a large model was estimated to emit around **284 tonnes of carbon dioxide equivalent**, about five times the lifetime emissions of an average American car;
   - most single training runs of the models studied were far smaller.
 - **Impact:** the paper helped establish that the **cost of experiments** — dozens or hundreds of trial runs — often far exceeds the cost of the final training run.
 - **Caveat:** the figure was for an unusual and extreme research procedure and used assumptions about energy sources; it is a vivid illustration, not a typical cost.
@@ -138,11 +106,11 @@ flowchart TD
 
 > **Formula — Emissions:** emissions (kg CO₂) = energy (kWh) × carbon intensity of the grid (kg CO₂ per kWh). At 0.4 kg per kWh, 6,048,000 kWh gives about **2,420 tonnes**; at 0.05 kg per kWh (a low-carbon grid) about **300 tonnes** (illustrative figures).
 
-- **The same training run can have emissions differing by a factor of eight or more** depending on where and when it is performed.
+- **The same training run can have emissions differing substantially** depending on where and when it is performed; the illustration above gives an eightfold difference.
 
 ### Inference energy at scale
 
-- **Per request, small** — recent estimates for a typical text query from a large model are fractions of a watt-hour to a few watt-hours, depending on the system and the length of the answer.
+- **Per request, small** — estimates for a typical text query to a large model are small, but vary widely by system, length of answer and how the energy boundary is drawn.
 - **In total, large** — with hundreds of millions of daily users and applications calling models automatically, the totals reach many gigawatt-hours per year.
 - **Longer outputs and "reasoning" modes** — models that generate long chains of thought, or process images and video, can use many times the energy of a short text reply.
 
@@ -160,7 +128,7 @@ flowchart TD
 
 *Illustrative figures.*
 
-1. **At this scale the energy is modest**, and may be less than the energy staff would use in offices and commuting.
+1. **At this scale the energy is modest.**
 2. **If the response used a 30-times more demanding model** (9 Wh) — for example, a long reasoning model — the annual figure would be **216,000 kWh**, about sixty households.
 3. **If the same message volume were 200 times higher** — a large consumer service — it would be hundreds of times larger again.
 
@@ -177,7 +145,7 @@ flowchart TD
 **Study card — Energy and AI (International Energy Agency, 2025)**
 
 - **Estimate:** global electricity use by data centres was about **415 terawatt-hours in 2024**, roughly **1.5%** of world electricity consumption.
-- **Projection:** in its base case, demand would more than double to about **945 terawatt-hours by 2030**, just under **3%** of global electricity, growing about 15% a year — more than four times faster than demand from all other sectors.
+- **Projection:** in its base case, demand would more than double to about **945 terawatt-hours by 2030**, just under **3%** of global electricity, growing by roughly 15% a year (a rate derived from the two totals), several times faster than total electricity demand.
 - **Where:** the United States and China account for most of the growth.
 - **AI's share:** AI-focused servers are one of the fastest-growing components, though traditional computing remains a large part.
 - **Caveats:** projections depend on assumptions about chip efficiency, model sizes, adoption and policy; credible forecasts range widely, and measurement of current use is itself uncertain because companies disclose little.
@@ -194,7 +162,7 @@ flowchart TD
 ### Water
 
 - **Evaporative cooling** uses water to carry heat away; power generation also uses water.
-- **Estimate:** a 2023 study by researchers at the University of California, Riverside and collaborators estimated that training a large model of the GPT-3 class in a US data centre could directly evaporate on the order of **700,000 litres** of fresh water, and that a conversation of some tens of queries could be associated with roughly half a litre of water. These are **estimates with wide uncertainty**.
+- **Estimate:** a 2023 preprint by researchers at the University of California, Riverside and collaborators estimated that training GPT-3 in Microsoft's US data centres could directly consume on the order of **700,000 litres** of fresh water for on-site cooling, and that about half a litre of water could be associated with roughly 10 to 50 medium-length responses. These are **estimates with wide uncertainty**, and later versions of the paper give larger totals once off-site water from electricity generation is included.
 - **Local effect** — water stress in a region matters more than the global total.
 - **Mitigation** — closed-loop and air cooling, siting in cooler or water-rich areas, using recycled water.
 
@@ -206,8 +174,8 @@ flowchart TD
 
 ### Money and concentration
 
-- **Frontier training runs** are estimated to cost tens to hundreds of millions of dollars in compute alone, and rising.
-- **Capital spending** on AI data centres by the largest technology firms has run to hundreds of billions of dollars a year in recent years.
+- **Frontier training runs** are costly and rising; the 2025 AI Index, working with Epoch AI, estimated about **$192 million** in compute for Gemini 1.0 Ultra, the most expensive model it could price, while noting that companies disclose little.
+- **Capital spending** on AI data centres by the largest technology firms is very large and rising quickly.
 - **Consequence:** frontier capability is concentrated in a few organisations and countries; smaller players depend on renting access or using smaller models.
 
 | Cost type | What is consumed | Who feels it |
@@ -220,43 +188,14 @@ flowchart TD
 
 **Figure 4.** The main footprints of large-scale AI: energy, water, hardware and money.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-
-    A["Large AI compute"]
-    E["Electricity<br/>and carbon"]
-    W["Water"]
-    H["Hardware and<br/>materials"]
-    M["Capital and<br/>concentration"]
-    E1["Grid strain,<br/>fuel choices"]
-    W1["Local scarcity"]
-    H1["Chip supply,<br/>electronic waste"]
-    M1["Few organisations<br/>can build frontier models"]
-
-    A ==> E
-    A ==> W
-    A ==> H
-    A ==> M
-    E --> E1
-    W --> W1
-    H --> H1
-    M --> M1
-
-    class A core
-    class E,W,H,M key
-    class E1,W1,H1,M1 detail
-```
+![Figure 4. The main footprints of large-scale AI: energy, water, hardware and money.](fig-F9-footprints.svg)
 
 ---
 
 ## Case Study: Restarting a Nuclear Reactor for Data Centres (2024)
 
 - **Situation:** by 2024 large technology companies were committing to rapidly growing electricity needs for AI, while holding public targets for low-carbon energy.
-- **Event:** in September 2024 Constellation Energy and Microsoft announced a 20-year power purchase agreement that would restart Unit 1 of the Three Mile Island nuclear plant in Pennsylvania — the undamaged reactor that had shut down in 2019 for economic reasons, separate from the unit involved in the 1979 accident. The restarted plant, to be renamed the Crane Clean Energy Center, was reported to have a capacity of about **835 megawatts**, with return to service targeted for 2028.
+- **Event:** in September 2024 Constellation Energy and Microsoft announced a 20-year power purchase agreement that would restart Unit 1 of the Three Mile Island nuclear plant in Pennsylvania — the undamaged reactor that had shut down in 2019 for economic reasons, separate from the unit involved in the 1979 accident. The restarted plant, to be renamed the Crane Clean Energy Center, was reported to have a capacity of about **835 megawatts**, with return to service targeted for 2027. Earlier filings had given 2028, and the grid operator has warned that transmission constraints could delay the restart to 2031.
 - **Context:** other large technology companies announced agreements involving nuclear power, including small modular reactors, and gas-fired plants to supply data centres.
 - **What the case reveals:**
   1. **AI's demand is large enough to reshape energy investment** — companies are paying to bring back plants that had been retired;
@@ -280,7 +219,7 @@ flowchart TD
 - **Quantisation** — storing numbers with fewer bits so that calculations are cheaper.
 - **Sparse and mixture-of-experts designs** — activating only part of the model for each request.
 - **Caching and batching** — reusing work across similar requests.
-- **Efficient data centres** — modern facilities with PUE near 1.1 versus 1.5 or more in older ones.
+- **Efficient data centres** — power usage effectiveness (PUE) is falling in newer and larger facilities, while the industry average was still about 1.56 in a 2024 survey.
 
 > **Definition — Distillation:** training a smaller model to imitate a larger one, to keep most of its ability at much lower cost.
 
@@ -296,36 +235,12 @@ flowchart TD
 
 **Figure 5.** How efficiency gains can be offset by growth in use.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    E["Efficiency gain:<br/>less energy per request"]
-    P["Lower price,<br/>better quality"]
-    U["More users,<br/>more uses, longer outputs"]
-    T["Total energy use"]
-    N["Net result depends on<br/>which effect is larger"]
-
-    E ==> P ==> U
-    E -- "reduces" --> T
-    U -- "increases" --> T
-    T --> N
-
-    class E good
-    class P key
-    class U caution
-    class T core
-    class N key
-```
+![Figure 5. How efficiency gains can be offset by growth in use.](fig-F9-rebound.svg)
 
 ### An episode of efficiency news: DeepSeek (January 2025)
 
 - **Event:** a Chinese laboratory released a model reported to match leading systems at much lower stated training cost, prompting a sharp fall in some technology share prices.
-- **Debate:** the stated cost covered only the final training run, not research, experiments and earlier models; and cheaper models were expected by many analysts to **increase** total demand for compute, in line with the Jevons paradox.
+- **Debate:** the stated cost covered only the final training run, not research, experiments and earlier models; Microsoft's chief executive, Satya Nadella, publicly invoked the Jevons paradox to argue that cheaper, more efficient AI would drive **greater** use.
 - **Lesson:** efficiency breakthroughs change *who* can afford capability, and often *how much* is used, more than they cut the total.
 
 ---
@@ -410,9 +325,9 @@ flowchart TD
 ## Summary
 
 - **Compute** is the calculation a task needs; **training** is a one-off, intensive cost, **inference** is a small cost multiplied by every use.
-- Training compute for notable models has grown roughly **four to five times a year**; frontier runs are on the order of 10^25 to 10^26 operations.
+- Training compute for notable models has grown roughly **four times a year** since 2010 (Epoch AI); the largest recent runs are on the order of 10^25 operations or more.
 - Energy is used by **chips, servers, cooling and power conversion** (**PUE** measures the overhead); **embodied carbon** adds the cost of making equipment.
-- Energy per task varies enormously with **model and task**: image generation used over a thousand times more energy per request than simple text classification (2024 study).
+- Energy per task varies enormously with **model and task**: general-purpose generative models used orders of magnitude more energy than task-specific ones (2024 study).
 - The IEA estimated data-centre electricity at about **415 TWh in 2024** (about 1.5% of the world's) and projected about **945 TWh by 2030**; local concentration matters more than the global share.
 - Further footprints: **water**, **hardware and materials**, and **capital**, which concentrates frontier capability.
 - Efficiency gains are large, but the **rebound effect** (Jevons paradox) can offset them; DeepSeek shows cheaper capability widens use.
@@ -443,7 +358,7 @@ flowchart TD
 2. The ratio of total facility energy to computing energy. 10 GWh × 1.3 = 13 GWh total, so overhead is 3 GWh (30% of the computing energy).
 3. 2,000 × 0.6 kW × (20 × 24 = 480 hours) × 1.25 = 720,000 kWh.
 4. Emissions equal energy times the grid's carbon intensity; grids with more fossil generation emit far more per kilowatt-hour than low-carbon grids, so location and timing matter.
-5. Energy per request varied by task and model: simple text classification used about 0.002 kWh per 1,000 requests, image generation nearly 3 kWh; general-purpose generative models used more than task-specific ones; size and output length mattered.
+5. Energy per request varied by orders of magnitude by task and model; demanding tasks such as image generation used far more energy than simple text classification; general-purpose generative models used far more than task-specific ones for the same tasks; model size and output length mattered.
 6. Estimated emissions of an extensive architecture search for a large model were about 284 tonnes, showing that the experiments leading to a model can cost far more than one final run; the figure was an extreme example.
 7. About 415 TWh in 2024 (roughly 1.5% of world electricity) and about 945 TWh by 2030 (just under 3%). Data centres are concentrated in a few places, such as Ireland where they use more than a fifth of national electricity, so local grids can be strained.
 8. Water for cooling and power generation; manufacturing, materials and electronic waste from short-lived chips; very large capital costs that concentrate frontier capability in a few organisations.

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Four footprints of large-scale AI: electricity, water, hardware and capital</title>
+  <desc>Large AI compute branches into four footprints: electricity and carbon, water, hardware and materials, and capital and concentration. Each has one consequence: grid strain and fuel choices, local water scarcity, chip supply and electronic waste, and frontier models built by few organisations.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <rect x="40" y="225" width="200" height="90" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="140" y="265" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Large AI</text>
+  <text x="140" y="287" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">compute</text>
+
+  <rect x="330" y="90" width="200" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="430" y="123" text-anchor="middle" font-size="15" fill="#111111">Electricity</text>
+  <text x="430" y="141" text-anchor="middle" font-size="15" fill="#111111">and carbon</text>
+
+  <rect x="330" y="200" width="200" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="430" y="240" text-anchor="middle" font-size="15" fill="#111111">Water</text>
+
+  <rect x="330" y="310" width="200" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="430" y="343" text-anchor="middle" font-size="15" fill="#111111">Hardware and</text>
+  <text x="430" y="361" text-anchor="middle" font-size="15" fill="#111111">materials</text>
+
+  <rect x="330" y="420" width="200" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="430" y="453" text-anchor="middle" font-size="15" fill="#111111">Capital and</text>
+  <text x="430" y="471" text-anchor="middle" font-size="15" fill="#111111">concentration</text>
+
+  <rect x="600" y="95" width="330" height="60" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="612" y="130" font-size="15" fill="#111111">Grid strain, fuel choices</text>
+
+  <rect x="600" y="205" width="330" height="60" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="612" y="240" font-size="15" fill="#111111">Local scarcity</text>
+
+  <rect x="600" y="315" width="330" height="60" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="612" y="350" font-size="15" fill="#111111">Chip supply, electronic waste</text>
+
+  <rect x="600" y="425" width="330" height="60" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="612" y="452" font-size="15" fill="#111111">Few organisations can build</text>
+  <text x="612" y="470" font-size="15" fill="#111111">frontier models</text>
+
+  <line x1="240" y1="270" x2="330" y2="125" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+  <line x1="240" y1="270" x2="330" y2="235" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+  <line x1="240" y1="270" x2="330" y2="345" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+  <line x1="240" y1="270" x2="330" y2="455" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+
+  <line x1="530" y1="125" x2="600" y2="125" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="530" y1="235" x2="600" y2="235" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="530" y1="345" x2="600" y2="345" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="530" y1="455" x2="600" y2="455" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+
+  <text x="30" y="515" font-size="14" fill="#333333">Schematic; the four footprints are not drawn to scale.</text>
+</svg>

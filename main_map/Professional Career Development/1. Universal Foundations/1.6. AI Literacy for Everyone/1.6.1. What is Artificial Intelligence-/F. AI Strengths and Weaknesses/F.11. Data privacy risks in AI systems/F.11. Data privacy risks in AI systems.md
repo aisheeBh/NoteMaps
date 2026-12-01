@@ -38,36 +38,7 @@ A company launches a friendly chatbot trained on billions of real messages betwe
 
 **Figure 1.** Five channels through which AI systems expose personal data.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    P["Person's data"]
-    C["1. Collection and<br/>repurposing"]
-    I["2. Inference of<br/>undisclosed facts"]
-    M["3. Memorisation<br/>and leakage"]
-    R["4. Re-identification<br/>and aggregation"]
-    A["5. Access confusion<br/>by broad-reach assistants"]
-    H["Harm: exposure, discrimination,<br/>loss of control, fraud"]
-
-    P ==> C
-    C --> I
-    C --> M
-    C --> R
-    C --> A
-    I --> H
-    M --> H
-    R --> H
-    A --> H
-
-    class P detail
-    class C,I,M,R,A key
-    class H caution
-```
+![Figure 1. Five channels through which AI systems expose personal data.](fig-F11-channels.svg)
 
 ---
 
@@ -91,13 +62,13 @@ flowchart TD
 ### Case study: the Lee Luda chatbot (South Korea, 2020–2021)
 
 - **Situation:** in December 2020 the Korean start-up Scatter Lab launched Lee Luda ("Iruda"), a chatbot persona of a young woman, on Facebook Messenger.
-- **How it was built:** the company had trained the system on a huge corpus of real conversations — around **9.4 billion messages from about 600,000 users** — taken from its earlier apps that analysed couples' chats from KakaoTalk, a popular Korean messaging service.
+- **How it was built:** the company had trained the system on a huge corpus of real conversations — about **9.4 billion conversation sentences from about 600,000 users** — taken from its earlier apps (Text At and Science of Love) that analysed chats from KakaoTalk, a popular Korean messaging service.
 - **What went wrong:**
   1. users had not been clearly told that their private conversations could be used to train a public chatbot;
   2. names, phone numbers and addresses had not been adequately removed from the data;
   3. the chatbot produced offensive remarks about minorities and, in some cases, repeated personal information drawn from its training data;
-  4. data of roughly **200,000 children under fourteen** had been gathered without parental consent.
-- **Outcome:** the service was suspended in January 2021; in April 2021 South Korea's Personal Information Protection Commission fined the company about **103 million won** (roughly 93,000 US dollars) and ordered it to delete improperly collected data — reported as the first sanction of an AI company under the country's data-protection law.
+  4. no age limit had been set when recruiting users, and the personal information of children was collected in large numbers across the company's services.
+- **Outcome:** the service was suspended in January 2021; in April 2021 South Korea's Personal Information Protection Commission fined the company **103.3 million won** (about 93,000 US dollars) for eight violations of the Personal Information Protection Act, and ordered it to delete improperly collected data — reported as the first case in which that act was applied to an AI system.
 - **Lessons:**
   - the legitimacy of training data depends on **the purpose and the consent under which it was collected**, not on its technical availability;
   - de-identification must be **tested**, not assumed;
@@ -178,7 +149,7 @@ flowchart TD
 
 ### Model inversion
 
-**Study card — Fredrikson, Jha and Ristenpart (2015), University of Wisconsin–Madison and Cornell University, "Model inversion attacks that exploit confidence information"**
+**Study card — Fredrikson, Jha and Ristenpart (2015), University of Wisconsin–Madison and Cornell Tech, "Model inversion attacks that exploit confidence information"**
 
 - **Design:** the researchers considered a face-recognition model that returns a confidence score for each person's name given an image.
 - **Method:** starting from a blank image, they repeatedly adjusted it to raise the model's confidence for a chosen person's name.
@@ -211,7 +182,7 @@ flowchart TD
 - **Situation:** in 2015 a London NHS hospital trust, the Royal Free, agreed with Google's DeepMind to develop an app, "Streams", to alert clinicians to patients at risk of acute kidney injury.
 - **What was shared:** the trust gave DeepMind identifiable records of about **1.6 million patients**, including information about people who had never had kidney problems and some historic data.
 - **Ruling:** in July 2017 the UK Information Commissioner's Office found that the trust **had not complied with data-protection law**: patients had not been adequately informed that their data would be used for the testing of the app, and the processing was not proportionate to the need.
-- **Outcome:** the trust was required to commit to changes; the app itself was not found to be unsafe, and clinicians reported benefits.
+- **Outcome:** the trust had already addressed many of the problems and was asked to sign a formal undertaking to comply in future; the regulator's findings concerned the handling of data, not the clinical safety of the app.
 - **Lessons:**
   1. **good intent and a useful product** do not remove the duty to tell people and to limit data to what is needed;
   2. **testing** an AI system on real patient data is a use that needs its own justification;
@@ -239,36 +210,7 @@ flowchart TD
 
 **Figure 3.** Permission-aware retrieval keeps an assistant from becoming a route round access controls.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-
-    U["User asks a question"]
-    S["Search across<br/>company documents"]
-    BAD["Unfiltered: all documents<br/>are candidates"]
-    F{"Is this user allowed<br/>to open the document?"}
-    OK["Only permitted documents<br/>passed to the model"]
-    M["Model drafts the answer"]
-    L["Answer and sources<br/>logged"]
-    LEAK["Confidential content<br/>surfaces to the wrong person"]
-
-    U ==> S
-    S -- "no permission check" --> BAD ==> M ==> LEAK
-    S -- "permission check" --> F
-    F -- "yes" --> OK ==> M ==> L
-    F -- "no" --> L
-
-    class U,S detail
-    class F key
-    class OK,L good
-    class BAD,LEAK caution
-    class M core
-```
+![Figure 3. Permission-aware retrieval keeps an assistant from becoming a route round access controls.](fig-F11-access.svg)
 
 ### Inputs, logs and retention
 
@@ -282,33 +224,7 @@ flowchart TD
 
 **Figure 4.** Where a typed prompt can travel after it is sent.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    U["Prompt typed by user<br/>with personal data"]
-    A["Application or<br/>browser extension"]
-    P["Provider's servers"]
-    M["Model produces<br/>the answer"]
-    L["Stored logs and<br/>backups"]
-    H["Human review of<br/>samples"]
-    T["Possible use in<br/>later training"]
-    X["Third-party plug-ins<br/>and integrations"]
-
-    U ==> A ==> P ==> M
-    P -.-> L
-    L -.-> H
-    L -.-> T
-    A -.-> X
-
-    class U core
-    class A,P,M key
-    class L,H,T,X caution
-```
+![Figure 4. Where a typed prompt can travel after it is sent.](fig-F11-prompt-path.svg)
 
 ---
 
@@ -334,36 +250,7 @@ flowchart TD
 
 **Figure 5.** What a request to delete personal data can and cannot reach.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    R["Request: delete<br/>my data"]
-    D["Source records<br/>and databases"]
-    B["Backups and logs"]
-    DS["Training datasets"]
-    MD["Already trained model"]
-    OK["Deleted: straightforward"]
-    LAB["Deleted with effort<br/>and delay"]
-    FUT["Excluded from future<br/>training runs"]
-    HARD["Influence remains:<br/>needs retraining or<br/>approximate unlearning"]
-
-    R ==> D ==> OK
-    R ==> B ==> LAB
-    R ==> DS ==> FUT
-    R ==> MD ==> HARD
-
-    class R core
-    class D,B,DS,MD key
-    class OK good
-    class LAB,FUT accent
-    class HARD caution
-```
+![Figure 5. What a request to delete personal data can and cannot reach.](fig-F11-deletion.svg)
 
 ---
 
@@ -387,25 +274,7 @@ flowchart TD
 
 **Figure 6.** Layers of control from data collection to deployment.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    C1["Collect less:<br/>minimise and justify"]
-    C2["Prepare:<br/>de-identify, de-duplicate,<br/>separate sensitive data"]
-    C3["Train:<br/>test for memorisation,<br/>consider differential privacy"]
-    C4["Deploy:<br/>limit outputs, enforce<br/>permissions at retrieval"]
-    C5["Operate:<br/>contracts, logging,<br/>audit and incident response"]
-    G["Lower exposure with the<br/>same useful capability"]
-
-    C1 ==> C2 ==> C3 ==> C4 ==> C5 ==> G
-
-    class C1,C2,C3,C4,C5 key
-    class G good
-```
+![Figure 6. Layers of control from data collection to deployment.](fig-F11-control-layers.svg)
 
 ### Matching the risk to the use
 
@@ -457,7 +326,7 @@ flowchart TD
 - Five channels: **collection and repurposing**, **inference**, **memorisation and leakage**, **re-identification and aggregation**, **access confusion**.
 - **Contextual integrity**: data flows should match the norms of the context where data were given.
 - **Membership inference** and **model inversion** show that models' outputs reveal their training data, especially when **overfitted** or when exposing detailed confidence scores.
-- **Lee Luda** (2021): a chatbot trained on private messages led to a fine, suspension and an order to delete data; the **Royal Free–DeepMind** ruling (2017) showed that useful AI projects still need transparency and proportionality.
+- **Lee Luda** (2021): a chatbot trained on private conversations led to a fine, suspension and an order to delete data; the **Royal Free–DeepMind** ruling (2017) showed that useful AI projects still need transparency and proportionality.
 - An assistant with broad reach can become a **confused deputy**: enforce permissions at **retrieval**, not in the prompt.
 - **Deletion is hard once data have shaped a model**; the cheapest protection is before training.
 - Practical controls: **minimise**, **separate**, **test for leakage**, **limit outputs**, choose **contracts and settings**, consider **differential privacy** or **federated learning**, and **audit permissions**.
@@ -490,7 +359,7 @@ flowchart TD
 5. An attacker with query access tests whether a record was in the training data by exploiting differences between the model's behaviour on seen and unseen records. Overfitted models behave much differently on training data, so the signal is stronger.
 6. (0.90 + (1 − 0.30)) ÷ 2 = (0.90 + 0.70) ÷ 2 = 80%.
 7. Starting from a blank image and raising the model's confidence for a person's name, researchers reconstructed recognisable faces, showing that detailed outputs can be run backwards to recover training features.
-8. It trained a public chatbot on billions of private couples' messages without clear consent or adequate removal of personal data, including data of children under 14. The service was suspended, and the regulator fined the company and ordered deletion of improperly collected data.
+8. It trained a public chatbot on billions of private couples' messages without clear consent or adequate removal of names, phone numbers and addresses, and collected children's personal information without an age limit. The service was suspended, and the regulator fined the company and ordered deletion of improperly collected data.
 9. The ICO found the trust had not complied with data-protection law: patients were not properly informed and the processing was not proportionate. The lesson: a worthy aim and useful product do not remove duties of transparency and minimisation; the failure was governance.
 10. A program with broad authority used, deliberately or carelessly, on behalf of someone who lacks it. A prompt instruction is a request the model may follow imperfectly or be tricked out of, not an enforced restriction; permissions must be enforced at retrieval.
 11. Information learned from a person is spread across parameters; there is no row to remove, so removal needs retraining or approximate unlearning, which is costly and hard to verify.

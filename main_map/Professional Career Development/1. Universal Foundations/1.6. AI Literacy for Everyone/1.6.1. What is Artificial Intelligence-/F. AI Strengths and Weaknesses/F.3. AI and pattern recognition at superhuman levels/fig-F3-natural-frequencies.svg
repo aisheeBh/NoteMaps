@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Natural frequencies for a screening test at low prevalence</title>
+  <desc>Of 10,000 people screened, 60 have the condition and 9,940 do not. Of the 60, 54 are flagged and 6 are missed; of the 9,940, 497 are false alarms and 9,443 are correctly cleared. Of the 551 positives, only 54 are real.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="340.0" y="70.0" width="280" height="60" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="105.2" text-anchor="middle" font-size="15" fill="#FFFFFF">10,000 people screened</text>
+  <rect x="120.0" y="170.0" width="240" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="240" y="204.9" text-anchor="middle" font-size="14" fill="#000000">60 with the condition</text>
+  <rect x="600.0" y="170.0" width="240" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="720" y="204.9" text-anchor="middle" font-size="14" fill="#000000">9,940 without</text>
+  <rect x="30.0" y="290.0" width="180" height="60" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="120" y="324.9" text-anchor="middle" font-size="14" fill="#000000">54 flagged correctly</text>
+  <rect x="250.0" y="290.0" width="180" height="60" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="340" y="324.9" text-anchor="middle" font-size="14" fill="#000000">6 missed</text>
+  <rect x="530.0" y="290.0" width="180" height="60" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="620" y="324.9" text-anchor="middle" font-size="14" fill="#000000">497 false alarms</text>
+  <rect x="750.0" y="290.0" width="180" height="60" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="840" y="324.9" text-anchor="middle" font-size="14" fill="#000000">9,443 correctly cleared</text>
+  <rect x="260.0" y="420.0" width="440" height="64" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480" y="447.9" text-anchor="middle" font-size="14" fill="#000000">551 positives in total:</text>
+  <text x="480" y="465.9" text-anchor="middle" font-size="14" fill="#000000">only about 1 in 10 is real</text>
+  <line x1="403.4" y1="131.9" x2="316.6" y2="168.1" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="556.6" y1="131.9" x2="643.4" y2="168.1" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="206.5" y1="233.5" x2="153.5" y2="286.5" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="268.2" y1="233.8" x2="311.8" y2="286.2" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="691.8" y1="233.8" x2="648.2" y2="286.2" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="753.5" y1="233.5" x2="806.5" y2="286.5" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="206.5" y1="351.7" x2="388.0" y2="418.3" stroke="#222222" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <line x1="584.5" y1="353.4" x2="517.6" y2="416.6" stroke="#222222" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <text x="480" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">Natural frequencies for a screening test at low prevalence</text>
+</svg>

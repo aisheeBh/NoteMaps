@@ -51,7 +51,7 @@ Add a faint pattern of noise, invisible to the eye, to a photograph of a panda, 
 - **An image is a point in a space with one dimension per pixel value** — a modest photograph has hundreds of thousands.
 - **A classifier divides this space into regions** — "panda", "gibbon", and so on.
 - **Training makes the regions fit the training data** — but says little about what lies between and beyond.
-- **Most points sit close to a boundary in *some* direction** — because the space has so many directions.
+- **Many points may lie close to a boundary in *some* direction** — because the space has so many directions.
 - **An attacker computes the direction that crosses the nearest boundary quickest** — and moves a tiny step.
 
 > **Definition — Decision boundary:** the surface in input space where a model's predicted class changes from one category to another.
@@ -102,7 +102,7 @@ Add a faint pattern of noise, invisible to the eye, to a photograph of a panda, 
 
 - **Argument:** images contain **non-robust features** — patterns that really do predict the label across the data, but which are tiny, brittle and unintelligible to people — alongside **robust features** that humans recognise.
 - **Experiments:**
-  - researchers built a training set from **adversarially altered** images labelled with the *wrong* class, such as dogs altered to look like cats to the model;
+  - researchers built a training set from **adversarially altered** images labelled with the *wrong* class, such as images altered to look like another class to the model;
   - models trained on this data, which looked mislabelled to a human, **still performed well on normal, correctly labelled test images**.
 - **Interpretation:** the models had learned the **hidden features** that the alteration inserted — real statistical cues, invisible to people.
 - **Conclusion:** adversarial vulnerability may reflect that models **use signals people cannot perceive**, because those signals genuinely help on the training distribution.
@@ -118,35 +118,7 @@ Add a faint pattern of noise, invisible to the eye, to a photograph of a panda, 
 
 **Figure 2.** Where an attacker can intervene in a machine-learning system.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    D["Training data"]
-    T["Training"]
-    M["Trained model"]
-    I["Input at use"]
-    O["Output"]
-
-    D ==> T ==> M ==> I ==> O
-
-    A1["Poisoning<br/>corrupt the training data"]
-    A2["Backdoor<br/>plant a hidden trigger"]
-    A3["Evasion<br/>craft an input that fools<br/>the deployed model"]
-    A4["Extraction and inference<br/>steal the model or<br/>learn about its data"]
-
-    A1 -.-> D
-    A2 -.-> T
-    A3 -.-> I
-    A4 -.-> M
-
-    class D,T,M,I,O key
-    class A1,A2,A3,A4 caution
-```
+![Figure 2. Where an attacker can intervene in a machine-learning system.](fig-F10-attack-stages.svg)
 
 ### Evasion attacks
 
@@ -158,7 +130,7 @@ flowchart TD
 
 - **Design:** the researchers designed patterns of dark and light stickers to place on real road signs and tested photographs taken from varying distances and angles.
 - **Results:**
-  - a stop sign with the stickers was classified as a **speed-limit sign** in the large majority of photographs;
+  - a real stop sign with dark and light stickers was misclassified as a **Speed Limit 45 sign** in 100% of lab photographs and in 84.8% of video frames captured from a moving vehicle;
   - the attack worked across a range of viewing conditions, not just one carefully chosen view.
 - **Conclusion:** adversarial examples can survive the move from pixels to the **physical world**.
 - **Caveat:** the attack targeted a particular classifier, with knowledge of its workings; real driving systems combine many sensors, map data and context. The demonstration showed the **possibility**, not the common occurrence.
@@ -214,9 +186,9 @@ flowchart TD
 
 - **Design:** researchers trained an adversary program to play against **KataGo**, one of the strongest open-source Go programs, searching for weaknesses by playing it repeatedly.
 - **Results:**
-  - the adversary won a large majority of games against the top-ranked version when it was run **without extra search time**, and still won a significant share when the AI was given far more compute;
-  - the winning strategy was not skilful play: it exploited a **blind spot** in how the AI evaluated certain surrounding formations of stones;
-  - **human amateurs**, once shown the strategy, could use it to beat the system.
+  - the adversary won more than **99%** of games against KataGo with its tree search disabled, and more than **97%** against a version given enough search to play at superhuman level (the authors' earlier preprint had reported 77% for this second case);
+  - the winning strategy was not skilful play: it tricked the AI into blunders, exploiting a **blind spot** in how it handled certain positions;
+  - **human players** who studied the strategy could use it to beat the system, although the adversaries themselves lost to even amateur players.
 - **Conclusion:** superhuman performance on typical play does not imply robustness against deliberate, unusual play.
 
 | Attack | Target | Typical method | Example |
@@ -238,7 +210,7 @@ flowchart TD
   1. **lane-marking attack:** placing a few small stickers on the road ahead was reported to cause the system to detect a non-existent lane and steer the car towards the opposite lane in a test environment;
   2. **rain-sensing wipers:** displaying an image on a screen in front of the camera was reported to trigger the automatic wipers;
   3. **remote control:** the researchers also described a separate chain of software vulnerabilities allowing remote control of some functions.
-- **Response:** Tesla said the lane experiment required conditions unlikely in real driving, that drivers are expected to keep their hands on the wheel and remain attentive, and that its software was updated to address the security vulnerabilities.
+- **Response:** as reported, Tesla stressed that the lane experiment required conditions unlikely in real driving and that drivers are expected to keep their hands on the wheel and stay attentive.
 - **Why it matters:**
   - it showed that attacks demonstrated on image classifiers could be adapted to a **safety-relevant system**;
   - it also showed the **limits of such demonstrations** — they were done in controlled settings, for particular software versions, with knowledge of the system;
@@ -249,32 +221,7 @@ flowchart TD
 
 **Figure 3.** From possible attack to realistic risk.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    V["A demonstrated<br/>vulnerability"]
-    Q1{"Attacker knowledge<br/>needed: full, partial,<br/>or none?"}
-    Q2{"Attack works in<br/>real conditions,<br/>not just a lab?"}
-    Q3{"Gain to attacker<br/>exceeds cost<br/>and risk?"}
-    Q4{"Other layers catch it:<br/>sensors, checks,<br/>human attention?"}
-    R["Realistic risk:<br/>prioritise defences"]
-    L["Low practical risk:<br/>monitor"]
-
-    V ==> Q1 --> Q2 --> Q3 --> Q4
-    Q4 -- "no" --> R
-    Q4 -- "yes" --> L
-    Q1 -. "little needed" .-> R
-
-    class V core
-    class Q1,Q2,Q3,Q4 key
-    class R caution
-    class L good
-```
+![Figure 3. From possible attack to realistic risk.](fig-F10-risk-decision.svg)
 
 ---
 
@@ -333,33 +280,7 @@ flowchart TD
 
 **Figure 5.** Defence in depth around a model that can be fooled.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    IN["Untrusted input"]
-    F["Input checks<br/>and filters"]
-    M["Model<br/>(hardened where possible)"]
-    OUTF["Output checks<br/>and limits on actions"]
-    H["Human approval for<br/>high-stakes actions"]
-    ACT["Action taken"]
-    MON["Monitoring, logging,<br/>red-teaming and patching"]
-
-    IN ==> F ==> M ==> OUTF ==> H ==> ACT
-    MON -.-> F
-    MON -.-> M
-    MON -.-> OUTF
-
-    class IN accent
-    class F,OUTF,H key
-    class M core
-    class ACT good
-    class MON accent
-```
+![Figure 5. Defence in depth around a model that can be fooled.](fig-F10-defence-depth.svg)
 
 ### Worked example (illustrative): assessing an email-reading assistant
 
@@ -426,7 +347,7 @@ flowchart TD
 - **How should robustness be evaluated and certified?**
   - No standard exists for "robust enough", and tests often miss adaptive attacks.
 - **How much do academic attacks matter in practice?**
-  - Many demonstrations are laboratory-specific; documented real-world attacks are fewer than the research suggests, but are growing in areas such as fraud and prompt injection.
+  - Many demonstrations are laboratory-specific; documented real-world attacks appear fewer than the research suggests, though reports involving prompt injection are growing.
 
 ---
 

@@ -31,5 +31,5 @@
   <text x="800" y="340" text-anchor="middle" font-size="14" fill="#111111">reach beyond the</text>
   <text x="800" y="356" text-anchor="middle" font-size="14" fill="#111111">chatbots' range</text>
   <line x1="790" y1="364" x2="800" y2="418" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
-  <text x="480" y="520" text-anchor="middle" font-size="13" fill="#333333">Schematic of the pattern reported on a divergent-thinking task (2023); not plotted from the study's data.</text>
+  <text x="480" y="520" text-anchor="middle" font-size="14" fill="#333333">Schematic of the pattern reported on a divergent-thinking task (2023); not plotted from the study's data.</text>
 </svg>
