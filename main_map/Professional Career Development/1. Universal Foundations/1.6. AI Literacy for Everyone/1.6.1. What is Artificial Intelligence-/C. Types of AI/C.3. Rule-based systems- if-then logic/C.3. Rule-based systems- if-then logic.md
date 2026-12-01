@@ -55,39 +55,7 @@
 
 **Figure 1.** The architecture of a rule-based system.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    EX["Domain experts,<br/>laws, policies"]
-    KA["Knowledge acquisition<br/>rules written and tested"]
-    KB["Knowledge base<br/>IF-THEN rules"]
-    WM["Working memory<br/>facts of this case"]
-    IE["Inference engine<br/>match, select, fire"]
-    UI["User interface<br/>facts in, answers out"]
-    EF["Explanation facility<br/>which rules fired, why"]
-    OUT["Conclusion or action"]
-
-    EX --> KA ==> KB
-    UI ==> WM
-    KB ==> IE
-    WM ==> IE
-    IE -. "new conclusions<br/>added as facts" .-> WM
-    IE ==> OUT
-    IE --> EF
-    EF --> UI
-
-    class IE core
-    class KB,WM key
-    class EX,UI detail
-    class KA,EF accent
-    class OUT good
-```
+![Figure 1. The architecture of a rule-based system](fig-C3-architecture.svg)
 
 ### The recognise–act cycle
 
@@ -168,34 +136,7 @@ Facts for one applicant: age 74; heart condition yes; screening not completed; t
 
 **Figure 2.** Forward chaining fires rules from the facts; backward chaining works from the goal to the facts it needs.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    subgraph FWD["Forward chaining: facts first"]
-        F1["Fact: age 74"]
-        F2["R1 fires:<br/>senior traveller"]
-        F3["R2 fires:<br/>screening required"]
-        F4["R3 fires:<br/>refer to underwriter"]
-        F1 ==> F2 ==> F3 ==> F4
-    end
-    subgraph BWD["Backward chaining: goal first"]
-        B1["Goal: refer<br/>to underwriter?"]
-        B2["Needs: screening required<br/>and not completed"]
-        B3["Needs: senior traveller<br/>and heart condition"]
-        B4["Ask: age, heart<br/>condition, screening"]
-        B1 ==> B2 ==> B3 ==> B4
-    end
-
-    class F1,B4 detail
-    class F2,F3,B2,B3 key
-    class F4 good
-    class B1 core
-```
+![Figure 2. Forward chaining fires rules from the facts; backward chaining works from the goal to the facts it needs](fig-C3-chaining.svg)
 
 > **Watch out:** the two traces reach the same answer here, but in large rule sets they behave very differently. Forward chaining may fire hundreds of irrelevant rules; backward chaining asks only what it needs but must be given the right goal.
 
@@ -369,34 +310,7 @@ Rule systems are software, and the same testing disciplines apply — with extra
 
 **Figure 5.** The life cycle of a well-governed rule.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    P["Policy or law<br/>states the intent"]
-    W["Rule drafted with<br/>experts and lawyers"]
-    T["Tested for gaps,<br/>overlaps, legality"]
-    D["Deployed with version<br/>and explanation"]
-    M["Monitored: how often<br/>it fires, outcomes"]
-    R{"Still correct<br/>and useful?"}
-    K["Keep"]
-    X["Revise or retire"]
-
-    P ==> W ==> T ==> D ==> M ==> R
-    R -- "yes" --> K
-    R -- "no" --> X
-    K -.-> M
-    X -. "back to drafting" .-> W
-
-    class P core
-    class W,T,D,M key
-    class K good
-    class X caution
-```
+![Figure 5. The life cycle of a well-governed rule](fig-C3-rule-lifecycle.svg)
 
 ### Case study: Robodebt in Australia
 
@@ -406,8 +320,8 @@ flowchart TD
 - **Scale:** debts were raised against hundreds of thousands of people; many paid sums they did not owe; the human toll included severe distress, and the scheme has been linked in public testimony to suicides.
 - **Outcome:**
   - in 2019 the government conceded in court that debts raised on averaging alone were unlawful;
-  - a class-action settlement valued at about 1.8 billion Australian dollars, including refunds and cancelled debts, was approved in 2021;
-  - a Royal Commission reported in 2023, describing the scheme as "a crude and cruel mechanism, neither fair nor legal".
+  - a class-action settlement, approved by the Federal Court in 2021 and reported at about 1.2 billion Australian dollars, provided refunds and cancelled debts;
+  - a Royal Commission reported in 2023 on how the scheme was designed and run.
 - **Lesson:**
   1. The system involved no learning at all — a single **hand-written rule** was applied automatically at scale.
   2. Transparency of logic did not prevent harm: the rule was simple and visible, yet its **assumption** (even earnings) was wrong for the people most affected.

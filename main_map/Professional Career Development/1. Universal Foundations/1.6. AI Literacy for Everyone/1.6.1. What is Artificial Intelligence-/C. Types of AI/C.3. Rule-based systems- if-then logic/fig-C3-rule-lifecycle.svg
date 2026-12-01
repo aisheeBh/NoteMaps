@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The life cycle of a well-governed rule</title>
+  <desc>Five stages run left to right along the top: policy or law states the intent; the rule is drafted with experts and lawyers; it is tested for gaps, overlaps and legality; it is deployed with a version and explanation; and it is monitored for how often it fires and what outcomes follow. A decision asks whether the rule is still correct and useful. Yes keeps the rule in monitoring. No revises or retires it, and the rule returns to drafting.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- main chain -->
+  <rect x="28" y="120" width="160" height="80" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="108" y="150" text-anchor="middle" font-size="14" fill="#FFFFFF">Policy or law</text>
+  <text x="108" y="174" text-anchor="middle" font-size="14" fill="#FFFFFF">states the intent</text>
+
+  <rect x="214" y="120" width="160" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="294" y="150" text-anchor="middle" font-size="14" fill="#000000">Rule drafted with</text>
+  <text x="294" y="174" text-anchor="middle" font-size="14" fill="#000000">experts and lawyers</text>
+
+  <rect x="400" y="120" width="160" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="150" text-anchor="middle" font-size="14" fill="#000000">Tested for gaps,</text>
+  <text x="480" y="174" text-anchor="middle" font-size="14" fill="#000000">overlaps, legality</text>
+
+  <rect x="586" y="120" width="160" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="666" y="150" text-anchor="middle" font-size="14" fill="#000000">Deployed with version</text>
+  <text x="666" y="174" text-anchor="middle" font-size="14" fill="#000000">and explanation</text>
+
+  <rect x="772" y="120" width="160" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="852" y="150" text-anchor="middle" font-size="14" fill="#000000">Monitored: how often</text>
+  <text x="852" y="174" text-anchor="middle" font-size="14" fill="#000000">it fires, outcomes</text>
+
+  <path d="M188 160 L214 160" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M374 160 L400 160" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M560 160 L586 160" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M746 160 L772 160" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- decision -->
+  <rect x="772" y="270" width="160" height="70" rx="18" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="852" y="299" text-anchor="middle" font-size="14" fill="#000000">Still correct</text>
+  <text x="852" y="321" text-anchor="middle" font-size="14" fill="#000000">and useful?</text>
+  <path d="M852 200 L852 270" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- keep -->
+  <rect x="586" y="270" width="160" height="70" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="666" y="312" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Keep</text>
+  <path d="M772 305 L746 305" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="749" y="266" font-size="14" fill="#111111">yes</text>
+  <path d="M666 270 L666 250 L812 250 L812 200" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+
+  <!-- revise or retire -->
+  <rect x="772" y="400" width="160" height="60" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="852" y="426" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Revise or retire</text>
+  <path d="M852 340 L852 400" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="860" y="374" font-size="14" fill="#111111">no</text>
+
+  <!-- back to drafting -->
+  <path d="M772 430 L294 430 L294 200" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="530" y="420" text-anchor="middle" font-size="14" fill="#111111">back to drafting</text>
+</svg>
