@@ -104,35 +104,7 @@ Training starts with random weights. The network makes predictions on training e
 
 **Figure 4.** Key moments in the history of neural networks.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    T1["1943 McCulloch and Pitts<br/>mathematical neuron"]
-    T2["1958 Rosenblatt<br/>the learning perceptron"]
-    T3["1969 Minsky and Papert<br/>limits of single layers"]
-    T4["1986 backpropagation<br/>popularised"]
-    T5["1990s LeCun's<br/>convolutional networks<br/>read cheques"]
-    T6["2012 AlexNet wins<br/>ImageNet challenge"]
-    T7["2017 the transformer"]
-    T8["2018 Turing Award;<br/>2024 Nobel Prizes"]
-
-    T1 --> T2 --> T3
-    T3 -. "interest falls" .-> T4
-    T4 --> T5 --> T6
-    T6 ==> T7 ==> T8
-
-    class T1,T2 detail
-    class T3 caution
-    class T4,T5 key
-    class T6,T7 core
-    class T8 good
-```
+![Figure 4. Key moments in the history of neural networks](fig-C5-history.svg)
 
 - **1969 setback:** **Marvin Minsky and Seymour Papert**, in *Perceptrons*, proved that a single-layer perceptron cannot compute some simple functions, such as "exclusive or" (XOR: true if exactly one input is true). Multi-layer networks could, but nobody yet knew how to train them well; interest and funding fell away.
 - **1980s revival:** backpropagation made multi-layer training practical.
@@ -197,37 +169,7 @@ An **architecture** is the pattern in which neurons are connected. Each builds i
 
 **Figure 5.** Choosing a neural architecture by the structure of the data.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    Q0{"What kind of data?"}
-    TAB["Rows and columns<br/>tabular business data"]
-    IMG["Images or video"]
-    SEQ["Text, speech,<br/>time series"]
-    GR["Linked entities<br/>molecules, networks"]
-    A1["Often tree ensembles,<br/>not deep learning"]
-    A2["Convolutional network<br/>or vision transformer"]
-    A3["Transformer;<br/>formerly RNN or LSTM"]
-    A4["Graph neural network"]
-    PT["Start from a<br/>pretrained model<br/>where one exists"]
-
-    Q0 --> TAB --> A1
-    Q0 --> IMG --> A2
-    Q0 --> SEQ --> A3
-    Q0 --> GR --> A4
-    A2 -.-> PT
-    A3 -.-> PT
-
-    class Q0 core
-    class TAB,IMG,SEQ,GR key
-    class A2,A3,A4 good
-    class A1,PT accent
-```
+![Figure 5. Choosing a neural architecture by the structure of the data](fig-C5-architecture-choice.svg)
 
 ---
 
