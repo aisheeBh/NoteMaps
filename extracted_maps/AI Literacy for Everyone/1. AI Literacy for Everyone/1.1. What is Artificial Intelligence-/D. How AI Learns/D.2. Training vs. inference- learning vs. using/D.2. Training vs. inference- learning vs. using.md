@@ -79,10 +79,10 @@ A medical student spends years absorbing textbooks, cases and supervised practic
 
 - **Small business models** — a demand forecast or churn model may train in minutes on an ordinary computer.
 - **Image and speech models** — hours to days on specialised processors.
-- **Frontier language models** — weeks to months on many thousands of specialised chips, at an estimated cost of tens or hundreds of millions of dollars.
+- **Frontier language models** — weeks to months on many thousands of specialised chips.
 - **Specialised hardware**
   - **GPUs** (graphics processing units) — designed for video games, shown in 2009 to suit the repetitive arithmetic of neural networks.
-  - **TPUs** (tensor processing units) — chips designed by Google specifically for machine-learning arithmetic.
+  - **TPUs** (tensor processing units) — chips designed specifically for machine-learning arithmetic.
 
 > **In practice:** because training is expensive and slow, organisations treat each training run like a small project — with a defined dataset, a recorded configuration, an evaluation before release and a version number.
 
@@ -241,7 +241,7 @@ A retailer is choosing between two language models to answer customer queries. I
 ### Spending more at inference to think harder
 
 - **The traditional pattern** — invest heavily in training, then make inference as cheap and fast as possible.
-- **The newer pattern** — some language models, beginning with OpenAI's o1 series in September 2024, are designed to spend extra computation at inference time.
+- **The newer pattern** — some language models, beginning with OpenAI's o1 series in 2024, are designed to spend extra computation at inference time.
   - They generate long internal chains of intermediate reasoning before answering.
   - Accuracy on difficult mathematics, science and coding problems improved as more inference computation was allowed.
 - **Consequence** — the cost of a single answer is no longer fixed; harder questions can cost far more and take longer.
@@ -271,7 +271,7 @@ A retailer is choosing between two language models to answer customer queries. I
 - **Hybrid designs** — a small on-device model handles common or private requests; harder ones go to the cloud.
   - *e.g.* a phone detects a wake word locally and sends speech to a server only after it hears it.
 
-> **In practice:** the choice of where to run inference is driven by four questions — **how fast** must answers be, **how private** are the inputs, **how large** must the model be, and **who pays** for each request.
+> **In practice:** the choice of where to run inference turns first on whether the model must work **offline or respond instantly**, then on **how private** the inputs are and **how large** the model must be. **Who pays** for each request is a further consideration that the diagram does not show.
 
 **Figure 6.** Choosing where a model should run at inference time.
 

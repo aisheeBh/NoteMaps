@@ -129,9 +129,9 @@ The system hears: "remind me to call a dentist for".
 **Study card — Racial disparities in speech recognition (Stanford University, published in PNAS, 2020)**
 
 - **Question:** do commercial speech-recognition systems perform equally well for different groups of speakers in the United States?
-- **Design:** recorded interviews with Black speakers and with white speakers were transcribed by five leading commercial speech-recognition services, and the transcripts were compared with human transcriptions.
-- **Results:** all five systems made substantially more errors for Black speakers — the average word error rate was roughly 0.35 for Black speakers against roughly 0.19 for white speakers.
-- **Explanation offered:** differences in pronunciation and speech patterns that were under-represented in the systems' training data, rather than in vocabulary.
+- **Design:** sociolinguistic interviews with African American and white speakers were transcribed by five leading commercial speech-recognition services, and the transcripts were compared with human transcriptions.
+- **Results:** all five systems made substantially more errors for African American speakers — the average word error rate was about 0.35 for Black speakers against about 0.19 for white speakers, roughly double.
+- **Explanation offered:** the authors linked the gap mainly to the acoustic model, reflecting pronunciation and speech patterns that were under-represented in the systems' training data.
 - **Conclusion:** speech systems that work well "on average" can fail some groups systematically; diverse training data and evaluation by group are needed.
 
 ### 3. Understanding what is wanted

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="100%" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
   <rect width="100%" height="100%" fill="#FFFFFF"/>
   <title>Inference in the cloud compared with inference on the device</title>
   <desc>Left panel: a phone sends a request over the network to a large model in a data centre and receives the answer. Right panel: a small model runs on the phone itself. Beneath each, the main strengths and limits are listed.</desc>
@@ -15,8 +15,8 @@
   </defs>
   <text x="480" y="40" font-size="22" font-weight="bold" fill="#111111" text-anchor="middle">Where the trained model runs when it is used</text>
   <!-- panel frames -->
-  <rect x="30" y="60" width="440" height="510" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
-  <rect x="490" y="60" width="440" height="510" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <rect x="30" y="60" width="440" height="450" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
+  <rect x="490" y="60" width="440" height="450" fill="#FFFFFF" stroke="#555555" stroke-width="1.5"/>
   <text x="250" y="92" font-size="20" font-weight="bold" fill="#111111" text-anchor="middle">In the cloud</text>
   <text x="710" y="92" font-size="20" font-weight="bold" fill="#111111" text-anchor="middle">On the device</text>
   <!-- cloud panel drawing -->
@@ -39,22 +39,22 @@
   <!-- lists -->
   <g font-size="15" fill="#111111">
     <text x="50" y="320" font-weight="bold">Strengths</text>
-    <text x="50" y="345">+ Largest, most capable models</text>
-    <text x="50" y="368">+ Easy to update centrally</text>
-    <text x="50" y="391">+ Little demand on the user's device</text>
-    <text x="50" y="430" font-weight="bold">Limits</text>
-    <text x="50" y="455">- Needs a network connection</text>
-    <text x="50" y="478">- Network delay added to every answer</text>
-    <text x="50" y="501">- Data leaves the device</text>
-    <text x="50" y="524">- Provider pays for every request</text>
+    <text x="50" y="342">+ Largest, most capable models</text>
+    <text x="50" y="364">+ Easy to update centrally</text>
+    <text x="50" y="386">+ Little demand on the user's device</text>
+    <text x="50" y="412" font-weight="bold">Limits</text>
+    <text x="50" y="434">- Needs a network connection</text>
+    <text x="50" y="456">- Network delay added to every answer</text>
+    <text x="50" y="478">- Data leaves the device</text>
+    <text x="50" y="500">- Provider pays for every request</text>
     <text x="510" y="320" font-weight="bold">Strengths</text>
-    <text x="510" y="345">+ Works offline</text>
-    <text x="510" y="368">+ Fast: no round trip to a server</text>
-    <text x="510" y="391">+ Data can stay on the device</text>
-    <text x="510" y="414">+ No per-request server cost</text>
-    <text x="510" y="453" font-weight="bold">Limits</text>
-    <text x="510" y="478">- Model must be small and compressed</text>
-    <text x="510" y="501">- Uses battery and memory</text>
-    <text x="510" y="524">- Updates must reach every device</text>
+    <text x="510" y="342">+ Works offline</text>
+    <text x="510" y="364">+ Fast: no round trip to a server</text>
+    <text x="510" y="386">+ Data can stay on the device</text>
+    <text x="510" y="408">+ No per-request server cost</text>
+    <text x="510" y="430" font-weight="bold">Limits</text>
+    <text x="510" y="452">- Model must be small and compressed</text>
+    <text x="510" y="474">- Uses battery and memory</text>
+    <text x="510" y="496">- Updates must reach every device</text>
   </g>
 </svg>

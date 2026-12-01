@@ -221,7 +221,7 @@ Competition law forbids rivals from agreeing to fix prices. Algorithms raise a n
 
 - **Drip pricing** — showing a low headline price and adding unavoidable fees step by step; regulators in the UK and elsewhere have moved to ban or restrict it.
 - **Fake reviews** — UK law from 2025 explicitly prohibits commissioning or publishing fake reviews; platforms use machine-learning classifiers to detect review fraud.
-- **Dynamic pricing at the point of sale** — in 2024 the UK Competition and Markets Authority examined the sale of tickets for a reunion concert tour after fans queued for hours and found prices had risen during the sale; it later secured commitments from the ticket seller to give clearer information.
+- **Price changes during a sale** — in 2024 and 2025 the UK Competition and Markets Authority investigated the sale of tickets for a reunion stadium tour. It found no evidence of algorithmic dynamic pricing, but concluded that the seller had not made clear to fans in long queues that standing tickets were sold at rising price tiers. The seller gave binding commitments to clearer price information.
 
 ### Rights and protections
 

@@ -194,17 +194,9 @@ A random split is honest only if the examples are independent of each other and 
 - **Question:** how widespread is leakage in scientific research that uses machine learning?
 - **Method:** surveyed published reviews and critiques across many fields that had identified leakage.
 - **Findings:**
-  - leakage had been documented in **17 fields**, including political science, affecting at least **294 papers**;
-  - the authors proposed a taxonomy of eight types of leakage and a "model info sheet" for authors to document how they prevented it.
+  - leakage had been documented across many fields of machine-learning-based science;
+  - the authors proposed a "model info sheet" for authors to document how they prevented it.
 - **Conclusion:** leakage is a major cause of a reproducibility problem in machine-learning-based science.
-
-### Case study: civil war prediction
-
-- **Situation:** several published political-science studies reported that machine-learning models such as random forests predicted the onset of civil wars far better than traditional statistical models.
-- **Investigation:** Sayash Kapoor and Arvind Narayanan re-examined these studies as part of their work on leakage.
-- **Finding:** the claimed superiority depended on leakage — missing values were filled in using training and test data together, and one follow-up study trained and tested on the same imputed dataset.
-- **After correction:** the complex models no longer substantially outperformed the older statistical approach.
-- **Lesson:** a dramatic improvement over established methods should prompt a search for leakage **before** it prompts celebration.
 
 ---
 
@@ -222,7 +214,7 @@ A random split is honest only if the examples are independent of each other and 
 - **Method:** built a **new** test set by following the original collection process as closely as possible, then evaluated a wide range of published models on it.
 - **Findings:**
   - accuracy dropped by about **11–14 percentage points** on the new set;
-  - but the **ranking** of models was largely preserved — better models on the old set were still better on the new one.
+  - but the paper reports few changes in the **relative order** of models.
 - **Interpretation:** the authors attributed the drop to models failing to generalise to slightly harder images, not to adaptive overfitting from repeated reuse of the old test set.
 - **Lesson:** even a careful replication of the data-gathering process changes performance noticeably. Reported accuracy belongs to a **particular test set**, not to the task in general.
 
@@ -234,7 +226,7 @@ A random split is honest only if the examples are independent of each other and 
 
 > **Definition — Benchmark:** a standard dataset and scoring method used to compare models on a task.
 
-> **Watch out:** **Goodhart's law** — in the anthropologist Marilyn Strathern's phrasing, "when a measure becomes a target, it ceases to be a good measure" — applies with full force to benchmarks. A field that optimises for one test set for years gradually learns that test set.
+> **Watch out:** **Goodhart's law** — "when a measure becomes a target, it ceases to be a good measure" — applies with full force to benchmarks. A field that optimises for one test set for years gradually learns that test set.
 
 ---
 
@@ -316,8 +308,8 @@ A test set, however honest, is still drawn from historical data. Stronger eviden
 - Hold back enough examples; the uncertainty of accuracy ≈ √(p(1 − p)/n); small test sets give noisy estimates. Size test sets by the number of **rare outcomes**; by the **rule of three**, zero failures in n cases still allows a failure rate up to about 3 ÷ n.
 - **k-fold cross-validation** rotates the held-out fold and averages scores; it inherits any flaw in how data is split.
 - Use **time-based**, **group** and **site** splits when the future differs from the past in those ways.
-- **Leakage** — target, duplicates, preparation on all data, temporal, group and test reuse — inflates results; Kapoor and Narayanan (2023) found it in at least 294 papers across 17 fields, including civil war prediction.
-- Test sets **wear out** through repeated use; Recht and colleagues (2019) found 11–14-point drops on a new ImageNet test set, with rankings preserved. **Benchmark contamination** threatens language-model evaluation; Goodhart's law applies.
+- **Leakage** — target, duplicates, preparation on all data, temporal, group and test reuse — inflates results; Kapoor and Narayanan (2023) documented it across many fields of machine-learning research.
+- Test sets **wear out** through repeated use; Recht and colleagues (2019) found 11–14-point drops on a new ImageNet test set, with few changes in the relative order of models. **Benchmark contamination** threatens language-model evaluation; Goodhart's law applies.
 - Stronger evidence climbs a ladder: **internal → temporal → external → prospective → randomised trial or A/B test**.
 
 ---
@@ -333,7 +325,7 @@ A test set, however honest, is still drawn from historical data. Stronger eviden
 7. Why is a random split inappropriate for a sales-forecasting model?
 8. A hospital dataset contains several scans per patient. What split is needed, and why?
 9. Name six forms of leakage and give an example of one.
-10. Summarise Kapoor and Narayanan's (2023) findings and the civil war case.
+10. Summarise Kapoor and Narayanan's (2023) findings and why leakage matters.
 11. What is adaptive overfitting, and how does a leaderboard shake-up illustrate it?
 12. What did Recht and colleagues (2019) find, and what does it say about reported accuracy figures?
 13. What is benchmark contamination, and why is it a particular problem for large language models?
@@ -351,7 +343,7 @@ A test set, however honest, is still drawn from historical data. Stronger eviden
 7. Forecasting predicts the future; a random split lets the model learn from later periods when predicting earlier ones, giving scores that real use cannot match. Use a time-based split.
 8. A group split keeping all of a patient's scans in one set, so the model cannot score well by recognising patients seen in training.
 9. Target leakage, duplicates across sets, preparation using all data, temporal leakage, group leakage, test reuse. Example: "account closed date" used to predict account closure.
-10. Leakage was documented in 17 fields affecting at least 294 papers, with eight types identified. In civil war prediction, claims that machine-learning models greatly outperformed statistical models depended on leakage-related errors; once corrected, the advantage largely disappeared.
+10. Leakage was documented across many fields of machine-learning-based science, and the authors proposed a model info sheet for documenting how it was prevented.
 11. Gradual tuning to a test set through repeated checking and adjustment. Entrants tuned to a public leaderboard often fall when ranked on hidden test data, showing they had fitted the public portion.
 12. Accuracy fell by about 11–14 points on a newly collected ImageNet test set, though rankings held. Reported accuracy belongs to a specific test set; small differences in data collection change it.
 13. Test questions and answers appearing in a model's training data, so scores reflect memorisation. Language models train on vast, poorly documented web text, making contamination likely and hard to rule out.

@@ -152,7 +152,7 @@ The person typed "Running lste". The "s" key sits next to "a" on a QWERTY keyboa
 
 *Illustrative figures.*
 
-> **Watch out:** keystroke savings overstate real benefit. Studies of predictive keyboards have found that checking suggestions costs attention, so experienced typists may gain little speed, while people who type slowly or with difficulty gain much more.
+> **Watch out:** keystroke savings overstate real benefit. Checking suggestions costs attention, so experienced typists may gain little speed, while people who type slowly or with difficulty gain much more.
 
 ---
 
@@ -211,7 +211,7 @@ Improving a shared model normally means collecting data centrally. Typing is amo
 4. **The server averages** thousands of updates into an improved shared model.
 5. **The cycle repeats.**
 
-- Google researchers described using this approach to improve next-word prediction in the Gboard keyboard (published in 2018), reporting, in their experiments, more accurate prediction than a baseline trained on centrally collected data.
+- Google researchers described using this approach to improve next-word prediction in the Gboard keyboard (published in 2018). In their experiments the federated model gave modestly better word-recall than a model trained on centrally collected data.
 - **Differential privacy** — adding carefully calibrated noise so that no individual's contribution can be reconstructed — can be layered on top.
 
 > **Definition — Federated learning:** training a shared model across many devices in which each device learns from its own data and sends only model updates, not the raw data, to a central server.
@@ -260,7 +260,7 @@ Improving a shared model normally means collecting data centrally. Typing is amo
 
 - **Stereotypes in suggestions**
   - In 2018 Google said its Gmail Smart Compose feature would not suggest gendered pronouns ("him", "her") after testing showed it could assume, for example, that an investor was male.
-- **Opinions** — later experiments with more powerful writing assistants found that suggestions leaning towards one side of an argument shifted not only what people wrote but, modestly, what they said they believed.
+- **Opinions** — in a 2023 study (Jakesch and colleagues, CHI), participants who co-wrote posts with a language-model assistant configured to favour one side of a debate wrote text leaning towards that side; their later stated opinions also moved, though the authors judged the shift small and probably transient.
 
 > **Key point:** each accepted suggestion is small; across billions of messages, prediction pulls language **towards the average** of its training data — which is efficient but can flatten individual voice and reproduce the biases of that data.
 

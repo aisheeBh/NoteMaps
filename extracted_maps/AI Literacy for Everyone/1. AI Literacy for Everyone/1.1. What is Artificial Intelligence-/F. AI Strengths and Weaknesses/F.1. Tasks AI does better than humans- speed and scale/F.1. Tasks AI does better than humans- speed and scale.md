@@ -60,10 +60,9 @@ A card payment is checked for fraud in the fraction of a second between tapping 
 
 ### Physical speed
 
-- **Electronic switching** — modern processor transistors switch billions of times per second.
-- **Neural signalling** — a biological neuron fires at most a few hundred times per second; nerve signals travel at up to roughly 100 metres per second.
-- **Reading and writing** — silent reading of non-fiction runs at roughly 200–300 words per minute for most adults (a 2019 review of reading studies put the average near 240); a model can read and summarise a long report in seconds.
-- **Consequence:** for any task that can be reduced to calculation over symbols, the machine's raw clock speed gives it an advantage of many orders of magnitude.
+- **Electronic switching** — processor clocks run at billions of cycles per second.
+- **Neural signalling** — biological neurons fire far more slowly than electronic circuits switch, and rely on vast parallel connections instead.
+- **Consequence:** for any task that can be reduced to calculation over symbols, the machine's raw clock speed gives it a large advantage in time per step.
 
 > **Watch out:** raw speed does not make a machine "smarter" per step. The human brain performs vast amounts of parallel processing very efficiently; its advantage lies in flexible understanding, not in serial speed.
 
@@ -98,7 +97,7 @@ A card payment is checked for fraud in the fraction of a second between tapping 
 **Study card — the insurance noise audit (reported by Daniel Kahneman and colleagues, 2016; expanded in *Noise*, 2021)**
 
 - **Design:** an insurance company gave the same realistic case files to many of its own underwriters and asked each to set a premium independently.
-- **Prediction:** executives expected that two randomly chosen underwriters would differ by about 10%.
+- **Prediction:** executives expected that two randomly chosen underwriters would differ by roughly 10%.
 - **Result:** the median difference between two underwriters' premiums was around **55%** — more than five times what the executives expected.
 - **Conclusion:** organisations routinely underestimate how inconsistent their own professionals are. Much of the case for automated scoring rests not on machines being cleverer but on their being **less noisy**.
 
@@ -151,21 +150,20 @@ A card payment is checked for fraud in the fraction of a second between tapping 
 **Study card — Stokes and colleagues (2020), deep learning for antibiotic discovery (MIT and partners, *Cell*)**
 
 - **Design:**
-  - a neural network was trained on roughly 2,300 molecules labelled by whether they inhibited the growth of *E. coli*;
-  - it then scored about 6,000 molecules in a drug-repurposing collection;
-  - finally it scored **more than 100 million** molecules in a large virtual chemical library within days.
+  - a neural network was trained on a small set of molecules labelled by whether they inhibited the growth of *E. coli*;
+  - it then scored a drug-repurposing library, and afterwards **more than 100 million** molecules in a large virtual chemical library, within days.
 - **Results:**
   - it identified a molecule, later named **halicin**, that was structurally unlike existing antibiotics and killed many drug-resistant bacteria in laboratory tests and in mice;
-  - from the 100-million-molecule screen, a small set of top candidates was tested and several showed antibacterial activity.
+  - top-ranked candidates from the large screen were then tested in the laboratory.
 - **Conclusion:** the model did not "understand" biology. Its advantage was the ability to **rank an enormous space cheaply**, so that expensive laboratory work could focus on a handful of promising molecules.
 
-> **Watch out:** a striking discovery in the laboratory is not a medicine. Halicin had not become an approved drug years later; the bottlenecks of toxicity testing and clinical trials remain human-paced.
+> **Watch out:** a striking discovery in the laboratory is not a medicine. Turning a promising molecule into an approved drug requires toxicity testing and clinical trials, which remain human-paced and slow.
 
 **Study card — GNoME, graph networks for materials exploration (Google DeepMind, *Nature*, 2023)**
 
 - **Design:** a model predicted the stability of candidate inorganic crystal structures, generating and filtering candidates in repeated rounds.
-- **Claim:** about **2.2 million** new crystal structures, of which roughly **380,000** were predicted to be the most stable; several hundred matched materials independently made by other laboratories.
-- **Response:** materials chemists questioned how many of the predictions were genuinely new, useful or synthesisable; a companion claim of robot-synthesised novel compounds was also disputed.
+- **Claim:** about **2.2 million** new crystal structures, of which roughly **380,000** were predicted to be the most stable; **736** of the new structures have since been made independently by other laboratories.
+- **Response:** experimental chemists, in a critique published in *Chemistry of Materials*, questioned how many of the predictions were genuinely new, useful or synthesisable; the "stable" label is a computational prediction, not a laboratory result.
 - **Conclusion:** the speed of generating candidates is beyond dispute; how many are **valuable** is a separate, slower question.
 
 > **Watch out:** the scale of the GNoME claim is **contested**. "Millions of predictions" measures the machine's throughput, not the number of discoveries.
@@ -206,10 +204,10 @@ A card payment is checked for fraud in the fraction of a second between tapping 
 - **Action:**
   1. the bank built an internal system, named COIN (Contract Intelligence), to read the agreements and extract key data points and clauses;
   2. the system ran on the bank's own computing infrastructure;
-  3. staff were redeployed towards higher-value work, according to the bank.
-- **Result (as reported):** the review work was said to be completed **in seconds**, with fewer errors attributed to the repetitive nature of manual review.
+  3. the bank reported that loan-servicing mistakes, most of them human misreadings of contracts, were reduced.
+- **Result (as reported):** the review work was said to be completed **in seconds**, with fewer errors.
 - **Caveats:**
-  - the figures come from the company and press reports, not independent evaluation;
+  - the 360,000-hour figure is a bank-supplied estimate, and the bank has not published details of the system, so the figures are not independently verified;
   - the task was narrow, highly standardised and repeated thousands of times — ideal ground for speed and scale.
 - **Lesson:** the strongest business cases combine **high volume, standard formats and a well-defined output**. Novel, bespoke or contested contracts still needed lawyers.
 
@@ -449,11 +447,11 @@ A card payment is checked for fraud in the fraction of a second between tapping 
 1. Latency: time for one case (a payment scored in 20 milliseconds). Throughput: cases per period (10,000 invoices an hour). Marginal cost: cost of one more case once the system exists (a fraction of a penny per translation).
 2. Fast electronic switching; parallel hardware and cheap copying of trained models; no fatigue or attention lapses; consistency of fixed rules; near-zero marginal cost.
 3. Training is costly and done once; inference is cheap and repeated millions of times, so the fixed cost is spread across huge volumes and cost per case becomes very low.
-4. Underwriters given identical cases set premiums differing by a median of around 55%, against an expected 10%. Human judgement contains large hidden noise; a consistent system can remove it, which is often the main benefit of automation.
+4. Underwriters given identical cases set premiums differing by a median of around 55%, against an expected roughly 10%. Human judgement contains large hidden noise; a consistent system can remove it, which is often the main benefit of automation.
 5. Noise is scattered inconsistency between decisions that should match; bias is a systematic error in one direction. People at volume tend to be noisy; a fixed system tends to repeat the same systematic error identically across every similar case.
 6. 300,000 ÷ (2.05 − 0.05) = 150,000 cases.
 7. That a trained model could rank over 100 million molecules in days and point laboratory work at promising candidates such as halicin. It did not show understanding of biology, nor produce an approved medicine; later stages remain slow.
-8. Chemists questioned how many of the 2.2 million predicted structures were genuinely new, useful or synthesisable, and a related claim about automated synthesis was disputed. The throughput is real; the number of valuable discoveries is uncertain.
+8. Chemists have questioned how many of the 2.2 million predicted structures are genuinely new, useful or synthesisable, and the stability label is computational. The throughput is real; the number of valuable discoveries is uncertain.
 9. 5,000 errors. Ask what kind of errors, whether they cluster on particular groups, how quickly they are detected, whether they can be reversed and what each costs.
 10. 1 ÷ (0.7 + 0.3 ÷ 20) = 1 ÷ 0.715 ≈ 1.4 times.
 11. When a system generates more items for review than people can genuinely examine, review becomes rubber-stamping. Responses: route only uncertain or high-stakes cases to people; audit a random sample of the rest; give reviewers time and authority to overrule.

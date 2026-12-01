@@ -54,7 +54,7 @@ Tip a jar of mixed buttons onto a table and ask someone to sort them. Nobody say
 
 ### How k-means works
 
-The best-known clustering method, **k-means**, was described by Stuart Lloyd at Bell Labs in 1957 (published in 1982) and named by James MacQueen in 1967. The user chooses *k*, the number of groups.
+The best-known clustering method, **k-means**, is simple to state. The user chooses *k*, the number of groups.
 
 1. **Place** k starting centres, often at randomly chosen examples.
 2. **Assign** every example to its nearest centre.
@@ -101,7 +101,7 @@ Six customers are described by visits per month and average spend per visit.
   - Common in biology, where nested groupings are natural.
 - **Density-based clustering** — finds regions where examples are packed closely, separated by sparse regions.
   - Can find groups of any shape and leaves isolated points unassigned as "noise".
-  - *e.g.* the DBSCAN method, published in 1996.
+  - *e.g.* the DBSCAN method.
 - **Soft clustering** — each example belongs to every group with some probability, rather than to exactly one.
   - *e.g.* a customer who is 70% "bargain hunter" and 30% "premium buyer".
 
@@ -135,7 +135,7 @@ Six customers are described by visits per month and average spend per visit.
   - **Distance** — far from all other examples.
   - **Density** — in a sparsely populated region.
   - **Reconstruction** — a model trained to compress and rebuild normal data rebuilds unusual data poorly; a large rebuilding error flags an anomaly.
-  - **Isolation** — unusual points can be separated from the rest with few random cuts (the "isolation forest" method, 2008).
+  - **Isolation** — unusual points can be separated from the rest with few random cuts (the "isolation forest" method).
 
 **Figure 3.** How unsupervised anomaly detection turns unusual cases into reviewed alerts.
 
@@ -152,7 +152,7 @@ Six customers are described by visits per month and average spend per visit.
 - **The problem** — a customer may be described by 500 variables, a gene sample by 20,000; nobody can look at that many at once, and many variables repeat each other.
 - **The shadow analogy** — a three-dimensional object casts a two-dimensional shadow; chosen well, the shadow still shows the object's shape.
 - **Principal component analysis (PCA)**
-  - Introduced by Karl Pearson in 1901 and developed by Harold Hotelling in 1933.
+  - A long-established statistical method.
   - Finds new combined directions in the data — the first capturing the most variation, the second the most remaining, and so on.
   - *e.g.* in a survey of many related satisfaction questions, the first component may amount to "overall satisfaction".
 - **Maps for viewing data**
@@ -172,7 +172,7 @@ Six customers are described by visits per month and average spend per visit.
 
 > **Definition — Association rule:** a pattern of the form "when X occurs, Y tends to occur too", found by counting co-occurrences in large collections of transactions.
 
-- **Origin** — Rakesh Agrawal and colleagues at IBM formalised the mining of such rules from supermarket transaction data in 1993; the efficient **Apriori** method followed in 1994.
+- **Origin** — Rakesh Agrawal and colleagues formalised the mining of such rules from transaction data in 1993; the efficient **Apriori** method followed in 1994.
 - **Uses** — product placement, "frequently bought together" suggestions, bundling, cross-selling, finding co-occurring symptoms or faults.
 - **Three measures**
   - **Support** — how often X and Y occur together, as a share of all transactions.
@@ -181,7 +181,7 @@ Six customers are described by visits per month and average spend per visit.
 
 > **Formula — Support, confidence, lift (illustrative figures):** in 1,000 baskets, 100 contain nappies, 80 contain beer and 40 contain both. Support = 40 ÷ 1,000 = 4%. Confidence (nappies → beer) = 40 ÷ 100 = 40%. Beer appears in 80 ÷ 1,000 = 8% of all baskets, so lift = 40% ÷ 8% = **5** — beer is five times more likely in a basket that contains nappies.
 
-> **Watch out:** the famous story that a supermarket discovered beer and nappies were bought together on Friday evenings, and moved them side by side, is largely a legend. Its origins trace to a 1990s retail-analytics project, but accounts disagree, and there is no reliable record of a store rearranging shelves because of it. It survives because it illustrates the idea neatly.
+> **Watch out:** the famous story that a supermarket discovered beer and nappies were bought together on Friday evenings, and moved them side by side, is largely a legend; there is no reliable record of a store rearranging shelves because of it. It survives because it illustrates the idea neatly.
 
 - **Lift matters more than confidence** — "people who buy bread also buy milk" has high confidence simply because almost everyone buys milk; lift near 1 shows bread adds no information.
 
@@ -193,7 +193,7 @@ Six customers are described by visits per month and average spend per visit.
 
 > **Definition — Embedding:** a list of numbers representing an item — a word, sentence, image, product or person — learned so that similar items receive similar lists.
 
-- **The linguistic idea** — the British linguist J. R. Firth wrote in 1957 that "you shall know a word by the company it keeps": words used in similar contexts tend to have similar meanings.
+- **The linguistic idea** — words used in similar contexts tend to have similar meanings, often summed up as "you shall know a word by the company it keeps".
 - **Word2vec (2013)** — Tomas Mikolov and colleagues at Google trained a simple network, on billions of words of unlabelled text, to predict words from their neighbours.
   - Each word ended up as a point in a space of a few hundred dimensions.
   - Related words were near each other; some relationships appeared as consistent directions.
@@ -216,7 +216,7 @@ Six customers are described by visits per month and average spend per visit.
 - **Where it sits** — technically it trains like supervised learning, but needs no human labels, so it is often grouped with unsupervised learning.
 - **Its significance** — today's large language models learn their general abilities this way, by predicting the next token across enormous text collections, before any human-labelled refinement.
 
-**Study card — Le and colleagues (2012), Google and Stanford University**
+**Study card — Le and colleagues (2012), Google**
 
 - **Design:** a very large neural network, trained on about 16,000 processor cores for three days, on frames sampled from 10 million YouTube videos.
 - **No labels:** the network was trained only to compress and reconstruct the images; nobody told it what any image contained.
@@ -276,7 +276,7 @@ Because there is no answer key, judging an unsupervised result is harder than ju
 - **Method:** hierarchical clustering grouped tumours by the similarity of their gene-activity patterns — **without** being told any diagnosis or outcome.
 - **Finding:** distinct groups emerged, later named **luminal**, **basal-like**, **HER2-enriched** and **normal-like** subtypes.
 - **External validation:** follow-up work in 2001 showed the subtypes differed in patient survival — an outcome that played no part in forming the groups.
-- **Impact:** molecular subtypes became part of how breast cancer is understood and researched, and gene-expression tests derived from this line of work now inform treatment decisions.
+- **Impact:** molecular subtypes became part of how breast cancer is studied.
 - **Lesson:** unsupervised learning can reveal categories that experts had not defined — when the discovered groups are validated against outcomes they were not built from.
 
 ### Case study (illustrative): segments that nobody could use

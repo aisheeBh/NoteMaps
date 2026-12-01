@@ -233,8 +233,8 @@ Unlike a weather forecast, a traffic forecast **changes the thing it predicts**.
 - **Situation:** Leonia, a small town near the George Washington Bridge into New York City, lies beside some of the most congested approach roads in the United States.
 - **Problem:** navigation apps routed commuters through Leonia's residential streets to save minutes on the way to the bridge. Residents reported queues outside their homes, difficulty leaving driveways and concerns about emergency-vehicle access.
 - **Action:** in late 2017 the town introduced rules closing many local streets to non-residents during rush hours, with fines, and asked app providers to reflect the closures.
-- **Response and controversy:** the rules drew legal challenge on the grounds that public roads must remain open to all; a court later ruled against the closures, and they were ended.
-- **Wider pattern:** neighbourhoods in many cities reported similar effects; some installed traffic calming or turn restrictions so that routing algorithms would no longer favour their streets.
+- **Response and controversy:** in spring 2018 the New Jersey attorney general's office called the closures legally invalid, and the borough agreed to stop enforcing them. A Superior Court judge ruled against the ordinance later that year, on the ground that the required state transport approval had not been obtained, and the legal dispute continued on appeal.
+- **Wider pattern:** neighbourhoods in other places have reported similar effects, and some have used traffic calming or turn restrictions to discourage through traffic.
 - **Lesson:** optimising each individual's journey can impose **costs on people who are not users** of the app. Routing at scale is a public-policy question as well as a technical one.
 
 ### Manipulation and false data
@@ -254,7 +254,7 @@ Unlike a weather forecast, a traffic forecast **changes the thing it predicts**.
 - **Movement data are revealing** — a few location points over time can identify a person: where they sleep, where they work, which clinic or place of worship they visit.
 - **Anonymisation is hard** — researchers have repeatedly shown that "anonymous" location traces can be re-identified by matching them with other information.
 - **Aggregation is the main defence** — combining many devices, discarding the start and end of journeys, and publishing only segment speeds.
-- **Real exposure: the fitness heat map (2018)** — a fitness-tracking company published a global "heat map" of its users' exercise routes. Analysts noticed that it revealed the layout of military bases in conflict zones, where foreign soldiers jogged with fitness trackers. The company changed its privacy settings.
+- **Real exposure: the fitness heat map (2018)** — a fitness-tracking company published a global "heat map" of its users' exercise routes. Analysts noticed that it revealed the layout of military bases in conflict zones, where foreign soldiers jogged with fitness trackers.
 - **User controls** — location history settings, the option to pause or delete history, and per-app location permissions ("while using", "approximate location").
 
 > **In practice:** organisations that track their own vehicles or staff for scheduling must tell employees what is collected, limit use to the stated purpose, avoid tracking outside working hours and keep data only as long as needed — requirements of data-protection law in many countries.
@@ -353,7 +353,7 @@ Unlike a weather forecast, a traffic forecast **changes the thing it predicts**.
 7. H→A→O takes 17 minutes; H→B→A→C→O takes 14 because B→A is quick and A→C→O (7) beats A→O (9). With A→C at 10, the route via C costs 7 + 10 + 3 = 20, so H→B→A→O at 16 becomes best.
 8. It adds an estimate of the remaining distance to the goal, steering the search towards the destination so far fewer junctions are explored.
 9. Drivers follow the forecast; if many are sent to the same alternative, it becomes congested, making the forecast wrong and possibly creating new problems.
-10. Apps routed commuters through a small town's residential streets near a major bridge; the town closed streets to non-residents at peak times, but a court ruled against the ordinance. Optimising individuals' trips can impose costs on non-users; routing is a public-policy issue.
+10. Apps routed commuters through a small town's residential streets near a major bridge; the town closed streets to non-residents at peak times, but the attorney general called the closures invalid and a court ruled against the ordinance. Optimising individuals' trips can impose costs on non-users; routing is a public-policy issue.
 11. Ninety-nine phones moving slowly in a cart made empty streets appear jammed, rerouting real drivers. Inferences from devices can be gamed and need plausibility checks.
 12. A few points (home, work, regular visits) are unique to individuals and can be matched with other data. Example: a 2018 fitness heat map revealed the layout of military bases through soldiers' running routes.
 13. Causes: schedules built on current rather than time-dependent travel times; unrealistic time for parking, entry and handover; delays accumulating along the day; no buffer. Remedies: time-dependent predictions, visit and access times learned from records, growing buffers, live ETA updates to clients.

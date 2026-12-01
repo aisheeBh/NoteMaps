@@ -155,7 +155,6 @@ The same 10,000 transactions (100 fraudulent). A missed fraud costs on average 5
 
 - **Precision–recall curve** — plots precision against recall as the threshold moves; useful when the positive class is rare.
 - **ROC curve** (receiver operating characteristic) — plots recall against the false positive rate (1 − specificity) as the threshold moves.
-  - The term comes from radar signal detection during the Second World War.
 - **AUC** (area under the ROC curve) — a single number typically from 0.5 (no better than chance) to 1.0 (perfect ranking).
 
 > **Definition — AUC (area under the ROC curve):** the probability that the model gives a randomly chosen positive case a higher score than a randomly chosen negative case.
@@ -194,7 +193,7 @@ A model has recall 90% and specificity 95%. It is used on 10,000 people in two s
 ![Figure 3. The same model applied to 10,000 people when the condition affects 1% of them.](fig-D11-base-rate.svg)
 
 - **Natural frequencies** — the psychologist Gerd Gigerenzer showed that people, including doctors, reason far more accurately about such problems when figures are given as counts of people ("90 of 585") rather than as percentages and conditional probabilities.
-- **The base-rate fallacy** — Daniel Kahneman and Amos Tversky's research in the 1970s showed that people tend to ignore base rates when judging probabilities, focusing instead on the test's apparent accuracy.
+- **The base-rate fallacy** — research in psychology has shown that people tend to ignore base rates when judging probabilities, focusing instead on the test's apparent accuracy.
 
 > **In practice:** when a model moves to a new population — a different country, customer segment or clinic — its **precision will change** even if its recall and specificity do not. Always recompute the expected number of true and false flags for the new base rate.
 
@@ -261,7 +260,7 @@ A model has recall 90% and specificity 95%. It is used on 10,000 people in two s
 
 - **Overall metrics can hide group differences** — a model can have high overall recall and much lower recall for one group.
 - **Report the confusion matrix and key metrics for each important group.**
-- **Different fairness ideas correspond to equalising different metrics across groups** — equal recall, equal precision, equal false positive rates. Research in 2016–2017 (by Jon Kleinberg and colleagues, and by Alexandra Chouldechova) showed that when base rates differ between groups, several of these cannot all be satisfied at once, so a choice must be made.
+- **Different fairness ideas correspond to equalising different metrics across groups** — equal recall, equal precision, equal false positive rates. Researchers have shown that when base rates differ between groups, several of these criteria cannot all be satisfied at once, so a choice must be made.
 
 ---
 
@@ -269,12 +268,12 @@ A model has recall 90% and specificity 95%. It is used on 10,000 people in two s
 
 ### Case study: an external check of a widely used sepsis alert
 
-- **Situation:** sepsis — a life-threatening response to infection — is a leading cause of hospital deaths, and early treatment saves lives. A proprietary sepsis prediction model supplied with a major electronic health-record system was widely used in US hospitals.
-- **Study:** Andrew Wong and colleagues at the University of Michigan, publishing in *JAMA Internal Medicine* in 2021, evaluated the model on 38,455 hospitalisations at Michigan Medicine.
+- **Situation:** sepsis — a life-threatening response to infection — needs early treatment. A proprietary sepsis prediction model supplied with a major electronic health-record system was widely used in US hospitals.
+- **Study:** Andrew Wong and colleagues, publishing in *JAMA Internal Medicine* in 2021, evaluated the model on a large set of hospitalisations.
 - **Findings:**
-  - the AUC was about **0.63**, substantially lower than the performance reported by the developer;
+  - discrimination was poor, well below the 0.76–0.83 reported by the developer and a partner;
   - at the alert threshold in use, the model **missed about two-thirds** of patients who developed sepsis — low recall;
-  - it generated alerts for about **18% of all hospitalised patients**, and only around one alert in eight concerned a patient with sepsis — low precision;
+  - it generated alerts for about **18% of all hospitalised patients**.
 - **Implications:**
   - low precision creates **alert fatigue** — clinicians learn to ignore frequent false alarms;
   - low recall gives false reassurance;
@@ -347,7 +346,7 @@ A model has recall 90% and specificity 95%. It is used on 10,000 people in two s
 - **Base rates** drive precision: the same model can have 15% precision in a general population and 82% in a specialist clinic. Natural frequencies make this clear.
 - With many categories, report **per-class** results and **macro averages**, which weight rare categories equally; **micro averages** and overall accuracy are dominated by common ones. **Top-k accuracy** counts the right answer among the first k guesses.
 - Emphasise **recall** when misses are costly, **precision** when false alarms are costly; use **MAE, RMSE, MAPE** for numbers, check **calibration** for probabilities, and report metrics **by group**.
-- An independent evaluation of a widely used sepsis model found an AUC of about 0.63, about two-thirds of cases missed and alerts on 18% of patients — showing why local evaluation is essential.
+- An independent evaluation of a widely used sepsis model found poor discrimination, about two-thirds of cases missed and alerts on 18% of patients — showing why local evaluation is essential.
 - Report base rate, confusion matrix, precision and recall, threshold, subgroups, sample size and calibration.
 
 ---
@@ -383,7 +382,7 @@ A model has recall 90% and specificity 95%. It is used on 10,000 people in two s
 10. Expressing probabilities as counts of people ("40 of 135"), which makes base rates visible and leads to more accurate reasoning than percentages.
 11. Errors 5, −10, 0. MAE = 15 ÷ 3 = 5. RMSE = √((25 + 100 + 0) ÷ 3) = √41.7 ≈ 6.45.
 12. Agreement between predicted probabilities and actual frequencies. If a "20% risk" really means 35%, lending decisions, pricing and provisions based on it will be wrong even if the ranking of applicants is sound.
-13. AUC about 0.63, about two-thirds of sepsis cases missed at the threshold in use, alerts on about 18% of patients with roughly one in eight correct. Lesson: require independent, local evaluation with recall, precision and alert volume at the real threshold.
+13. Poor discrimination (well below the developer's reported 0.76–0.83), about two-thirds of sepsis cases missed at the threshold in use, and alerts on about 18% of patients. Lesson: require independent, local evaluation with recall, precision and alert volume at the real threshold.
 14. Base rate of suitable candidates; confusion matrix at the threshold used; precision and recall; how "suitable" was defined (the label); results by gender, ethnicity, age and disability; number of test cases; whether results were checked on candidates like ours; calibration if scores are shown as probabilities.
 
 ---

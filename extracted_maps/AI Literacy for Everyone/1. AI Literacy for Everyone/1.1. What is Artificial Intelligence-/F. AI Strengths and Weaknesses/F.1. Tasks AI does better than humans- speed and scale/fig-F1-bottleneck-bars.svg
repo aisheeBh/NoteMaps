@@ -49,5 +49,5 @@
     <line x1="870" y1="420" x2="870" y2="428" stroke="#222222"/><text x="870" y="446">24</text>
   </g>
   <text x="510" y="474" text-anchor="middle" font-size="16" fill="#111111">Hours per application</text>
-  <text x="480" y="520" text-anchor="middle" font-size="13" fill="#333333">Illustrative figures for a hypothetical lending process.</text>
+  <text x="480" y="520" text-anchor="middle" font-size="14" fill="#333333">Illustrative figures for a hypothetical lending process.</text>
 </svg>

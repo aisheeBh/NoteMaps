@@ -22,7 +22,7 @@ Two people open the same streaming service on the same evening and see two diffe
   - A streaming service may hold thousands of films and series; a video platform receives many hours of new video every minute.
   - A person can look at only a few dozen titles before giving up.
 - **The cost of failing to choose**
-  - Netflix researchers have described a typical member as losing interest after browsing for a minute or two without finding something to watch — after which the risk grows that they will do something else, or eventually cancel.
+  - Netflix researchers Carlos Gomez-Uribe and Neil Hunt (2015) reported that a typical member loses interest after about 60 to 90 seconds of browsing without choosing — after which the risk grows that they will leave.
 - **The long tail**
   - Most items in a large catalogue are rarely watched; a few are watched enormously.
   - Recommendation can connect niche items to the specific people who would enjoy them.
@@ -62,8 +62,8 @@ Two people open the same streaming service on the same evening and see two diffe
 | Main use today | Corrections and strong signals | The main training data for most services |
 
 - **Netflix's change of scale**
-  - Netflix replaced its five-star ratings with a simple thumbs up or down in 2017, and later added a "two thumbs up" option for strong approval.
-  - The company explained that people rated documentaries highly but watched light comedies — what they *said* and what they *did* diverged, and behaviour predicted viewing better.
+  - In April 2017 Netflix replaced its five-star ratings with thumbs up or down, saying members were confused by stars, which resembled public averages, when its stars were personal predictions.
+  - The company reported that its testing of the thumbs system produced a large rise in rating activity.
 - **YouTube's signals**
   - Clicks, watch time, likes and dislikes, shares, subscriptions, comments, "Not interested" and "Don't recommend channel", plus short satisfaction surveys shown to a sample of viewers.
 
@@ -216,7 +216,7 @@ A service cannot score every one of billions of videos for every viewer every ti
 - **Offline evaluation** — test a new model on historical data: would it have ranked highly the titles people actually went on to watch?
   - Cheap and fast, but history reflects what the **old** system chose to show.
 - **Online A/B testing** — show the new model to a random share of members and compare long-term outcomes with the rest.
-  - Netflix has described judging changes by effects on **retention** (whether members keep subscribing) and engagement over weeks, not by click rates.
+  - For a subscription service the decisive outcome is **retention** (whether members keep subscribing), which is usually measured over weeks rather than by click rates.
 - **Interleaving** — mixing results from two models in a single list and seeing which model's items are chosen; detects differences with fewer users.
 
 | | Offline evaluation | Online A/B test |
@@ -364,7 +364,7 @@ A service cannot score every one of billions of videos for every viewer every ti
 
 1. Matching each person with the few items they would value from a catalogue too large to browse, within limited attention. YouTube has billions of videos and constant new uploads, so without filtering almost nothing could be found; a small shop's catalogue can be browsed.
 2. Explicit: thumbs up, "Not interested" — clear but sparse and sometimes aspirational. Implicit: watch time, skips — abundant but ambiguous (stopping may not mean dislike).
-3. Few members rated, and ratings reflected what people felt they *should* like rather than what they watched; a simpler signal was used more and behaviour predicted viewing better.
+3. Netflix said members were confused by stars, which looked like public averages although they were personal predictions. Thumbs were simpler, and its testing reported a large increase in rating activity.
 4. An embedding is a list of numbers placing a person or item in a shared space so that closeness means similarity. A latent factor is one hidden dimension of that space, discovered from patterns rather than labelled by people.
 5. 0.5 × 0.6 + (−0.4) × (−0.5) = 0.30 + 0.20 = 0.50 — positive, suggesting a reasonable match (the two vectors point in a similar direction).
 6. New members have no history → ask for a few liked titles at sign-up and use popularity and context. New titles have no viewers → place them using content features (genre, cast, description, the video itself) and give them some exploratory exposure.

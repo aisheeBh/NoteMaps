@@ -22,7 +22,7 @@ A satellite navigation system with a ten-year-old map will confidently direct a 
 
 - **Quality is relative to use.** Postcodes accurate to the district are fine for regional sales forecasts and useless for delivery routing.
 - **The same dataset can be good for one model and bad for another.**
-- **Researchers' view** — Richard Wang and Diane Strong's 1996 study of data consumers argued that quality has many dimensions beyond accuracy, as judged by those who use the data.
+- **Researchers' view** — studies of data consumers argue that quality has many dimensions beyond accuracy, as judged by those who use the data.
 
 ### Dimensions of quality
 
@@ -134,16 +134,16 @@ A dataset can be accurate record by record and still be badly wrong as a whole, 
   - with corrected labels, the **ranking** of some models changed — in some cases simpler models outperformed more complex ones that had apparently fitted the original noisy labels.
 - **Conclusion:** even the most scrutinised datasets in AI contain meaningful label errors, and those errors can change which model appears best.
 
-**Study card — Sambasivan and colleagues (2021), Google Research, presented at the CHI conference**
+**Study card — Sambasivan and colleagues (2021), presented at the CHI conference**
 
 - **Title:** "Everyone wants to do the model work, not the data work".
-- **Method:** interviews with AI practitioners across several countries, working on high-stakes applications such as cancer detection, landslide detection and loan allocation.
+- **Method:** interviews with 53 AI practitioners in India, East and West Africa and the USA, working on high-stakes applications.
 - **Key concept:** **data cascades** — compounding problems that start with data issues and surface later as costly failures.
 - **Findings:**
-  - many practitioners described at least one data cascade in their own work;
-  - the cascades described were traced to poor data collection practices, conflicts with domain experts, physical-world changes such as weather or equipment, and inadequate documentation;
+  - 92% of the practitioners interviewed experienced messy, protracted and opaque data cascades;
+  - a common trigger was practitioners making data judgements, such as defining ground truth, outside their domain expertise;
   - data work was widely seen as undervalued compared with model work.
-- **Conclusion:** data quality problems are less a technical failing than an **organisational** one — a matter of incentives, roles and practices.
+- **Conclusion:** the authors frame data quality problems as partly an **organisational** matter, not only a technical one.
 
 > **Definition — Data cascade:** a chain of problems that begins with an upstream data issue and causes compounding, often delayed, failures in a model and its use.
 
@@ -154,14 +154,10 @@ A dataset can be accurate record by record and still be badly wrong as a whole, 
 ### Case study: COVID-19 detection from chest images
 
 - **Situation:** in 2020 many research groups rapidly built machine-learning models to diagnose COVID-19 or predict its course from chest X-rays and CT scans.
-- **Review:** Michael Roberts and colleagues at the University of Cambridge, publishing in *Nature Machine Intelligence* in March 2021, systematically reviewed the published models.
+- **Review:** Roberts and colleagues, of the University of Cambridge, publishing in *Nature Machine Intelligence* in March 2021, systematically reviewed the published models.
 - **Finding:** of the **62** studies included in their systematic review, they judged **none** to be of potential clinical use, owing to methodological flaws and biases.
-- **Data problems identified:**
-  - **"Frankenstein" datasets** — public collections assembled from other collections, so the same images could appear more than once;
-  - **mismatched comparison groups** — in some studies, images of healthy or non-COVID patients came from different sources from the COVID images, so models could learn the source rather than the disease;
-  - some training sets paired images of **children** with the non-COVID class, so a model could learn to tell children from adults;
-  - **small samples** and poorly documented origins.
-- **Lesson:** under time pressure, models were built on data whose quality and provenance were not checked. The models measured what the datasets contained — not what doctors needed.
+- **Data problems:** the review found methodological flaws in the models it examined, which the authors summarise as common pitfalls.
+- **Lesson:** none of the models was judged fit for clinical use, and the review shows why independent checks of data and methods matter.
 
 ---
 
@@ -229,12 +225,12 @@ Large language and image models learn from billions of documents and images gath
 
 - **Filtering** — removing pages that are spam, machine-generated, malformed or in unwanted languages, often using simple quality classifiers.
 - **Deduplication** — removing repeated and near-repeated documents.
-  - A study by Katherine Lee and colleagues at Google, posted in 2021 and published at ACL 2022, found that common training collections contained many duplicated passages, and that deduplicating them made language models emit memorised text about ten times less often and reach the same or better accuracy with fewer training steps.
+  - A study by Katherine Lee and colleagues, posted in 2021 and published at ACL 2022, found that common training collections contained many duplicated passages, and that deduplicating them made language models emit memorised text about ten times less often and reach the same or better accuracy with fewer training steps.
 - **Removing harmful content** — filtering toxic material and personal information, with the risk of also removing legitimate text about sensitive subjects or from particular communities.
 - **Balancing sources** — weighting encyclopaedias, books, code and conversation so that no single source dominates.
 - **Decontamination** — removing benchmark test questions from training data so that evaluations remain honest.
 
-> **Watch out:** automatic filters make their own errors. Research on the quality filter used for GPT-3 found that it favoured writing from newspapers in wealthier, better-educated and urban areas, so quality filtering can quietly reduce representativeness.
+> **Watch out:** automatic filters make their own errors. A quality filter trained to prefer writing that resembles a chosen reference set will favour the kinds of writing that set contains, so filtering can quietly reduce representativeness.
 
 ---
 
@@ -242,7 +238,7 @@ Large language and image models learn from billions of documents and images gath
 
 > **Definition — Data-centric AI:** an approach that improves AI systems mainly by systematically improving the data — its labels, coverage and consistency — while keeping the model largely fixed.
 
-- **The idea** — popularised by Andrew Ng from 2021, who argued that for many practical applications, model architectures had become mature and the main gains now lay in better data.
+- **The idea** — promoted in recent years by several AI researchers, who argue that for many practical applications, model architectures had become mature and the main gains now lay in better data.
 - **Typical moves**
   - make label definitions consistent;
   - fix or remove mislabelled examples;
@@ -369,8 +365,8 @@ A team's model for classifying insurance claim photographs is 82% accurate. It h
 5. The model treats the placeholder as a real date and may learn false patterns about "people born in 1900". Treat it as missing and flag it.
 6. The average can conceal much worse performance for minority groups, sites or conditions. Report performance for each important subgroup.
 7. At least 3.3% of labels in ten benchmark test sets were wrong (at least 6% of ImageNet validation), and correcting them changed model rankings — so "best model" claims can reflect fitting noisy labels.
-8. A compounding chain of failures starting from upstream data issues. Triggers included poor data collection, conflicts with domain experts, physical-world changes and inadequate documentation.
-9. "Frankenstein" datasets assembled from other collections, so the same images could recur; comparison groups from different sources (including children's images), so models could learn the source or age rather than disease.
+8. A compounding chain of failures starting from upstream data issues. A common trigger was practitioners making data judgements outside their domain expertise.
+9. methodological flaws in the models examined, summarised by the authors as common pitfalls.
 10. Completeness = 72,000 ÷ 80,000 = 90%. Duplicate rate = 1,600 ÷ 80,000 = 2%.
 11. A structured record of a dataset's motivation, composition, collection, preprocessing, intended and unsuitable uses, distribution and maintenance.
 12. Model-centric changes the model with data fixed; data-centric improves labels, coverage and consistency with the model fixed. Data-centric when error analysis traces mistakes to data; model-centric when data is clean and the model clearly too limited.

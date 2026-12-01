@@ -113,7 +113,7 @@ A student who memorises the answers to last year's examination paper can score f
 
 - **What matters is the rare outcome** — a dataset of 20,000 customers with 200 cancellations has, for learning purposes, about 200 informative examples of cancellation.
 - **A famous rule of thumb** — in medical statistics, a 1996 simulation study by Peter Peduzzi and colleagues suggested at least **ten outcome events per candidate variable** for logistic regression models; the "ten events per variable" rule spread widely.
-- **Its revision** — later work, notably by Richard Riley and colleagues from 2019 onwards, showed the rule is too simple: the sample needed depends on how common the outcome is, how strong the predictors are and how precise the predictions must be. They proposed calculating the required size for each study instead.
+- **Its revision** — later work, notably by Richard Riley and colleagues (BMJ, 2020), argued that the rule is too simple: the sample needed depends on how common the outcome is, how strong the predictors are and how precise the predictions must be. They proposed calculating the required size for each study instead.
 - **For flexible models** — neural networks and large tree ensembles generally need far more examples per variable than simple regression models to avoid overfitting.
 
 > **Formula — Events per variable (illustrative figures):** events per variable = number of cases with the outcome ÷ number of candidate features. A churn dataset with 600 cancellations and 400 candidate features has 600 ÷ 400 = **1.5** — far below even the old rule of thumb, signalling a high risk of overfitting.
@@ -144,9 +144,8 @@ A student who memorises the answers to last year's examination paper can score f
 - **What looked good:** within the hospital systems used for training, the model performed well.
 - **What went wrong:** performance was markedly worse when it was tested on images from a hospital system it had not seen.
 - **Diagnosis:**
-  - the networks could identify **which hospital system** an X-ray came from almost perfectly, directly from the image;
-  - the hospitals had very different rates of pneumonia among their patients;
-  - so "which hospital is this from?" was itself a useful predictor of pneumonia in the training data — a shortcut;
+  - the networks could identify **which hospital system** an X-ray came from with high accuracy, directly from the image;
+  - so "which hospital is this from?" could predict pneumonia in the training data — a shortcut;
 - **Lesson:** a model can achieve high accuracy by learning **where data came from** rather than **what it shows**. Testing on data from new sites is essential before trusting medical AI.
 
 ---
@@ -165,7 +164,7 @@ A student who memorises the answers to last year's examination paper can score f
   - **Low bias, low variance** — tightly grouped on target: the goal.
   - **High bias, high variance** — scattered and off-target: the worst case.
 - **The link to fitting** — simple models tend to have high bias and underfit; flexible models tend to have high variance and overfit.
-- **Origin of the framing** — a 1992 paper by Stuart Geman, Elie Bienenstock and René Doursat, "Neural networks and the bias/variance dilemma", made the trade-off central to machine learning.
+- **Origin of the framing** — the bias–variance framing became central to machine learning.
 
 **Figure 4.** The four combinations of bias and variance.
 
@@ -205,7 +204,7 @@ A student who memorises the answers to last year's examination paper can score f
 
 - **Ensembles** — train many models and average their predictions; individual quirks cancel out.
 - **Bagging** — train each model on a different random resample of the data.
-- **Random forests** — Leo Breiman (2001) combined many decision trees, each grown on resampled data with random subsets of features; random forests became one of the most reliable methods for tabular data.
+- **Random forests** — Leo Breiman (2001) combined many decision trees, each grown with random subsets of features; random forests became one of the most reliable methods for tabular data.
 
 | Remedy | How it reduces overfitting | Main cost |
 |---|---|---|
@@ -231,7 +230,7 @@ A student who memorises the answers to last year's examination paper can score f
 
 - **Question:** why do huge neural networks, with far more parameters than training examples, generalise at all?
 - **Design:** standard image networks were trained on image collections in which the labels had been **replaced at random**, so there was no real pattern to learn.
-- **Result:** the networks still reached **zero training error** — they memorised every random label — while performance on new images was, of course, no better than chance.
+- **Result:** the networks still fitted the random labels essentially perfectly, while performance on new images was no better than chance.
 - **Implication:** these networks have the capacity to memorise their whole training set. When trained on real labels, they generalise anyway — so classical measures of capacity cannot explain why.
 - **Conclusion:** the authors argued that understanding generalisation in deep learning required "rethinking" the classical picture.
 
@@ -268,7 +267,7 @@ A student who memorises the answers to last year's examination paper can score f
 
 - **The practice** — testing a trading strategy on historical prices before using it.
 - **The trap** — trying many strategy variants and keeping the best-performing one on the same history.
-- **The warning** — David Bailey, Jonathan Borwein, Marcos López de Prado and Qiji Jim Zhu showed in 2014 that after trying a modest number of configurations, a backtest can display high simulated performance, and that such selected strategies tend to perform poorly out of sample.
+- **The warning** — after trying many configurations on the same history, a backtest can display high simulated performance, and such selected strategies tend to perform poorly out of sample.
 
 ### Case study (illustrative): the campaign model that knew last year too well
 
@@ -372,7 +371,7 @@ A student who memorises the answers to last year's examination paper can score f
 9. Bias: darts grouped but off target (consistent error) — typical of underfitting. Variance: darts scattered around the target (inconsistent error) — typical of overfitting.
 10. First: 2 + 10 + 3 = 15. Second: 5 + 4 + 3 = 12. The second has lower expected error.
 11. Sum of squared weights = 4 + 1 + 9 = 14; penalty = 0.05 × 14 = 0.70; total = 0.25 + 0.70 = 0.95.
-12. Networks trained on randomly assigned labels reached zero training error, showing they can memorise anything; since they generalise on real labels, classical capacity measures cannot explain deep learning's generalisation.
+12. Networks trained on randomly assigned labels fitted them essentially perfectly, showing they can memorise anything; since they generalise on real labels, classical capacity measures cannot explain deep learning's generalisation.
 13. New-data error falling again as capacity grows beyond the point of fitting training data exactly. It arises in particular conditions (very large models, suitable training, often large data) and does not protect typical business models or small datasets.
 14. How did it perform on data from other banks and later periods? What is the gap between training and held-back performance? How many fraud cases did it learn from? How many models were tried, and was there an untouched test set? Which features drive it, and are they available and stable in our systems? Will it be validated on our own historical data before purchase?
 

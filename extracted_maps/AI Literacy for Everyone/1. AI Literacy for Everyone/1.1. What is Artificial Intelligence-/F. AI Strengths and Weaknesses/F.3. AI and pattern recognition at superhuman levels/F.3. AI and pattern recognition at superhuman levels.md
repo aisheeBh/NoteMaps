@@ -227,10 +227,10 @@ An eye specialist cannot tell from a photograph of the back of the eye whether i
   2. low-risk examinations were read by **one** radiologist;
   3. high-risk examinations were read by **two**, with the AI's markings available.
 - **Screening results (published 2025, *The Lancet Digital Health*):**
-  - cancer detection rose from about **5.0 to 6.4 per 1,000** women screened — roughly 29% more cancers found;
+  - cancer detection rose by roughly **29%** — more cancers found;
   - false positives did not rise;
   - radiologists' screen-reading workload fell by about **44%**.
-- **Interval-cancer results (published in *The Lancet*, 2026):** cancers diagnosed between screening rounds — the key safety measure — were about **12% lower** in the AI arm, meeting the trial's test that AI-supported screening was not worse.
+- **Interval-cancer results (published in *The Lancet*, 2026):** cancers diagnosed between screening rounds — the key safety measure — were nominally lower in the AI arm (about 12% lower: 1.55 against 1.76 per 1,000 women). The difference was not statistically significant; the trial's prespecified test was non-inferiority, that AI-supported screening was not worse, and it was met.
 - **Caveats:**
   - one country, one commercial system, one screening protocol;
   - detecting more cancers can include some slow-growing cancers that would never have caused harm — **overdiagnosis** — which the trial's later analyses must address;
@@ -328,7 +328,7 @@ An eye specialist cannot tell from a photograph of the back of the eye whether i
 - Read claims with **WWCDM**: What task, Whom compared, Conditions, Data, Measure.
 - **Sensitivity, specificity, PPV and AUC**; at low prevalence even excellent models produce many **false positives**.
 - Evidence climbs from **benchmarks** to **retrospective**, **reader**, **prospective** studies and **randomised trials**.
-- **MASAI**: AI triage found about 29% more cancers with 44% less reading workload and fewer interval cancers.
+- **MASAI**: AI triage found about 29% more cancers with 44% less reading workload, no rise in false positives, and interval cancers no worse than standard double reading.
 - Human–AI designs (second reader, triage, decision referral, concurrent assistance) have distinct benefits and risks; superhuman parts do not guarantee superhuman teams.
 
 ---
@@ -361,7 +361,7 @@ An eye specialist cannot tell from a photograph of the back of the eye whether i
 7. Reliance on cues that predict the label in training data but are not the genuine defining features of the category.
 8. 200 have the condition: 190 true positives. 19,800 do not: 10% false positives = 1,980. PPV = 190 ÷ 2,170 ≈ 8.8%.
 9. AUC summarises separation across all thresholds; at low prevalence the chosen threshold may still produce many false positives, overwhelming follow-up services and harming people with unnecessary tests.
-10. A randomised trial of over 100,000 women in Sweden: AI risk-scored examinations; low-risk ones had one reader, high-risk two. Detection rose from about 5.0 to 6.4 per 1,000 without more false positives; reading workload fell about 44%; interval cancers were about 12% lower.
+10. A randomised trial of over 100,000 women in Sweden: AI risk-scored examinations; low-risk ones had one reader, high-risk two. Detection rose by about 29% without more false positives; reading workload fell about 44%; interval cancers were nominally lower (about 12%, not statistically significant) and non-inferior to standard double reading.
 11. Some extra cancers may be slow-growing and never harmful (overdiagnosis), leading to unnecessary treatment; benefit requires fewer deaths or serious illness, which takes years to show.
 12. Triage: AI orders or routes cases and people still decide all of them, saving effort on easy ones but risking less scrutiny of low-risk errors. Decision referral: AI decides confident cases outright and refers the rest, using each where strongest but leaving confident AI errors unseen unless audited.
 13. What task — classifying photographs of lesions, or diagnosing patients? Whom compared — general practitioners, dermatologists, a panel? Conditions — did dermatologists see only photos, without history or touch? Data — from the same clinics and skin types as training, or new ones? Measure — AUC, sensitivity at what specificity, performance across skin tones?

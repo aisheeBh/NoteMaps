@@ -44,5 +44,5 @@
   <line x1="300" y1="320" x2="230" y2="320" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
   <line x1="395" y1="360" x2="395" y2="420" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
   <text x="407" y="396" font-size="14" font-weight="bold" fill="#111111">no</text>
-  <text x="290" y="306" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">yes</text>
+  <text x="262" y="306" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">yes</text>
 </svg>

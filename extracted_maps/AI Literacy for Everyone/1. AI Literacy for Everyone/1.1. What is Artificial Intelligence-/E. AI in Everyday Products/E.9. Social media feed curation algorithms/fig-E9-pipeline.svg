@@ -46,7 +46,7 @@
   <text x="595" y="360" text-anchor="middle" font-size="14" fill="#111111">freshness</text>
 
   <rect x="270" y="280" width="190" height="90" rx="4" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
-  <text x="365" y="316" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">7. Feed</text>
+  <text x="365" y="316" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Feed</text>
   <text x="365" y="340" text-anchor="middle" font-size="14" fill="#000000">the posts the user</text>
   <text x="365" y="360" text-anchor="middle" font-size="14" fill="#000000">sees, in ranked order</text>
 

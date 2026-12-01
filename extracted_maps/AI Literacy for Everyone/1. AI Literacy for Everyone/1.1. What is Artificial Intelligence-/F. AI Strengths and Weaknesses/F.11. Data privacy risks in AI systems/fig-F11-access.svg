@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
   <rect width="100%" height="100%" fill="#FFFFFF"/>
   <title>Permission-aware retrieval keeps an assistant from becoming a route round access controls</title>
-  <desc>A user asks an assistant that searches company documents. Without a permission check, every document is a candidate and confidential content can reach the wrong person. With a permission check, only documents the user may open are passed to the model, and the answer and its sources are logged.</desc>
+  <desc>A user asks an assistant that searches company documents. Without a permission check, every document is a candidate and confidential content can reach the wrong person. With a permission check, a document the user may not open is withheld, only permitted documents are passed to the model, and the answer and its sources are logged.</desc>
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
       <path d="M0 0L10 5L0 10z" fill="#222222"/>
@@ -28,13 +28,17 @@
   <text x="720" y="260" text-anchor="middle" font-size="14" fill="#111111">Is this user allowed</text>
   <text x="720" y="280" text-anchor="middle" font-size="14" fill="#111111">to open the document?</text>
 
-  <rect x="320" y="245" width="220" height="60" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
-  <text x="430" y="271" text-anchor="middle" font-size="15" fill="#111111">Answer and sources</text>
-  <text x="430" y="291" text-anchor="middle" font-size="15" fill="#111111">logged</text>
+  <rect x="320" y="245" width="220" height="60" fill="#E6E6E6" stroke="#333333" stroke-width="2"/>
+  <text x="430" y="271" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Document withheld</text>
+  <text x="430" y="291" text-anchor="middle" font-size="14" fill="#111111">not passed to the model</text>
 
   <rect x="590" y="370" width="260" height="60" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
   <text x="720" y="396" text-anchor="middle" font-size="15" fill="#111111">Only permitted documents</text>
   <text x="720" y="416" text-anchor="middle" font-size="14" fill="#111111">are passed to the model</text>
+
+  <rect x="320" y="450" width="240" height="60" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="440" y="476" text-anchor="middle" font-size="15" fill="#111111">Answer and sources</text>
+  <text x="440" y="496" text-anchor="middle" font-size="15" fill="#111111">logged</text>
 
   <g stroke="#222222" stroke-width="2.5" fill="none" marker-end="url(#arrow)">
     <path d="M480 110 V140"/>
@@ -43,12 +47,11 @@
     <path d="M170 320 V400"/>
     <path d="M720 325 V370"/>
     <path d="M590 265 H540"/>
-    <path d="M590 400 H430 V305"/>
+    <path d="M720 430 V470 H560"/>
   </g>
   <text x="260" y="162" text-anchor="middle" font-size="14" fill="#111111">no permission check</text>
   <text x="700" y="160" text-anchor="middle" font-size="14" fill="#111111">permission check</text>
   <text x="182" y="366" font-size="14" fill="#111111">model drafts from any of them</text>
   <text x="735" y="352" font-size="14" font-weight="bold" fill="#111111">yes</text>
   <text x="570" y="256" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">no</text>
-  <text x="510" y="392" text-anchor="middle" font-size="14" fill="#111111">answer logged</text>
 </svg>

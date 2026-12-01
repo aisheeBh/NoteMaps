@@ -43,5 +43,5 @@
     <text x="200" y="452">0</text><text x="370" y="452">0.25</text><text x="540" y="452">0.5</text><text x="710" y="452">0.75</text><text x="880" y="452">1</text>
   </g>
   <text x="540" y="480" text-anchor="middle" font-size="16" fill="#111111">Model's chance of being right</text>
-  <text x="480" y="520" text-anchor="middle" font-size="13" fill="#333333">Worked from the rule: guess when p exceeds c divided by (1 plus c). Illustrative scoring rules.</text>
+  <text x="480" y="520" text-anchor="middle" font-size="14" fill="#333333">Worked from the rule: guess when p exceeds c divided by (1 plus c). Illustrative scoring rules.</text>
 </svg>

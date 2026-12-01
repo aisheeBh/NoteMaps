@@ -1,8 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="100%" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
   <rect width="100%" height="100%" fill="#FFFFFF"/>
   <title>A learned boundary separating spam from genuine email</title>
   <desc>Training emails plotted by two measured properties. Spam examples, drawn as crosses, cluster at the upper right; genuine emails, drawn as circles, cluster at the lower left. A learned boundary line separates them, and a new unlabelled email is classified by the side on which it falls.</desc>
   <text x="480" y="40" font-size="22" font-weight="bold" fill="#111111" text-anchor="middle">Learning a boundary from labelled examples</text>
+  <text x="900" y="528" font-size="14" fill="#333333" text-anchor="end">Illustrative data; real filters use thousands of properties.</text>
+  <g transform="translate(0,-30)">
   <line x1="120" y1="80" x2="120" y2="460" stroke="#222222" stroke-width="2"/>
   <line x1="120" y1="460" x2="890" y2="460" stroke="#222222" stroke-width="2"/>
   <text x="500" y="500" font-size="16" fill="#111111" text-anchor="middle">Count of words such as "free" or "winner"</text>
@@ -63,5 +65,5 @@
     <path d="M152 532L168 548M152 548L168 532" stroke="#8B0000" stroke-width="3.5"/><text x="180" y="546">Labelled spam</text>
     <circle cx="360" cy="540" r="8" fill="#FFFFFF" stroke="#1E5E24" stroke-width="3"/><text x="376" y="546">Labelled not spam</text>
   </g>
-  <text x="900" y="572" font-size="13" fill="#333333" text-anchor="end">Illustrative data; real filters use thousands of measured properties.</text>
+  </g>
 </svg>

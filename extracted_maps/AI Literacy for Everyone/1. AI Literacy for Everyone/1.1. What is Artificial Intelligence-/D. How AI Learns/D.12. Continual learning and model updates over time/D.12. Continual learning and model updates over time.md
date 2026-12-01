@@ -60,16 +60,15 @@ In March 2020, within a few weeks, people stopped commuting, emptied supermarket
 
 ### Case study: Google Flu Trends
 
-- **Idea:** in 2008 Google launched Flu Trends, which estimated influenza activity in the United States from the volume of flu-related search queries; a 2009 paper in *Nature* reported that the model tracked official figures from the US Centers for Disease Control and Prevention (CDC) closely and produced estimates faster than conventional surveillance reporting.
+- **Idea:** Google Flu Trends estimated influenza activity in the United States from the volume of flu-related search queries; a 2009 paper in *Nature* reported that the model tracked official figures from the US Centers for Disease Control and Prevention (CDC) closely and produced estimates faster than conventional surveillance reporting.
 - **What happened:** the model was not adequately updated as the world changed. A 2013 report in *Nature* noted that in the 2012–2013 flu season it estimated more than **double** the proportion of doctor visits for influenza-like illness that the CDC recorded.
 - **Analysis:** David Lazer and colleagues, writing in *Science* in 2014 under the title "The Parable of Google Flu: Traps in Big Data Analysis", found that the system had overestimated flu prevalence in 100 of 108 weeks from August 2011.
 - **Causes identified:**
-  - **changing search behaviour** — media coverage of flu prompted searches by people who were not ill;
-  - **changes to the search engine itself** — new features such as suggested searches altered what people typed, so the inputs drifted for reasons unrelated to flu;
+  - **changes to the search engine itself** — Google made 86 algorithm changes in June and July 2012 alone, which the model did not account for;
   - **an original model fitted to many search terms** — some correlated with flu season by coincidence, such as searches for high school basketball, which peak in the same months;
-  - **infrequent updating** and no routine combination with fresh official data.
+  - the model was static and was not routinely combined with fresh official data.
 - **Result:** Google stopped publishing the estimates in August 2015.
-- **Lesson:** a model built on a changing data source must be **monitored against ground truth and updated**. The authors found that three-week-old CDC data predicted current flu prevalence better than the Google estimates did.
+- **Lesson:** a model built on a changing data source must be **monitored against ground truth and updated**.
 
 ---
 
@@ -93,8 +92,6 @@ In March 2020, within a few weeks, people stopped commuting, emptied supermarket
 
 > **Formula — Population stability index (PSI):** PSI = Σ (actual share − expected share) × ln(actual share ÷ expected share), summed over bins of a feature or score. Example with illustrative figures: a score's three bins held 30%, 40% and 30% of cases at training and 20%, 40% and 40% now. PSI = (0.20 − 0.30) × ln(0.20 ÷ 0.30) + 0 + (0.40 − 0.30) × ln(0.40 ÷ 0.30) ≈ 0.041 + 0 + 0.029 = **0.07**.
 
-- **Common conventions in credit scoring** — PSI below about 0.1 is read as stable, 0.1–0.25 as a moderate shift worth investigating, above about 0.25 as a significant shift.
-  - These thresholds are industry habits, not statistical laws.
 
 **Figure 2.** A monitoring loop that turns signs of change into decisions.
 
@@ -169,7 +166,7 @@ In March 2020, within a few weeks, people stopped commuting, emptied supermarket
 **Study card — McCloskey and Cohen (1989)**
 
 - **Design:** a neural network learned simple arithmetic facts in sequence — first all sums involving 1 ("1 + 1", "1 + 2", …), then all sums involving 2.
-- **Result:** after training on the twos, the network's knowledge of the ones was largely **destroyed** — far more severely than people forget in comparable learning.
+- **Result:** after training on the twos, the network's knowledge of the ones was largely disrupted; a 1989 replication by Hetherington and Seidenberg found that some of it survived.
 - **Conclusion:** because the same connections store everything, adjusting them for new knowledge overwrites old knowledge. Michael McCloskey and Neal Cohen named the problem "catastrophic interference".
 
 **Figure 3.** Catastrophic forgetting, and how replaying old examples prevents it.
@@ -180,8 +177,7 @@ In March 2020, within a few weeks, people stopped commuting, emptied supermarket
 
 - **Plasticity** — the ability to learn new things.
 - **Stability** — the ability to keep what is already known.
-- **The dilemma** — a system flexible enough to learn quickly tends to overwrite; a system stable enough to keep everything tends to learn slowly. The neuroscientist Stephen Grossberg framed this trade-off in the 1980s.
-- **How brains may cope** — the "complementary learning systems" theory (James McClelland, Bruce McNaughton and Randall O'Reilly, 1995) proposed that the hippocampus learns new experiences quickly and gradually replays them to the neocortex, which integrates them slowly without overwriting.
+- **The dilemma** — a system flexible enough to learn quickly tends to overwrite; a system stable enough to keep everything tends to learn slowly.
 
 > **Definition — Stability–plasticity dilemma:** the trade-off between a learning system's ability to absorb new information and its ability to retain old information.
 
@@ -225,10 +221,10 @@ In March 2020, within a few weeks, people stopped commuting, emptied supermarket
 - **What happened:** in 2021, during a fast-moving housing market, the company bought many homes at prices higher than it could later sell them for.
 - **Outcome:** in November 2021 Zillow announced it would wind down Zillow Offers. It recorded a write-down of about **304 million dollars** on homes bought in the third quarter of 2021 and planned to cut about a quarter of its workforce.
 - **The company's explanation:** its chief executive said the unpredictability in forecasting home prices "far exceeds what we anticipated".
-- **Interpretation:** forecasting home prices in a market changing faster than ever before proved far harder than the models assumed; the company also pointed to operational constraints.
+- **Interpretation:** forecasting home prices in a fast-changing market proved far harder than the models assumed.
 - **Lesson:** a model's reliability in a stable period says little about its reliability when conditions shift quickly. Decisions that **commit large sums on forecasts** need monitoring, limits on exposure and the ability to slow down when the world changes.
 
-> **Watch out:** the Zillow case is often described simply as "the algorithm failed". The company's own account points to a mix of forecasting difficulty, rapid market change and operational constraints; the precise contribution of each has not been publicly established.
+> **Watch out:** the Zillow case is often described simply as "the algorithm failed". The company's own account points to forecasting difficulty in a fast-changing market; the precise contribution of each factor has not been publicly established.
 
 ---
 
@@ -247,8 +243,7 @@ In March 2020, within a few weeks, people stopped commuting, emptied supermarket
 
 - **Question:** do widely used chatbot models behave consistently over time?
 - **Design:** compared the March 2023 and June 2023 versions of GPT-3.5 and GPT-4 on tasks including mathematics problems, sensitive questions and code generation.
-- **Findings:** behaviour changed substantially between versions on several tasks — some improved, some worsened; for example, GPT-4's accuracy in identifying prime numbers fell from about 84% to about 51%, and code generation showed more formatting errors in June than in March for both models.
-- **Debate:** other researchers argued that some reported declines reflected changes in answer **format** rather than in underlying ability, and questioned parts of the evaluation.
+- **Findings:** behaviour changed substantially between versions on several tasks — some improved, some worsened; for example, GPT-4's accuracy in identifying prime numbers fell from about 84% to about 51% (in the later version of the paper).
 - **Conclusion:** whatever the precise causes, a model accessed as a service can change without users retraining anything; organisations depending on it need to **re-test after updates**.
 
 > **In practice:** organisations building on external models increasingly **pin** a specific model version, keep a standing set of test cases, and re-run them before switching to a new version — treating a model upgrade like any other change to critical software.
@@ -272,7 +267,6 @@ In March 2020, within a few weeks, people stopped commuting, emptied supermarket
 
 ### Regulation and accountability
 
-- **Post-market monitoring** — the European Union's AI Act requires providers of high-risk AI systems to monitor their performance after they are placed on the market.
 - **Planned changes in medical devices** — the US Food and Drug Administration issued final guidance in December 2024 on "predetermined change control plans" for AI-enabled device software, allowing manufacturers of AI-enabled medical devices to describe in advance how a model will be updated and validated, rather than seeking fresh approval for every change.
 - **Accountability** — when a decision is challenged, the organisation must be able to say **which version** made it and **what that version was trained on**.
 
@@ -360,7 +354,7 @@ In March 2020, within a few weeks, people stopped commuting, emptied supermarket
 10. The trade-off between learning new information and retaining old. Methods: replaying old examples during new training; protecting parameters important for old tasks (elastic weight consolidation); adding new components; retraining on combined data.
 11. A 2016 chatbot that learned from Twitter conversations was taught offensive content by coordinated users and taken offline within about a day — illustrating data poisoning and the risk of learning directly from the public.
 12. The model's outputs shape its future training data, so its choices appear confirmed. Predictive policing: patrols sent where crime was recorded record more crime there, reinforcing the prediction regardless of true crime rates.
-13. Forecast reliability in stable periods does not carry over to rapid change; large financial commitments based on forecasts need monitoring, exposure limits and the ability to slow down. The company's own account cites forecasting difficulty, market speed and operational constraints together, so "the algorithm failed" oversimplifies.
+13. Forecast reliability in stable periods does not carry over to rapid change; large financial commitments based on forecasts need monitoring, exposure limits and the ability to slow down. The company's own account cites forecasting difficulty and market speed, so "the algorithm failed" oversimplifies.
 14. Pin a specific model version; keep a standing set of test cases; re-run them before adopting new versions; monitor outputs in use; keep records of which version produced which emails; maintain human review for sensitive cases; plan for deprecation.
 
 ---

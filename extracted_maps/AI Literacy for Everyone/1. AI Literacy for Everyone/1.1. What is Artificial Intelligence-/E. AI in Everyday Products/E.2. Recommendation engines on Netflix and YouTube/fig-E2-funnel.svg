@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="100%" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
   <rect width="100%" height="100%" fill="#FFFFFF"/>
   <title>The recommendation funnel</title>
   <desc>Four stages narrow an enormous catalogue to one screen. Candidate generation selects hundreds of items from millions; ranking scores them in detail; re-ranking applies diversity, freshness and safety rules; presentation arranges rows, artwork and autoplay.</desc>
@@ -43,5 +43,5 @@
   <text x="40" y="130" text-anchor="start" font-size="14" fill="#111111">cheap scoring</text>
   <text x="890" y="470" text-anchor="end" font-size="14" fill="#111111">Few items,</text>
   <text x="890" y="488" text-anchor="end" font-size="14" fill="#111111">costly scoring</text>
-  <text x="480" y="540" text-anchor="middle" font-size="13" fill="#333333">Schematic; the number of stages and items at each stage varies between services.</text>
+  <text x="480" y="518" text-anchor="middle" font-size="14" fill="#333333">Schematic; the number of stages and items at each stage varies between services.</text>
 </svg>

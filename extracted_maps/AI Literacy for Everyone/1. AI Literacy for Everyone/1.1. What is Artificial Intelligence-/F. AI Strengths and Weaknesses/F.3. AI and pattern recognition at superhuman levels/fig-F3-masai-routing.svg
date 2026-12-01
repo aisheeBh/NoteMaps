@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
   <rect width="100%" height="100%" fill="#FFFFFF"/>
   <title>Risk-based routing of mammograms in an AI-supported screening pathway</title>
-  <desc>Each screening mammogram receives an AI risk score. Most examinations are read by one radiologist and a small share by two radiologists with AI markings shown; both routes lead to a recall decision, and the pathway ends with fewer readings overall and more cancers detected.</desc>
+  <desc>Each screening mammogram receives an AI risk score. Lower-risk examinations are read by one radiologist and higher-risk examinations by two radiologists with AI markings shown; both routes lead to a recall decision, and the pathway ends with fewer readings overall and more cancers detected.</desc>
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
       <path d="M0 0L10 5L0 10z" fill="#222222"/>
@@ -27,8 +27,8 @@
   <line x1="190.0" y1="270.0" x2="210.0" y2="270.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
   <line x1="389.7" y1="235.5" x2="461.7" y2="207.8" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
   <line x1="389.6" y1="307.9" x2="456.1" y2="336.1" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
-  <text x="382" y="200" text-anchor="middle" font-size="14" fill="#111111">most examinations</text>
-  <text x="400" y="346" text-anchor="middle" font-size="14" fill="#111111">small share</text>
+  <text x="382" y="200" text-anchor="middle" font-size="14" fill="#111111">lower-risk</text>
+  <text x="400" y="346" text-anchor="middle" font-size="14" fill="#111111">higher-risk</text>
   <line x1="651.0" y1="207.9" x2="710.4" y2="232.7" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
   <line x1="656.2" y1="335.9" x2="710.5" y2="311.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
   <line x1="800.0" y1="315.0" x2="800.0" y2="415.0" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>

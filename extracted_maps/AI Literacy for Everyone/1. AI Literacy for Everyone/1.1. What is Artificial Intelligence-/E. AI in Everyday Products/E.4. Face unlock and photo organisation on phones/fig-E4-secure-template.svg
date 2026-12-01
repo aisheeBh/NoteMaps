@@ -10,7 +10,7 @@
   <text x="480" y="46" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">The face template stays inside the phone</text>
 
   <rect x="240" y="110" width="265" height="190" rx="10" fill="#FFFFFF" stroke="#333333" stroke-width="2"/>
-  <text x="380" y="134" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Secure hardware inside the phone</text>
+  <text x="372" y="134" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Secure hardware inside the phone</text>
 
   <rect x="280" y="150" width="200" height="50" rx="8" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
   <text x="380" y="180" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Matching</text>

@@ -130,7 +130,7 @@ Add a faint pattern of noise, invisible to the eye, to a photograph of a panda, 
 
 - **Design:** the researchers designed patterns of dark and light stickers to place on real road signs and tested photographs taken from varying distances and angles.
 - **Results:**
-  - a stop sign with the stickers was classified as a **speed-limit sign** in the large majority of photographs;
+  - a real stop sign with dark and light stickers was misclassified as a **Speed Limit 45 sign** in 100% of lab photographs and in 84.8% of video frames captured from a moving vehicle;
   - the attack worked across a range of viewing conditions, not just one carefully chosen view.
 - **Conclusion:** adversarial examples can survive the move from pixels to the **physical world**.
 - **Caveat:** the attack targeted a particular classifier, with knowledge of its workings; real driving systems combine many sensors, map data and context. The demonstration showed the **possibility**, not the common occurrence.
@@ -186,9 +186,9 @@ Add a faint pattern of noise, invisible to the eye, to a photograph of a panda, 
 
 - **Design:** researchers trained an adversary program to play against **KataGo**, one of the strongest open-source Go programs, searching for weaknesses by playing it repeatedly.
 - **Results:**
-  - the adversary won a large majority of games against the top-ranked version when it was run **without extra search time**, and the researchers reported that it still won some games when the AI was given far more compute;
-  - the winning strategy was not skilful play: it exploited a **blind spot** in how the AI evaluated certain surrounding formations of stones;
-  - **human amateurs**, once shown the strategy, could use it to beat the system.
+  - the adversary won more than **99%** of games against KataGo with its tree search disabled, and more than **97%** against a version given enough search to play at superhuman level (the authors' earlier preprint had reported 77% for this second case);
+  - the winning strategy was not skilful play: it tricked the AI into blunders, exploiting a **blind spot** in how it handled certain positions;
+  - **human players** who studied the strategy could use it to beat the system, although the adversaries themselves lost to even amateur players.
 - **Conclusion:** superhuman performance on typical play does not imply robustness against deliberate, unusual play.
 
 | Attack | Target | Typical method | Example |

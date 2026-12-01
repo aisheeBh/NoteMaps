@@ -122,7 +122,7 @@ A customer is refused a loan and asks why. The bank's analyst checks the system 
 - **Design:** researchers trained different models to predict which hospital patients with pneumonia were at risk of dying, in order to decide who should be admitted.
 - **Finding:** a **rule-based** model learned that patients with **asthma** had a **lower** risk of death — apparently making asthma a reason to send someone home.
 - **Explanation:** in the hospital's records, patients with asthma were routinely sent straight to intensive care, where the aggressive treatment improved their survival. The data showed the effect of the **treatment**, not that asthma was protective.
-- **Why it mattered:** a neural network trained on the same data **probably learned the same pattern**, but its reasoning could not be inspected; the readable model exposed the flaw.
+- **Why it mattered:** a neural network trained on the same data could plausibly have learned the same pattern, but its reasoning could not be inspected; the readable model exposed the flaw.
 - **Conclusion:** accurate predictions can rest on reasons that would be **dangerous if acted on**. Inspectability allowed the flaw to be found and removed.
 
 > **Watch out:** this example is retold from a published account and is widely taught; treat the details as illustrating the lesson about hidden reasons rather than as a precise record.
@@ -215,7 +215,7 @@ A customer is refused a loan and asks why. The bank's analyst checks the system 
 
 ### The challenge
 
-**Study card — Cynthia Rudin (Duke University), "Stop explaining black box models for high-stakes decisions and use interpretable models instead" (*Nature Machine Intelligence*, 2019)**
+**Study card — Cynthia Rudin (Duke University), "Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead" (*Nature Machine Intelligence*, 2019)**
 
 - **Argument:**
   - for many **structured, tabular** problems — credit, recidivism, medical scores — carefully built interpretable models perform about as well as black boxes;
@@ -226,9 +226,9 @@ A customer is refused a loan and asks why. The bank's analyst checks the system 
 
 > **Key point:** the trade-off is **real for some tasks and negligible for others**. Before accepting a black box for a high-stakes decision on structured data, ask whether a readable model would do.
 
-**Figure 4.** Interpretability and typical accuracy across kinds of model.
+**Figure 4.** As models grow more flexible, interpretability falls while typical accuracy on images and text rises.
 
-![Figure 4. Interpretability and typical accuracy across kinds of model](fig-F8-spectrum.svg)
+![Figure 4. As models grow more flexible, interpretability falls while typical accuracy on images and text rises](fig-F8-spectrum.svg)
 
 | | Interpretable by design | Black box with post-hoc explanation |
 |---|---|---|
@@ -247,7 +247,7 @@ A customer is refused a loan and asks why. The bank's analyst checks the system 
 - **Complaint:** a prominent software entrepreneur posted that his credit limit was **twenty times** his wife's, though they shared finances and she had a higher credit score; other couples, including a co-founder of Apple, reported similar disparities.
 - **The explanation problem:** customers who called were reportedly told by staff that the algorithm made the decision and that they could not say why — **"it's the algorithm"** — a response widely criticised.
 - **Response:** Goldman Sachs stated that it did not use gender or related variables in the decision and that two members of one household could receive different limits for legitimate reasons, such as differing credit histories; it said it would review cases.
-- **Regulatory review:** the New York State Department of Financial Services investigated; in March 2021 its report found **no unlawful discrimination** under the fair-lending law, but identified weaknesses in customer service and in how decisions were **explained** to applicants.
+- **Regulatory review:** the New York State Department of Financial Services investigated; in March 2021 its report found **no unlawful discrimination** under the state's fair-lending law, but cited **deficiencies in customer service** and a **perceived lack of transparency** that undermined consumer trust in credit decisions.
 - **What the episode shows:**
   1. a system can be **lawful and still unexplained**;
   2. staff who could not give reasons were left unable to resolve complaints;
@@ -355,7 +355,7 @@ A customer is refused a loan and asks why. The bank's analyst checks the system 
 6. What is a counterfactual explanation, and what is one limitation?
 7. Explain the difference between plausible and faithful explanations, with evidence from either the saliency-map or language-model studies.
 8. State Rudin's argument and one counterpoint.
-9. A scorecard needs 60 points; an applicant has 48, with a missed-payment factor worth 0 instead of 20. What is the counterfactual?
+9. A scorecard needs 60 points; an applicant has 42, with two missed payments scoring 0 (the maximum for none is 30). What is the counterfactual?
 10. Why did the Apple Card episode become a story about explanation?
 11. Why can explanations increase over-trust?
 12. Match explanation forms to audiences: affected individual, front-line staff, auditor.
@@ -372,8 +372,8 @@ A customer is refused a loan and asks why. The bank's analyst checks the system 
 6. The smallest change to an input that would change the outcome ("with 3,000 more income, approved"). Limitation: the change may be unachievable or unfair.
 7. Plausible sounds sensible; faithful reflects what the model did. Saliency-map methods produced similar-looking maps for a randomised model; language models gave reasoning that omitted the biasing feature that actually shifted their answers.
 8. For high-stakes decisions on structured data, interpretable models often match black boxes and post-hoc explanations are unfaithful, so use interpretable models. Counterpoint: for images, speech and language, complex models are far more accurate and have no simple substitute; the claim about structured data is contested.
-9. If the missed-payment factor had earned 20 points, the total would be 68 and the application approved.
-10. Staff could not say why a limit was set, reportedly saying only that the algorithm decided; regulators found no unlawful discrimination but criticised the lack of explanation and customer service.
+9. With no missed payments the factor would score 30, giving 72 and approval.
+10. Staff could not say why a limit was set, reportedly saying only that the algorithm decided; regulators found no unlawful discrimination but cited deficiencies in customer service and a lack of transparency.
 11. An explanation lends the appearance of reasoned justification, so people accept advice more readily, whether or not it is correct.
 12. Individual: plain reasons, what could change the outcome, appeal route. Front-line staff: short reason codes and confidence. Auditor: documentation, test results, logs, model cards.
 13. What data was it trained on and is my population represented? How does performance differ by group and site? Can it show which parts of the image drove the result, and have those explanations been tested for faithfulness? How should uncertain cases be handled? What logs and monitoring exist after deployment?

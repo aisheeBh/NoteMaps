@@ -80,7 +80,7 @@ A person adjusting an unfamiliar shower turns the tap, feels the water, and turn
 
 > **Definition — Gradient descent:** an optimisation method that repeatedly moves parameters a small step in the direction opposite to the gradient, so that the loss decreases.
 
-- **History** — the French mathematician Augustin-Louis Cauchy described the method of steepest descent in 1847; it became the engine of modern machine learning more than a century later.
+- **History** — the method of steepest descent is far older than machine learning; it became central to training models only much later.
 
 > **Formula — Gradient descent update:** new value = old value − learning rate × slope. Example: a parameter at 0.50 with slope +2.0 and learning rate 0.1 becomes 0.50 − 0.1 × 2.0 = **0.30**.
 
@@ -122,7 +122,7 @@ A model predicts y = w × x. The training data are three points: x = 1, 2, 3 wit
 ![Figure 2. How the learning rate decides whether gradient descent crawls, arrives or overshoots](fig-D6-learning-rate.svg)
 
 - **Schedules** — practitioners often start with small steps (a "warm-up"), use larger steps while far from the goal, and shrink the steps later ("decay") to settle precisely.
-- **Adaptive methods** — optimisers such as **momentum** (keep moving in a consistent direction, like a rolling ball) and **Adam** (Diederik Kingma and Jimmy Ba, 2014) adjust step sizes for each parameter automatically. Adam became a default choice for training neural networks.
+- **Adaptive methods** — optimisers such as **momentum** (keep moving in a consistent direction, like a rolling ball) and **Adam** (Diederik Kingma and Jimmy Ba, 2014) adjust step sizes for each parameter automatically. Adam is widely used for training neural networks.
 
 > **Definition — Hyperparameter:** a setting chosen by people before or during training — such as the learning rate, batch size or number of iterations — as opposed to a parameter learned from data.
 
@@ -141,7 +141,7 @@ A model predicts y = w × x. The training data are three points: x = 1, 2, 3 wit
 - **Contribution:** showed how back-propagation of errors could train neural networks with hidden layers — layers between input and output.
 - **Demonstrations:** networks learned internal representations nobody had programmed, such as features of family relationships from examples.
 - **Significance:** made multi-layer networks practical to train; the same principle trains today's largest models.
-- **Context:** related ideas had appeared earlier, notably in work by Paul Werbos in the 1970s, but the 1986 paper brought the method into wide use.
+- **Context:** the method had been discussed before 1986, but the 1986 paper brought it into wide use.
 
 > **Definition — Back-propagation:** a method for calculating, efficiently, how much each parameter in a layered network contributed to the error, so that gradient descent can adjust all of them.
 
@@ -154,7 +154,7 @@ A model predicts y = w × x. The training data are three points: x = 1, 2, 3 wit
 - **Full-batch learning** — compute the slope using every training example before each step.
   - Accurate, but one step may take hours on a large dataset.
 - **Stochastic gradient descent** — estimate the slope from a single random example, or a small random batch, and step immediately.
-  - Rooted in a 1951 method of stochastic approximation by Herbert Robbins and Sutton Monro.
+  - Rooted in older work on stochastic approximation.
   - Each step is noisier, but there are vastly more of them — and the noise can even help escape poor regions.
 - **Mini-batches** — the practical compromise: batches of tens to thousands of examples.
 
@@ -175,7 +175,7 @@ A model predicts y = w × x. The training data are three points: x = 1, 2, 3 wit
 **Study card — Krizhevsky, Sutskever and Hinton (2012), the "AlexNet" image network**
 
 - **Task:** classify 1.2 million photographs into 1,000 categories in the ImageNet competition.
-- **Training:** mini-batch gradient descent with momentum; many passes through the training set, taking **five to six days** on two graphics processors.
+- **Training:** mini-batch gradient descent with momentum; many passes through the training set, on two graphics processors.
 - **Model size:** about 60 million parameters.
 - **Result:** a top-5 error rate of about 15%, far ahead of the next entry at about 26%.
 - **Significance:** demonstrated that iterative training of large networks on large data, with suitable hardware, could transform performance — a turning point for deep learning.
@@ -328,7 +328,7 @@ A model classifying customer emails into eight topics scores 86% on held-back em
 - **Gradient descent** steps against the **gradient** (slope): new value = old value − learning rate × slope; steps shrink naturally as the slope flattens near the goal.
 - The **learning rate** must be neither too small (slow) nor too large (overshoot); schedules and adaptive optimisers such as **momentum** and **Adam** help.
 - **Back-propagation** (popularised by Rumelhart, Hinton and Williams, 1986) assigns blame to every parameter efficiently.
-- Training uses **mini-batches**; an **epoch** is one full pass; updates = examples ÷ batch size × epochs. AlexNet (2012) trained for five to six days on two graphics processors.
+- Training uses **mini-batches**; an **epoch** is one full pass; updates = examples ÷ batch size × epochs. AlexNet (2012) was trained on two graphics processors.
 - Stop at **convergence** or, better, by **early stopping** at the best held-back performance; saddle points and plateaus, more than bad local minima, slow large networks.
 - Monitor curves, tune **hyperparameters** by search, and record every run.
 - Around the inner training loop sits the human **outer loop** of evaluation, error analysis and improvement of data, labels, features and models — where most real gains are made.

@@ -24,7 +24,7 @@
   <text x="860" y="274.9" text-anchor="middle" font-size="14" fill="#000000">model-decided</text>
   <text x="860" y="292.9" text-anchor="middle" font-size="14" fill="#000000">cases</text>
   <line x1="155.0" y1="270.0" x2="175.0" y2="270.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
-  <line x1="335.0" y1="270.0" x2="335.0" y2="270.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="333.0" y1="270.0" x2="339.0" y2="270.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
   <line x1="505" y1="242" x2="555" y2="190" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
   <text x="500" y="206" text-anchor="end" font-size="14" fill="#111111">yes</text>
   <line x1="505" y1="298" x2="550" y2="355" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>

@@ -38,5 +38,5 @@
   <text x="152" y="372" font-size="14" font-weight="bold" fill="#111111">Open question</text>
   <text x="152" y="390" font-size="14" fill="#111111">common sense acquired, or the</text>
   <text x="152" y="406" font-size="14" fill="#111111">test's patterns learned?</text>
-  <text x="480" y="524" text-anchor="middle" font-size="13" fill="#333333">Schematic of the reported trajectory on HellaSwag (released 2019); intermediate points are not plotted from data.</text>
+  <text x="480" y="524" text-anchor="middle" font-size="14" fill="#333333">Schematic of the reported trajectory on HellaSwag (released 2019); intermediate points are not plotted from data.</text>
 </svg>

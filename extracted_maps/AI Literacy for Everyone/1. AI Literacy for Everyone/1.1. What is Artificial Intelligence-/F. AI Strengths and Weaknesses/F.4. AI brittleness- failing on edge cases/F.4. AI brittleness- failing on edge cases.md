@@ -154,12 +154,10 @@ An image classifier trained on cow photographs taken mostly on grass can fail to
 
 - **Design:**
   - workers photographed household objects in their homes while being told to vary **rotation, background and viewpoint** in controlled ways;
-  - leading object-recognition models, trained on a standard large dataset, were tested on the new images.
-- **Results:** accuracy fell by roughly **40 to 45 percentage points** compared with the standard benchmark.
-- **Conclusion:** benchmark images are biased towards typical views — upright objects, clear backgrounds, centred framing. Real-world variation that people barely notice can sharply reduce a model's accuracy.
-
-- **Related findings:**
-  - adding ordinary corruptions such as fog, blur or digital noise to images causes large accuracy drops in many models;
+  - object detectors trained on a standard large dataset were tested on the new images.
+- **Results:** detector performance fell by **40 to 45 per cent** relative to their performance on other benchmarks.
+- **Conclusion:** benchmark images are biased towards typical views — upright objects, clear backgrounds, centred framing. Real-world variation that people barely notice can sharply reduce a model's performance.
+- **Related finding:** Hendrycks and Dietterich (ImageNet-C, 2019) showed that ordinary corruptions such as fog, blur and digital noise cause large accuracy drops in many models.
 
 ### Brittleness in language models
 
@@ -175,15 +173,15 @@ An image classifier trained on cow photographs taken mostly on grass can fail to
 
 > **Watch out:** the interpretation is **debated**. Some researchers argue that newer reasoning-oriented models are much less affected, and that some drops reflect ambiguity in the added sentences. The finding that small, irrelevant changes can shift answers is well supported; how deep the limitation runs is contested.
 
-> **Example:** a model correctly answers "Oliver picks 44 kiwis on Friday and 58 on Saturday; on Sunday he picks twice Friday's number. How many kiwis does he have?" — but when told "five of Sunday's kiwis were a bit smaller than average", subtracts five, although size does not change the count.
+> **Example (illustrative, adapted from the study's own kind of variant):** a model correctly answers "Oliver picks 44 kiwis on Friday and 58 on Saturday; on Sunday he picks twice Friday's number. How many kiwis does he have?" — but when told "five of Sunday's kiwis were a bit smaller than average", subtracts five, although size does not change the count.
 
 ---
 
 ## Case Study: The Florida Autopilot Crash (May 2016)
 
-- **Situation:** a driver was using a driver-assistance system — which kept a car in its lane and controlled its speed — on a divided highway in Florida.
+- **Situation:** a driver was using a driver-assistance system — which kept a car in its lane and controlled its speed — on a highway in Florida.
 - **Event:**
-  1. a lorry towing a white trailer turned left across the car's path;
+  1. a lorry crossed the car's path without yielding the right of way;
   2. according to the manufacturer, neither the system nor the driver recognised the white side of the trailer against a brightly lit sky;
   3. the car did not brake and passed under the trailer; the driver was killed.
 - **Investigation (US National Transportation Safety Board, 2017):**
@@ -320,7 +318,7 @@ An image classifier trained on cow photographs taken mostly on grass can fail to
 - Causes: **narrow training distributions**, **spurious correlations** and shortcuts, **no causal model**, **poor calibration** and the **closed-world assumption**.
 - **Interpolation** within training data is usually reliable; **extrapolation** beyond it is not.
 - The **long tail** guarantees edge cases at scale: P(at least one) = 1 − (1 − p)ⁿ.
-- Evidence: **camera-trap models** failing at new sites; **ObjectNet** cutting accuracy by about 40–45 points; **GSM-Symbolic** showing language models swayed by irrelevant sentences (interpretation debated).
+- Evidence: **camera-trap models** failing at new sites; **ObjectNet** showing object detectors losing 40–45 per cent of their performance relative to standard benchmarks; **GSM-Symbolic** showing language models swayed by irrelevant sentences (interpretation debated).
 - The **2016 Florida crash** combined an unrecognised edge case, operation outside the design domain and human over-reliance.
 - Manage brittleness with an **operational design domain**, **input checks**, **out-of-distribution detection**, **abstention**, **stress testing** by slice, **ready human fallback** and **learning from every failure**.
 
@@ -353,7 +351,7 @@ An image classifier trained on cow photographs taken mostly on grass can fail to
 6. A distribution where common cases are few and rare cases numerous, so rare cases together are frequent. With many cases, even a tiny per-case probability makes at least one occurrence nearly certain.
 7. P = 1 − (1 − 1/500,000)^2,000,000 ≈ 1 − e^−4 ≈ 98%.
 8. Animal classifiers trained on camera-trap images did much worse at new locations because they had learned backgrounds. Test sets from familiar locations overstated real-world performance.
-9. When objects were photographed with varied rotation, background and viewpoint, leading models lost roughly 40–45 percentage points of accuracy; benchmarks over-represent typical views.
+9. When objects were photographed with varied rotation, background and viewpoint, object detectors lost 40–45 per cent of their performance relative to standard benchmarks; benchmarks over-represent typical views.
 10. Grade-school maths problems were varied in names and numbers or given an irrelevant sentence; accuracy shifted and fell sharply with irrelevant information. Debated because newer reasoning models are less affected and some added sentences may be ambiguous.
 11. The system was used outside its design domain (a road with crossing traffic); it did not recognise a white trailer crossing against bright sky; the driver was not attending; driver-engagement monitoring was weak; and use outside the domain was not prevented.
 12. The conditions under which a system is designed to operate safely. State it, enforce it, and monitor live use for drift outside it.

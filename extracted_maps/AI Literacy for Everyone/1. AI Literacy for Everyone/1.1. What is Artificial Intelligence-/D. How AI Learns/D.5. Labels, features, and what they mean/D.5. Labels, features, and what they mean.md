@@ -213,7 +213,7 @@ Each choice produces a different model, because each label rewards different pat
   - Less money had historically been spent on Black patients with the same level of illness, reflecting unequal access to care.
   - So predicting cost systematically under-estimated their need.
 - **Size of the effect:** the authors estimated that correcting the disparity would raise the share of Black patients automatically identified for extra help from about **18% to about 47%**.
-- **Response:** working with the manufacturer, the researchers showed that changing the label to combine cost with direct measures of health greatly reduced the bias.
+- **Response:** the authors showed that changing the label away from cost removed the racial bias in predicting need.
 - **Conclusion:** the algorithm did exactly what it was trained to do. The problem lay in the **label** — a reasonable-looking proxy that encoded an existing inequality.
 
 > **Key point:** a model optimises the label it is given, not the intention behind it. Every gap between the proxy and the real goal becomes a gap in the model's behaviour.
@@ -233,7 +233,7 @@ Each choice produces a different model, because each label rewards different pat
 
 - **Guidelines** — a written specification telling annotators exactly how to decide, with examples of hard cases.
 - **Annotators** — crowd workers for everyday judgements; trained specialists for expert ones.
-  - *e.g.* the ImageNet collection of photographs was labelled largely through Amazon Mechanical Turk, a crowdsourcing platform.
+  - *e.g.* large photo collections are often labelled through crowdsourcing platforms.
 - **Multiple labels per item** — several annotators label the same example; their answers are combined.
 - **Adjudication** — a senior reviewer settles disagreements.
 - **Quality checks** — hidden test items with known answers; spot audits.

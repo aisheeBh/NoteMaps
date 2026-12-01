@@ -33,7 +33,7 @@ A city launches an official chatbot for small businesses, and journalists find i
 
 - **Background:** in 1954 the psychologist Paul Meehl reviewed studies comparing the predictions of clinicians with those of simple statistical formulas, for outcomes such as academic success or recovery.
 - **Update:** in 2000 William Grove and colleagues combined **136 studies** across psychology and medicine in a meta-analysis.
-- **Result:** mechanical, formula-based prediction was **as accurate as or more accurate than** clinical judgement in the large majority of studies; clinicians were clearly better in very few.
+- **Result:** mechanical, formula-based prediction was **equal to or more accurate than** clinical judgement in most studies; clinical judgement was substantially better in only about 6% to 16% of them. Secondary summaries give different breakdowns (mechanical methods substantially better in roughly 33% to 47%), so the exact percentages should be treated with care.
 - **Interpretation:** human judgement adds noise and inconsistent weighting even when it is informed.
 - **Conclusion:** there are tasks where trusting a well-validated model over expert intuition is the better policy — but notice the conditions: **validated, narrow, structured prediction with clear outcomes**.
 
@@ -41,14 +41,13 @@ A city launches an official chatbot for small businesses, and journalists find i
 
 ### The human–AI pair is not automatically better
 
-**Study card — Agarwal, Moehring, Rajpurkar and Salz (2023), MIT, Harvard, Stanford and collaborators, "Combining human expertise with artificial intelligence: experimental evidence from radiology"**
+**Study card — Agarwal, Moehring, Rajpurkar and Salz (2023), economists at MIT and collaborating institutions, "Combining human expertise with artificial intelligence: experimental evidence from radiology"**
 
-- **Design:** professional radiologists read chest X-rays for signs of disease, with and without the output of an AI system, in an experiment.
+- **Design:** 227 professional radiologists, recruited through teleradiology companies, diagnosed retrospective patient cases, with and without AI predictions.
 - **Results:**
-  - on average, AI assistance **did not improve** radiologists' diagnostic accuracy, even though the AI was more accurate than about three-quarters of the radiologists;
-  - radiologists did **move** towards the AI's predictions, so they were not ignoring it;
-  - accuracy improved when the AI was **confident** and fell when it was **uncertain**;
-  - the radiologists failed to combine the two sources well: they under-weighted the AI and treated it as independent of their own reading.
+  - providing AI predictions **did not uniformly improve** diagnostic quality, whereas providing contextual information did;
+  - radiologists **under-weighted** the AI's predictions and treated their own information and the AI's as statistically independent, which the authors identify as a belief-updating error;
+  - unless such errors can be corrected, the authors suggest that cases are better assigned to humans or to AI alone than to a human assisted by AI.
 - **Conclusion:** human judgement plus AI is not automatically better than either; **how** the output is presented and combined decides the result.
 
 ---
@@ -166,8 +165,8 @@ A city launches an official chatbot for small businesses, and journalists find i
 - **What was found:** in March 2024 reporters at *The Markup*, with the news site *THE CITY*, tested the chatbot and reported that it confidently gave advice that was **wrong and, if followed, unlawful**. Examples reported included:
   1. that employers could take a portion of workers' tips;
   2. that landlords did not have to accept tenants with housing vouchers;
-  3. that businesses could refuse to accept cash.
-- **City response:** the city said the tool was a pilot, added warnings that it might provide incorrect or incomplete answers and should not be taken as legal advice, and committed to improving it; it kept the service running.
+  3. that businesses could operate as cashless establishments, despite a city ban of 2020 on refusing cash.
+- **City response:** the mayor acknowledged that the tool was "wrong in some areas" and said it had to be fixed; after the reports a warning was added telling users that its answers were not legal or professional advice. The tool stayed online for a time, and in 2026 the new city administration announced plans to shut it down.
 - **What the case shows:**
   1. the tool was used in an area where **errors are costly** — legal compliance — and where users **often cannot tell** that the answer is wrong;
   2. the output had the **authority of an official city website**, raising the reliance users placed on it;
@@ -400,7 +399,7 @@ A city launches an official chatbot for small businesses, and journalists find i
 
 1. Over-reliance: sending an AI-drafted citation without checking it exists. Under-reliance: overriding a validated clinical alert from habit.
 2. Statistical formulas matched or beat clinical judgement in most of 136 studies. The lesson is limited to narrow, well-defined prediction tasks with validated models and clear outcomes, not open-ended judgement.
-3. AI assistance did not improve radiologists' average accuracy even though the AI outperformed most of them; accuracy rose when the AI was confident and fell when it was uncertain, and radiologists combined the sources poorly.
+3. AI predictions did not uniformly improve radiologists' diagnostic quality, while contextual information did; radiologists under-weighted the AI's predictions and treated their own information as independent of it, so they combined the sources poorly.
 4. Any five of: high stakes and hard to undo; cannot check; lack expertise; precise, rare or recent facts; novel situation; need for common sense or context; need for human presence or accountability; adversarial setting; sensitive data; unknown performance for your group.
 5. Expected harm = 0.08 × 10,000 × 0.60 = 480.
 6. Even with review (95% detection), expected harm of 150 plus the cost of review of 80 exceeded the 100 benefit; checking cost almost as much as drafting.

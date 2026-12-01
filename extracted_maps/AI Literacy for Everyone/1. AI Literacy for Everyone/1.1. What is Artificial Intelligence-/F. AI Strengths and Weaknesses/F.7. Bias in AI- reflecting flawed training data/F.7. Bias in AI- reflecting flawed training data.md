@@ -143,32 +143,30 @@ A photograph-cropping tool picks the "most interesting" part of each image for a
 
 ### Images and faces
 
-- **Face and skin-tone analysis** — audits of commercial gender-classification systems and of face-recognition algorithms found markedly higher error rates for darker-skinned women and for some demographic groups, tracing partly to data dominated by lighter-skinned faces.
-- **Image generation** — studies of text-to-image systems found that prompts for high-status occupations tended to produce lighter-skinned men, and for low-status ones darker-skinned people and women, beyond real-world proportions.
-- **Medical imaging** — models trained on data from a few hospitals can perform worse on patients of different backgrounds, partly through differences in equipment and in who is imaged.
+- **Face and skin-tone analysis** — Buolamwini and Gebru (2018) audited commercial gender-classification systems and found markedly higher error rates for darker-skinned women than for lighter-skinned men; the authors traced part of the gap to benchmark datasets dominated by lighter-skinned faces.
 
 ### Speech and language
 
-- **Speech recognition** — commercial systems have shown higher word-error rates for some speakers than others, with performance linked to training data that under-represent certain dialects and accents.
-- **Language models** — outputs can differ systematically by the dialect or name used in the prompt, and by the language: models are generally stronger in languages with more training text.
+- **Speech recognition** — Koenecke and colleagues (2020, *PNAS*) tested five commercial systems and found an average word error rate of 0.35 for Black speakers against 0.19 for white speakers; the gap persisted when speakers were matched by age and gender, and the authors traced it to the acoustic models.
 
 ---
 
 ## Case Study: Twitter's Image-Cropping Algorithm (2020–2021)
 
 - **Situation:** in 2018 Twitter (now X) began using a machine-learning model to crop images in timelines to their most "salient" region — the area a person was predicted to look at first.
-- **Problem:** in September 2020 users posted experiments suggesting that the crop favoured lighter-skinned faces over darker-skinned ones, and men over women, in side-by-side images; others noted the crop's preference for certain regions of a body.
+- **Problem:** in September 2020 users posted experiments suggesting that the crop favoured lighter-skinned faces over darker-skinned ones, and in side-by-side images favoured women; others raised questions about the crop favouring some regions of a body.
 - **Investigation:** Twitter's own machine-learning ethics team tested the model on a large set of image pairs and published its analysis in 2021:
-  1. in comparisons of pairs of images of women and men, the crop favoured women, by about **8%** relative to parity;
-  2. in pairs of white and Black individuals, the crop favoured white individuals, by about **4%**;
-  3. the team also found instances of crops focusing on a woman's body rather than her head in a small share of images ("male gaze" effect).
+  1. measured against demographic parity, the crop favoured women over men by about **8 percentage points**;
+  2. it favoured white individuals over Black individuals by about **4 percentage points**;
+  3. the team reported no evidence of a "male gaze" effect, although the wider research community had raised the question.
+- **Independent analysis:** Yee and colleagues (CSCW 2021) argued that the fairness metrics used were limited and that the saliency approach itself, which picks a single most-salient point, can amplify disparities.
 - **Contributing factors:**
   - the model was trained to predict where people look, using eye-tracking data from human participants — it reproduced **human gaze patterns**, including their regularities;
   - the problem was a learned bias, not a decision by any programmer.
-- **Outcome:** Twitter concluded that the design of **automatic cropping itself** was the problem — the choice of what is "interesting" should not be decided by an algorithm. It moved to showing full-size images wherever possible and reduced use of the crop.
+- **Outcome:** in May 2021 Twitter announced that it was removing the saliency-based cropping and would show images at their standard aspect ratio, concluding that how to crop an image is a decision best left to people rather than an algorithm.
 - **Lesson:** a harmless-looking feature can encode bias through its **target** (what people look at). The most effective fix was **to remove the automated decision**, not to patch it.
 
-> **Watch out:** the figures above come from the company's own analysis; the size of the effect was small in percentage terms, but at the scale of millions of images even small skews affect many people.
+> **Watch out:** the figures above come from the company's own analysis, reported in its May 2021 engineering blog post; the effects were modest in percentage terms, but at the scale of millions of images even small skews affect many people.
 
 **Figure 4.** How a tool trained to predict human attention reproduced the patterns in it.
 

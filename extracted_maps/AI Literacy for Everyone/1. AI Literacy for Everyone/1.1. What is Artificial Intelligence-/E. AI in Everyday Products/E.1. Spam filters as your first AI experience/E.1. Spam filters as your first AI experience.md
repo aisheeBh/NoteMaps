@@ -198,7 +198,7 @@ E-mail was designed in an era of trust: any server could claim to send mail from
 ### Learning at the scale of billions
 
 - **Deep learning**
-  - In 2019 Google reported that adding a deep-learning model built with its TensorFlow software let Gmail block around 100 million additional spam messages a day — types that were hard to catch, such as image-based messages and mail from newly created domains.
+  - In February 2019 Google reported that new machine-learning protections built with its open-source TensorFlow software let Gmail block around 100 million additional spam messages a day — types that were hard to catch, such as image-based messages and mail from newly created domains.
   - In 2023 Google described a new text-processing component designed to resist character-level tricks (look-alike letters, deliberate misspellings, inserted invisible characters), reporting improved detection and fewer false alarms.
 - **Reported performance**
   - Google has long stated that Gmail blocks more than 99.9% of spam, phishing and malware.
@@ -299,8 +299,8 @@ Unlike a weather forecast, a spam filter faces an opponent who studies it and ch
 **Study card — Lowd and Meek (2005), "Good word attacks on statistical spam filters"**
 
 - **Question:** how easily can a spammer slip past a learned filter by adding words typical of legitimate mail?
-- **Design:** the researchers simulated attackers adding "good" words to spam messages and tested naive Bayes and other statistical filters, including attackers who could probe the filter to find the most effective words.
-- **Results:** adding a modest number of well-chosen words let a large share of spam evade the filters; retraining the filters on examples containing such words restored much of their performance.
+- **Design:** the researchers added "good" words to spam messages and tested naive Bayes and maximum-entropy statistical filters, in a passive attack (no feedback from the filter) and an active attack (using test messages to find effective words).
+- **Results:** in the passive case, about 150 added words let half of the blocked spam pass; in the active case, about 30 words were enough. The active attacks were more effective but harder to carry out. Frequent retraining was reported to mitigate the effect.
 - **Conclusion:** learned filters can be attacked by anyone who can observe their decisions, and defences must include **regular retraining** — an early, influential demonstration of **adversarial machine learning**.
 
 > **Definition — Adversarial machine learning:** the study of how machine-learning systems can be deceived or corrupted by deliberately crafted inputs, and how to defend them.

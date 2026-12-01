@@ -39,15 +39,15 @@ Nobody wrote down the rules by which a modern AI system recognises a face, trans
 - **Why learning won for many tasks** — the rules for recognising a cat, a voice or a fraudulent pattern are too subtle and numerous to write down, but examples of them are plentiful.
 - **The modern blend** — most real systems combine learned components with hand-written rules, checks and limits.
 
-> **Watch out:** Arthur Samuel's 1959 paper on a checkers-playing program, "Some studies in machine learning using the game of checkers", helped establish the term "machine learning". The definition often attributed to him — "the field of study that gives computers the ability to learn without being explicitly programmed" — does not appear in that paper; it is a later paraphrase.
+> **Watch out:** Arthur Samuel's 1959 paper "Some studies in machine learning using the game of checkers" is a classic early study of a checkers-playing program.
 
 ### Learning as induction
 
 - **Induction** — reasoning from particular examples to general rules.
   - *e.g.* from thousands of past loan outcomes to a rule for predicting new ones.
-- **The philosophical problem** — David Hume argued in the 18th century that no number of past observations logically guarantees the future will resemble the past. Every learning system faces this problem: it bets that patterns in its examples will continue.
+- **The philosophical problem** — David Hume argued that no number of past observations logically guarantees the future will resemble the past. Every learning system faces this problem: it bets that patterns in its examples will continue.
 - **Inductive bias** — because many different rules fit any finite set of examples, a learner must prefer some over others.
-  - Tom Mitchell argued in 1980 that learning is impossible without such biases — assumptions such as "simpler explanations are more likely" or "similar inputs have similar outputs".
+  - Learning needs such assumptions, for example that simpler explanations are more likely, or that similar inputs have similar outputs.
 - **No free lunch** — David Wolpert's theorems in the 1990s showed that, averaged over all conceivable problems, no learning method outperforms any other. A method works well only when its built-in assumptions **match the structure of the problem**.
 
 > **Definition — Inductive bias:** the assumptions a learning method uses to choose among the many rules that fit its training examples — what lets it generalise beyond them.
@@ -89,7 +89,7 @@ What distinguishes the main styles of machine learning is **where the informatio
 - **Rewards (reinforcement learning)** — an agent acts, receives rewards or penalties, and learns which actions lead to the most reward over time.
 - **Human preferences (learning from human feedback)** — people compare or rate outputs, and the system learns to produce what they prefer; widely used to make chat assistants more helpful and safer.
 
-**Figure 2.** Where the learning signal comes from, from most to least human guidance per example.
+**Figure 2.** Where the learning signal comes from, roughly from most to least human guidance per example.
 
 ![Figure 2. Where the learning signal comes from, from most to least human guidance per example](fig-D-learning-signals.svg)
 
@@ -125,7 +125,7 @@ What distinguishes the main styles of machine learning is **where the informatio
   - the **generalisation gap** — between training data and new examples from the same source;
   - the **deployment gap** — between test data and the place, time and conditions of real use.
 
-**Figure 3.** The same model measured on training data, on held-back test data and in real use.
+**Figure 3.** The same model measured on training data, on held-back test data and in real use. *Illustrative figures.*
 
 ![Figure 3. The same model measured on training data, on held-back test data and in real use](fig-D-three-gaps.svg)
 
@@ -137,9 +137,9 @@ What distinguishes the main styles of machine learning is **where the informatio
 
 For understanding how AI learns, five moments in its history matter most.
 
-- **1950s — the idea** — Frank Rosenblatt's perceptron (1958) learned to classify simple patterns by adjusting connection weights; Arthur Samuel's checkers program (1959) improved by playing against itself.
+- **1950s — the idea** — Frank Rosenblatt's perceptron (1958) was introduced as a model of pattern recognition; Arthur Samuel's checkers program (1959) was an early learning program.
 - **1980s — training layered networks** — back-propagation, popularised in 1986, made it practical to train networks with hidden layers.
-- **1990s–2000s — the statistical turn** — learning from data, with held-out test sets and measured error rates, became the standard method; it was found that more data often helped more than cleverer algorithms.
+- **1990s–2000s — the statistical turn** — learning from data, with held-out test sets and measured error rates, became the standard method.
 - **2012 onwards — deep learning at scale** — large neural networks trained on large labelled datasets with specialised processors transformed image and speech recognition.
 - **Late 2010s onwards — pre-training and adaptation** — models pre-trained on vast unlabelled collections and then adapted to specific tasks became the dominant pattern; reusing what one model has already learned now underlies most practical systems.
 
@@ -156,7 +156,7 @@ For understanding how AI learns, five moments in its history matter most.
 | Learning new things without losing old | Generally good, with gradual forgetting | Neural networks can forget abruptly when trained on new data |
 | Using explanations and instructions | Central to learning | Mostly learn from examples; large models can follow instructions in the prompt |
 | Understanding causes | Seek causes and test them | Learn correlations unless designed otherwise |
-| Energy | The human brain runs on roughly 20 watts | Training large models uses vast amounts of electricity |
+| Energy | The human brain runs on a small power budget | Training large models uses vast amounts of electricity |
 | Learning continues during use | Constantly | Usually not — deployed models are fixed until retrained |
 
 - **Brenden Lake and colleagues (2017)** argued that people learn rich concepts from few examples by building causal models, using intuitive physics and psychology, and composing known parts — capacities current machine learning only partly reproduces.
@@ -260,13 +260,13 @@ A vendor offers a model that "predicts which invoices will be paid late with 94%
 ### Case study: the Netflix Prize
 
 - **Situation:** in October 2006 Netflix offered a prize of one million US dollars to anyone who could improve the accuracy of its film-rating predictions by 10%, measured by the average size of prediction errors (root mean squared error).
-- **Data:** about 100 million ratings from roughly 480,000 customers on about 17,770 films, with customer identities replaced by numbers.
+- **Data:** about 96 million ratings from roughly 480,000 customers on about 17,770 films, with customer identities replaced by numbers.
 - **Honest testing by design:** submissions were scored on a hidden "quiz" set for a public leaderboard, but the prize was decided on a separate hidden "test" set — so that teams could not win simply by tuning to the leaderboard.
-- **What learning achieved:** after almost three years and thousands of teams, the team BellKor's Pragmatic Chaos reached a 10.06% improvement in 2009 by combining hundreds of models; a rival team matched the score but submitted later.
+- **What learning achieved:** after almost three years and thousands of teams, the team BellKor's Pragmatic Chaos reached a 10.06% improvement in 2009 by combining many models; a rival team matched the score but submitted later.
 - **What happened next:**
-  - Netflix reported in 2012 that it had adopted two methods developed early in the competition, but did **not** deploy the winning combination — the additional accuracy did not justify the engineering cost;
+  - Netflix reported in 2012 that it had evaluated the new methods offline, but the extra accuracy did not justify the engineering effort needed to put them into production; the winning combination was **not** deployed;
   - its business had meanwhile shifted towards streaming, where what customers actually watched mattered more than the stars they gave;
-  - researchers Arvind Narayanan and Vitaly Shmatikov showed in 2008 that some customers could be re-identified by matching their ratings with public reviews; after a privacy lawsuit and regulatory concerns, a planned second contest was cancelled in 2010.
+  - researchers Arvind Narayanan and Vitaly Shmatikov showed in 2008 that some customers could be re-identified by matching their ratings with public IMDb reviews; after a privacy lawsuit and regulatory concerns, a planned second contest was cancelled in 2010.
 - **Lessons:**
   - careful separation of test data made the competition's results trustworthy;
   - a better score on a chosen metric is not the same as a better business outcome;

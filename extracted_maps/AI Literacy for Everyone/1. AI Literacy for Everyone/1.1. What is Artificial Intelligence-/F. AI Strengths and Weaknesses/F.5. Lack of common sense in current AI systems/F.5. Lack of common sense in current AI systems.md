@@ -87,7 +87,7 @@
 ### Hand-coding it proved impossible to finish
 
 - **The early hope** — John McCarthy's 1959 proposal for a program "with common sense" imagined writing everyday knowledge as logical statements.
-- **The largest attempt** — a project begun in the 1980s spent decades entering millions of hand-written assertions about everyday life, and found the task never ended.
+- **The largest attempt** — the Cyc project, begun in 1984, spent decades entering millions of hand-written assertions about everyday life, and found the task never ended.
 - **The lesson** — common sense is too vast, too context-dependent and too full of exceptions to write down completely.
 
 ### Pattern-matching can imitate it
@@ -152,8 +152,8 @@
   - language models were trained on made-up facts in the form "A is B" — for example, a fictitious person described as the composer of a particular work;
   - they were then asked the reverse question, "who composed that work?".
 - **Results:**
-  - models answered the forward question well but the reverse question at roughly **chance level**;
-  - with real facts, a leading model could name the mother of a famous actor far more often than it could name the son of that same woman when asked about her.
+  - models answered the forward question well but the reverse question no better than chance (a random name);
+  - with real celebrity pairs, GPT-4 answered "Who is Tom Cruise's mother?" correctly about 79% of the time, but answered the reverse question about the mother's son far less often (about 33%).
 - **Conclusion:** a person who knows "A is B" knows "B is A". Models that learn by predicting text in order can store knowledge in **one direction only** — a failure of the logical common sense that people take for granted.
 
 ### Simple puzzles, confident nonsense
@@ -162,7 +162,7 @@
 
 - **Design:** a family puzzle of the form "Alice has N brothers and M sisters. How many sisters does Alice's brother have?", asked with many values of N and M.
 - **Results:**
-  - many leading models answered wrongly much of the time, often forgetting to count Alice herself;
+  - many leading models answered wrongly much of the time, and their accuracy fluctuated strongly when only the wording or numbers changed;
   - performance swung sharply when only the numbers changed;
   - models frequently gave **confident, plausible-sounding explanations** for wrong answers.
 - **Conclusion:** strong scores on standard reasoning tests can coexist with failure on a problem most children solve — evidence that machine competence is unevenly distributed.
@@ -208,14 +208,14 @@
 
 ### Case study: AI ordering at drive-through restaurants (2021–2024)
 
-- **Situation:** a large fast-food chain tested an automated voice-ordering system, developed with a technology partner, at more than 100 US drive-through restaurants from 2021.
+- **Situation:** a large fast-food chain tested an automated voice-ordering system, developed with a technology partner, at roughly 100 US restaurants from 2021; the test was shut down by July 2024.
 - **Aim:** take orders by voice faster and more consistently, freeing staff for food preparation.
 - **What went wrong (as widely reported and shared in customer videos):**
   1. the system misheard orders amid engine noise, accents and conversations in the car;
   2. it added items customers had not asked for and failed to remove them when corrected;
-  3. in one widely shared video, it kept adding chicken nuggets until the order reached **260**;
+  3. in one widely shared video, it kept adding chicken nuggets while the customer repeatedly asked it to stop;
   4. other customers received bizarre combinations, such as toppings added to items that never carry them.
-- **What was missing:** not speech recognition alone, but **common-sense checks** — that 260 nuggets is not a plausible order for one car, that an angry repeated "no" means "remove it", that an ice-cream topping does not belong on a drink.
+- **What was missing:** not speech recognition alone, but **common-sense checks** — that an endless run of extra items is not a plausible order for one car, that an angry repeated "no" means "remove it", that an ice-cream topping does not belong on a drink.
 - **Lesson:** a system that processes words without a model of **what customers plausibly want** produces errors that any trainee would catch. Plausibility checks are cheap; their absence is costly to reputation.
 
 **Figure 5.** Where common-sense plausibility checks were missing from automated ordering.
@@ -298,7 +298,7 @@
 - Machines find it hard because of **reporting bias**, lack of **grounding** in bodily experience and the impossibility of **hand-coding** it all.
 - Language models imitate much common sense statistically, so failures are **uneven** and hard to predict.
 - Evidence: **Winograd schemas** (passed, but partly via quirks), **HellaSwag** (saturated quickly), the **reversal curse**, the **Alice** problem, persistent **physical and spatial** weaknesses.
-- At work, missing common sense appears as **literal instruction-following** and **implausible outputs** — the drive-through system adding 260 nuggets.
+- At work, missing common sense appears as **literal instruction-following** and **implausible outputs** — the drive-through system adding items no customer wanted.
 - Remedies: **state the obvious**, add **plausibility checks**, **confirm unusual actions**, ask for **assumptions**, **test absurd inputs**, keep a **human for the unexpected**.
 
 ---
@@ -332,7 +332,7 @@
 8. Models trained on "A is B" often cannot answer "B is A" because they learn from text in order. People store relations as connections usable in both directions.
 9. The puzzle and its answer may be in training data, so success may reflect memorisation; fresh variants test the capacity itself.
 10. Physical, spatial and quantitative common sense, because it is learned through bodily experience and is rarely written down.
-11. It misheard orders, added unwanted items and failed to remove them, reaching absurd orders such as 260 nuggets. Missing: plausibility limits on quantities, understanding of repeated corrections, checks on impossible combinations, and handover to staff.
+11. It misheard orders, added unwanted items and failed to remove them, producing absurd orders. Missing: plausibility limits on quantities, understanding of repeated corrections, checks on impossible combinations, and handover to staff.
 12. How many people and how much they drink; existing stock; budget; delivery timing; storage space; preferred types and dietary needs (decaffeinated, milk alternatives); sensible order frequency rather than a year's supply at once.
 13. Text: broad, cheap and already available, but subject to reporting bias and lacking grounding. Embodied: grounds concepts in perception and action and can capture physical common sense, but is data-hungry, slow and still early.
 14. Amount limits relative to the purchase order and the supplier's history; matching invoice to delivery records; blocking duplicate or impossible dates; requiring approval for new suppliers or changed bank details; human review for unusual amounts or combinations.

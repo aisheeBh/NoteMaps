@@ -118,7 +118,7 @@ Ask a chatbot for the birthday of a moderately well-known academic and it may gi
 ### Confidence is not knowledge
 
 - **Fluent text sounds sure** — the model rarely writes the hesitations people use when unsure.
-- **Stated confidence and actual accuracy only partly match** — studies of large models found that they can, to a degree, estimate whether their own answers are right, but the match is imperfect and weaker for unusual questions.
+- **Stated confidence and actual accuracy only partly match** — Kadavath and colleagues (Anthropic, 2022) found that large models can, to a degree, estimate whether their own answers are right, but the match is imperfect and weaker for unusual questions.
 - **Asking "are you sure?"** often produces either a retreat from a correct answer or a doubling-down on a wrong one.
 
 > **Definition — Calibration:** the match between how confident a system sounds and how often it is actually right.
@@ -135,7 +135,7 @@ Ask a chatbot for the birthday of a moderately well-known academic and it may gi
 
 - **Scope:** a review of research on unsupported output across tasks — summarisation, dialogue, question answering, translation, image captioning.
 - **Findings:**
-  - hallucination appears in **every** generation task studied;
+  - hallucination was found across the generation tasks the review covered;
   - summarisation and dialogue systems often add unsupported content;
   - causes include noisy data, the way models are trained and the way output is generated;
   - measuring hallucination is itself hard, because it needs reliable comparison against a trusted source.
@@ -208,10 +208,10 @@ Ask a chatbot for the birthday of a moderately well-known academic and it may gi
   3. it made errors in simple facts and produced biased or offensive content when prompted;
   4. its output looked like peer-reviewed prose, making errors difficult to detect.
 - **Reaction:** researchers and journalists criticised the release publicly; the demonstration was taken down after about **three days**.
-- **Meta's response:** the company said the model remained available to researchers.
+- **Meta's response:** the demonstration was withdrawn; Meta's Joelle Pineau later said it had been pulled so that people would not be misled by it.
 - **Why it matters:**
   - the system had been framed as a tool for **scientific knowledge**, a domain where precision matters and citations signal reliability;
-  - **scientific style** — equations, structure, references — made fabrication more persuasive;
+  - **scientific style** — equations, structure, references — made fabrication more persuasive.
 - **Lesson:** fluency in a specialist style raises trust without raising reliability. A system that sounds like an expert is more dangerous, not less, when it does not know.
 
 > **Watch out:** Meta's stated aims, and the extent to which the criticism was fair, were disputed at the time. The undisputed core is that the demonstration produced fluent, fabricated scientific content and was withdrawn within days.
@@ -237,7 +237,7 @@ Ask a chatbot for the birthday of a moderately well-known academic and it may gi
 - **Tool use** — calling a calculator, database or search engine instead of generating the answer from memory.
 - **Constrained answers** — allowing only answers drawn from supplied material, with "not found" as a valid response.
 
-> **Watch out:** grounding **reduces** hallucination but does not remove it. A grounded system can retrieve the wrong passage, misread the right one, or add detail not in the source. Studies of commercial legal and research tools built on retrieval have still found substantial rates of incorrect or unsupported output.
+> **Watch out:** grounding **reduces** hallucination but does not remove it. A grounded system can retrieve the wrong passage, misread the right one, or add detail not in the source. A Stanford study of legal research tools built on retrieval (2024) found that the tools tested hallucinated in 17 per cent or more of queries; the vendors disputed the findings.
 
 ### At the user level
 

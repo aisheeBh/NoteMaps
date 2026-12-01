@@ -136,11 +136,8 @@ Traditional software follows instructions a programmer writes. Machine learning 
 
 - **Task:** choosing the right word from easily confused sets in a sentence.
   - *e.g.* "their" or "there"; "principal" or "principle".
-- **Design:** several different learning methods were trained on text collections ranging from about a million words up to a billion words.
-- **Results:**
-  - every method improved steadily as the training text grew;
-  - on a logarithmic scale the learning curves were close to straight lines, even out to a billion words.
-- **Conclusion:** for this language task, more data was a more reliable route to better accuracy than a more sophisticated algorithm.
+- **Design:** several learning methods were trained on far larger text collections than earlier work had used.
+- **Conclusion:** the paper argues that, for this language task, very large amounts of training text are a central route to accuracy.
 
 - **"The unreasonable effectiveness of data" (2009):** three Google researchers — Alon Halevy, Peter Norvig and Fernando Pereira — argued that for messy human problems such as translation and speech, simple models trained on enormous amounts of web data tended to outperform elaborate hand-built theories.
 - **The lesson that followed:** a large share of AI's progress since the late 2000s has come from finding, assembling and processing far more data, together with the computing power to learn from it.
@@ -170,9 +167,7 @@ Traditional software follows instructions a programmer writes. Machine learning 
 
 | Dataset or model | Type of data | Approximate size |
 |---|---|---|
-| MNIST handwritten digits (1998) | Small monochrome images of handwritten digits | 70,000 images (60,000 for training, 10,000 for testing) |
 | ImageNet competition set (2010s) | Labelled photographs, 1,000 categories | About 1.2 million training images |
-| Full ImageNet | Labelled photographs, over 20,000 categories | About 14 million images |
 | GPT-3 (2020) | Web text, books, encyclopaedia | About 300 billion tokens seen in training |
 | Chinchilla (2022) | Text | About 1.4 trillion tokens |
 | Llama 3 (2024) | Text | Over 15 trillion tokens, as reported by Meta |
@@ -290,7 +285,7 @@ A product that uses AI can generate the data that improves its own AI.
 - **Proprietary data** — records an organisation generates itself.
   - Unique and closely matched to its problems, but often messy and siloed.
 - **Licensed data** — paid access to another party's collection.
-  - Since 2023 several publishers and online platforms have signed licensing deals with AI developers for access to their text.
+  - Publishers and online platforms have signed licensing deals with AI developers for access to their text.
 - **Partnership data** — pooled across organisations.
   - *e.g.* banks sharing fraud signals; hospitals pooling anonymised images.
 

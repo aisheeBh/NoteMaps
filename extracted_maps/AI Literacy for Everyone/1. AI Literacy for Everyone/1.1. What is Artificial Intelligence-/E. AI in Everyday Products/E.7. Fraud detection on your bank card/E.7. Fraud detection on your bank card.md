@@ -197,11 +197,11 @@ Banks and merchants track several measures together, because each captures a dif
   - **Missing labels** — some fraud is never reported (the customer does not notice); some genuine transactions are disputed falsely (**first-party** or "friendly" fraud).
   - **Selection bias** — declined transactions never complete, so the bank never learns whether they were really fraud.
 
-**Study card — "Credit card fraud detection: a realistic modelling" (Université libre de Bruxelles with a European payment processor, published 2018)**
+**Study card — Dal Pozzolo and colleagues, realistic credit-card fraud modelling (Université libre de Bruxelles with a European payment processor, 2018)**
 
 - **Question:** how should fraud models be trained when, in practice, only a few transactions are checked by investigators quickly, while most labels arrive much later through disputes?
-- **Design:** used streams of real card transactions over time from a European processor; compared ways of training on the two kinds of label — quick, sparse **investigator feedback** and large, **delayed** labels.
-- **Results:** treating the two sources separately and combining the resulting models improved the precision of the alerts sent to investigators, compared with mixing all labels together.
+- **Design:** used a real stream of card transactions (more than 75 million over about three years) from a European processor; the learning strategy handled the two kinds of label — quick, sparse **investigator feedback** and large, **delayed** labels — and was built to cope with class imbalance and concept drift.
+- **Results:** the authors report that the strategy performed better on this realistic stream than simpler approaches that mix all labels together.
 - **Conclusion:** fraud detection is not a standard "train once" problem; it is a **stream** with delayed, biased labels and **concept drift**, and models must be designed and evaluated as such.
 
 > **Definition — Concept drift:** a change over time in the patterns relating inputs to outcomes — here, new fraud methods and new customer habits — that makes a trained model less accurate.
@@ -363,7 +363,7 @@ When a criminal persuades a customer to make a payment — pretending to be the 
 6. Most flagged transactions are genuine; a quick confirmation lets real customers continue while stopping most fraudsters, reducing the cost of false alarms.
 7. A requirement to confirm many payments with two independent factors; risk scores allow low-risk payments to be exempt, so only riskier ones are challenged.
 8. Disputes and chargebacks come weeks later; some fraud is never noticed or reported; declined transactions never reveal whether they were fraud; some disputes are false.
-9. Train separately on quick investigator feedback and on delayed dispute labels, then combine — because the two label streams differ in timing and bias, and fraud is a drifting stream.
+9. It proposed handling the quick investigator feedback and the delayed dispute labels as separate sources, rather than mixing them, because the two differ in timing and reliability and fraud is a drifting stream.
 10. Counterfeit and lost/stolen fraud in shops fell; fraud migrated to card-not-present channels and to countries still accepting magnetic stripes, later shifting to scams.
 11. The genuine customer authenticates on their own device. Signals: new payee, unusual amount, recipient account linked to mules, hesitation, active phone call during the session, coached behaviour.
 12. People with irregular patterns — travellers, shift workers, migrants, new customers. They face more inconvenience and exclusion for reasons unrelated to fraud, and explanations are limited.

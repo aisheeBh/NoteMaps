@@ -30,7 +30,7 @@
   <text x="130" y="343.9" text-anchor="middle" font-size="14" fill="#000000">from a true answer</text>
   <line x1="230.0" y1="150.0" x2="260.0" y2="150.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
   <line x1="460.0" y1="150.0" x2="490.0" y2="150.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
-  <line x1="775.0" y1="150.0" x2="690.0" y2="150.0" stroke="#222222" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <line x1="775.0" y1="176.0" x2="690.0" y2="176.0" stroke="#222222" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
   <text x="740" y="142" text-anchor="middle" font-size="14" fill="#111111">pushes</text>
   <text x="740" y="162" text-anchor="middle" font-size="14" fill="#111111">towards</text>
   <line x1="590.0" y1="187.0" x2="590.0" y2="293.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>

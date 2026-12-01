@@ -124,5 +124,5 @@
   <rect x="520" y="410" width="400" height="70" fill="#FFFFFF" stroke="#555555" stroke-width="1"/>
   <text x="534" y="434" font-size="14" fill="#111111">The overall score is dominated by Group A,</text>
   <text x="534" y="454" font-size="14" fill="#111111">so the shortfall for Group B hardly shows.</text>
-  <text x="480" y="522" text-anchor="middle" font-size="13" fill="#333333">Schematic with illustrative proportions.</text>
+  <text x="480" y="522" text-anchor="middle" font-size="14" fill="#333333">Schematic with illustrative proportions.</text>
 </svg>

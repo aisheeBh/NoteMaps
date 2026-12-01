@@ -34,8 +34,8 @@
   <text x="702" y="150" font-size="15" font-weight="bold" fill="#111111">True relationship</text>
   <text x="702" y="168" font-size="14" fill="#111111">(dashed line)</text>
   <line x1="760" y1="176" x2="760" y2="206" stroke="#222222" stroke-width="1"/>
-  <rect x="690" y="370" width="200" height="46" fill="#FFFFFF" stroke="#1F3B5C" stroke-width="2"/>
-  <text x="702" y="390" font-size="15" font-weight="bold" fill="#111111">Model's prediction</text>
-  <text x="702" y="408" font-size="14" fill="#111111">diverges beyond the data</text>
-  <text x="480" y="520" text-anchor="middle" font-size="13" fill="#333333">Schematic; not plotted from a single dataset.</text>
+  <rect x="480" y="384" width="200" height="46" fill="#FFFFFF" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="492" y="404" font-size="15" font-weight="bold" fill="#111111">Model's prediction</text>
+  <text x="492" y="422" font-size="14" fill="#111111">diverges beyond the data</text>
+  <text x="480" y="520" text-anchor="middle" font-size="14" fill="#333333">Schematic; not plotted from a single dataset.</text>
 </svg>

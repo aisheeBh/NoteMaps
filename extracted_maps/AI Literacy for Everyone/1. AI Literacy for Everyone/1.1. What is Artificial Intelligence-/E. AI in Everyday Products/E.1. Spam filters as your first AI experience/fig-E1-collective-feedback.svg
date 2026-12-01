@@ -43,5 +43,5 @@
   <text x="184" y="258" font-size="14" fill="#111111">recipients, now protected</text>
 
   <text x="480" y="420" text-anchor="middle" font-size="14" fill="#111111">Each report is a label that trains the model for every user.</text>
-  <text x="480" y="500" text-anchor="middle" font-size="13" fill="#333333">Schematic; how quickly protection spreads depends on how many users report early.</text>
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#333333">Schematic; how quickly protection spreads depends on how many users report early.</text>
 </svg>

@@ -35,11 +35,13 @@
   <line x1="430" y1="166" x2="190" y2="250" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
   <line x1="480" y1="166" x2="480" y2="250" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
   <line x1="530" y1="166" x2="770" y2="250" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="246" y="185" width="130" height="20" fill="#FFFFFF"/>
   <text x="250" y="200" font-size="14" fill="#111111">current model sent</text>
 
   <line x1="190" y1="316" x2="420" y2="390" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
   <line x1="480" y1="316" x2="480" y2="390" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
   <line x1="770" y1="316" x2="540" y2="390" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="556" y="354" width="126" height="19" fill="#FFFFFF"/>
   <text x="560" y="368" font-size="14" fill="#111111">only model updates</text>
 
   <path d="M380 423 H50 V133 H380" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>

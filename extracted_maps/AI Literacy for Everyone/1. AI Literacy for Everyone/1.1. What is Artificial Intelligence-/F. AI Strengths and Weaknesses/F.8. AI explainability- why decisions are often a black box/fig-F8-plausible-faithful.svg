@@ -43,5 +43,5 @@
   <text x="525" y="514" text-anchor="middle" font-size="16" fill="#111111">Faithful to what the model did: low to high</text>
   <line x1="150" y1="470" x2="150" y2="62" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
   <text x="112" y="270" text-anchor="middle" font-size="16" fill="#111111" transform="rotate(-90 112 270)">Sounds convincing to a person: low to high</text>
-  <text x="480" y="550" text-anchor="middle" font-size="13" fill="#333333">A conceptual framing; examples are illustrative.</text>
+  <text x="480" y="550" text-anchor="middle" font-size="14" fill="#333333">A conceptual framing; examples are illustrative.</text>
 </svg>

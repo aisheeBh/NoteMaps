@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="100%" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
   <rect width="100%" height="100%" fill="#FFFFFF"/>
   <title>Revenue and profit at five prices</title>
   <desc>A line chart with price from 8 to 16 pounds across and weekly pounds up the page. The revenue line, solid, peaks at 8,200 pounds at a price of 10 pounds. The profit line, dashed, peaks at 5,120 pounds at a price of 12 pounds. Both lines fall at higher prices.</desc>
@@ -63,5 +63,5 @@
   <text x="777.875" y="186" text-anchor="middle" font-size="15" fill="#111111" font-weight="bold">revenue</text>
   <rect x="758.25" y="294" width="57.5" height="23" fill="#FFFFFF"/>
   <text x="787" y="310" text-anchor="middle" font-size="15" fill="#111111" font-weight="bold">profit</text>
-  <text x="480" y="540" text-anchor="middle" font-size="13" fill="#333333">Illustrative figures from the worked example; real demand estimates carry uncertainty.</text>
+  <text x="480" y="526" text-anchor="middle" font-size="14" fill="#333333">Illustrative figures from the worked example; real demand estimates carry uncertainty.</text>
 </svg>

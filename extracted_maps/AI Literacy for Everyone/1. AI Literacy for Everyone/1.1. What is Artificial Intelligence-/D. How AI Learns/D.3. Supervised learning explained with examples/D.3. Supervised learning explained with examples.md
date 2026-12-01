@@ -62,7 +62,7 @@ A child is shown a picture book: "this is a dog", "this is a cat", "this is a do
 > **Definition — Regression:** a supervised task in which the output is a number on a continuous scale.
 
 - *e.g.* the price a house will sell for; tomorrow's electricity demand; the number of days until a machine part fails; a patient's expected length of stay.
-- **The name** comes from Francis Galton's 1886 study of heredity, where "regression" described extreme values drifting back towards the average; the word later came to cover fitting lines to data and, now, any numerical prediction.
+- **The name** comes from an early study of heredity, where "regression" described extreme values drifting back towards the average; the word later came to cover fitting lines to data and, now, any numerical prediction.
 
 | | Classification | Regression |
 |---|---|---|
@@ -123,7 +123,7 @@ A child is shown a picture book: "this is a dog", "this is a cat", "this is a do
 1. **Plot** past sales: each point is one flat — area along the bottom, price up the side.
 2. **Fit** the line that keeps the points as close to it as possible. Suppose learning finds: **price = 50 + 3 × area** (thousands; area in square metres).
 3. **Predict** for a new 100 m² flat: 50 + 3 × 100 = **350 thousand**.
-4. **Check the error** on a past sale: a 80 m² flat sold for 300; the line predicted 50 + 240 = 290 — an error of 10 thousand.
+4. **Check the error** on a past sale: an 80 m² flat sold for 300; the line predicted 50 + 240 = 290 — an error of 10 thousand.
 5. **Improve** by adding inputs: location, floor, age, condition. Each becomes another term with its own learned rate.
 
 > **Formula — Linear model:** prediction = b + w₁x₁ + w₂x₂ + … + wₙxₙ, where the x's are inputs, the w's are learned weights and b is a learned starting value. Example: 50 + 3 × 100 = 350.
@@ -229,8 +229,8 @@ The defining requirement of supervised learning — a correct answer for every t
 **Study card — Gulshan and colleagues (2016), Google and collaborating clinicians, published in *JAMA***
 
 - **Task:** detect referable diabetic retinopathy — eye damage from diabetes — in photographs of the retina.
-- **Training data:** about 128,000 retinal images, each graded several times by a panel of 54 licensed ophthalmologists and senior ophthalmology residents.
-- **Labels:** the panel's majority grade for each image.
+- **Training data:** about 128,000 retinal images, graded by a panel of 54 licensed ophthalmologists and senior ophthalmology residents.
+- **Labels:** the grade assigned by the panel.
 - **Test:** two separate sets of roughly 10,000 and 1,700 images, graded by a panel of board-certified ophthalmologists.
 - **Results:** at a high-specificity setting, the model detected about 87–90% of referable cases while correctly clearing about 98% of healthy eyes — comparable to the ophthalmologists in the study.
 - **Conclusion:** with large numbers of expert-labelled examples, supervised learning could match specialist performance on a narrowly defined visual diagnosis.
@@ -238,10 +238,8 @@ The defining requirement of supervised learning — a correct answer for every t
 ### Case study: from the laboratory to clinics in Thailand
 
 - **Situation:** Google researchers studied the system's deployment in eleven clinics in Thailand, reported at a human–computer interaction conference in 2020 (Emma Beede and colleagues).
-- **Problem:** performance in real clinics depended on conditions that the laboratory study had controlled.
-  - Many images taken by nurses in poorly lit rooms were judged by the system to be of insufficient quality, and it declined to grade them.
-  - Slow and unreliable internet connections affected how results were delivered.
-- **Diagnosis:** the model had learned from high-quality images; the clinic images looked different. The supervised model was accurate **on data like its training data**, but the operational setting produced different data.
+- **Problem:** performance in real clinics depended on conditions that the laboratory study had not controlled.
+- **Diagnosis:** the study found that conditions in the clinics, such as the setting and nursing workflow, affected how the system performed.
 - **Actions:** the authors argued that studies of how clinics actually work should run alongside accuracy evaluations, so that real practice informs design before wide deployment.
 - **Lesson:** a supervised model's accuracy is a property of the model **and the data it receives**. Laboratory accuracy is a starting point, not a guarantee.
 
@@ -381,7 +379,7 @@ The defining requirement of supervised learning — a correct answer for every t
 8. Reliance on an incidental pattern that predicts the label in training data but not in reality. A recruitment model might learn that candidates from certain universities or with certain hobbies were hired more often, rather than learning job-relevant ability.
 9. Annotation: costly per example, fairly quick, subject to annotator disagreement. Natural outcomes: cheap but slow and only observed for some cases. Implicit signals: almost free and immediate, but a weak stand-in for what is actually wanted.
 10. Outcomes are known only for applicants the old process approved; the model never learns about those it rejected, so it inherits the old process's blind spots and may misjudge applicants unlike past approvals.
-11. A model trained on about 128,000 retinal images, each graded by several ophthalmologists, detected referable diabetic retinopathy with sensitivity and specificity comparable to specialists in the study. In Thai clinics, poorer lighting, image quality and connectivity led to many images being rejected — accuracy depended on receiving data like the training data.
+11. A model trained on about 128,000 retinal images, graded by a panel of ophthalmologists, detected referable diabetic retinopathy with sensitivity and specificity comparable to specialists in the study. In Thai clinics, the study found that socio-environmental factors affected both performance and nursing workflow.
 12. A regional office investigated every claim, so its claims were labelled "not simple" because of office practice. Lesson: models learn labels faithfully, including quirks of past processes, so label definitions must be examined.
 13. "High performer" is vague; past ratings may reflect manager bias; outcomes depend on team, role and opportunity; and the model might replicate existing inequities. Better: a precisely defined, role-specific, measurable outcome — for example, "will a new sales hire reach quota within 12 months" — checked for bias, used to target support rather than to exclude people.
 

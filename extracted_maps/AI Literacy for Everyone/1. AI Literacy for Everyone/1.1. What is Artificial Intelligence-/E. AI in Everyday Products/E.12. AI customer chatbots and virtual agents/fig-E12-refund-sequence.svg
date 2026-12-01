@@ -40,12 +40,12 @@
   <text x="440" y="310" text-anchor="middle" font-size="14" fill="#111111">Delivered yesterday,</text>
   <text x="440" y="326" text-anchor="middle" font-size="14" fill="#111111">value £240</text>
 
-  <rect x="150" y="352" width="360" height="50" rx="4" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
-  <text x="330" y="373" text-anchor="middle" font-size="14" fill="#111111">Policy: refunds above £100</text>
-  <text x="330" y="393" text-anchor="middle" font-size="14" fill="#111111">need human approval</text>
+  <rect x="50" y="352" width="260" height="50" rx="4" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="180" y="373" text-anchor="middle" font-size="14" fill="#111111">Policy: refunds above £100</text>
+  <text x="180" y="393" text-anchor="middle" font-size="14" fill="#111111">need human approval</text>
 
   <line x1="332" y1="424" x2="768" y2="424" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
-  <text x="550" y="410" text-anchor="middle" font-size="14" fill="#111111">Hand over with order and summary</text>
+  <text x="600" y="410" text-anchor="middle" font-size="14" fill="#111111">Hand over with order and summary</text>
 
   <line x1="768" y1="458" x2="112" y2="458" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
   <text x="440" y="448" text-anchor="middle" font-size="14" fill="#111111">Refund approved, confirmation sent</text>

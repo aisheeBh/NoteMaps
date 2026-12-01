@@ -247,7 +247,7 @@ Much of the AI in a phone's camera works before a photograph is even saved.
 
 - **Biometric data are specially protected** in many jurisdictions — under the EU General Data Protection Regulation, biometric data used to identify a person are a "special category" requiring an explicit legal basis.
 - **Illinois Biometric Information Privacy Act (2008)** — requires informed written consent before collecting biometric identifiers.
-  - Facebook agreed to pay $650 million (approved in 2021) to settle a class action over its automatic face-tagging suggestions; Google settled a similar case over its photo service in 2022.
+  - Facebook agreed to pay $650 million (approved in 2021) to settle a class action over its automatic face-tagging suggestions; Google agreed to a $100 million settlement in 2022 over its Google Photos face grouping.
 - **Facebook shut down its face-recognition tagging system in 2021**, saying it would delete more than a billion face templates.
 - **Identification of strangers** — companies that scraped online photos to build search databases for police have been fined or ordered to stop by regulators in several countries.
 

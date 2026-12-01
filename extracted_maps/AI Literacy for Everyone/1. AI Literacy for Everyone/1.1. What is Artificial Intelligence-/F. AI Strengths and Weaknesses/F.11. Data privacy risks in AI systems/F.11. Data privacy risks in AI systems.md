@@ -62,13 +62,13 @@ A company launches a friendly chatbot trained on billions of real messages betwe
 ### Case study: the Lee Luda chatbot (South Korea, 2020–2021)
 
 - **Situation:** in December 2020 the Korean start-up Scatter Lab launched Lee Luda ("Iruda"), a chatbot persona of a young woman, on Facebook Messenger.
-- **How it was built:** the company had trained the system on a huge corpus of real conversations — around **9.4 billion messages from about 600,000 users** — taken from its earlier apps that analysed couples' chats from KakaoTalk, a popular Korean messaging service.
+- **How it was built:** the company had trained the system on a huge corpus of real conversations — about **9.4 billion conversation sentences from about 600,000 users** — taken from its earlier apps (Text At and Science of Love) that analysed chats from KakaoTalk, a popular Korean messaging service.
 - **What went wrong:**
   1. users had not been clearly told that their private conversations could be used to train a public chatbot;
   2. names, phone numbers and addresses had not been adequately removed from the data;
   3. the chatbot produced offensive remarks about minorities and, in some cases, repeated personal information drawn from its training data;
-  4. data of roughly **200,000 children under fourteen** had been gathered without parental consent.
-- **Outcome:** the service was suspended in January 2021; in April 2021 South Korea's Personal Information Protection Commission fined the company about **103 million won** (roughly 93,000 US dollars) and ordered it to delete improperly collected data — reported as the first sanction of an AI company under the country's data-protection law.
+  4. no age limit had been set when recruiting users, and the personal information of children was collected in large numbers across the company's services.
+- **Outcome:** the service was suspended in January 2021; in April 2021 South Korea's Personal Information Protection Commission fined the company **103.3 million won** (about 93,000 US dollars) for eight violations of the Personal Information Protection Act, and ordered it to delete improperly collected data — reported as the first case in which that act was applied to an AI system.
 - **Lessons:**
   - the legitimacy of training data depends on **the purpose and the consent under which it was collected**, not on its technical availability;
   - de-identification must be **tested**, not assumed;
@@ -149,7 +149,7 @@ A company launches a friendly chatbot trained on billions of real messages betwe
 
 ### Model inversion
 
-**Study card — Fredrikson, Jha and Ristenpart (2015), University of Wisconsin–Madison and Cornell University, "Model inversion attacks that exploit confidence information"**
+**Study card — Fredrikson, Jha and Ristenpart (2015), University of Wisconsin–Madison and Cornell Tech, "Model inversion attacks that exploit confidence information"**
 
 - **Design:** the researchers considered a face-recognition model that returns a confidence score for each person's name given an image.
 - **Method:** starting from a blank image, they repeatedly adjusted it to raise the model's confidence for a chosen person's name.
@@ -182,7 +182,7 @@ A company launches a friendly chatbot trained on billions of real messages betwe
 - **Situation:** in 2015 a London NHS hospital trust, the Royal Free, agreed with Google's DeepMind to develop an app, "Streams", to alert clinicians to patients at risk of acute kidney injury.
 - **What was shared:** the trust gave DeepMind identifiable records of about **1.6 million patients**, including information about people who had never had kidney problems and some historic data.
 - **Ruling:** in July 2017 the UK Information Commissioner's Office found that the trust **had not complied with data-protection law**: patients had not been adequately informed that their data would be used for the testing of the app, and the processing was not proportionate to the need.
-- **Outcome:** the trust was required to commit to changes; the app itself was not found to be unsafe, and clinicians reported benefits.
+- **Outcome:** the trust had already addressed many of the problems and was asked to sign a formal undertaking to comply in future; the regulator's findings concerned the handling of data, not the clinical safety of the app.
 - **Lessons:**
   1. **good intent and a useful product** do not remove the duty to tell people and to limit data to what is needed;
   2. **testing** an AI system on real patient data is a use that needs its own justification;
@@ -326,7 +326,7 @@ A company launches a friendly chatbot trained on billions of real messages betwe
 - Five channels: **collection and repurposing**, **inference**, **memorisation and leakage**, **re-identification and aggregation**, **access confusion**.
 - **Contextual integrity**: data flows should match the norms of the context where data were given.
 - **Membership inference** and **model inversion** show that models' outputs reveal their training data, especially when **overfitted** or when exposing detailed confidence scores.
-- **Lee Luda** (2021): a chatbot trained on private messages led to a fine, suspension and an order to delete data; the **Royal Free–DeepMind** ruling (2017) showed that useful AI projects still need transparency and proportionality.
+- **Lee Luda** (2021): a chatbot trained on private conversations led to a fine, suspension and an order to delete data; the **Royal Free–DeepMind** ruling (2017) showed that useful AI projects still need transparency and proportionality.
 - An assistant with broad reach can become a **confused deputy**: enforce permissions at **retrieval**, not in the prompt.
 - **Deletion is hard once data have shaped a model**; the cheapest protection is before training.
 - Practical controls: **minimise**, **separate**, **test for leakage**, **limit outputs**, choose **contracts and settings**, consider **differential privacy** or **federated learning**, and **audit permissions**.
@@ -359,7 +359,7 @@ A company launches a friendly chatbot trained on billions of real messages betwe
 5. An attacker with query access tests whether a record was in the training data by exploiting differences between the model's behaviour on seen and unseen records. Overfitted models behave much differently on training data, so the signal is stronger.
 6. (0.90 + (1 − 0.30)) ÷ 2 = (0.90 + 0.70) ÷ 2 = 80%.
 7. Starting from a blank image and raising the model's confidence for a person's name, researchers reconstructed recognisable faces, showing that detailed outputs can be run backwards to recover training features.
-8. It trained a public chatbot on billions of private couples' messages without clear consent or adequate removal of personal data, including data of children under 14. The service was suspended, and the regulator fined the company and ordered deletion of improperly collected data.
+8. It trained a public chatbot on billions of private couples' messages without clear consent or adequate removal of names, phone numbers and addresses, and collected children's personal information without an age limit. The service was suspended, and the regulator fined the company and ordered deletion of improperly collected data.
 9. The ICO found the trust had not complied with data-protection law: patients were not properly informed and the processing was not proportionate. The lesson: a worthy aim and useful product do not remove duties of transparency and minimisation; the failure was governance.
 10. A program with broad authority used, deliberately or carelessly, on behalf of someone who lacks it. A prompt instruction is a request the model may follow imperfectly or be tricked out of, not an enforced restriction; permissions must be enforced at retrieval.
 11. Information learned from a person is spread across parameters; there is no row to remove, so removal needs retraining or approximate unlearning, which is costly and hard to verify.

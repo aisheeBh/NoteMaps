@@ -33,7 +33,7 @@
   <g text-anchor="middle" font-size="14" fill="#111111">
     <text x="795" y="320">Small, consistent skews</text>
     <text x="795" y="340">by gender and skin tone</text>
-    <text x="795" y="360">(about 8% and 4%)</text>
+    <text x="795" y="360">(about 8 and 4 points)</text>
   </g>
 
   <rect x="365" y="290" width="230" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
