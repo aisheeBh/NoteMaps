@@ -95,36 +95,7 @@ The same object can produce wildly different numbers. A vision system must cope 
 
 **Figure 3.** A typical computer vision pipeline, from capture to decision.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    C["Capture<br/>camera, scanner, sensor"]
-    P["Pre-processing<br/>resize, normalise,<br/>correct lighting"]
-    Q{"Image quality<br/>good enough?"}
-    M["Vision model<br/>features to predictions"]
-    PP["Post-processing<br/>thresholds, merge boxes,<br/>track over time"]
-    D["Decision or action<br/>alert, sort, steer"]
-    H["Human review<br/>or recapture"]
-
-    C ==> P ==> Q
-    Q -- "yes" --> M
-    Q -- "no" --> H
-    M ==> PP ==> D
-    PP -. "uncertain cases" .-> H
-
-    class M core
-    class P,PP key
-    class C detail
-    class Q key
-    class D good
-    class H caution
-```
+![Figure 3. A typical computer vision pipeline, from capture to decision](fig-C6-pipeline.svg)
 
 > **In practice:** much of the engineering effort in a working vision system goes into **capture and quality** — camera placement, lighting, lens cleaning, image checks — rather than the model. Poor images defeat good models.
 
@@ -158,35 +129,7 @@ flowchart TD
 
 **Figure 4.** The evolution of computer vision methods.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    subgraph E1["Hand-crafted features"]
-        A1["Edge detectors<br/>1980s"]
-        A2["SIFT, Viola-Jones, HOG<br/>1999 to 2005"]
-    end
-    subgraph E2["Learned features"]
-        B1["ImageNet 2009,<br/>AlexNet 2012"]
-        B2["ResNet 2015,<br/>YOLO 2016"]
-        B3["Vision transformers<br/>2020"]
-    end
-    subgraph E3["Foundation models"]
-        C1["CLIP 2021<br/>images matched to words"]
-        C2["Segment Anything 2023;<br/>multimodal assistants"]
-    end
-
-    A1 --> A2 ==> B1 --> B2 --> B3 ==> C1 --> C2
-
-    class A1,A2 detail
-    class B1,B2,B3 key
-    class C1 core
-    class C2 good
-```
+![Figure 4. The evolution of computer vision methods](fig-C6-evolution.svg)
 
 ---
 
@@ -285,39 +228,7 @@ A model detects a parcel. Coordinates are in pixels, from top-left (x, y) to bot
 
 **Figure 6.** Verification compares one face with one record; identification searches one face against many.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    subgraph V["Verification 1:1"]
-        V1["Live face"]
-        V2["One enrolled template<br/>the claimed identity"]
-        V3{"Same person?"}
-        V4["Yes or no<br/>e.g. phone unlock"]
-        V1 ==> V3
-        V2 ==> V3
-        V3 ==> V4
-    end
-    subgraph I["Identification 1:N"]
-        I1["Probe face<br/>e.g. from CCTV"]
-        I2["Database of<br/>thousands to millions"]
-        I3{"Who is most similar?"}
-        I4["Ranked candidates<br/>false matches grow<br/>with database size"]
-        I1 ==> I3
-        I2 ==> I3
-        I3 ==> I4
-    end
-
-    class V1,I1 key
-    class V2,I2 key
-    class V3,I3 core
-    class V4 good
-    class I4 caution
-```
+![Figure 6. Verification compares one face with one record; identification searches one face against many](fig-C6-verify-identify.svg)
 
 > **Key point:** identification is far riskier than verification. Each extra person in the database is another chance of a **false match**, and the person matched usually has no idea a search took place.
 
@@ -387,7 +298,7 @@ flowchart TD
   - rejected patients had to be referred to distant hospitals, a burden many could not bear;
   - slow internet connections delayed results for images uploaded to the cloud;
   - nurses sometimes had to explain to patients why the machine, not they, had refused the photograph.
-- **Response:** the team worked with clinics on workflow and image-capture changes and continued the programme.
+- **Response:** the study's authors treated the problems as failures of the whole care pathway, not of the model alone.
 - **Lesson:** **laboratory accuracy is not clinical value**. A vision system's performance depends on the whole socio-technical setting — lighting, staff time, connectivity, referral pathways and patient circumstances.
 
 ---
