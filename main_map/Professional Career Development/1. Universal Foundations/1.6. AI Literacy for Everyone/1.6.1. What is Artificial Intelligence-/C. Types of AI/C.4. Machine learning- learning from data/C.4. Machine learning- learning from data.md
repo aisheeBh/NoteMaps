@@ -23,38 +23,7 @@ In the early 2000s, email providers fought spam with hand-written rules: block m
 
 **Figure 1.** Traditional programming and machine learning reverse the roles of rules and answers.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    subgraph TP["Traditional programming"]
-        R1["Rules written<br/>by a person"]
-        D1["Data"]
-        C1["Computer"]
-        A1["Answers"]
-        R1 ==> C1
-        D1 ==> C1
-        C1 ==> A1
-    end
-    subgraph MLP["Machine learning"]
-        D2["Data"]
-        A2["Example answers<br/>or a goal"]
-        C2["Learning algorithm"]
-        M2["Model:<br/>rules found in data"]
-        D2 ==> C2
-        A2 ==> C2
-        C2 ==> M2
-    end
-
-    class C1,C2 core
-    class R1,M2 key
-    class D1,D2,A2 detail
-    class A1 good
-```
+![Figure 1. Traditional programming and machine learning reverse the roles of rules and answers](fig-C4-programming-vs-learning.svg)
 
 > **Key point:** in machine learning, the **data is the specification**. If the examples are biased, outdated or mislabelled, the model faithfully learns the bias, the outdatedness or the errors.
 
@@ -90,38 +59,7 @@ flowchart TD
 
 **Figure 2.** Machine learning within the wider family of AI approaches.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    AI["Artificial intelligence"]
-    RB["Rule-based and<br/>symbolic AI<br/>knowledge written by people"]
-    ML["Machine learning<br/>knowledge estimated<br/>from data"]
-    CL["Classical ML<br/>trees, linear models,<br/>neighbours, ensembles"]
-    DL["Deep learning<br/>many-layered<br/>neural networks"]
-    GEN["Generative models,<br/>language models"]
-    HY["Hybrid systems<br/>rules plus learning"]
-
-    AI ==> RB
-    AI ==> ML
-    ML ==> CL
-    ML ==> DL
-    DL --> GEN
-    RB -.-> HY
-    ML -.-> HY
-
-    class AI core
-    class ML key
-    class CL,DL detail
-    class RB muted
-    class GEN detail
-    class HY accent
-```
+![Figure 2. Machine learning within the wider family of AI approaches](fig-C4-ai-families.svg)
 
 ### Machine learning and statistics
 
@@ -325,35 +263,7 @@ When a vendor, colleague or news report claims that "the model is 95% accurate",
 
 **Figure 5.** A production machine-learning system: the model is one component among many.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    S["Data sources<br/>systems, sensors, users"]
-    P["Data pipeline<br/>collect, clean, check"]
-    F["Feature preparation"]
-    M["MODEL<br/>the learned part"]
-    V["Serving<br/>predictions in products"]
-    U["Decisions and<br/>user behaviour"]
-    MON["Monitoring<br/>drift, errors, fairness"]
-    G["Governance<br/>owners, approvals, audit"]
-
-    S ==> P ==> F ==> M ==> V ==> U
-    U -. "feedback loop:<br/>decisions shape future data" .-> S
-    V --> MON
-    MON -. "retrain or retire" .-> M
-    G -.-> M
-    G -.-> MON
-
-    class M core
-    class P,F,V key
-    class S,U detail
-    class MON,G caution
-```
+![Figure 5. A production machine-learning system: the model is one component among many](fig-C4-production-system.svg)
 
 > **Definition — MLOps:** the practices for building, deploying, monitoring and maintaining machine-learning models reliably in production — by analogy with DevOps for ordinary software.
 
