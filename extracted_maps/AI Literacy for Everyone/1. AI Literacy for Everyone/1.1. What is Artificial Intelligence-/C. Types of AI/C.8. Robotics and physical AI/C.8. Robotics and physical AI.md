@@ -220,7 +220,7 @@ The **SAE J3016** standard, first published in 2014 by the engineering body SAE 
 ### Humanoids: promise and caution
 
 - **The case for:** factories, warehouses and homes are built for human bodies; a humanoid could in principle use existing tools and spaces without redesign.
-- **The state in 2026:** several companies are running paid pilots in factories and warehouses, and production is scaling into the thousands of units a year; most deployments involve narrow, repetitive tasks, often with remote human assistance.
+- **The state in 2026:** several companies have paid deployments in factories and warehouses; humanoid shipments were roughly 20,000 to 25,000 units in the first half of 2026 by industry estimates, most of them from Chinese makers, and estimates differ; most deployments involve narrow, repetitive tasks, often with remote human assistance.
 - **The case for caution:** wheeled robots and fixed arms are cheaper, faster and more reliable for most current tasks; dexterous manipulation in unstructured homes remains unsolved.
 
 > **Watch out:** humanoid demonstration videos are often teleoperated, sped up or selected from many attempts. Ask whether a demonstration was **autonomous**, **real-time** and **typical**.
