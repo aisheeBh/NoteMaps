@@ -149,7 +149,7 @@ There is no agreed definition of AGI, because there is no agreed definition of i
 
 - Current large models are **uneven**: expert-like at some tasks, weak at others that people find easy.
   - Hendrycks and colleagues (2025) reported an overall score of about **27% for GPT-4 and 57% for GPT-5** on their framework — with the shortfall concentrated in areas such as **long-term memory**, rather than spread evenly.
-  - The ARC Prize Foundation's interactive **ARC-AGI-3** tests, launched in March 2026, were solved by human testers, while frontier models at launch scored close to zero — even as the same models excelled at professional examinations.
+  - The ARC Prize Foundation's interactive **ARC-AGI-3** benchmark, launched on 25 March 2026, was solved by human testers in every environment, while frontier models scored below 1% at launch — even as the same models excelled at professional examinations.
 - This unevenness is called a **jagged frontier**: the boundary between what a system can and cannot do is irregular and hard to predict.
 
 > **Definition — Jagged frontier:** the irregular boundary of an AI system's competence, along which tasks of apparently similar difficulty fall unpredictably inside or outside what it can do reliably.
@@ -184,31 +184,7 @@ There is no agreed definition of AGI, because there is no agreed definition of i
 
 **Figure 3.** The recursive self-improvement loop at the heart of the intelligence explosion argument.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    H["Human researchers<br/>build AI systems"]
-    G["AI reaches human level<br/>at AI research itself"]
-    D["AI designs a<br/>more capable AI"]
-    B["The more capable AI<br/>designs a better one"]
-    S["Rapid escalation:<br/>superintelligence"]
-    O["Contested assumptions:<br/>no diminishing returns,<br/>no hardware or data limits"]
-
-    H ==> G ==> D ==> B
-    B -. "repeats,<br/>possibly faster" .-> D
-    B ==> S
-    O -.- B
-
-    class G core
-    class H,D,B key
-    class S caution
-    class O muted
-```
+![Figure 3. The recursive self-improvement loop at the heart of the intelligence explosion argument](fig-C1-explosion-loop.svg)
 
 ### Why many researchers doubt a fast explosion
 
@@ -244,32 +220,7 @@ flowchart TD
 
 **Figure 4.** Hintze's four functional types, from the existing to the hypothetical.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    subgraph EXIST["Exists today"]
-        R["Type 1: Reactive machines<br/>present input only"]
-        L["Type 2: Limited memory<br/>recent past informs action"]
-    end
-    subgraph DISP["Disputed"]
-        T["Type 3: Theory of mind<br/>models others' beliefs"]
-    end
-    subgraph HYP["Hypothetical"]
-        S["Type 4: Self-awareness<br/>a sense of its own states"]
-    end
-
-    R ==> L ==> T ==> S
-
-    class R good
-    class L key
-    class T accent
-    class S muted
-```
+![Figure 4. Hintze's four functional types, from the existing to the hypothetical](fig-C1-hintze-types.svg)
 
 > **Watch out:** Hintze's scheme was a short popular essay, not a research standard. Its middle category is so broad that almost every modern system is "limited memory", so it discriminates poorly between real systems.
 
@@ -332,38 +283,7 @@ A technology team must explain to a board what four systems are. Each is placed 
 
 **Figure 5.** Classifying a system by tested scope rather than by the impression it makes.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    S["A system to classify"]
-    Q1{"Tested on one task<br/>or a bounded family?"}
-    Q2{"Competent across<br/>most cognitive tasks,<br/>tested, not assumed?"}
-    Q3{"Learns new tasks<br/>about as efficiently<br/>as a person?"}
-    N["Narrow AI<br/>rate depth within scope"]
-    B["Broad but uneven<br/>govern each use separately"]
-    E["Emerging general<br/>on a levels framework"]
-    G["General AI<br/>not yet demonstrated"]
-
-    S ==> Q1
-    Q1 -- "yes" --> N
-    Q1 -- "no" --> Q2
-    Q2 -- "no" --> B
-    Q2 -- "yes" --> Q3
-    Q3 -- "no" --> E
-    Q3 -- "yes" --> G
-
-    class S core
-    class Q1,Q2,Q3 key
-    class N good
-    class B,E accent
-    class G caution
-```
+![Figure 5. Classifying a system by tested scope rather than by the impression it makes](fig-C1-scope-decision.svg)
 
 > **Watch out:** the commonest error is to classify by **impressiveness of output** — fluent prose feels general — rather than by **tested breadth and transfer**.
 
