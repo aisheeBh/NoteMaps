@@ -29,35 +29,7 @@ A marketing team needs forty product images in different settings by Friday; a m
 
 **Figure 1.** A discriminative model maps an input to a label; a generative model maps a prompt to new content.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    subgraph DIS["Discriminative"]
-        D1["Input<br/>a photo"]
-        D2["Model estimates<br/>p of label given input"]
-        D3["Label<br/>cat 0.96"]
-        D1 ==> D2 ==> D3
-    end
-    subgraph GEN["Generative"]
-        G1["Prompt<br/>a cat on a red sofa"]
-        G2["Model has learned<br/>what images look like"]
-        G3["Sample<br/>random choices"]
-        G4["New content<br/>an image never seen"]
-        G1 ==> G2 ==> G3 ==> G4
-    end
-
-    class D2,G2 core
-    class D1,G1 detail
-    class D3 key
-    class G3 accent
-    class G4 good
-```
+![Figure 1. A discriminative model maps an input to a label; a generative model maps a prompt to new content.](fig-C9-discriminative-generative.svg)
 
 ### Sampling: why the same prompt gives different answers
 
@@ -116,31 +88,7 @@ A model completing "I would like a cup of …" gives raw scores of **2.0** for "
 
 **Figure 3.** A generative adversarial network: generator and discriminator improve by competing.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    N["Random noise"]
-    G["GENERATOR<br/>makes a fake image"]
-    R["Real images<br/>from training data"]
-    D["DISCRIMINATOR<br/>real or fake?"]
-    V["Verdict"]
-
-    N ==> G ==> D
-    R ==> D
-    D ==> V
-    V -. "fooled? generator<br/>did well" .-> G
-    V -. "caught? discriminator<br/>did well" .-> D
-
-    class G core
-    class D key
-    class N,R detail
-    class V accent
-```
+![Figure 3. A generative adversarial network: generator and discriminator improve by competing.](fig-C9-gan.svg)
 
 ### Diffusion models
 
@@ -276,36 +224,7 @@ flowchart TD
 
 **Figure 5.** A professional workflow for generative AI with verification before use.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    T["Task<br/>is generation suitable?"]
-    C["Check data rules<br/>no confidential input<br/>to unapproved tools"]
-    P["Prompt with context,<br/>sources and constraints"]
-    G["Generate drafts"]
-    V{"Verify<br/>facts, sources, rights,<br/>bias, tone"}
-    E["Edit and take<br/>ownership"]
-    U["Use, with disclosure<br/>where required"]
-    X["Discard or regenerate"]
-
-    T ==> C ==> P ==> G ==> V
-    V -- "passes" --> E ==> U
-    V -- "fails" --> X
-    X -.-> P
-
-    class T core
-    class C caution
-    class P,G key
-    class V accent
-    class E,U good
-    class X caution
-```
+![Figure 5. A professional workflow for generative AI with verification before use.](fig-C9-generation-workflow.svg)
 
 > **Mnemonic — "VERIFY":** Validate facts, Examine sources, Rights cleared, Inclusive and unbiased, Fit for audience, Yours — the person using it is accountable.
 
