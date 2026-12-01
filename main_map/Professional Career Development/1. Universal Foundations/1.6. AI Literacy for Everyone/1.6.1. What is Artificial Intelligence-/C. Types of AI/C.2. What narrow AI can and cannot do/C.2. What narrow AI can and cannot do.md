@@ -10,8 +10,8 @@ Narrow AI is powerful in a specific, describable way, and helpless in an equally
 
 **Why it matters**
 
-- Most failed AI projects fail not because the technology is weak, but because it was applied to a task that did not fit.
-- Most harmful AI incidents involve a system used **outside the conditions it was built for**.
+- Many failed AI projects fail not because the technology is weak, but because it was applied to a task that did not fit.
+- Many harmful AI incidents involve a system used **outside the conditions it was built for**.
 - Judging task fit is a skill every manager, analyst and professional now needs — not only engineers.
 
 ---
@@ -73,33 +73,7 @@ Narrow AI is powerful in a specific, describable way, and helpless in an equally
 
 **Figure 1.** The anatomy of a decision: narrow AI supplies the prediction, while judgement and action remain separate elements.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    D["Data<br/>past transactions"]
-    P["PREDICTION<br/>probability this card<br/>payment is fraud"]
-    J["JUDGEMENT<br/>cost of blocking a genuine<br/>customer vs cost of fraud"]
-    A["ACTION<br/>approve, challenge<br/>or block"]
-    O["Outcome<br/>confirmed fraud or not"]
-
-    D ==> P
-    P ==> A
-    J ==> A
-    A ==> O
-    O -. "feedback<br/>becomes new data" .-> D
-
-    class P core
-    class J accent
-    class A key
-    class D detail
-    class O good
-```
+![Figure 1. The anatomy of a decision: narrow AI supplies the prediction, while judgement and action remain separate elements](fig-C2-decision-anatomy.svg)
 
 ---
 
@@ -142,37 +116,7 @@ A retail bank wants to know where narrow AI fits. Each task is scored 1 (poor) t
 
 **Figure 2.** Deciding how much to rely on narrow AI for a task.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    T["Candidate task"]
-    Q1{"Clear, measurable<br/>objective?"}
-    Q2{"Enough relevant data<br/>and a stable pattern?"}
-    Q3{"Errors cheap or<br/>caught in time?"}
-    X["Poor fit:<br/>keep with people"]
-    S["Assist only:<br/>AI suggests,<br/>a person decides"]
-    A["Automate,<br/>with monitoring<br/>and spot checks"]
-
-    T ==> Q1
-    Q1 -- "no" --> X
-    Q1 -- "yes" --> Q2
-    Q2 -- "no" --> X
-    Q2 -- "yes" --> Q3
-    Q3 -- "no" --> S
-    Q3 -- "yes" --> A
-
-    class T core
-    class Q1,Q2,Q3 key
-    class X caution
-    class S accent
-    class A good
-```
+![Figure 2. Deciding how much to rely on narrow AI for a task](fig-C2-task-fit-flow.svg)
 
 ---
 
@@ -314,53 +258,19 @@ flowchart TD
 
 **Figure 5.** A narrow system wrapped in the safeguards that compensate for its limits.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    I["Incoming case"]
-    G{"Within stated scope<br/>and familiar?"}
-    M["Narrow AI model"]
-    C{"Confidence<br/>above threshold?"}
-    AUTO["Automatic decision<br/>with spot checks"]
-    H["Human reviewer<br/>with authority to overrule"]
-    DR["Drift monitor<br/>inputs and outcomes"]
-    RT["Retrain, rescope<br/>or retire"]
-
-    I ==> G
-    G -- "yes" --> M
-    G -- "no" --> H
-    M ==> C
-    C -- "yes" --> AUTO
-    C -- "no" --> H
-    AUTO -.-> DR
-    H -.-> DR
-    DR -. "pattern changes" .-> RT
-    RT -.-> M
-
-    class M core
-    class G,C key
-    class AUTO good
-    class H accent
-    class DR,RT caution
-```
+![Figure 5. A narrow system wrapped in the safeguards that compensate for its limits](fig-C2-safeguards.svg)
 
 ### Case study: Google Flu Trends
 
 - **Situation:** in 2008 Google launched Flu Trends, which estimated influenza activity in the United States from the volume of flu-related search queries — promising estimates days or weeks ahead of official surveillance.
 - **Early success:** initial estimates tracked official data from the Centers for Disease Control and Prevention closely, and the project was widely celebrated as a demonstration of big-data prediction.
-- **Problem:** in the 2012–13 season it estimated a peak roughly **double** the level later recorded by official surveillance; it had also missed the start of the 2009 H1N1 pandemic, whose timing did not match seasonal patterns.
+- **Problem:** in the 2012–13 season it estimated a peak more than **double** the level later recorded by official surveillance; it had also missed the start of the 2009 H1N1 pandemic, whose timing did not match seasonal patterns.
 - **Diagnosis** (set out by David Lazer and colleagues in *Science*, 2014):
   1. **Shortcut patterns** — the model had selected search terms that correlated with flu season, including some related to winter rather than to illness.
   2. **Distribution shift** — people's searching changed, partly because of media coverage of flu and partly because Google's own search features changed.
   3. **No causal model** — search volume is a proxy, influenced by fear and news as well as sickness.
 - **Result:** the public estimates were discontinued in 2015.
-- **Lesson:** a narrow system's accuracy is a property of **a pattern at a time**, not of the method. Combining such signals with traditional surveillance worked better than either alone — later analyses found the combination improved forecasts.
+- **Lesson:** a narrow system's accuracy is a property of **a pattern at a time**, not of the method.
 
 ### Case study (illustrative): when the warehouse moved
 
@@ -472,7 +382,7 @@ The same profile — strong within a well-defined pattern, weak at its edges —
 9. Because a system may be highly confident on cases it gets wrong — especially unfamiliar ones — so confidence cannot be used to decide which outputs to trust, and errors are not routed to people.
 10. 758 consultants did realistic tasks with or without GPT-4. Inside the model's frontier they did more, faster and better work; on a task just outside it they were about 19 points less likely to be correct. Caveat: one firm, one model generation; the direction is robust, the exact numbers are not general.
 11. Over-reliance on automated aids, causing missed problems and followed errors. It means mistakes at the edge of competence — exactly where narrow AI fails — go unchecked.
-12. Shortcut patterns (search terms correlated with winter, not flu); distribution shift (search behaviour changed with news and with Google's own features); no causal model (searches are a proxy driven by fear and news). It overestimated the 2012–13 peak roughly twofold.
+12. Shortcut patterns (search terms correlated with winter, not flu); distribution shift (search behaviour changed with news and with Google's own features); no causal model (searches are a proxy driven by fear and news). It overestimated the 2012–13 peak more than twofold.
 13. Weakest: error cost (wrong discharge can kill), causation (historical treatment confounds patterns, as in the asthma example) and possibly stability. Design: model as decision support only; clinicians decide; test on local data; check for confounding by treatment; monitor outcomes and readmissions; route unusual cases for senior review.
 14. Because one condition can be decisive: an irreversible, catastrophic error cost cannot be offset by excellent data and feedback. Totals can hide a fatal weakness.
 
