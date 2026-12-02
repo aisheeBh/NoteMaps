@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Kinds of AI vulnerability by where the fix sits and what kind of harm results</title>
+  <desc>A two-by-two grid. Columns show whether the fix sits in the model or in the product around it. Rows show whether the harm is a security breach or a safety or quality failure. Each cell names example vulnerabilities.</desc>
+  <text x="480" y="46" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">Kinds of AI vulnerability by where the fix sits</text>
+  <text x="370" y="104" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Fix sits in the model</text>
+  <text x="710" y="104" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Fix sits in the product</text>
+  <text x="125" y="225" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Security</text>
+  <text x="125" y="247" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">breach</text>
+  <text x="125" y="395" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Safety or</text>
+  <text x="125" y="417" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">quality failure</text>
+  <rect x="200" y="120" width="340" height="170" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="370" y="170" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Data leakage</text>
+  <text x="370" y="196" text-anchor="middle" font-size="15" fill="#111111">Personal data recovered</text>
+  <text x="370" y="218" text-anchor="middle" font-size="15" fill="#111111">from training, fixed by</text>
+  <text x="370" y="240" text-anchor="middle" font-size="15" fill="#111111">data removal or retraining</text>
+  <rect x="540" y="120" width="340" height="170" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="710" y="170" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Prompt injection</text>
+  <text x="710" y="196" text-anchor="middle" font-size="15" fill="#111111">Hidden instructions trigger</text>
+  <text x="710" y="218" text-anchor="middle" font-size="15" fill="#111111">tools; malicious model files</text>
+  <text x="710" y="240" text-anchor="middle" font-size="15" fill="#111111">fixed by product controls</text>
+  <rect x="200" y="290" width="340" height="170" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="370" y="340" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Jailbreaks</text>
+  <text x="370" y="366" text-anchor="middle" font-size="15" fill="#111111">Refusals bypassed; fixed by</text>
+  <text x="370" y="388" text-anchor="middle" font-size="15" fill="#111111">retraining, filters or</text>
+  <text x="370" y="410" text-anchor="middle" font-size="15" fill="#111111">changed instructions</text>
+  <rect x="540" y="290" width="340" height="170" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="710" y="340" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Misleading advice</text>
+  <text x="710" y="366" text-anchor="middle" font-size="15" fill="#111111">A system used beyond its</text>
+  <text x="710" y="388" text-anchor="middle" font-size="15" fill="#111111">tested scope; fixed by product</text>
+  <text x="710" y="410" text-anchor="middle" font-size="15" fill="#111111">limits and evaluation</text>
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#111111">Schematic placement of example vulnerabilities. Borderline cases belong in more than one cell.</text>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Points at which bias can enter an AI system</title>
+  <desc>Six stages in a row: the population in the world, data collection, labels and measurement, the chosen target or proxy, the model learning patterns, and the decision and its outcome. Three stages with dashed red borders, data collection, labels and the target, are marked as points where bias enters. Outcomes feed back into future data collection through a dashed arrow. Schematic: stages are simplified.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="44" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Where bias can enter an AI system</text>
+  <text x="480" y="72" text-anchor="middle" font-size="15" fill="#111111">Dashed red borders mark the stages where bias most often enters</text>
+
+  <text x="246" y="136" text-anchor="middle" font-size="14" font-weight="bold" fill="#8B0000">bias enters here</text>
+  <text x="426" y="136" text-anchor="middle" font-size="14" font-weight="bold" fill="#8B0000">bias enters here</text>
+  <text x="606" y="136" text-anchor="middle" font-size="14" font-weight="bold" fill="#8B0000">bias enters here</text>
+
+  <rect x="36" y="160" width="120" height="110" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="96" y="196" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">People in</text>
+  <text x="96" y="214" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">the world</text>
+  <text x="96" y="240" text-anchor="middle" font-size="13" fill="#111111">the real</text>
+  <text x="96" y="256" text-anchor="middle" font-size="13" fill="#111111">population</text>
+
+  <rect x="186" y="160" width="120" height="110" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="246" y="196" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Data</text>
+  <text x="246" y="214" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">collection</text>
+  <text x="246" y="240" text-anchor="middle" font-size="13" fill="#111111">who is</text>
+  <text x="246" y="256" text-anchor="middle" font-size="13" fill="#111111">sampled</text>
+
+  <rect x="336" y="160" width="120" height="110" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="396" y="196" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Labels and</text>
+  <text x="396" y="214" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">measurement</text>
+  <text x="396" y="240" text-anchor="middle" font-size="13" fill="#111111">how cases</text>
+  <text x="396" y="256" text-anchor="middle" font-size="13" fill="#111111">are recorded</text>
+
+  <rect x="486" y="160" width="120" height="110" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="546" y="196" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Target</text>
+  <text x="546" y="214" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">(proxy)</text>
+  <text x="546" y="240" text-anchor="middle" font-size="13" fill="#111111">what is</text>
+  <text x="546" y="256" text-anchor="middle" font-size="13" fill="#111111">predicted</text>
+
+  <rect x="636" y="160" width="120" height="110" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="696" y="196" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Model</text>
+  <text x="696" y="214" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">learns</text>
+  <text x="696" y="240" text-anchor="middle" font-size="13" fill="#111111">patterns</text>
+  <text x="696" y="256" text-anchor="middle" font-size="13" fill="#111111">from data</text>
+
+  <rect x="786" y="160" width="120" height="110" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="846" y="196" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Decision</text>
+  <text x="846" y="214" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">and outcome</text>
+  <text x="846" y="240" text-anchor="middle" font-size="13" fill="#111111">who is helped</text>
+  <text x="846" y="256" text-anchor="middle" font-size="13" fill="#111111">or harmed</text>
+
+  <line x1="158" y1="215" x2="184" y2="215" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="308" y1="215" x2="334" y2="215" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="458" y1="215" x2="484" y2="215" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="608" y1="215" x2="634" y2="215" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="758" y1="215" x2="784" y2="215" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <path d="M846 272 V360 H246 V274" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="546" y="392" text-anchor="middle" font-size="14" fill="#111111">outcomes feed back into future data</text>
+
+  <text x="480" y="500" text-anchor="middle" font-size="13" fill="#333333">Schematic: the stages are simplified, and bias can enter at more than one point.</text>
+</svg>

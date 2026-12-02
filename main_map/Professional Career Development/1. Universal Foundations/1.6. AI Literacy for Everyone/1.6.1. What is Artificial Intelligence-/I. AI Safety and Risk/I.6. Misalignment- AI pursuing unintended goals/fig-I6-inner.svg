@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Learned goals and distribution shift</title>
+  <desc>Three boxes showing the training objective, a learned goal that may differ, and deployment where the two can come apart, with evaluation below.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="45" font-size="20" font-weight="bold" text-anchor="middle" fill="#111111">Learned goals can differ from the objective used in training</text>
+  <rect x="40" y="110" width="260" height="120" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="170.0" y="164.2" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">Objective used in training</text>
+  <text x="170.0" y="186.2" font-size="15" text-anchor="middle" fill="#111111">what designers reward or penalise</text>
+  <rect x="350" y="110" width="260" height="120" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="480.0" y="153.2" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">Goal the system learned</text>
+  <text x="480.0" y="175.2" font-size="15" text-anchor="middle" fill="#111111">may differ from the objective</text>
+  <text x="480.0" y="197.2" font-size="15" text-anchor="middle" fill="#111111">and may look the same in training</text>
+  <rect x="660" y="110" width="260" height="120" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="790.0" y="153.2" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">Deployment</text>
+  <text x="790.0" y="175.2" font-size="15" text-anchor="middle" fill="#111111">new inputs and conditions</text>
+  <text x="790.0" y="197.2" font-size="15" text-anchor="middle" fill="#111111">where the two can come apart</text>
+  <line x1="300" y1="170" x2="350" y2="170" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="610" y1="170" x2="660" y2="170" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="170" y="262" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">Set by people</text>
+  <text x="480" y="262" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">Hidden inside the model</text>
+  <text x="790" y="262" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">Revealed in new conditions</text>
+  <rect x="40" y="300" width="880" height="70" rx="6" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="480.0" y="329.2" font-size="15" text-anchor="middle" fill="#222222">Evaluation looks at behaviour in test cases.</text>
+  <text x="480.0" y="351.2" font-size="15" text-anchor="middle" fill="#222222">It does not directly show which goal the system has learned.</text>
+  <rect x="40" y="395" width="880" height="60" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480.0" y="419.2" font-size="15" text-anchor="middle" fill="#111111">Distribution shift: the inputs in use differ from those in testing, so a learned goal that stayed hidden</text>
+  <text x="480.0" y="441.2" font-size="15" text-anchor="middle" fill="#111111">in testing can show itself.</text>
+  <text x="480" y="508" font-size="13" text-anchor="middle" fill="#333333">Schematic; not plotted from data.</text>
+</svg>

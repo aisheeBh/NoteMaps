@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Coordinated disclosure timeline for an AI flaw</title>
+  <desc>Six stages in order along a horizontal line: reproduce and record the flaw, send a private report, vendor acknowledges and triages, mitigation is deployed, fix is verified, and the public note is published on the agreed date. A bracket below marks the typical period between private report and publication.</desc>
+  <text x="480" y="46" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">Coordinated disclosure timeline for an AI flaw</text>
+  <line x1="70" y1="200" x2="890" y2="200" stroke="#222222" stroke-width="3"/>
+  <circle cx="120" cy="200" r="12" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="270" cy="200" r="12" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="420" cy="200" r="12" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="570" cy="200" r="12" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="720" cy="200" r="12" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="850" cy="200" r="12" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="120" y="240" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">1. Reproduce</text>
+  <text x="120" y="262" text-anchor="middle" font-size="15" fill="#111111">and record</text>
+  <text x="270" y="240" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">2. Report</text>
+  <text x="270" y="262" text-anchor="middle" font-size="15" fill="#111111">privately</text>
+  <text x="420" y="240" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">3. Triage</text>
+  <text x="420" y="262" text-anchor="middle" font-size="15" fill="#111111">and acknowledge</text>
+  <text x="570" y="240" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">4. Mitigate</text>
+  <text x="570" y="262" text-anchor="middle" font-size="15" fill="#111111">and deploy</text>
+  <text x="720" y="240" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">5. Verify</text>
+  <text x="720" y="262" text-anchor="middle" font-size="15" fill="#111111">against variants</text>
+  <text x="850" y="240" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">6. Publish</text>
+  <text x="850" y="262" text-anchor="middle" font-size="15" fill="#111111">on agreed date</text>
+  <path d="M270 318 L270 330 L850 330 L850 318" fill="none" stroke="#222222" stroke-width="2"/>
+  <text x="560" y="358" text-anchor="middle" font-size="17" fill="#111111">Private period: often around ninety days</text>
+  <text x="560" y="382" text-anchor="middle" font-size="15" fill="#111111">extended if a fix is in progress, shortened if attacks are under way</text>
+  <text x="480" y="496" text-anchor="middle" font-size="14" fill="#111111">Schematic order of stages; not drawn to scale. Periods vary from case to case.</text>
+</svg>

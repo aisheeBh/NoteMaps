@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Reported error rates in the Gender Shades study</title>
+  <desc>A bar chart of three reported error rates. Lighter-skinned men: at most 0.8 percent, solid light bar. Darker-skinned women: at most 34.7 percent, striped bar. Darkest-skinned subgroup for two systems: around 46 percent, dotted bar. The vertical axis runs from 0 to 50 percent. The bars are reported figures from one study, not a single dataset.</desc>
+  <defs>
+    <pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#F6CACA"/><path d="M0 5H10" stroke="#8B0000" stroke-width="1"/>
+    </pattern>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#FFE6A8"/><circle cx="5" cy="5" r="1.6" fill="#7A5200"/>
+    </pattern>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Reported error rates in the Gender Shades study</text>
+  <text x="130" y="100" font-size="15" fill="#111111">Error rate</text>
+
+  <line x1="130" y1="130" x2="130" y2="430" stroke="#222222" stroke-width="2"/>
+  <line x1="130" y1="430" x2="850" y2="430" stroke="#222222" stroke-width="2"/>
+
+  <line x1="130" y1="130" x2="850" y2="130" stroke="#E6E6E6" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="112" y="135" text-anchor="end" font-size="14" fill="#111111">50%</text>
+  <line x1="130" y1="190" x2="850" y2="190" stroke="#E6E6E6" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="112" y="195" text-anchor="end" font-size="14" fill="#111111">40%</text>
+  <line x1="130" y1="250" x2="850" y2="250" stroke="#E6E6E6" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="112" y="255" text-anchor="end" font-size="14" fill="#111111">30%</text>
+  <line x1="130" y1="310" x2="850" y2="310" stroke="#E6E6E6" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="112" y="315" text-anchor="end" font-size="14" fill="#111111">20%</text>
+  <line x1="130" y1="370" x2="850" y2="370" stroke="#E6E6E6" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="112" y="375" text-anchor="end" font-size="14" fill="#111111">10%</text>
+  <text x="112" y="435" text-anchor="end" font-size="14" fill="#111111">0%</text>
+
+  <rect x="175" y="425.2" width="150" height="4.8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="250" y="413" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">up to 0.8%</text>
+
+  <rect x="405" y="221.8" width="150" height="208.2" fill="url(#lines)" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="480" y="210" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">up to 34.7%</text>
+
+  <rect x="635" y="154" width="150" height="276" fill="url(#dots)" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="710" y="142" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">around 46%</text>
+
+  <text x="250" y="458" text-anchor="middle" font-size="14" fill="#111111">Lighter-skinned men</text>
+  <text x="250" y="478" text-anchor="middle" font-size="13" fill="#111111">maximum across systems</text>
+  <text x="480" y="458" text-anchor="middle" font-size="14" fill="#111111">Darker-skinned women</text>
+  <text x="480" y="478" text-anchor="middle" font-size="13" fill="#111111">maximum across systems</text>
+  <text x="710" y="458" text-anchor="middle" font-size="14" fill="#111111">Darkest-skinned subgroup</text>
+  <text x="710" y="478" text-anchor="middle" font-size="13" fill="#111111">two systems</text>
+
+  <text x="480" y="512" text-anchor="middle" font-size="13" fill="#333333">Schematic bars of reported figures from one study; not one dataset, and the groups differ in size.</text>
+</svg>

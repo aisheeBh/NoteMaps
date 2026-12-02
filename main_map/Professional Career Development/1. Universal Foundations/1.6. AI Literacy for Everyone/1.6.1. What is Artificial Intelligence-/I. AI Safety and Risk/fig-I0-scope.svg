@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>How a hazard becomes a risk</title>
+  <desc>Three inputs, hazard, exposure and vulnerability, feed a likelihood box. Severity sits beside it. Likelihood and severity together form risk. Schematic.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="46" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">How a hazard becomes a risk</text>
+
+  <rect x="40" y="100" width="280" height="80" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="180" y="130" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Hazard</text>
+  <text x="180" y="154" text-anchor="middle" font-size="14" fill="#111111">a capability or failure that can cause harm</text>
+
+  <rect x="40" y="210" width="280" height="80" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="180" y="240" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Exposure</text>
+  <text x="180" y="264" text-anchor="middle" font-size="14" fill="#111111">how many people or systems meet it</text>
+
+  <rect x="40" y="320" width="280" height="80" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="180" y="350" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Vulnerability</text>
+  <text x="180" y="374" text-anchor="middle" font-size="14" fill="#111111">how little protection is in place</text>
+
+  <rect x="400" y="180" width="230" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="515" y="212" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Likelihood</text>
+  <text x="515" y="236" text-anchor="middle" font-size="14" fill="#111111">chance the harm occurs</text>
+  <text x="515" y="256" text-anchor="middle" font-size="14" fill="#111111">in a given period</text>
+
+  <rect x="400" y="330" width="230" height="80" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="515" y="362" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Severity</text>
+  <text x="515" y="386" text-anchor="middle" font-size="14" fill="#111111">how bad, and how reversible</text>
+
+  <rect x="700" y="230" width="220" height="110" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="810" y="266" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Risk</text>
+  <text x="810" y="292" text-anchor="middle" font-size="14" fill="#111111">likelihood combined</text>
+  <text x="810" y="312" text-anchor="middle" font-size="14" fill="#111111">with severity</text>
+
+  <line x1="320" y1="140" x2="398" y2="200" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="320" y1="250" x2="398" y2="240" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="320" y1="360" x2="398" y2="280" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="630" y1="225" x2="698" y2="260" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="630" y1="370" x2="698" y2="310" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <text x="480" y="480" text-anchor="middle" font-size="15" fill="#111111">Schematic. Hazard, exposure and vulnerability raise the likelihood; severity sets how much a harm matters.</text>
+</svg>

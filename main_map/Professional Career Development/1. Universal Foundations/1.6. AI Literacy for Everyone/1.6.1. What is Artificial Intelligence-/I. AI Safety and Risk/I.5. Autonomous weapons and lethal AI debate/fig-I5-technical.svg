@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Failure points in a recognition-based weapon</title>
+  <desc>Four stages from sensor input to engagement, each with a failure point below it, and an adversarial input feeding the sensor.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="45" font-size="22" font-weight="bold" text-anchor="middle" fill="#111111">Where a recognition-based weapon can fail</text>
+  <rect x="40" y="95" width="190" height="60" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="135.0" y="119.9" font-size="14" text-anchor="middle" fill="#111111">Deliberate change</text>
+  <text x="135.0" y="139.9" font-size="14" text-anchor="middle" fill="#111111">to the input</text>
+  <line x1="135" y1="155" x2="135" y2="197" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="150" y="186" font-size="14" text-anchor="start" fill="#111111">feeds false data</text>
+  <rect x="40" y="200" width="190" height="70" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="135.0" y="240.2" font-size="15" text-anchor="middle" fill="#111111">Sensor input</text>
+  <rect x="40" y="320" width="190" height="80" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="135.0" y="355.4" font-size="14" text-anchor="middle" fill="#111111">Dust, night and</text>
+  <text x="135.0" y="374.4" font-size="14" text-anchor="middle" fill="#111111">clutter degrade input</text>
+  <line x1="230" y1="235" x2="260" y2="235" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="260" y="200" width="190" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="355.0" y="230.2" font-size="15" text-anchor="middle" fill="#111111">Recognition</text>
+  <text x="355.0" y="250.2" font-size="15" text-anchor="middle" fill="#111111">model</text>
+  <rect x="260" y="320" width="190" height="80" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="355.0" y="355.4" font-size="14" text-anchor="middle" fill="#111111">Look-alike objects;</text>
+  <text x="355.0" y="374.4" font-size="14" text-anchor="middle" fill="#111111">confident wrong answers</text>
+  <line x1="450" y1="235" x2="480" y2="235" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="480" y="200" width="190" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="575.0" y="230.2" font-size="15" text-anchor="middle" fill="#111111">Confidence</text>
+  <text x="575.0" y="250.2" font-size="15" text-anchor="middle" fill="#111111">threshold</text>
+  <rect x="480" y="320" width="190" height="80" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="575.0" y="355.4" font-size="14" text-anchor="middle" fill="#111111">A low score can still</text>
+  <text x="575.0" y="374.4" font-size="14" text-anchor="middle" fill="#111111">trigger action unchecked</text>
+  <line x1="670" y1="235" x2="700" y2="235" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="700" y="200" width="190" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="795.0" y="240.2" font-size="15" text-anchor="middle" fill="#111111">Engagement</text>
+  <rect x="700" y="320" width="190" height="80" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="795.0" y="355.4" font-size="14" text-anchor="middle" fill="#111111">Link loss leaves</text>
+  <text x="795.0" y="374.4" font-size="14" text-anchor="middle" fill="#111111">stale data, little time</text>
+  <rect x="40" y="430" width="880" height="50" rx="6" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="480.0" y="460.2" font-size="15" text-anchor="middle" fill="#222222">Time available for a human to review a decision may be seconds</text>
+  <text x="480" y="515" font-size="13" text-anchor="middle" fill="#333333">Schematic; not plotted from data.</text>
+</svg>

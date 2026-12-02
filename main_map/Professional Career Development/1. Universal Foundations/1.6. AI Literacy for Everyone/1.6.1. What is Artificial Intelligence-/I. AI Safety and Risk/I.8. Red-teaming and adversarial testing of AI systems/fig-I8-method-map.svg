@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Four red-teaming methods by expert judgement and number of attempts</title>
+  <desc>Four method boxes placed along an axis from low to high expert judgement: automated generation, optimised adversarial search, crowdsourced or public testing, and expert manual testing. Each box lists its typical number of attempts and one strength or limit. Schematic placement; not measured.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="50" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">Four red-teaming methods compared</text>
+
+  <rect x="40" y="110" width="200" height="130" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="140" y="142" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Automated generation</text>
+  <text x="140" y="168" text-anchor="middle" font-size="14" fill="#111111">Many cases, run</text>
+  <text x="140" y="188" text-anchor="middle" font-size="14" fill="#111111">consistently</text>
+  <text x="140" y="214" text-anchor="middle" font-size="14" fill="#111111">Finds what it can imagine</text>
+
+  <rect x="260" y="110" width="200" height="130" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="360" y="142" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Optimised search</text>
+  <text x="360" y="168" text-anchor="middle" font-size="14" fill="#111111">Finds odd inputs</text>
+  <text x="360" y="188" text-anchor="middle" font-size="14" fill="#111111">a person might miss</text>
+  <text x="360" y="214" text-anchor="middle" font-size="14" fill="#111111">May not reflect use</text>
+
+  <rect x="480" y="110" width="200" height="130" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="580" y="142" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Crowdsourced testing</text>
+  <text x="580" y="168" text-anchor="middle" font-size="14" fill="#111111">Large volume and</text>
+  <text x="580" y="188" text-anchor="middle" font-size="14" fill="#111111">varied creativity</text>
+  <text x="580" y="214" text-anchor="middle" font-size="14" fill="#111111">Needs careful triage</text>
+
+  <rect x="700" y="110" width="220" height="130" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="810" y="142" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Expert manual testing</text>
+  <text x="810" y="168" text-anchor="middle" font-size="14" fill="#111111">Subtle, domain-specific</text>
+  <text x="810" y="188" text-anchor="middle" font-size="14" fill="#111111">attacks</text>
+  <text x="810" y="214" text-anchor="middle" font-size="14" fill="#111111">Slow; covers few cases</text>
+
+  <text x="140" y="276" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Attempts: very many</text>
+  <text x="360" y="276" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Attempts: very many</text>
+  <text x="580" y="276" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Attempts: many</text>
+  <text x="810" y="276" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Attempts: few</text>
+
+  <line x1="40" y1="350" x2="920" y2="350" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="40" y="380" text-anchor="start" font-size="15" fill="#111111">Low expert judgement</text>
+  <text x="920" y="380" text-anchor="end" font-size="15" fill="#111111">High expert judgement</text>
+
+  <text x="480" y="460" text-anchor="middle" font-size="14" fill="#111111">Schematic placement along the axis; attempt counts are typical, not measured.</text>
+</svg>
