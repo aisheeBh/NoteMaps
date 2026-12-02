@@ -81,7 +81,7 @@ Governance instruments differ in whether they can be enforced.
 ### The United Nations panel
 
 - **What it is:** an Independent International Scientific Panel on AI, made up of forty experts, and a Global Dialogue on AI Governance, established to bring governments and experts together.
-- **Status:** the panel released a preliminary report in July 2026, and a first comprehensive report is expected in 2027. The Global Dialogue was scheduled to meet in Geneva in July 2026, where the panel's findings were to be presented.
+- **Status:** the panel published a preliminary report on 1 July 2026. Its findings were presented at the first Global Dialogue on AI Governance, held in Geneva in early July 2026. The panel's role is scientific rather than regulatory, and its report calls for stronger independent evaluation, international cooperation and common standards.
 - **Significance:** it offers a route for global scientific assessment that is not tied to one government, though it does not have regulatory powers.
 
 ---
@@ -159,7 +159,7 @@ Oversight is a set of practical checks. Each one addresses a different point in 
 
 **Figure 4.** Oversight mechanisms across the life of a system, from before deployment to after it.
 
-![Figure 2. Oversight mechanisms across the life of a system, from before deployment to after it](fig-I9-oversight-cycle.svg)
+![Figure 4. Oversight mechanisms across the life of a system, from before deployment to after it](fig-I9-oversight-cycle.svg)
 
 ---
 

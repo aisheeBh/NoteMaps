@@ -57,5 +57,5 @@
   <line x1="860" y1="328" x2="860" y2="334" stroke="#333333" stroke-width="1.5"/>
   <text x="860" y="350" font-size="14" text-anchor="middle" fill="#111111">60</text>
   <text x="615" y="372" font-size="15" text-anchor="middle" fill="#111111">Share of jobs (%)</text>
-  <text x="480" y="422" font-size="13" text-anchor="middle" fill="#333333">High risk = estimated probability of automation above 70%. Published estimates; different periods and samples.</text>
+  <text x="480" y="422" font-size="13" text-anchor="middle" fill="#333333">High risk as defined by each study. Published estimates; different periods and samples.</text>
 </svg>

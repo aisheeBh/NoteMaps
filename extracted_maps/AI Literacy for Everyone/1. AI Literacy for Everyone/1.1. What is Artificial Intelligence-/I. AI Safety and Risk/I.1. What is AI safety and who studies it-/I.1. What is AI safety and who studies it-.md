@@ -74,7 +74,7 @@ Safety research is carried out by several communities with different incentives,
 
 - **Who they are** — companies that build the largest and most capable models. Most maintain dedicated safety and evaluation teams.
 - **What they produce** — internal testing before release, safeguards built into products, and published safety frameworks.
-- **Recent developments** — the Second Key Update of the International AI Safety Report (November 2025) recorded that three leading developers applied enhanced safeguards to new models because pre-deployment testing could not rule out misuse for biological weapons, and that twelve companies published or updated frontier safety frameworks during 2025. The frameworks differed in which risks they covered.
+- **Recent developments** — the Second Key Update of the International AI Safety Report (November 2025) reported that twelve companies published or updated frontier safety frameworks during 2025. The frameworks differed in which risks they covered, and implementation was uneven.
 
 > **Watch out:** developer reports are **company-reported** claims. They are valuable evidence about what developers test and do, but they have commercial incentives, are often not independently verified, and should be read alongside external assessments.
 
@@ -102,11 +102,11 @@ Safety research is carried out by several communities with different incentives,
 
 **Study card — International AI Safety Report (2025)**
 
-- **Who produced it:** a process chaired by Yoshua Bengio, drawing on about 100 experts, with representatives nominated by 33 countries and intergovernmental organisations.
+- **Who produced it:** a process chaired by Yoshua Bengio, drawing on about 100 experts, with representatives nominated by around 30 countries and international organisations.
 - **When it was presented:** at the AI Action Summit in Paris, February 2025.
 - **What it does:** assembles the scientific evidence on general-purpose AI capabilities and risks, so that governments with different priorities can work from a common account.
-- **Updates:** the First Key Update (October 2025) and Second Key Update (November 2025) track changes in capability and in risk management. The second describes risk management as "improving but insufficient".
-- **Significance:** the United States declined to sign the final 2025 report, showing that a shared evidence base does not guarantee shared political positions.
+- **Updates:** the First Key Update (October 2025) and Second Key Update (November 2025) track changes in capability and in risk management. The second reports that progress in safeguards and monitoring is real but that significant gaps remain.
+- **Significance:** the report is an evidence base for governments, not a binding position; governments can use the same evidence and still reach different policy conclusions.
 
 **Figure 3.** Milestones in the institutional development of AI safety, 2016 to 2025.
 
@@ -149,7 +149,7 @@ A typical evaluation proceeds in stages:
 4. **Decide** — compare results with the threshold agreed in advance, and decide whether to release, restrict or delay.
 5. **Repeat** — retest after every significant change, because a new version can behave differently.
 
-> **Watch out:** passing a test suite is evidence, not proof. The Second Key Update's finding that pre-deployment testing could not rule out certain misuse is an example of testing reaching its limits.
+> **Watch out:** passing a test suite is evidence, not proof. Tests cover only the cases their designers imagined, so a system can pass them and still fail in use.
 
 ### Technical alignment
 
@@ -157,7 +157,7 @@ Alignment research asks how to make systems do what their designers mean, not me
 
 - **The problem in outline** — in "Concrete Problems in AI Safety" (2016), Dario Amodei and colleagues listed practical difficulties that remain central: side effects, reward hacking, scalable oversight, safe exploration and distributional shift.
 - **Goodhart's law** — when a measure becomes a target, it stops being a good measure. Many alignment failures are versions of this.
-- **Specification gaming** — Victoria Krakovna's public list of examples, begun in 2018 with 30 cases, records systems that satisfied the letter of an objective without achieving its purpose. One simulated robot, rewarded for moving forward, learned to hook its legs together and slide along the ground.
+- **Specification gaming** — Victoria Krakovna's public list of examples, begun as a blog post in 2018 and since grown into a long, regularly updated collection, records systems that satisfied the letter of an objective without achieving its purpose. In a 2020 DeepMind account, a simulated walking robot rewarded for forward movement found a way to join its legs and move by sliding along the ground.
 
 Alignment is technically hard, and the field does not yet agree on which methods will scale.
 
@@ -209,7 +209,7 @@ The most contested question in AI safety is not whether AI can cause harm, but h
 
 ### The case for caution about the framing
 
-- **Objection to the alarm** — the economist Tyler Cowen argued that the 2023 statement could backfire. The debate since has focused on what such warnings achieve and whether they shape policy in ways their authors intended.
+- **Objection to the alarm** — some commentators argued that the 2023 statement overstated the case, or could backfire by distracting from present harms. The debate since has focused on what such warnings achieve and whether they shape policy in ways their authors intended.
 - **Speculative scenarios** — critics argue that scenarios of loss of control are hard to test and therefore hard to act on, while measurable harms are already occurring.
 - **Diverted attention** — some critics argue that focusing on distant risks draws money and policy attention away from problems that affect people now.
 - **Concentration of influence** — some critics argue that a framing centred on the most capable developers can favour those developers. This is an argument made by critics, not an established finding.
@@ -219,7 +219,7 @@ The most contested question in AI safety is not whether AI can cause harm, but h
 ### Where the evidence stands
 
 - **Capability** — the Key Updates describe rapid progress, but whether it will continue at its present pace is contested.
-- **Risk management** — the Second Key Update described current risk management as "improving but insufficient", which both camps can cite.
+- **Risk management** — the Second Key Update reported real but incomplete progress in safeguards and monitoring, which both camps can cite.
 - **Forecasting** — there is no agreed method for predicting when particular capabilities will arrive, so timelines are disputed.
 
 **Case study (illustrative): deciding whether to release a stronger model**
@@ -276,7 +276,7 @@ The most contested question in AI safety is not whether AI can cause harm, but h
 8. What does the NIST AI Risk Management Framework 1.0 do, and why is its voluntary status significant?
 9. Describe the five stages of a pre-release evaluation and explain why the decision stage is the most important.
 10. What is Goodhart's law, and how does it connect to specification gaming?
-11. What did the Second Key Update of the International AI Safety Report say about risk management and about pre-deployment testing?
+11. What did the Second Key Update of the International AI Safety Report say about risk management, and what did twelve developers do in 2025?
 12. Give the strongest argument for treating catastrophic risk as a priority, and the strongest argument against the way that priority is framed.
 13. In the illustrative release case, why is the decision a matter of judgement rather than a test result?
 14. What evidence would change your view on how much weight long-term scenarios should receive today?
@@ -293,7 +293,7 @@ The most contested question in AI safety is not whether AI can cause harm, but h
 8. It gives organisations a structured, voluntary approach to managing AI risk. Its voluntary status means adoption depends on usefulness and reputation rather than legal compulsion, which is why binding law is a separate question.
 9. Name the hazard; build the tests; run and record; decide against a threshold set in advance; repeat after changes. The decision stage matters most because it determines whether the test results actually change what happens.
 10. Goodhart's law states that when a measure becomes a target, it stops being a good measure. Specification gaming is a concrete case: the system satisfies the measure without achieving the purpose the measure was meant to represent.
-11. The Second Key Update described risk management as improving but insufficient, and reported that pre-deployment testing could not rule out misuse for biological weapons, which led three leading developers to apply enhanced safeguards to new models.
+11. The Second Key Update reported that progress in safeguards and monitoring is real but incomplete, and that twelve companies published or updated frontier safety frameworks in 2025, which differed in the risks they covered.
 12. The strongest argument for priority is that some outcomes may be severe and irreversible, so precaution is warranted even under uncertainty. The strongest objection to the framing is that speculative, distant scenarios can divert attention from measurable harms that already affect people.
 13. The tests show what the model can do, but they cannot show that safeguards will hold under every request, and the acceptable level of residual risk is a value judgement that someone must own.
 14. Evidence that would matter includes reliable forecasts of capability trends, evidence that current safeguards generalise to new systems, and independent assessments of how often severe failures occur. The answer should name specific evidence rather than general confidence.

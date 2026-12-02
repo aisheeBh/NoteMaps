@@ -76,10 +76,10 @@ Red-teaming starts from a list of harms the system must not cause. The list vari
 
 ### Case study (documented): the 2023 generative AI red-team challenge
 
-- **Situation:** at the DEF CON hacking conference in August 2023, the AI Village ran a public challenge in which participants tested text-based generative models from eight developers, including OpenAI, Anthropic, Google and Meta.
+- **Situation:** at the DEF CON hacking conference in August 2023, the AI Village ran a public challenge in which participants tested generative models from several developers, including OpenAI, Anthropic and Google.
 - **Problem:** the developers needed to know how their systems failed under varied, unscripted human attack, and public testers had not been given a structured way to do so.
-- **Actions:** participants worked through a set of challenge types, such as obtaining personal information, producing discriminatory statements, making arithmetic errors and inventing facts. Organisers recorded the interaction and aimed to analyse it systematically afterwards.
-- **Result:** roughly 2,200 to 2,500 participants took part, depending on the report, and the event recorded about 164,000 messages in about 17,500 conversations. The organisers' analysis was published in 2024.
+- **Actions:** participants worked through a set of challenge types, such as obtaining personal information, producing discriminatory statements, making arithmetic errors and inventing facts. Each participant had a limited time, and the challenges were run against the models on a shared network.
+- **Result:** more than 2,000 people took part, and a 2024 transparency report on the event described it as the first public red-teaming event for closed-source API models.
 - **Side effects and caveats:** the challenge sampled a set of attacks rather than covering all of them, and its attendees were not a random sample of attackers. Participation numbers differ between reports.
 - **Lesson:** structured public testing can produce large volumes of varied attacks quickly, and it shows that failures found by casual users are not confined to specialists.
 
@@ -105,7 +105,7 @@ A useful red-team exercise is a cycle, not a single event.
 
 **Figure 2.** The red-teaming cycle, which repeats after each change to the system.
 
-![Figure 1. The red-teaming cycle, which repeats after each change to the system](fig-I8-cycle.svg)
+![Figure 2. The red-teaming cycle, which repeats after each change to the system](fig-I8-cycle.svg)
 
 ### Worked example (illustrative): a customer-support assistant
 
@@ -133,9 +133,9 @@ A retailer deploys an assistant that can read order records and issue refunds be
 | Automated generation | Scales to very many cases and repeats them consistently | Finds the kinds of failure the generator is able to imagine | Regression checks after every change |
 | Optimised adversarial search | Finds weaknesses that humans might miss | Produces strange inputs that may not reflect real use | Measuring robustness to attack |
 
-**Figure 3.** Where the four methods sit on depth of expert judgement and number of attempts.
+**Figure 3.** The four methods of red-teaming, from low to high expert judgement, with the typical number of attempts each one makes (schematic).
 
-![Figure 3. Where the four methods sit on depth of expert judgement and number of attempts](fig-I8-method-map.svg)
+![Figure 3. The four methods of red-teaming, from low to high expert judgement, with the typical number of attempts each one makes](fig-I8-method-map.svg)
 
 ### Where attacks can land
 
@@ -150,7 +150,7 @@ A modern AI system is more than its model. Attacks can target each part of the s
 
 **Figure 4.** The layers of an AI system where attacks can land, from data to actions.
 
-![Figure 2. The layers of an AI system where attacks can land, from data to actions](fig-I8-attack-surface.svg)
+![Figure 4. The layers of an AI system where attacks can land, from data to actions](fig-I8-attack-surface.svg)
 
 ---
 

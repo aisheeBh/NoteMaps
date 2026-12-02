@@ -36,32 +36,7 @@ No single "AI rights law" exists in most countries. Protection comes from severa
 
 **Figure 1.** Layers of protection that apply to a person affected by an AI-assisted decision.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-
-    P["A person affected by an<br/>AI-assisted decision"]
-    L1["Fundamental rights<br/>privacy, equality, fair trial"]
-    L2["Data-protection law<br/>access, correction, objection,<br/>human review"]
-    L3["Equality law<br/>no unjustified discrimination"]
-    L4["Consumer, employment<br/>and sector law"]
-    L5["AI-specific rules<br/>disclosure, explanation,<br/>oversight"]
-
-    P ==> L1
-    P ==> L2
-    P ==> L3
-    P ==> L4
-    P ==> L5
-
-    class P core
-    class L1 key
-    class L2,L3,L4 detail
-    class L5 accent
-```
+![Figure 1. Layers of protection that apply to a person affected by an AI-assisted decision.](fig-G12-layers.svg)
 
 > **Key point:** the most important rights for individuals today usually come from **data-protection law**, because almost every AI system processes personal data.
 
@@ -103,35 +78,7 @@ These rights apply in the European Union, the United Kingdom and in many countri
 
 **Figure 2.** What a person can do after an adverse automated decision.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    D["Adverse decision:<br/>refusal, rejection, reduction"]
-    A["1. Ask: was it automated?<br/>What were the main reasons?"]
-    B["2. Request your data and<br/>the logic involved (access)"]
-    C["3. Correct errors;<br/>ask for human review"]
-    E["4. Complain to the<br/>organisation in writing"]
-    F["5. Escalate to ombudsman<br/>or data-protection authority"]
-    G["6. Legal advice, tribunal<br/>or court if needed"]
-    R["Reconsidered decision,<br/>correction or compensation"]
-
-    D ==> A ==> B ==> C ==> E ==> F ==> G
-    C -.-> R
-    E -.-> R
-    F -.-> R
-    G -.-> R
-
-    class D core
-    class A,B,C key
-    class E,F accent
-    class G key
-    class R good
-```
+![Figure 2. What a person can do after an adverse automated decision.](fig-G12-steps.svg)
 
 ---
 
@@ -168,33 +115,7 @@ flowchart TD
 
 **Figure 3.** Which right helps with which problem.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    P1["I do not know whether<br/>AI was used"]
-    P2["I do not know why<br/>the decision was made"]
-    P3["The data about me<br/>seems wrong"]
-    P4["I think the outcome<br/>is discriminatory"]
-    P5["I want a person<br/>to decide"]
-    R1["Disclosure duties and<br/>the right to be informed"]
-    R2["Access, logic involved,<br/>explanation rights"]
-    R3["Rectification and<br/>restriction"]
-    R4["Equality law and<br/>equality bodies"]
-    R5["Human intervention and<br/>the right to contest"]
-
-    P1 ==> R1
-    P2 ==> R2
-    P3 ==> R3
-    P4 ==> R4
-    P5 ==> R5
-
-    class P1,P2,P3,P4,P5 core
-    class R1,R2,R3,R4,R5 good
-```
+![Figure 3. Which right helps with which problem.](fig-G12-problems.svg)
 
 ---
 
@@ -231,12 +152,11 @@ flowchart TD
 
 - **Situation:** the Netherlands passed a law in 2014 allowing the government to combine data from many public bodies — tax, benefits, employment, housing, education, debts and more — to produce risk reports identifying people considered likely to commit benefit or tax fraud. The system was called SyRI (System Risk Indication).
 - **Deployment:** SyRI was used in projects in several neighbourhoods, mostly with lower-income and immigrant populations.
-- **The challenge:** civil-society organisations, joined by prominent writers, took the state to court, supported by a United Nations special rapporteur on extreme poverty, who warned about a "digital welfare dystopia".
+- **The challenge:** civil-society organisations took the state to court. A United Nations special rapporteur on extreme poverty had earlier warned about a "digital welfare dystopia".
 - **The ruling (The Hague District Court, 5 February 2020):**
   - The law **violated the right to respect for private life** under the European Convention on Human Rights.
-  - The reasons: the measure was **not sufficiently transparent or verifiable** — citizens could not know what data was used or how risk was calculated, and the law did not provide enough safeguards against the risk of discrimination and stigmatisation, particularly because it was deployed in poorer neighbourhoods.
-  - The court did not accept that the secrecy of the model — said to be needed to prevent fraudsters adapting — justified the lack of transparency.
-- **Outcome:** the law was struck down and the Dutch government did not appeal.
+  - The reasons: the measure was **not sufficiently transparent or verifiable** — citizens could not know what data was used or how risk was calculated, and the law did not provide enough safeguards. The court also noted the risk of discrimination when such a system targets poorer neighbourhoods.
+- **Outcome:** the court held that the legislation breached Article 8 ECHR, and the government was ordered to stop using the system.
 - **Lesson:** citizens' rights are not only individual. Organisations can bring **collective challenges** against systems that individuals could not see and that were aimed at particular communities, and courts have shown they will test automated public systems against **transparency, proportionality and non-discrimination**.
 
 ---
@@ -352,7 +272,7 @@ Ananya applies online for travel insurance and is quoted a very high premium. Th
 - Core data rights: **to be informed, access, rectification, erasure, restriction, portability, objection**, and **safeguards in solely automated significant decisions** — human intervention, representation, contest and meaningful information.
 - Rights to know: **disclosure** of AI interaction, labelling of synthetic content, **reasons** for adverse decisions, and **explanations** for certain high-risk systems.
 - Rights against unfairness: **discrimination law**, **consumer protection**, **worker's rights** and **due process** against the state.
-- **SyRI** (2020) shows courts striking down an opaque public risk system on privacy, transparency and non-discrimination grounds.
+- **SyRI** (2020) shows a court finding an opaque public risk system in breach of Article 8 ECHR on transparency and safeguards grounds.
 - Exercise rights by **recording, asking in writing, requesting reasons, data and human review, correcting errors, complaining, escalating and seeking help**.
 - **Collective** action — representative claims, non-profit complaints, unions, coordinated requests — reveals patterns that individuals cannot.
 - Limits: unregulated everyday uses, slow enforcement, information gaps, exemptions and differences between countries.
@@ -385,7 +305,7 @@ Ananya applies online for travel insurance and is quoted a very high premium. Th
 5. People are entitled to an individual, intelligible explanation of the procedure and principles applied and which of their data were used; trade-secret objections are weighed by a regulator or court rather than allowing refusal.
 6. People must be told when interacting with an AI system, unless obvious, and certain synthetic content must be marked or disclosed; these rules apply from 2026.
 7. Equality law applies to outcomes, so algorithmic direct or indirect discrimination in jobs, credit, housing, education or services is unlawful unless justified; the user remains responsible.
-8. It struck down the SyRI law for violating the right to private life: the system lacked transparency and safeguards against discrimination and stigmatisation, and secrecy about the model was not justified.
+8. It held that the SyRI legislation breached the right to private life under Article 8 ECHR, because it lacked sufficient transparency and safeguards.
 9. State the decision, date and reference; ask whether it was solely automated; request the data used, the main reasons and logic; request human review and a response within the statutory period.
 10. Ombudsmen, data-protection authorities, equality bodies, consumer agencies, unions, advice charities, courts and tribunals.
 11. Many people's requests and data together show patterns, such as group differences or shared inputs, that no individual can see; organisations and regulators take pooled evidence more seriously.

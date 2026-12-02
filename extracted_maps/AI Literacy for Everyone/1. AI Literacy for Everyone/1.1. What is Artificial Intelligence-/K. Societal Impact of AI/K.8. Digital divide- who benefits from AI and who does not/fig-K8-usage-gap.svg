@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Internet use by income group, 2025</title>
+  <desc>Two bars compare the share of people using the internet in high-income countries (94 per cent) with low-income countries (23 per cent), from ITU Facts and Figures 2025.</desc>
+  <text x="480" y="45" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Share of people using the internet, 2025</text>
+  <text x="480" y="72" text-anchor="middle" font-size="16" fill="#111111">By national income group</text>
+  <!-- baseline -->
+  <line x1="200" y1="440" x2="760" y2="440" stroke="#333333" stroke-width="1.5"/>
+  <!-- scale: 100% = 300px; top of 100% at y=140 -->
+  <line x1="190" y1="140" x2="200" y2="140" stroke="#333333" stroke-width="1.5"/>
+  <text x="182" y="146" text-anchor="end" font-size="14" fill="#111111">100%</text>
+  <line x1="190" y1="290" x2="200" y2="290" stroke="#333333" stroke-width="1.5"/>
+  <text x="182" y="296" text-anchor="end" font-size="14" fill="#111111">50%</text>
+  <line x1="190" y1="440" x2="200" y2="440" stroke="#333333" stroke-width="1.5"/>
+  <text x="182" y="446" text-anchor="end" font-size="14" fill="#111111">0%</text>
+  <!-- High-income: 94% => height 282 -->
+  <rect x="290" y="158" width="180" height="282" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="380" y="144" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">94%</text>
+  <text x="380" y="470" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">High-income</text>
+  <text x="380" y="490" text-anchor="middle" font-size="14" fill="#111111">countries</text>
+  <!-- Low-income: 23% => height 69 -->
+  <rect x="530" y="371" width="180" height="69" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="620" y="357" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">23%</text>
+  <text x="620" y="470" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Low-income</text>
+  <text x="620" y="490" text-anchor="middle" font-size="14" fill="#111111">countries</text>
+  <text x="480" y="520" text-anchor="middle" font-size="14" fill="#111111">Source: ITU Facts and Figures 2025.</text>
+</svg>

@@ -64,34 +64,7 @@ Bias is not a single defect located in one place. It can enter at any step from 
 
 **Figure 1.** Seven sources of bias from the world to the decision.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    W["The world<br/>as it is and was"]
-    subgraph DATA["Creating the data"]
-        B1["Historical bias<br/>past injustice recorded"]
-        B2["Representation bias<br/>some groups too few"]
-        B3["Measurement bias<br/>poor proxies and labels"]
-    end
-    subgraph BUILD["Building the model"]
-        B4["Aggregation bias<br/>one model for different groups"]
-        B5["Learning bias<br/>objective favours the majority"]
-        B6["Evaluation bias<br/>unrepresentative tests"]
-    end
-    subgraph USE["Using the model"]
-        B7["Deployment bias<br/>used in the wrong context"]
-    end
-    D["Decision affecting<br/>a person"]
-
-    W ==> B1 ==> B2 ==> B3 ==> B4 ==> B5 ==> B6 ==> B7 ==> D
-
-    class W,D core
-    class B1,B2,B3,B4,B5,B6,B7 caution
-```
+![Figure 1. Seven sources of bias from the world to the decision.](fig-G2-sources.svg)
 
 ### Historical bias
 
@@ -131,12 +104,11 @@ Some people are too few in the data for the model to learn about them.
 
 **Study card — DeVries and colleagues (Facebook AI Research, 2019), "Does Object Recognition Work for Everyone?"**
 
-- **Design:** tested several commercial object-recognition services on photographs of everyday household items — soap, toothbrushes, cooking stoves — taken in homes across many countries and income levels, from a collection known as Dollar Street.
+- **Design:** tested object-recognition systems on photographs of everyday household items, such as dish soap and toothbrushes, drawn from the Dollar Street collection of homes across many countries and income levels.
 - **Results:**
   - Accuracy was noticeably **lower for photographs from lower-income households**.
-  - Accuracy was also lower for many countries in Africa and Asia than for the United States and Europe.
-  - *e.g.* soap in a low-income home might be a bar on a basin edge; the systems often failed to recognise it.
-- **Conclusion:** training images over-represented wealthier Western homes, so "everyday objects" meant *their* everyday objects.
+  - The authors attribute much of the gap to differences in appearance within a class (such as kinds of dish soap) and to context (toothbrushes photographed outside bathrooms).
+- **Conclusion:** accuracy followed household income, so "everyday objects" largely meant the objects of wealthier homes.
 
 > **Definition — Representation bias:** bias that arises when the data used to build a system under-samples part of the population the system will be used on.
 
@@ -217,37 +189,7 @@ The most common first instinct — "just delete race, sex and age from the data"
 
 **Figure 2.** How a model can discriminate without ever seeing a protected characteristic.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    P["Protected characteristic<br/>removed from inputs"]
-    F1["Postcode"]
-    F2["First name"]
-    F3["Career gaps"]
-    F4["Clubs and societies"]
-    M["Model"]
-    O["Outcome still differs<br/>by group"]
-
-    P -. "correlated with" .-> F1
-    P -. "correlated with" .-> F2
-    P -. "correlated with" .-> F3
-    P -. "correlated with" .-> F4
-    F1 ==> M
-    F2 ==> M
-    F3 ==> M
-    F4 ==> M
-    M ==> O
-
-    class P muted
-    class F1,F2,F3,F4 key
-    class M core
-    class O caution
-```
+![Figure 2. How a model can discriminate without ever seeing a protected characteristic.](fig-G2-proxy.svg)
 
 > **Watch out:** removing protected data can make bias **harder to detect**. Without recording the characteristic somewhere — under strict controls — an organisation cannot measure whether its outcomes differ by group.
 
@@ -291,9 +233,9 @@ flowchart TD
 - **Situation:** the United Kingdom's online passport application service introduced an automated check of uploaded photographs in 2016, rejecting images judged to be poor quality — eyes closed, mouth open, face unclear.
 - **First reports (2019):**
   - A Black applicant was told his mouth looked open when it was closed; others reported similar errors.
-  - Documents later released under freedom-of-information rules showed that the government's own user research had found the checker struggled with very light and very dark skin, and that the service had been launched because its **overall** performance was judged sufficient.
-- **Systematic test (2020):** the BBC submitted more than a thousand photographs of politicians from around the world.
-  - Photos of **darker-skinned women** were judged poor quality markedly more often than those of lighter-skinned women — roughly **one in five** compared with **one in seven**.
+  - Documents released under freedom-of-information rules, as reported in the press, showed that user research had found people with very light or very dark skin struggled to provide an acceptable photo, and that the service was launched because its **overall** performance was judged sufficient.
+- **Systematic test (2020):** the BBC built a database of 1,130 passport-style photographs of politicians from parliaments around the world; no applications were submitted.
+  - Photos of **darker-skinned women** were graded poor quality **22 per cent** of the time, against **14 per cent** for lighter-skinned women and **9 per cent** for lighter-skinned men.
   - Darker-skinned men also fared worse than lighter-skinned men.
 - **Diagnosis:**
   - **Representation and evaluation bias** — the underlying face-detection technology performed worse on darker skin.
@@ -398,32 +340,7 @@ Bias can be reduced at each stage, but no technique is a cure on its own.
 
 **Figure 5.** Points at which bias can be reduced.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    Q["Is automation appropriate?<br/>Is the goal right?"]
-    D["Data stage<br/>representative samples,<br/>better labels, reweighting"]
-    T["Training stage<br/>fairness constraints<br/>in the objective"]
-    P["Decision stage<br/>threshold review,<br/>human oversight"]
-    M["Monitoring stage<br/>disaggregated metrics,<br/>complaints, audits"]
-    G["Organisation<br/>diverse teams, consultation,<br/>named owner"]
-    R["Reduced, measured<br/>and documented bias"]
-
-    Q ==> D ==> T ==> P ==> M ==> R
-    G -.-> Q
-    G -.-> M
-    M -. "retrain or redesign" .-> D
-
-    class Q core
-    class D,T,P,M key
-    class G accent
-    class R good
-```
+![Figure 5. Points at which bias can be reduced.](fig-G2-reduction.svg)
 
 | | Pre-processing | In-processing | Post-processing | Organisational |
 |---|---|---|---|---|
@@ -464,7 +381,7 @@ flowchart TD
 - **Algorithmic bias** = systematic, repeatable differences in outputs or errors that unfairly advantage or disadvantage people by group or by irrelevant characteristics.
 - "Bias" has **statistical, cognitive and societal** senses; algorithmic bias is where they meet. Bias concerns the **distribution** of errors; unfairness requires a judgement about justification.
 - Seven sources (Suresh and Guttag): **historical, representation, measurement, aggregation, learning, evaluation, deployment** — "Hungry Rabbits Munch Apples, Leaving Every Daisy". Each needs its own remedy.
-- Word-embedding studies (2016, 2017) showed that ordinary text carries **historical stereotypes**; household-object studies (2019) showed **representation bias** by income and region.
+- Word-embedding studies (2016, 2017) showed that ordinary text carries **historical stereotypes**; household-object studies (2019) showed **representation bias** by household income.
 - **Removing protected attributes** rarely works because of **redundant encoding**, and makes bias harder to detect.
 - **Feedback loops** let a model generate the data that appears to confirm its bias; human–machine interaction can add further bias.
 - Real cases — the passport photo checker, image labelling, advertising, clinical scores — share good averages, no intent and discovery by outsiders.

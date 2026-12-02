@@ -1,59 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="100%" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
   <rect width="100%" height="100%" fill="#FFFFFF"/>
-  <title>The confusion matrix and derived rates</title>
-  <desc>A two-by-two grid. Columns are the actual outcome, yes or no; rows are the prediction, yes or no. The cells are true positive, false positive, false negative and true negative. To the right, formulas show true positive rate as true positives over all actual yes, false positive rate as false positives over all actual no, and positive predictive value as true positives over all predicted yes.</desc>
+  <title>The confusion matrix and the rates derived from it</title>
+  <desc>A two-by-two grid. Columns are the actual outcome, yes or no; rows are the prediction, yes or no. Cells: true positive, false positive (predicted yes, actually no), false negative and true negative. Formulas on the right give the true positive rate, false positive rate and positive predictive value.</desc>
   <defs>
-    <pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse">
-      <rect width="10" height="10" fill="#F6CACA"/><path d="M0 5H10" stroke="#8B0000" stroke-width="1"/>
-    </pattern>
-    <pattern id="cross" width="10" height="10" patternUnits="userSpaceOnUse">
-      <rect width="10" height="10" fill="#D3ECD3"/><path d="M0 5H10M5 0V10" stroke="#1E5E24" stroke-width="1"/>
-    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
   </defs>
-  <text x="480" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Comparing predictions with what actually happened</text>
-
-  <text x="345" y="80" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Actual outcome</text>
-  <text x="245" y="108" text-anchor="middle" font-size="16" fill="#111111">Yes</text>
-  <text x="445" y="108" text-anchor="middle" font-size="16" fill="#111111">No</text>
-  <text x="40" y="300" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111" transform="rotate(-90 40 300)">Prediction</text>
-  <text x="105" y="210" text-anchor="middle" font-size="16" fill="#111111">Yes</text>
-  <text x="105" y="400" text-anchor="middle" font-size="16" fill="#111111">No</text>
-
-  <rect x="145" y="120" width="200" height="180" fill="url(#cross)" stroke="#1E5E24" stroke-width="3"/>
-  <rect x="345" y="120" width="200" height="180" fill="url(#lines)" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
-  <rect x="145" y="300" width="200" height="180" fill="url(#lines)" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
-  <rect x="345" y="300" width="200" height="180" fill="url(#cross)" stroke="#1E5E24" stroke-width="3"/>
-
-  <g text-anchor="middle" fill="#111111">
-    <rect x="165" y="172" width="160" height="76" fill="#FFFFFF" stroke="#1E5E24" stroke-width="1"/>
-    <text x="245" y="200" font-size="17" font-weight="bold">True positive</text>
-    <text x="245" y="224" font-size="14">correct yes</text>
-    <rect x="365" y="172" width="160" height="76" fill="#FFFFFF" stroke="#8B0000" stroke-width="1"/>
-    <text x="445" y="200" font-size="17" font-weight="bold">False positive</text>
-    <text x="445" y="224" font-size="14">wrongly flagged</text>
-    <rect x="165" y="352" width="160" height="76" fill="#FFFFFF" stroke="#8B0000" stroke-width="1"/>
-    <text x="245" y="380" font-size="17" font-weight="bold">False negative</text>
-    <text x="245" y="404" font-size="14">wrongly missed</text>
-    <rect x="365" y="352" width="160" height="76" fill="#FFFFFF" stroke="#1E5E24" stroke-width="1"/>
-    <text x="445" y="380" font-size="17" font-weight="bold">True negative</text>
-    <text x="445" y="404" font-size="14">correct no</text>
-  </g>
-
-  <rect x="590" y="120" width="340" height="360" fill="#FFFFFF" stroke="#222222" stroke-width="2"/>
-  <text x="760" y="152" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Rates used in fairness tests</text>
-  <g font-size="15" fill="#111111">
-    <text x="610" y="194" font-weight="bold">True positive rate</text>
-    <text x="610" y="216">TP ÷ all actual yes (column 1)</text>
-    <text x="610" y="258" font-weight="bold">False positive rate</text>
-    <text x="610" y="280">FP ÷ all actual no (column 2)</text>
-    <text x="610" y="322" font-weight="bold">Positive predictive value</text>
-    <text x="610" y="344">TP ÷ all predicted yes (row 1)</text>
-    <text x="610" y="386" font-weight="bold">Selection rate</text>
-    <text x="610" y="408">all predicted yes ÷ everyone</text>
-    <text x="610" y="450" font-weight="bold">Base rate</text>
-    <text x="610" y="472">all actual yes ÷ everyone</text>
-  </g>
-
-  <text x="480" y="530" text-anchor="middle" font-size="15" fill="#111111">Group fairness tests compute these rates separately for each group and compare them.</text>
-  <text x="480" y="560" text-anchor="middle" font-size="14" fill="#111111">Error rates read down the columns; predictive value reads along the top row.</text>
+  <text x="480" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">The confusion matrix and the rates derived from it</text>
+  <text x="230" y="124" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Actually yes</text>
+  <text x="430" y="124" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Actually no</text>
+  <text x="120" y="225" text-anchor="end" font-size="14" font-weight="bold" fill="#111111">Predicted</text>
+  <text x="120" y="245" text-anchor="end" font-size="14" font-weight="bold" fill="#111111">yes</text>
+  <text x="120" y="355" text-anchor="end" font-size="14" font-weight="bold" fill="#111111">Predicted</text>
+  <text x="120" y="375" text-anchor="end" font-size="14" font-weight="bold" fill="#111111">no</text>
+  <rect x="130" y="140" width="200" height="130" rx="10" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="230.0" y="189.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">True positive (TP)</text>
+  <text x="230.0" y="210.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">predicted yes,</text>
+  <text x="230.0" y="229.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">actually yes</text>
+  <rect x="335" y="140" width="200" height="130" rx="10" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="435.0" y="189.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">False positive (FP)</text>
+  <text x="435.0" y="210.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">predicted yes,</text>
+  <text x="435.0" y="229.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">actually no</text>
+  <rect x="130" y="275" width="200" height="130" rx="10" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="230.0" y="324.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">False negative (FN)</text>
+  <text x="230.0" y="345.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">predicted no,</text>
+  <text x="230.0" y="364.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">actually yes</text>
+  <rect x="335" y="275" width="200" height="130" rx="10" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="435.0" y="324.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">True negative (TN)</text>
+  <text x="435.0" y="345.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">predicted no,</text>
+  <text x="435.0" y="364.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">actually no</text>
+  <rect x="600" y="140" width="330" height="265" rx="10" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="765.0" y="190.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#222222">Rates from the matrix</text>
+  <text x="765.0" y="211.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">True positive rate</text>
+  <text x="765.0" y="230.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">TPR = TP ÷ (TP + FN)</text>
+  <text x="765.0" y="249.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">share of actual yes found</text>
+  <text x="765.0" y="268.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">False positive rate</text>
+  <text x="765.0" y="287.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">FPR = FP ÷ (FP + TN)</text>
+  <text x="765.0" y="306.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">share of actual no wrongly flagged</text>
+  <text x="765.0" y="325.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">Positive predictive value</text>
+  <text x="765.0" y="344.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">PPV = TP ÷ (TP + FP)</text>
+  <text x="765.0" y="363.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">share of predicted yes truly yes</text>
 </svg>

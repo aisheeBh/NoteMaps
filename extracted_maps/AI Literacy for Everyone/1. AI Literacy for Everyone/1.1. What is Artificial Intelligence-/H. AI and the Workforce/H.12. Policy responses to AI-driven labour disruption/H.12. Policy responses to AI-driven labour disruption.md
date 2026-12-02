@@ -45,45 +45,7 @@ Generative AI raises the question of whether those institutions are ready for a 
 
 **Figure 1.** Policy tools arranged by when they act in the course of disruption.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    subgraph PRE["Before disruption: prepare"]
-        A1["Education and skills systems"]
-        A2["Labour market information<br/>and early warning"]
-        A3["Rules on notice,<br/>consultation and transparency"]
-    end
-    subgraph DUR["During disruption: cushion"]
-        B1["Unemployment insurance"]
-        B2["Short-time work<br/>and wage subsidies"]
-        B3["Income support<br/>and social protection"]
-    end
-    subgraph AFT["After disruption: transition"]
-        C1["Job-search and placement support"]
-        C2["Retraining and wage insurance"]
-        C3["Regional and sectoral development"]
-    end
-    subgraph STR["Structural: shape the direction"]
-        D1["Tax treatment of labour and capital"]
-        D2["Rules on AI in employment"]
-        D3["Worker voice and bargaining"]
-    end
-
-    PRE ==> DUR ==> AFT
-    STR -.-> PRE
-    STR -.-> DUR
-    STR -.-> AFT
-
-    class A1,A2,A3 key
-    class B1,B2,B3 accent
-    class C1,C2,C3 good
-    class D1,D2,D3 core
-```
+![Figure 1. Policy tools arranged by when they act in the course of disruption](fig-H12-stages.svg)
 
 ---
 
@@ -101,7 +63,7 @@ flowchart TD
 ### Information and early warning
 
 - **Labour market data** — vacancies, hiring of junior staff and occupational wage changes can indicate disruption early.
-- **Employer disclosure** — the US state of New York added a question to its mass-layoff notice in 2025 asking employers whether **technological innovation or automation** contributed; in its first year, reports noted that employers had not attributed layoffs to AI, which shows both the interest in data and the difficulty of attributing cause.
+- **Employer disclosure** — the US state of New York added a question on automation to its mass-layoff notice in 2025. The aim is to make the role of technology visible, though attributing a layoff to one cause is difficult.
 - **Notice and consultation** — many countries require employers to notify authorities and consult workers' representatives before large redundancies or major technological change.
 
 ### Rules on AI in employment
@@ -145,7 +107,7 @@ flowchart TD
 
 **Study card — David Card, Jochen Kluve and Andrea Weber, meta-analysis of active labour market programmes (*Journal of the European Economic Association*, 2018)**
 
-- **Evidence base:** more than **200 studies** of programmes in many countries, covering about 850 estimates.
+- **Evidence base:** more than **200 studies** of programmes in many countries, covering a large number of estimates.
 - **Results:**
   - **job-search assistance** programmes tend to have the largest effects **in the short run**;
   - **training** programmes have small or even negative effects in the first year (workers are in classes rather than searching) but **larger effects after two to three years**;
@@ -291,37 +253,7 @@ A country expects **40,000** workers to be displaced from back-office jobs over 
 
 **Figure 5.** Decision path for choosing between short-term cushioning and longer-term transition support.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    D["Job losses in a<br/>group of workers"]
-    Q1{"Is the fall in demand<br/>temporary?"}
-    Q2{"Are the old skills<br/>still valued elsewhere?"}
-    Q3{"Is the loss concentrated<br/>in one place?"}
-    T["Short-time work and<br/>temporary support"]
-    M["Job-search help,<br/>matching and wage insurance"]
-    R["Retraining with employer links<br/>and income support"]
-    P["Add place-based<br/>development support"]
-
-    D ==> Q1
-    Q1 -- "yes" --> T
-    Q1 -- "no" --> Q2
-    Q2 -- "yes" --> M
-    Q2 -- "no" --> R
-    M --> Q3
-    R --> Q3
-    Q3 -- "yes" --> P
-
-    class D core
-    class Q1,Q2,Q3 key
-    class T,M,R good
-    class P accent
-```
+![Figure 5. Decision path for choosing between short-term cushioning and longer-term transition support](fig-H12-decision.svg)
 
 ---
 
@@ -356,30 +288,7 @@ flowchart TD
 
 **Figure 6.** The three corners of flexicurity and what each provides.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    F["Flexicurity"]
-    A["Flexibility:<br/>easier hiring and dismissal,<br/>so firms can adapt"]
-    B["Security:<br/>generous income support<br/>during job search"]
-    C["Active policy:<br/>job-search help,<br/>training, placement"]
-    R["Outcome: workers protected<br/>through transitions;<br/>firms able to change"]
-
-    F ==> A
-    F ==> B
-    F ==> C
-    A --> R
-    B --> R
-    C --> R
-
-    class F core
-    class A,B,C key
-    class R good
-```
+![Figure 6. The three corners of flexicurity and what each provides](fig-H12-flexicurity.svg)
 
 > **Key point:** flexicurity shifts protection from **jobs** to **people**. It does not guarantee success where trust is low, funding is limited or the pace of change is much faster than design assumed.
 
@@ -490,7 +399,7 @@ A retraining voucher programme costs £5,000 per participant and raises later ea
 7. Labour is taxed more heavily than equipment and software, so firms may substitute machines for workers beyond what is efficient.
 8. EU AI Act: high-risk classification for AI in recruitment, promotion, termination, task allocation and monitoring, with oversight, documentation and transparency duties. NYC LL144: annual bias audits and notices for automated employment decision tools.
 9. About 40% of jobs worldwide exposed; about 60% in advanced economies; about 26% in low-income countries; advanced economies face more exposure and opportunity.
-10. Authorities want data on automation-related layoffs, but employers did not attribute layoffs to AI in the first year — attribution is difficult and voluntary disclosure is weak.
+10. Authorities want data on automation-related layoffs, but attributing a layoff to AI is difficult, so such data are unlikely to be complete or straightforward to interpret.
 11. £252m ÷ 40,000 = £6,300 per worker. With 20,000 displaced: costs scale to £126 million (if proportional), still £6,300 per worker.
 12. Any four of: evidence-led; target the affected; combine tools; protect people, not jobs; preserve work incentives; include all workers; plan for speed; maintain trust.
 13. Immediate: notice and consultation, unemployment insurance, rapid-response advice; short term: job-search help and matching, income support during training; medium term: employer-linked retraining, wage insurance; place-based: regional development and attracting employers; evaluation throughout.

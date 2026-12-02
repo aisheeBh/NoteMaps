@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Decision path for choosing between short-term cushioning and longer-term transition support</title>
+  <desc>Start with job losses in a group of workers. Question 1: is the fall in demand temporary? Yes leads to short-time work and temporary support. No leads to question 2: are the old skills still valued elsewhere? Yes leads to job-search help, matching and wage insurance. No leads to retraining with employer links and income support. Both routes lead to question 3: is the loss concentrated in one place? Yes leads to adding place-based development support. Schematic decision path.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="20" y="90" width="180" height="70" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="110" y="120" text-anchor="middle" font-size="14" fill="#FFFFFF">Job losses in a</text>
+  <text x="110" y="142" text-anchor="middle" font-size="14" fill="#FFFFFF">group of workers</text>
+  <rect x="240" y="90" width="180" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="330" y="120" text-anchor="middle" font-size="14" fill="#111111">Is the fall in demand</text>
+  <text x="330" y="142" text-anchor="middle" font-size="14" fill="#111111">temporary?</text>
+  <rect x="460" y="90" width="240" height="70" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="580" y="120" text-anchor="middle" font-size="14" fill="#111111">Short-time work and</text>
+  <text x="580" y="142" text-anchor="middle" font-size="14" fill="#111111">temporary support</text>
+  <rect x="240" y="200" width="180" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="330" y="230" text-anchor="middle" font-size="14" fill="#111111">Are the old skills still</text>
+  <text x="330" y="252" text-anchor="middle" font-size="14" fill="#111111">valued elsewhere?</text>
+  <rect x="460" y="200" width="240" height="70" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="580" y="230" text-anchor="middle" font-size="14" fill="#111111">Job-search help, matching</text>
+  <text x="580" y="252" text-anchor="middle" font-size="14" fill="#111111">and wage insurance</text>
+  <rect x="240" y="310" width="180" height="70" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="330" y="338" text-anchor="middle" font-size="14" fill="#111111">Retraining with employer</text>
+  <text x="330" y="360" text-anchor="middle" font-size="14" fill="#111111">links and income support</text>
+  <rect x="460" y="420" width="240" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="580" y="446" text-anchor="middle" font-size="14" fill="#111111">Is the loss concentrated</text>
+  <text x="580" y="468" text-anchor="middle" font-size="14" fill="#111111">in one place?</text>
+  <rect x="20" y="420" width="240" height="60" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="140" y="446" text-anchor="middle" font-size="14" fill="#111111">Add place-based</text>
+  <text x="140" y="468" text-anchor="middle" font-size="14" fill="#111111">development support</text>
+  <path d="M200 125 H240" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M420 125 H460" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="440" y="116" text-anchor="middle" font-size="14" fill="#111111">yes</text>
+  <path d="M330 160 V200" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="342" y="184" font-size="14" fill="#111111">no</text>
+  <path d="M420 235 H460" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="440" y="228" text-anchor="middle" font-size="14" fill="#111111">yes</text>
+  <path d="M330 270 V310" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="342" y="294" font-size="14" fill="#111111">no</text>
+  <path d="M580 270 V420" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M420 345 H580 V420" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M460 450 H262" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="330" y="442" text-anchor="middle" font-size="14" fill="#111111">yes</text>
+  <text x="480" y="512" text-anchor="middle" font-size="14" fill="#333333">Schematic decision path. Answers are judgements about the situation, not measurements.</text>
+</svg>

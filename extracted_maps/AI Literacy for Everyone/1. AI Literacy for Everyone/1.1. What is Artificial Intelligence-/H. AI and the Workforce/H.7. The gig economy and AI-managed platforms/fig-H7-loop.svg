@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The continuous loop through which a platform manages work</title>
+  <desc>Customer demand and the supply of workers feed matching and task assignment, then dynamic pricing and pay setting, then direction through routes, targets and nudges, then monitoring of location, speed and ratings, then scoring and ranking of each worker, then rewards or sanctions. Sanctions and rewards feed future offers of work and the appeal to a human, which is the final step. Monitoring data train the models that set demand and supply. Schematic conceptual loop.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="20" y="100" width="180" height="70" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="110" y="126" text-anchor="middle" font-size="14" fill="#FFFFFF">Customer demand</text>
+  <text x="110" y="148" text-anchor="middle" font-size="14" fill="#FFFFFF">and supply of workers</text>
+  <rect x="240" y="100" width="180" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="330" y="130" text-anchor="middle" font-size="14" fill="#111111">Matching and</text>
+  <text x="330" y="152" text-anchor="middle" font-size="14" fill="#111111">task assignment</text>
+  <rect x="460" y="100" width="180" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="550" y="130" text-anchor="middle" font-size="14" fill="#111111">Dynamic pricing</text>
+  <text x="550" y="152" text-anchor="middle" font-size="14" fill="#111111">and pay setting</text>
+  <rect x="680" y="100" width="180" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="770" y="130" text-anchor="middle" font-size="14" fill="#111111">Direction: routes,</text>
+  <text x="770" y="152" text-anchor="middle" font-size="14" fill="#111111">targets, nudges</text>
+  <rect x="680" y="250" width="180" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="770" y="280" text-anchor="middle" font-size="14" fill="#111111">Monitoring: location,</text>
+  <text x="770" y="302" text-anchor="middle" font-size="14" fill="#111111">speed, ratings</text>
+  <rect x="460" y="250" width="180" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="550" y="280" text-anchor="middle" font-size="14" fill="#111111">Scoring and ranking</text>
+  <text x="550" y="302" text-anchor="middle" font-size="14" fill="#111111">of each worker</text>
+  <rect x="240" y="250" width="180" height="70" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="330" y="280" text-anchor="middle" font-size="14" fill="#111111">Rewards or sanctions:</text>
+  <text x="330" y="302" text-anchor="middle" font-size="14" fill="#111111">access or deactivation</text>
+  <rect x="240" y="400" width="180" height="70" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="330" y="430" text-anchor="middle" font-size="14" fill="#111111">Appeal to a human?</text>
+  <path d="M200 135 H240" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M420 135 H460" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M640 135 H680" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M770 170 V250" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M680 285 H640" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M460 285 H420" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M330 320 V400" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M330 250 V170" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="342" y="214" font-size="14" fill="#111111">future offers of work</text>
+  <path d="M770 320 V370 H110 V170" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="440" y="362" text-anchor="middle" font-size="14" fill="#111111">monitoring data train the models</text>
+  <text x="480" y="520" text-anchor="middle" font-size="14" fill="#333333">Schematic loop. Solid arrows: sequence. Dashed arrows: feedback.</text>
+</svg>

@@ -164,7 +164,7 @@ The law of armed conflict, also called international humanitarian law (IHL), gov
 ### The UN General Assembly votes
 
 - **December 2023** — a resolution on lethal autonomous weapons systems passed with 152 votes in favour, 4 against and 11 abstentions.
-- **December 2024** — resolution 79/62, sponsored by Austria, passed with 166 votes in favour, 3 against and 15 abstentions. The three against were Belarus, the Democratic People's Republic of Korea and the Russian Federation.
+- **December 2024** — resolution 79/62 passed with 166 votes in favour, 3 against and 15 abstentions.
 - **Content** — the resolution expressed concern about the negative consequences of these systems for security and stability. It did not mandate treaty negotiations, but it called for new international consultations.
 - **Advocacy response** — Human Rights Watch argued that the vote should spur treaty negotiations on a ban.
 

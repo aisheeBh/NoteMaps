@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
   <rect width="100%" height="100%" fill="#FFFFFF"/>
   <title>How AI lowers the cost of tailored deception</title>
-  <desc>A chain of five steps: an attacker picks a target, public details are gathered, a model writes a tailored message, the message is sent to many people, and some recipients are deceived. The third step, where generation happens, is drawn with an accent dashed border and labelled as the AI step. Below, a comparison contrasts skilled effort for each message before generation with a fraction of a cent per message with generation. Schematic.</desc>
+  <desc>A chain of five steps: an attacker picks a target, public details are gathered, a model writes a tailored message, the message is sent to many people, and some recipients are deceived. The third step, where generation happens, is drawn with an accent dashed border and labelled as the AI step. Below, a comparison contrasts skilled effort for each message before generation with cheap, quick generated messages. Schematic.</desc>
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
       <path d="M0 0L10 5L0 10z" fill="#222222"/>
@@ -42,9 +42,9 @@
 
   <rect x="500" y="320" width="430" height="80" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
   <text x="715" y="352" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">With generation</text>
-  <text x="715" y="378" text-anchor="middle" font-size="14" fill="#111111">a fraction of a cent per message</text>
+  <text x="715" y="378" text-anchor="middle" font-size="14" fill="#111111">cheap and quick for each message</text>
 
   <text x="480" y="442" text-anchor="middle" font-size="15" fill="#111111">Defences that rely on tailored deception being rare weaken as generation becomes cheap.</text>
 
-  <text x="480" y="500" text-anchor="middle" font-size="13" fill="#333333">Schematic: the steps are simplified, and the cost comparison reflects the reported figures for one study.</text>
+  <text x="480" y="500" text-anchor="middle" font-size="13" fill="#333333">Schematic: the steps are simplified, and the cost comparison is qualitative.</text>
 </svg>

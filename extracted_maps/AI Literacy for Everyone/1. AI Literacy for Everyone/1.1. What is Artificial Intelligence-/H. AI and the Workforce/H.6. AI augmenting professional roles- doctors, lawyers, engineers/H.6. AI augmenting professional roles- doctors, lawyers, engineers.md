@@ -65,46 +65,20 @@ A structural engineer asks a design tool for forty variants of a bracket and the
 - **Breaking bad news**, obtaining informed consent and sharing decisions.
 - **Accepting responsibility** for diagnosis and treatment.
 
-**Study card — MASAI trial of AI-supported breast screening (Sweden, led from Lund University; results published in *The Lancet Oncology* 2023, *The Lancet Digital Health* 2025 and *The Lancet* 2026)**
+**Study card — MASAI trial of AI-supported breast screening (Sweden, led from Lund University; first results published in *The Lancet Oncology* in 2023, with later reports in 2025 and 2026)**
 
-- **Design:** a randomised trial in the national screening programme, with more than **80,000** women allocated either to **AI-supported** screening or to standard double reading by two radiologists.
+- **Design:** a randomised trial in the national screening programme, with more than **80,000** women in the first analysis, allocated either to **AI-supported** screening or to standard double reading by two radiologists.
 - **How AI was used:** software scored each examination for risk; low-risk examinations were read by **one** radiologist, high-risk ones by **two**, with the AI marking suspicious regions.
 - **Results:**
-  - screen-reading workload fell by **44%**;
-  - cancer detection rose by about **29%** with **no rise in false positives**, including more small invasive cancers;
-  - in the follow-up analysis, women in the AI group were less likely to be diagnosed with aggressive or advanced cancers in the following two years (reported 2026).
+  - screen-reading workload fell by about **44%**;
+  - cancer detection rose by about **29%** with **no rise in false positives**;
+  - in the final interval-cancer analysis (*The Lancet*, 2026), the AI group had about **12% fewer interval cancers** (82 against 93 interval cancers, or 1.55 against 1.76 per 1,000 women over two years), with fewer invasive, large and aggressive interval cancers; the subtype comparisons were reported descriptively rather than as primary outcomes.
 - **Interpretation:** the AI did not replace radiologists; it **redistributed** their effort towards the examinations that most needed it.
 - **Caveats:** one country, one screening programme and one software system; the results apply to **screening** with trained readers and may not transfer to other settings.
 
 **Figure 2.** The AI-supported screening workflow tested in the trial.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    X["Mammogram taken"]
-    AI["AI scores risk<br/>and marks regions"]
-    Q{"Risk score<br/>high or low?"}
-    R1["One radiologist reads<br/>with AI marks"]
-    R2["Two radiologists read<br/>with AI marks"]
-    D["Decision to recall<br/>for assessment"]
-    A["Assessment and<br/>diagnosis by clinicians"]
-
-    X ==> AI ==> Q
-    Q -- "low" --> R1 --> D
-    Q -- "high" --> R2 --> D
-    D ==> A
-
-    class X core
-    class AI accent
-    class Q key
-    class R1,R2 key
-    class D,A good
-```
+![Figure 2. The AI-supported screening workflow tested in the trial](fig-H6-workflow.svg)
 
 **Figure 3.** Reported effects of AI-supported screening in the trial.
 
@@ -146,7 +120,7 @@ flowchart TD
 
 **Study card — randomised trials with law students (University of Minnesota and collaborators, 2023–2025)**
 
-- **Design:** law students completed realistic legal tasks (memoranda, contract and complaint drafting) with or without access to a large language model; later versions tested newer "reasoning" models and a legal-research tool.
+- **Design:** law students completed realistic legal tasks (memoranda, contract and complaint drafting) with or without access to a large language model; later studies tested newer systems and a legal-research tool.
 - **Results (in outline):**
   - assistance improved the **speed** of work substantially;
   - assistance improved the **quality** of some tasks, more clearly with the newer systems;
@@ -174,7 +148,7 @@ flowchart TD
 ### Where AI assists
 
 - **Generative design** — software explores thousands of shapes that satisfy loads, materials and manufacturing constraints.
-  - *e.g.* an aircraft cabin partition redesigned with a bionic lattice by Airbus and Autodesk was reported to be roughly **45% lighter** than the conventional design.
+  - *e.g.* an aircraft cabin partition redesigned with a bionic lattice by Airbus and Autodesk was reported by the companies to be about **45% lighter** (around 30 kg) than the conventional design; the figure is company-reported and has not been independently verified.
 - **Simulation surrogates** — trained models approximate expensive physics calculations in seconds.
 - **Predictive maintenance** — sensors and models forecast when a pump, turbine or bearing will fail.
 - **Code and scripting** — assistants write the software that controls systems and analyses data.
@@ -222,34 +196,7 @@ flowchart TD
 
 **Figure 4.** The professional supervision loop that applies in all three professions.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    P["Professional frames<br/>the task and constraints"]
-    T["AI tool proposes:<br/>reading, draft or design"]
-    C{"Within the tool's<br/>proven range and<br/>checkable?"}
-    V["Professional verifies<br/>against sources and rules"]
-    I["Professional works the case<br/>independently or escalates"]
-    S["Professional signs<br/>and records basis"]
-    A["Audit and feedback<br/>to tool and practice"]
-
-    P ==> T ==> C
-    C -- "yes" --> V ==> S
-    C -- "no" --> I ==> S
-    S -.-> A
-    A -.-> P
-
-    class P core
-    class T,C key
-    class V,I caution
-    class S good
-    class A key
-```
+![Figure 4. The professional supervision loop that applies in all three professions](fig-H6-loop.svg)
 
 ---
 
@@ -268,28 +215,7 @@ flowchart TD
 
 **Figure 5.** How automating routine work can erode the judgement needed to check the automation.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    A["AI performs routine<br/>cases well"]
-    B["Juniors see fewer<br/>routine cases"]
-    C["Pattern recognition<br/>develops more slowly"]
-    D["Weaker ability to<br/>spot AI errors"]
-    E["More errors pass<br/>unchecked"]
-    R["Remedy: protected unassisted<br/>practice, simulation, audit"]
-
-    A --> B --> C --> D --> E
-    E -. "erodes trust and safety" .-> A
-    R ==> C
-
-    class A key
-    class B,C,D,E caution
-    class R good
-```
+![Figure 5. How automating routine work can erode the judgement needed to check the automation](fig-H6-deskilling.svg)
 
 ### Economics and structure
 
@@ -349,35 +275,7 @@ A general practitioner sees 24 patients in a day. *Illustrative figures.*
 
 **Figure 6.** The life cycle of a professional AI tool from inventory to retirement.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    A["Inventory and<br/>risk rating"]
-    B["Local validation"]
-    C["Approval with<br/>defined supervision"]
-    D["Training and<br/>controlled rollout"]
-    E["Monitoring:<br/>accuracy, drift, complaints"]
-    F{"Problem found?"}
-    G["Pause, investigate,<br/>report, retrain"]
-    H["Retire or replace<br/>the tool"]
-
-    A ==> B ==> C ==> D ==> E ==> F
-    F -- "no" --> E
-    F -- "yes" --> G
-    G -- "fixed" --> E
-    G -- "not fixable" --> H
-
-    class A,B,C key
-    class D,E good
-    class F core
-    class G caution
-    class H caution
-```
+![Figure 6. The life cycle of a professional AI tool from inventory to retirement](fig-H6-tool-lifecycle.svg)
 
 ### Liability and insurance
 
@@ -428,7 +326,7 @@ A hospital screens **1,000** patients with an AI tool for a condition whose prev
 
 - **Professions** combine specialised knowledge, ethics, licensing and personal accountability; AI use is therefore **supervised use**.
 - Professional work is a **bundle of tasks**: AI is strong at perceiving, analysing and drafting, weak at deciding, communicating and taking responsibility.
-- **Doctors:** image reading, triage, documentation, decision support. The **MASAI trial** showed lower reading workload (44%) and higher cancer detection (about 29%) without more false positives in one screening programme.
+- **Doctors:** image reading, triage, documentation, decision support. In the **MASAI trial**, AI-supported screening reduced reading workload by about 44% and raised cancer detection by about 29% without more false positives; the final 2026 analysis reported about 12% fewer interval cancers.
 - **Lawyers:** review, research, drafting, contract analysis. Experiments show speed gains and some quality gains, with errors needing checks; courts have sanctioned fabricated citations.
 - **Engineers:** generative design, simulation surrogates, monitoring, code. Safety depends on knowing where a tool's validity ends and on independent checking.
 - Shared safeguards: **frame, verify, sign, audit**.
@@ -457,7 +355,7 @@ A hospital screens **1,000** patients with an AI tool for a condition whose prev
 
 1. Using AI to extend a professional's perception, analysis, drafting or design while they remain the decision-maker and answerable. Responsibility cannot be delegated to software, so the professional must check and own the result.
 2. Best: perceiving, analysing, drafting (pattern-rich, text-based, checkable). Worst: deciding under uncertainty, communicating, taking responsibility (context, relationships, accountability).
-3. Randomised trial in Swedish screening, over 80,000 women; AI triage allowed single reading of low-risk cases. Workload fell 44%; detection rose about 29% without more false positives; fewer aggressive cancers later. Caveats: one country and system; screening setting with trained readers may not transfer.
+3. Randomised trial in Swedish screening, over 80,000 women in the first analysis; AI triage allowed single reading of low-risk cases. Workload fell by about 44%; detection rose about 29% without more false positives; the 2026 analysis reported about 12% fewer interval cancers. Caveats: one country and system; screening with trained readers may not transfer; the subtype comparisons are descriptive.
 4. Invented or omitted details, consent to recording, data protection, and clinicians signing unread notes.
 5. AI: review, research, drafting, contract analysis. Human: client objectives, strategy, advocacy, ethical duties, responsibility.
 6. The obligation to have the knowledge and care needed for a task; regulators extend it to understanding the benefits and risks of tools used, including checking outputs and protecting confidentiality.

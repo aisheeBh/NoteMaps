@@ -87,34 +87,7 @@ A company's automated CV screen shortlists applicants for a graduate programme.
 
 **Figure 2.** Points in the hiring pipeline at which automated tools can introduce or amplify discrimination.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    S1["Sourcing<br/>who sees the advert"]
-    S2["Screening<br/>CV ranking and filters"]
-    S3["Assessment<br/>tests, games, video scoring"]
-    S4["Selection<br/>shortlist, offer, pay"]
-    S5["Management<br/>monitoring, promotion"]
-    R1["Risk: adverts shown<br/>mostly to one group"]
-    R2["Risk: proxies such as<br/>postcode or career gaps"]
-    R3["Risk: tests that<br/>disadvantage disabled<br/>or non-native speakers"]
-    R4["Risk: pay and offers<br/>copy past inequality"]
-    R5["Risk: monitoring that<br/>penalises caring duties"]
-
-    S1 ==> S2 ==> S3 ==> S4 ==> S5
-    S1 -.-> R1
-    S2 -.-> R2
-    S3 -.-> R3
-    S4 -.-> R4
-    S5 -.-> R5
-
-    class S1,S2,S3,S4,S5 key
-    class R1,R2,R3,R4,R5 caution
-```
+![Figure 2. Points in the hiring pipeline at which automated tools can introduce or amplify discrimination.](fig-G8-pipeline.svg)
 
 ### Why hiring models discriminate
 
@@ -124,7 +97,7 @@ flowchart TD
 - **Skewed advertising delivery.** Even a neutral advertiser can find that the platform's optimisation shows a job advert mostly to men or mostly to women, because it is learning from who clicks.
 - **Feedback loops.** If a tool's recommendations are followed, the new hires become the training data for the next version.
 
-**Study card — Bertrand and Mullainathan (University of Chicago and Massachusetts Institute of Technology; *American Economic Review*, 2004), "Are Emily and Greg More Employable than Lakisha and Jamal?"**
+**Study card — Bertrand and Mullainathan (*American Economic Review*, 2004), "Are Emily and Greg More Employable than Lakisha and Jamal?"**
 
 - **Design:** a field experiment. The researchers responded to more than 1,300 newspaper job advertisements in Boston and Chicago with about 5,000 fictitious CVs. CVs were randomly assigned names that were distinctively white or distinctively Black, and varied in quality.
 - **Results:**
@@ -145,10 +118,9 @@ flowchart TD
 
 - **Situation:** a job applicant, Derek Mobley, applied for more than a hundred jobs through employers using the applicant-screening features of the human-resources software company Workday, and was rejected every time.
 - **Claim:** he alleged that Workday's automated screening tools discriminated against applicants by **race, age and disability**, in breach of US anti-discrimination law, and sued the **vendor** rather than a single employer.
-- **Key legal step (2024):** the federal court held that Workday could potentially be liable as an **agent** of the employers using its tools, because the employers had delegated a core hiring function to the software; it allowed the age-discrimination claims to proceed.
-- **Later developments (2025–2026):**
-  - The court allowed the age-discrimination claim to proceed as a **collective action** for applicants aged 40 or over, and authorised notice to potential members in 2026.
-  - Rulings in 2026 continued to let the core claims proceed.
+- **Key legal step (2024):** the court denied Workday's motion to dismiss, so claims that Workday could be liable as the employers' **agent** may proceed; the plaintiff alleges that employers delegated rejection decisions to Workday's tools.
+- **Later developments (2025):**
+  - In May 2025 the court granted preliminary (conditional) certification of a nationwide **collective action** on age for applicants aged 40 and over; this is an early stage, not a finding on the merits.
 - **Status and caution:** these are decisions about whether the case may go forward, **not findings that the tool discriminated**; Workday denies the allegations. The outcome was still unresolved at the time of writing.
 - **Why it matters:**
   - It tests whether **vendors**, not only employers, can be liable for discriminatory automated screening.
@@ -160,7 +132,7 @@ flowchart TD
 - **New York City Local Law 144 (in force 2023):** employers using automated employment decision tools for hiring or promotion in the city must have an **independent bias audit** each year, publish a summary, and notify candidates.
 - **Illinois Artificial Intelligence Video Interview Act (2019):** requires notice and consent before AI analyses video interviews.
 - **EU AI Act:** AI systems used for recruitment, selection, evaluation or management of workers are classed as **high-risk**, with requirements for risk management, data quality, documentation, human oversight and logging.
-  - The date from which the high-risk obligations apply has been postponed by the 2026 simplification package, to 2027; employers should plan on the basis that they will apply.
+  - The 2026 Digital Omnibus on AI moves the application date of standalone (Annex III) high-risk systems to 2 December 2027; check the adopted text in the Official Journal.
 - **Data-protection law:** significant solely automated hiring decisions trigger rights to information, human review and contestation.
 
 ---
@@ -196,9 +168,9 @@ flowchart TD
 
 ### Case study: the Apple Card complaint (2019)
 
-- **Situation:** in November 2019 a prominent software developer posted that his Apple Card credit limit was about twenty times his wife's, although they filed joint tax returns and she had a better credit score. Other users, including a company co-founder, reported similar experiences.
+- **Situation:** in November 2019 a prominent software developer reported that his Apple Card credit limit was far higher than his wife's, although they filed joint tax returns. Other users reported similar experiences.
 - **Response:** the New York State Department of Financial Services opened an investigation into the issuing bank, Goldman Sachs.
-- **Finding (March 2021):** the regulator reported that it **found no unlawful discrimination** in the bank's underwriting but criticised the **lack of transparency**: customer-service staff could not explain why limits differed, and customers could not see the reasons.
+- **Finding (March 2021):** the New York regulator found **no fair lending violations** but criticised **deficiencies in customer service** and a perceived **lack of transparency** that undermined consumer trust.
 - **Why it matters:**
   - **Absence of unlawful discrimination** and **perception of unfairness** are different things; trust depends on being able to explain.
   - The bank's difficulty in explaining its own model to a complaining customer is a transparency failure even where the outcome was lawful.
@@ -251,27 +223,7 @@ flowchart TD
 
 **Figure 3.** The feedback loop in predictive policing.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    A["Past arrest records<br/>reflect where police looked"]
-    B["Model predicts<br/>hotspots from the records"]
-    C["Patrols sent<br/>to the hotspots"]
-    D["More incidents recorded<br/>there, because of presence"]
-    E["Other areas record fewer,<br/>though crime may be similar"]
-
-    A ==> B ==> C ==> D
-    D -. "retraining" .-> A
-    C -.-> E
-
-    class A,B key
-    class C core
-    class D,E caution
-```
+![Figure 3. The feedback loop in predictive policing.](fig-G8-policing-loop.svg)
 
 ### Case study: a predictive-policing programme examined (United States, 2023)
 
@@ -322,36 +274,7 @@ flowchart TD
 
 **Figure 5.** A pre-deployment discrimination review.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    S["Proposed automated<br/>decision about people"]
-    Q1{"Is the target valid<br/>and job or risk related?"}
-    Q2{"Do outcomes differ<br/>materially by group?"}
-    Q3{"Is the difference justified<br/>and no fairer alternative<br/>equally predictive?"}
-    X1["Redesign the target<br/>or do not automate"]
-    X2["Revise features, data<br/>or thresholds; retest"]
-    OK["Deploy with notice,<br/>reasons, appeal and<br/>ongoing monitoring"]
-
-    S ==> Q1
-    Q1 -- "no" --> X1
-    Q1 == "yes" ==> Q2
-    Q2 -- "no" --> OK
-    Q2 == "yes" ==> Q3
-    Q3 -- "no" --> X2
-    Q3 -- "yes" --> OK
-    X2 -.-> Q2
-
-    class S core
-    class Q1,Q2,Q3 key
-    class X1,X2 caution
-    class OK good
-```
+![Figure 5. A pre-deployment discrimination review.](fig-G8-review.svg)
 
 ### Case study (illustrative): a lender reviews its small-business model
 

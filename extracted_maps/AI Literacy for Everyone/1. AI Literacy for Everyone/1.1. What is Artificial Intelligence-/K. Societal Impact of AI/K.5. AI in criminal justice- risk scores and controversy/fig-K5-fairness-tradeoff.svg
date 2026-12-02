@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Three fairness conditions that cannot all hold when base rates differ</title>
+  <desc>Three fairness conditions for a risk score: calibration within groups, equal false negative rates, and equal false positive rates. Arrows from all three lead to a box stating that they can hold together only if base rates are equal or prediction is perfect.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Three fairness conditions for a risk score</text>
+  <text x="480" y="66" text-anchor="middle" font-size="15" fill="#111111">Each condition is intuitive on its own</text>
+
+  <!-- Condition boxes -->
+  <rect x="40" y="100" width="260" height="170" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="170" y="134" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Calibration within groups</text>
+  <text x="170" y="164" text-anchor="middle" font-size="15" fill="#111111">A score of a given value means</text>
+  <text x="170" y="184" text-anchor="middle" font-size="15" fill="#111111">the same probability of the outcome</text>
+  <text x="170" y="204" text-anchor="middle" font-size="15" fill="#111111">for every group</text>
+  <text x="170" y="244" text-anchor="middle" font-size="14" fill="#111111">Also called predictive parity</text>
+
+  <rect x="350" y="100" width="260" height="170" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="134" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Equal false negative rate</text>
+  <text x="480" y="164" text-anchor="middle" font-size="15" fill="#111111">Reoffenders are missed at the</text>
+  <text x="480" y="184" text-anchor="middle" font-size="15" fill="#111111">same rate in every group</text>
+  <text x="480" y="244" text-anchor="middle" font-size="14" fill="#111111">Balance for the positive class</text>
+
+  <rect x="660" y="100" width="260" height="170" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="790" y="134" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Equal false positive rate</text>
+  <text x="790" y="164" text-anchor="middle" font-size="15" fill="#111111">Non-reoffenders are wrongly</text>
+  <text x="790" y="184" text-anchor="middle" font-size="15" fill="#111111">flagged at the same rate in</text>
+  <text x="790" y="204" text-anchor="middle" font-size="15" fill="#111111">every group</text>
+  <text x="790" y="244" text-anchor="middle" font-size="14" fill="#111111">Balance for the negative class</text>
+
+  <!-- Arrows to the constraint box -->
+  <path d="M170 280 L170 320 L400 320" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <path d="M480 280 L480 335" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <path d="M790 280 L790 320 L560 320" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+
+  <!-- Constraint box -->
+  <rect x="190" y="345" width="580" height="110" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="480" y="378" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Cannot all hold together</text>
+  <text x="480" y="406" text-anchor="middle" font-size="15" fill="#111111">when the base rates of the outcome differ between groups,</text>
+  <text x="480" y="428" text-anchor="middle" font-size="15" fill="#111111">unless the predictor is perfect (Kleinberg et al.; Chouldechova)</text>
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#111111">Schematic summary of the impossibility results; not drawn from a single dataset.</text>
+</svg>

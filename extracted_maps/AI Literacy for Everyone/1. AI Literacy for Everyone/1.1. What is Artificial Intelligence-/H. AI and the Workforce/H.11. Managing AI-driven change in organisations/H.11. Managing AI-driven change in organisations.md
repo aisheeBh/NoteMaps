@@ -50,39 +50,7 @@ The tool is not the problem. **Most AI projects succeed or fail on the human sid
 
 **Figure 1.** The elements that must change together when AI is introduced.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    AI["AI tool introduced"]
-    T["Tasks and processes<br/>redesigned"]
-    R["Roles and structures<br/>adjusted"]
-    S["Skills and training<br/>provided"]
-    I["Incentives and measures<br/>aligned"]
-    C["Culture and trust<br/>supported"]
-    G["Governance and rules<br/>in place"]
-    V["Value realised:<br/>productivity, quality, wellbeing"]
-
-    AI ==> T
-    AI ==> R
-    AI ==> S
-    AI ==> I
-    AI ==> C
-    AI ==> G
-    T --> V
-    R --> V
-    S --> V
-    I --> V
-    C --> V
-    G --> V
-
-    class AI core
-    class T,R,S,I,C,G key
-    class V good
-```
+![Figure 1. The elements that must change together when AI is introduced](fig-H11-elements.svg)
 
 ### The people-first rule of thumb
 
@@ -170,40 +138,7 @@ flowchart TD
 
 **Figure 2.** Using the five ADKAR conditions to diagnose where a person or team is stuck.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    S["Team is not using the AI tool"]
-    Q1{"Do they understand<br/>why it is needed?"}
-    Q2{"Do they want<br/>to take part?"}
-    Q3{"Do they know<br/>how to use it?"}
-    Q4{"Can they do it<br/>in daily work?"}
-    A1["Fix awareness:<br/>explain purpose and stakes"]
-    A2["Fix desire:<br/>address fears and incentives"]
-    A3["Fix knowledge:<br/>training on real tasks"]
-    A4["Fix ability:<br/>time, support, practice"]
-    A5["Reinforce:<br/>recognition, measures, routines"]
-
-    S ==> Q1
-    Q1 -- "no" --> A1
-    Q1 -- "yes" --> Q2
-    Q2 -- "no" --> A2
-    Q2 -- "yes" --> Q3
-    Q3 -- "no" --> A3
-    Q3 -- "yes" --> Q4
-    Q4 -- "no" --> A4
-    Q4 -- "yes" --> A5
-
-    class S core
-    class Q1,Q2,Q3,Q4 key
-    class A1,A2,A3,A4 accent
-    class A5 good
-```
+![Figure 2. Using the five ADKAR conditions to diagnose where a person or team is stuck](fig-H11-adkar.svg)
 
 | Model | Focus | Strength | Limitation |
 |---|---|---|---|
@@ -222,32 +157,7 @@ flowchart TD
 
 **Figure 3.** A phased approach to AI-driven change.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    P1["1. Clarify purpose:<br/>problem, goals, principles"]
-    P2["2. Map impact:<br/>tasks, roles, people"]
-    P3["3. Engage people early:<br/>listen, co-design"]
-    P4["4. Pilot with volunteers<br/>on real work"]
-    P5["5. Train, support<br/>and set rules"]
-    P6["6. Scale in waves<br/>with redesign"]
-    P7["7. Measure, learn<br/>and adjust"]
-    P8["8. Embed in roles, goals<br/>and daily routines"]
-
-    P1 ==> P2 ==> P3 ==> P4 ==> P5 ==> P6 ==> P7 ==> P8
-    P7 -. "feedback" .-> P2
-
-    class P1 core
-    class P2,P3 key
-    class P4 accent
-    class P5,P6,P7 key
-    class P8 good
-```
+![Figure 3. A phased approach to AI-driven change](fig-H11-roadmap.svg)
 
 ### Core practices
 
@@ -322,7 +232,7 @@ flowchart TD
   - AI use would be considered in hiring and performance reviews;
   - headcount requests would be considered only if a team could not automate its work.
 - **Reaction:** the announcement was criticised widely online, including by users, who said they would leave the app, and by commentators who read it as signalling job cuts.
-- **Response:** the chief executive later said he had not intended to suggest replacing employees, that the company would keep hiring and that AI was meant to help staff do more; he acknowledged that the memo had been poorly communicated.
+- **Response:** the chief executive later published a clarification, saying that AI was meant to help staff do more, that the company would keep hiring, and that the memo had been poorly communicated.
 - **Lesson:** announcements about AI strategy are read first as **statements about jobs**. Framing, sequencing and clarity about what is and is not changing matter as much as the strategy itself, and employees, customers and the public are all audiences.
 
 ---
@@ -508,7 +418,7 @@ Three teams are scored from 1 (weak) to 5 (strong) on five dimensions. *Illustra
 
 ### Answer Key
 
-1. Structured approach to moving people and organisations to a new way of working so that benefits are realised. AI tools and rules change every few months, so change never really finishes.
+1. A structured approach to moving people and organisations to a new way of working so that benefits are realised. AI tools and rules change every few months, so change never really finishes.
 2. A system of interacting social and technical elements; changing one without the other fails. In mines, mechanised longwall cutting with rigid roles broke up teams and underperformed; composite teams combining technology with autonomy did better.
 3. Usefulness and ease of use, plus social influence and facilitating conditions such as training and access; trust and job security matter greatly with AI.
 4. Resistance can reveal real problems in design, workload or fairness. Sources: fear of job loss, loss of status or autonomy, extra work, poor tools, distrust, change fatigue.

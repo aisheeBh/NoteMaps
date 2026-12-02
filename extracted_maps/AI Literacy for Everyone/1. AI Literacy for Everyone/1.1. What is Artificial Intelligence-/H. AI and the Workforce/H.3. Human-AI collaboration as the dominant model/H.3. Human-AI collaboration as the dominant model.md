@@ -1,6 +1,6 @@
 # H.3. Human-AI collaboration as the dominant model
 
-In 2005 an online chess tournament allowed any combination of people and computers to enter. Grandmasters with powerful machines took part, as did the strongest chess programs playing alone. The winner was a pair of amateur players from New Hampshire using three ordinary computers — because they were better than anyone else at **working with** their machines. Two decades later, the same question faces every organisation using AI: not "human or machine?" but "how should people and machines divide and combine the work?"
+In 2005 an online chess tournament allowed any combination of people and computers to enter. Grandmasters with powerful machines took part, as did the strongest chess programs playing alone. The winners were a pair of amateur players from New Hampshire using three ordinary computers — because they were better than the others at **working with** their machines. Two decades later, the same question faces every organisation using AI: not "human or machine?" but "how should people and machines divide and combine the work?"
 
 > **Definition — Human–AI collaboration:** an arrangement in which people and AI systems contribute different capabilities to a shared task, with the division of labour, the flow of information and the final authority designed so that the combination performs better than either would alone.
 
@@ -58,7 +58,7 @@ In 2005 an online chess tournament allowed any combination of people and compute
 
 - **Situation:** the chess website PlayChess.com held a "freestyle" tournament open to any team of people and computers.
 - **Entrants:** grandmasters using computers; strong chess programs running alone on powerful hardware; and many mixed teams.
-- **Result:** the winners, playing as "ZackS", were **two amateur players**, Steven Cramton and Zackary Stephen, using three ordinary computers.
+- **Result:** the winners, playing under the team name "ZackS", were **two amateur players** from New Hampshire, using three ordinary computers.
 - **Why they won:**
   - they had developed a disciplined **process** for consulting several programs;
   - they knew when the programs disagreed, and investigated those positions more deeply;
@@ -110,8 +110,8 @@ Collaboration takes several distinct forms, which differ in who acts and who dec
 - **Design:** a preregistered systematic review and meta-analysis of **106 experiments** (370 effect sizes) comparing humans alone, AI alone and human–AI combinations.
 - **Main result:** on average, human–AI combinations performed **worse than the better of the two alone** (Hedges' g ≈ −0.23).
 - **But:**
-  - combinations **did** beat the best single performer when the **human alone was better than the AI alone**;
-  - they did worse when the **AI alone was better** — people over-rode correct AI answers;
+  - combinations **did** beat the best single performer where the **human alone was the stronger** partner;
+  - they did worse when the **AI alone was better**;
   - combinations helped more in **creating content** (writing, design) than in **making decisions** (classification, diagnosis).
 - **Lesson:** collaboration is not automatically synergistic. Gains depend on task type and on whether people know when to trust the AI.
 
@@ -127,11 +127,10 @@ Collaboration takes several distinct forms, which differ in who acts and who dec
 
 - **Design:** professional radiologists read chest X-rays with and without AI predictions, and with and without patient history.
 - **Results:**
-  - the AI alone was more accurate than about two-thirds of the radiologists;
+  - the AI alone was more accurate than most of the radiologists in the study;
   - yet giving radiologists the AI's predictions **did not improve their accuracy on average**;
-  - radiologists **under-weighted** the AI when it was confident, and were slowed down by it;
-  - they treated their own information and the AI's as if they were independent, when in fact they overlapped.
-- **Interpretation:** the **design of the collaboration**, not the AI's accuracy, limited performance. The authors suggested that delegating clear-cut cases entirely to the AI, and the rest to radiologists, could do better than having radiologists review every AI output.
+  - radiologists did not make full use of the AI's information, and in the authors' analysis treated their own information and the AI's as if they were independent, when in fact they overlapped.
+- **Interpretation:** the **design of the collaboration**, not the AI's accuracy alone, limited performance. The authors suggested that delegating clear-cut cases to the AI, and the rest to radiologists, could do better than having radiologists review every AI output.
 
 **Two opposite errors**
 
@@ -144,21 +143,7 @@ Collaboration takes several distinct forms, which differ in who acts and who dec
 
 **Figure 3.** Four combinations of AI reliability and human reliance.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111','quadrant1Fill':'#FFFFFF','quadrant2Fill':'#F2F2F2','quadrant3Fill':'#FFFFFF','quadrant4Fill':'#F2F2F2','quadrantPointFill':'#000000','quadrantPointTextFill':'#000000','quadrant1TextFill':'#000000','quadrant2TextFill':'#000000','quadrant3TextFill':'#000000','quadrant4TextFill':'#000000','quadrantXAxisTextFill':'#000000','quadrantYAxisTextFill':'#000000','quadrantTitleFill':'#000000'}}}%%
-quadrantChart
-    title Calibrating reliance on AI
-    x-axis Low AI reliability --> High AI reliability
-    y-axis Low human reliance --> High human reliance
-    quadrant-1 Appropriate reliance
-    quadrant-2 Over-reliance
-    quadrant-3 Appropriate scepticism
-    quadrant-4 Under-reliance
-    Accepting unchecked drafts: [0.2, 0.85]
-    Approving routine invoice matches: [0.85, 0.8]
-    Checking legal citations: [0.25, 0.2]
-    Overruling an accurate risk score: [0.8, 0.2]
-```
+![Figure 3. Four combinations of AI reliability and human reliance](fig-H3-reliance.svg)
 
 > **Mnemonic — "TRUST":** **T**ask fit (is this a task the AI does well?), **R**eliability known, **U**ncertainty shown, **S**kill to check retained, **T**ime to review — the five conditions for appropriate reliance.
 
@@ -186,39 +171,7 @@ quadrantChart
 
 **Figure 4.** A deferral workflow that routes each case to the AI or to a person.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    C["Incoming case"]
-    AI["AI assesses case<br/>and its own confidence"]
-    Q{"Confidence high and<br/>case type routine?"}
-    A1["AI decides"]
-    H["Person decides,<br/>with AI view available"]
-    S["Random sample of<br/>AI decisions audited"]
-    O["Outcome recorded"]
-    L["Thresholds and model<br/>updated from errors"]
-
-    C ==> AI ==> Q
-    Q -- "yes" --> A1 --> O
-    Q -- "no" --> H --> O
-    A1 -.-> S
-    S -- "errors found" --> L
-    O -.-> L
-    L -.-> Q
-
-    class C core
-    class AI,Q key
-    class A1,H good
-    class S accent
-    class L key
-    class O good
-```
+![Figure 4. A deferral workflow that routes each case to the AI or to a person](fig-H3-deferral.svg)
 
 ### Worked example (illustrative): routing loan-document checks
 
@@ -264,25 +217,7 @@ A lender's team checks 10,000 loan documents a month. *Illustrative figures.*
 
 **Figure 5.** How collaboration shifts work within a single knowledge-work process.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-
-    subgraph BEFORE["Before: person does every step"]
-        B1["Gather sources"] --> B2["Read and summarise"] --> B3["Analyse"] --> B4["Draft"] --> B5["Check and decide"]
-    end
-    subgraph AFTER["After: steps divided"]
-        A1["AI gathers and<br/>summarises sources"] --> A2["Person frames the<br/>question and analyses"] --> A3["AI drafts"] --> A4["Person checks,<br/>edits and decides"]
-    end
-    BEFORE ==> AFTER
-
-    class B1,B2,B3,B4,B5 detail
-    class A1,A3 key
-    class A2,A4 good
-```
+![Figure 5. How collaboration shifts work within a single knowledge-work process](fig-H3-before-after.svg)
 
 - **Writing and analysis** — AI drafts; people frame, edit and decide. Experimental studies of professional writing and consulting have found faster work and often higher quality inside the AI's capabilities, with more errors when people relied on it outside them.
 - **Software development** — AI suggests code; developers design, review and test.
@@ -311,9 +246,9 @@ flowchart TD
 
 - **Situation:** in March 2018, an Uber test vehicle operating in automated mode struck and killed a pedestrian, Elaine Herzberg, who was crossing a road at night in Tempe, Arizona. A safety driver sat behind the wheel to monitor the system.
 - **Findings of the US National Transportation Safety Board (2019):**
-  - the system detected the pedestrian several seconds before impact but repeatedly changed its classification of her, and did not predict her path;
+  - the system detected the pedestrian several seconds before impact but repeatedly changed its classification of her, and did not correctly predict her path;
   - automatic emergency braking from the vehicle's manufacturer had been disabled during automated operation, and the system relied on the human to intervene;
-  - the safety driver was looking away from the road, at a device, in the moments before the crash;
+  - the safety driver was looking at a device, not the road, in the moments before the crash;
   - the operator had weak safety oversight and monitoring of its drivers.
 - **Interpretation:** the design **assigned a vigilance task to a person** — watching a system that rarely required action — while removing a safeguard; human attention drifts in such conditions.
 - **Lesson:** a supervisor is only as effective as the **system design, workload and organisation** make possible; blaming the individual alone hides design faults.
@@ -406,8 +341,8 @@ A consultancy uses an assistant to draft client reports. It must decide who chec
 - **Augmentation** keeps the person in the task; **automation** removes them; most deployments mix both.
 - Ideas of partnership go back to **Licklider (1960)** and **Engelbart (1962)**; **centaur chess** showed that process and knowledge of the machine's limits matter more than raw human strength.
 - Five patterns: **tool, assistant, reviewer, delegate with escalation, autopilot with monitoring**.
-- **Vaccaro, Almaatouq and Malone (2024):** across 106 experiments, combinations on average did **worse** than the better of human or AI alone — but better when humans were the stronger party and in content-creation tasks.
-- **Radiology experiment (2023):** AI predictions did not improve radiologists' accuracy on average, because they under-weighted the AI and misjudged overlap.
+- **Vaccaro, Almaatouq and Malone (2024):** across 106 experiments, combinations on average did **worse** than the better of human or AI alone — but better where humans were the stronger party and in content-creation tasks.
+- **Radiology experiment (2023):** AI predictions did not improve radiologists' accuracy on average, because the collaboration design did not make full use of the AI's information.
 - Avoid **over-reliance** and **under-reliance**; aim for **appropriate reliance** (TRUST).
 - Design by **comparative advantage** and **deferral**; protect independent judgement, skills and clear responsibility.
 - Whether augmentation prevails is partly a **choice** — the "Turing Trap" argument.
@@ -419,7 +354,7 @@ A consultancy uses an assistant to draft client reports. It must decide who chec
 1. Define human–AI collaboration and distinguish augmentation from automation.
 2. Give five reasons why collaboration is currently the dominant model.
 3. What did Licklider and Engelbart propose?
-4. Why did the "ZackS" team win the 2005 freestyle chess tournament, and what happened to centaurs later?
+4. Why did the amateur team win the 2005 freestyle chess tournament, and what happened to centaurs later?
 5. Describe the five patterns of collaboration and the main risk of each.
 6. Explain human-in-the-loop, human-on-the-loop and human-out-of-the-loop.
 7. Summarise the main result of the 2024 meta-analysis and the two conditions that changed it.
@@ -438,8 +373,8 @@ A consultancy uses an assistant to draft client reports. It must decide who chec
 4. They had a disciplined process for consulting several programs, investigated disagreements and knew the programs' weaknesses. As engines improved, unaided programs outplayed human–computer teams.
 5. Tool (little risk); assistant (uncritical acceptance); reviewer (ignoring or over-trusting alerts); delegate with escalation (wrong cases routed); autopilot with monitoring (monitoring fatigue, slow takeover).
 6. In the loop: a person approves each output. On the loop: AI acts while a person supervises and can intervene. Out of the loop: AI acts alone.
-7. On average combinations did worse than the better of human or AI alone (g ≈ −0.23). They did better when the human alone outperformed the AI, and in content-creation rather than decision tasks.
-8. AI predictions did not improve average accuracy; radiologists under-weighted confident AI predictions, slowed down, and treated overlapping information as independent. Collaboration design limited the gains.
+7. On average combinations did worse than the better of human or AI alone (g ≈ −0.23). They did better where the human alone was the stronger partner, and in content-creation rather than decision tasks.
+8. AI predictions did not improve average accuracy; the collaboration design did not let radiologists make full use of the AI's information, and overlapping information was treated as independent.
 9. Over-reliance: accepting a wrong AI output, such as an invented figure in a report. Under-reliance: rejecting a correct output, such as overruling an accurate risk score.
 10. Different information, different error patterns, good allocation of cases, calibrated trust and retained human skill.
 11. 0.6 × 99% + 0.4 × 88% = 59.4% + 35.2% = 94.6%.

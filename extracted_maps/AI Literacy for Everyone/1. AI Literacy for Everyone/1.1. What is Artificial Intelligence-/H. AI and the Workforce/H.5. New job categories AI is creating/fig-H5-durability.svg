@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Which new AI-related roles are more and less likely to last</title>
+  <desc>Start with a new AI-related role. Question 1: does it rest on domain judgement or accountability? Yes leads to more likely to last: governors, domain integrators, expert trainers. No leads to question 2: does it depend on a temporary tool weakness? Yes leads to likely to be absorbed: prompt tricks, routine labelling. No leads to uncertain: watch tool progress. Schematic decision sequence.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="20" y="130" width="140" height="70" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="90" y="160" text-anchor="middle" font-size="15" fill="#FFFFFF">A new AI-related</text>
+  <text x="90" y="182" text-anchor="middle" font-size="15" fill="#FFFFFF">role</text>
+  <rect x="200" y="110" width="220" height="110" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="310" y="145" text-anchor="middle" font-size="14" fill="#111111">Does it rest on domain</text>
+  <text x="310" y="167" text-anchor="middle" font-size="14" fill="#111111">judgement or</text>
+  <text x="310" y="189" text-anchor="middle" font-size="14" fill="#111111">accountability?</text>
+  <rect x="500" y="110" width="220" height="110" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="610" y="145" text-anchor="middle" font-size="14" fill="#111111">Does it depend on a</text>
+  <text x="610" y="167" text-anchor="middle" font-size="14" fill="#111111">temporary tool</text>
+  <text x="610" y="189" text-anchor="middle" font-size="14" fill="#111111">weakness?</text>
+  <rect x="100" y="340" width="330" height="90" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="265" y="370" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">More likely to last</text>
+  <text x="265" y="392" text-anchor="middle" font-size="14" fill="#111111">governors, domain integrators,</text>
+  <text x="265" y="412" text-anchor="middle" font-size="14" fill="#111111">expert trainers</text>
+  <rect x="470" y="340" width="260" height="90" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="600" y="370" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Likely to be absorbed</text>
+  <text x="600" y="392" text-anchor="middle" font-size="14" fill="#111111">prompt tricks, routine</text>
+  <text x="600" y="412" text-anchor="middle" font-size="14" fill="#111111">labelling</text>
+  <rect x="770" y="340" width="170" height="90" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="855" y="370" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Uncertain</text>
+  <text x="855" y="392" text-anchor="middle" font-size="14" fill="#111111">watch tool</text>
+  <text x="855" y="412" text-anchor="middle" font-size="14" fill="#111111">progress</text>
+  <path d="M160 165 H200" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M310 220 V340" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="322" y="282" font-size="15" fill="#111111">yes</text>
+  <path d="M420 165 H500" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="460" y="155" text-anchor="middle" font-size="15" fill="#111111">no</text>
+  <path d="M610 220 V340" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="622" y="282" font-size="15" fill="#111111">yes</text>
+  <path d="M720 165 H855 V340" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="790" y="155" text-anchor="middle" font-size="15" fill="#111111">no</text>
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#333333">Schematic decision sequence. Answers are judgements, not measurements.</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>How AI changes the path between a decision and the person it affects</title>
+  <desc>Top: a traditional decision runs from an official to an affected person who can ask why and appeal. Bottom: an AI-mediated decision passes through historical data, developer, vendor and deployer before reaching the affected person, who is often unaware AI was used. Three risks sit beneath.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">How AI changes the path between a decision and the person it affects</text>
+  <text x="40" y="92" text-anchor="start" font-size="16" font-weight="bold" fill="#111111">Traditional decision</text>
+  <rect x="40" y="105" width="340" height="70" rx="10" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="210.0" y="134.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Official or manager</text>
+  <text x="210.0" y="153.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">applies rules and judgement</text>
+  <rect x="580" y="105" width="340" height="70" rx="10" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="750.0" y="134.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">Affected person</text>
+  <text x="750.0" y="153.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">can ask why and appeal</text>
+  <line x1="380" y1="140" x2="580" y2="140" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="40" y="218" text-anchor="start" font-size="16" font-weight="bold" fill="#111111">AI-mediated decision</text>
+  <rect x="40" y="235" width="160" height="90" rx="10" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="120.0" y="265.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Historical data</text>
+  <text x="120.0" y="284.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">collected for</text>
+  <text x="120.0" y="303.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">other purposes</text>
+  <rect x="220" y="235" width="160" height="90" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="300.0" y="274.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Developer chooses</text>
+  <text x="300.0" y="293.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">goal and method</text>
+  <rect x="400" y="235" width="160" height="90" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480.0" y="274.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Vendor sells model</text>
+  <text x="480.0" y="293.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">to many deployers</text>
+  <rect x="580" y="235" width="160" height="90" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="660.0" y="265.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Deployer sets</text>
+  <text x="660.0" y="284.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">threshold and</text>
+  <text x="660.0" y="303.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">workflow</text>
+  <rect x="760" y="235" width="160" height="90" rx="10" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="840.0" y="265.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">Affected person</text>
+  <text x="840.0" y="284.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">often unaware</text>
+  <text x="840.0" y="303.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">AI was used</text>
+  <line x1="200" y1="280" x2="220" y2="280" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="380" y1="280" x2="400" y2="280" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="560" y1="280" x2="580" y2="280" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="740" y1="280" x2="760" y2="280" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="120" y1="325" x2="120" y2="368" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <rect x="40" y="370" width="160" height="90" rx="10" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="120.0" y="400.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Risk: inherited</text>
+  <text x="120.0" y="419.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">patterns of past</text>
+  <text x="120.0" y="438.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">injustice</text>
+  <line x1="480" y1="325" x2="480" y2="368" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <rect x="400" y="370" width="160" height="90" rx="10" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="480.0" y="400.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Risk: responsibility</text>
+  <text x="480.0" y="419.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">spread across</text>
+  <text x="480.0" y="438.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">many hands</text>
+  <line x1="840" y1="325" x2="840" y2="368" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <rect x="760" y="370" width="160" height="90" rx="10" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="840.0" y="400.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Risk: no</text>
+  <text x="840.0" y="419.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">explanation or</text>
+  <text x="840.0" y="438.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">route to challenge</text>
+  <text x="480" y="500" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111" font-style="italic">Each extra hand in the chain adds distance between the decision and its accountable owner.</text>
+</svg>

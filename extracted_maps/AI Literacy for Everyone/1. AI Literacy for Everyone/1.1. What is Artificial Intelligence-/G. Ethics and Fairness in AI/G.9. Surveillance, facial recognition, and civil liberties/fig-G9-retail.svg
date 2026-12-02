@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Reviewing a retail proposal using the proportionality questions</title>
+  <desc>A supermarket problem leads to alternatives first, then a residual-problem question. If no, the outcome is scale up, narrow or stop. If yes, a two-store pilot with safeguards and measurement follows, then the same outcome.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="36" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">Reviewing a retail proposal using the proportionality questions</text>
+  <rect x="40" y="100" width="190" height="70" rx="10" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="135.0" y="120.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">Problem: repeat theft</text>
+  <text x="135.0" y="139.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">costs revenue,</text>
+  <text x="135.0" y="158.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">endangers staff</text>
+  <rect x="270" y="100" width="190" height="70" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="365.0" y="120.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Alternatives first:</text>
+  <text x="365.0" y="139.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">layout, tagging, staffing,</text>
+  <text x="365.0" y="158.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">incident sharing</text>
+  <rect x="500" y="100" width="190" height="70" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="595.0" y="129.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Residual problem</text>
+  <text x="595.0" y="148.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">serious enough?</text>
+  <line x1="230" y1="135" x2="270" y2="135" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="460" y1="135" x2="500" y2="135" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="725" y="127" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">no</text>
+  <rect x="500" y="230" width="190" height="80" rx="10" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="595.0" y="255.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Pilot at two stores,</text>
+  <text x="595.0" y="274.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">narrow watchlist of people</text>
+  <text x="595.0" y="293.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">with prior formal bans</text>
+  <line x1="595" y1="170" x2="595" y2="230" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="607" y="205" text-anchor="start" font-size="14" font-weight="normal" fill="#111111">yes</text>
+  <rect x="270" y="230" width="190" height="92" rx="10" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="365.0" y="251.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Safeguards: signage,</text>
+  <text x="365.0" y="270.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">deletion of non-matches,</text>
+  <text x="365.0" y="289.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">human check,</text>
+  <text x="365.0" y="308.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">no confrontation</text>
+  <line x1="500" y1="270" x2="460" y2="270" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="40" y="230" width="190" height="80" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="135.0" y="255.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Measure: true and false</text>
+  <text x="135.0" y="274.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">alerts by demographic</text>
+  <text x="135.0" y="293.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">group</text>
+  <line x1="270" y1="270" x2="230" y2="270" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="270" y="400" width="420" height="56" rx="10" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="480.0" y="432.8" text-anchor="middle" font-size="16" font-weight="normal" fill="#111111">Scale up, narrow or stop</text>
+  <path d="M690 135 H930 V428 H690" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <path d="M135 310 V428 H270" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+</svg>

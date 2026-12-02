@@ -33,38 +33,7 @@ The most important idea in this subject is that technology automates **tasks**, 
 
 **Figure 1.** One job decomposed into tasks with different exposure to automation.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    J["Insurance claims handler<br/>one job, many tasks"]
-    subgraph HIGH["Highly automatable tasks"]
-        T1["Extract data<br/>from claim forms"]
-        T2["Check policy cover<br/>against rules"]
-        T3["Draft standard<br/>letters"]
-    end
-    subgraph MID["Partly automatable tasks"]
-        T4["Flag possible fraud"]
-        T5["Estimate repair<br/>costs from photos"]
-    end
-    subgraph LOW["Hard to automate tasks"]
-        T6["Negotiate disputed<br/>settlements"]
-        T7["Support distressed<br/>claimants"]
-        T8["Decide unusual<br/>cases and exceptions"]
-    end
-    J ==> HIGH
-    J ==> MID
-    J ==> LOW
-
-    class J core
-    class T1,T2,T3 caution
-    class T4,T5 key
-    class T6,T7,T8 good
-```
+![Figure 1. One job decomposed into tasks with different exposure to automation](fig-H1-task-tree.svg)
 
 ### The task framework
 
@@ -136,7 +105,7 @@ flowchart TD
 | Weak point | Anything outside its rules | Accuracy, reliability and verification on unfamiliar cases |
 
 - The **exposure profile reverses**: higher-paid, more educated, office-based work is now more exposed than before.
-  - A widely cited 2023 analysis by OpenAI and University of Pennsylvania researchers reached this conclusion for the United States.
+  - A widely cited 2023 analysis by researchers at OpenAI and the University of Pennsylvania (Eloundou and colleagues) reached this conclusion for the United States.
 - **Physical, manual work** that robots still find hard is now comparatively **less** exposed.
 
 > **Key point:** generative AI did not change *why* tasks are automated — codification, data, verifiability and cost still decide. It changed *which* tasks meet those conditions, because so much knowledge work turns out to be well represented in written examples.
@@ -153,8 +122,8 @@ flowchart TD
 - **Method:**
   - machine-learning experts labelled 70 occupations as automatable or not;
   - a statistical model extended the labels to all occupations using three "bottlenecks": perception and manipulation, creative intelligence and social intelligence.
-- **Result:** about **47%** of US employment was in occupations with a high (over 70%) probability of automation, over an unspecified period "perhaps a decade or two".
-- **Reception:** cited thousands of times; widely reported as "half of all jobs will disappear", which the authors did not claim.
+- **Result:** about **47%** of US employment was in occupations classed by Frey and Osborne as at high risk of automation.
+- **Reception:** cited thousands of times; widely reported as "half of all jobs will disappear", a reading the authors did not claim.
 - **Main criticism:** it treated whole occupations as automatable, ignoring the different tasks within them.
 
 ### Task-based estimates
@@ -169,7 +138,7 @@ flowchart TD
 
 - **Coverage:** 32 countries, using worker-level task data.
 - **Result:**
-  - about **14%** of jobs at high risk (over 70% probability);
+  - about **14%** of jobs at high risk;
   - a further **32%** likely to change significantly (50–70%).
 - **Who is most exposed:** workers with low education, in low-paid jobs, and young people in entry-level roles.
 
@@ -194,11 +163,11 @@ flowchart TD
   - about **one in four** workers worldwide is in an occupation with some generative AI exposure;
   - **clerical** occupations are the most exposed, followed increasingly by digitised professional and technical roles;
   - women are more often in the highest-exposure group (about 4.7% of female employment against 2.4% of male), mainly because clerical work is female-dominated;
-  - the ILO concluded that **transformation** of jobs is more likely than outright replacement for most exposed occupations.
+  - the ILO concluded that **augmentation** of jobs is more likely than outright replacement for most exposed occupations.
 - **Usage-based measures** — newer studies count what people actually ask AI systems to do at work.
-  - *e.g.* a 2025 Microsoft Research analysis of 200,000 anonymised conversations with its Copilot assistant found the highest overlap for interpreters and translators, writers, customer-service representatives and sales roles, and the lowest for hands-on healthcare support, construction and other physical work.
+  - *e.g.* a 2025 Microsoft Research study ("Working with AI") of about 200,000 anonymised Bing Copilot conversations ranked interpreters and translators highest for overlap with AI use, followed by writers and customer-service representatives, and ranked physically demanding work lowest.
 
-> **Watch out:** a high exposure score does not mean a job will be lost. Exposure is compatible with **automation** (the AI does the task instead of the worker), **augmentation** (the worker does the task faster or better) or **no change** (adoption never happens). The authors of the Microsoft study warned explicitly against reading their scores as forecasts of job loss.
+> **Watch out:** a high exposure score does not mean a job will be lost. Exposure is compatible with **automation** (the AI does the task instead of the worker), **augmentation** (the worker does the task faster or better) or **no change** (adoption never happens). The Microsoft authors caution against reading their applicability scores as measures of job loss, and their data reflect one search-linked assistant's users at one time.
 
 ---
 
@@ -208,48 +177,19 @@ Being *able* to automate a task does not mean it *will* be automated. Five filte
 
 **Figure 4.** The filters between what AI can do and the jobs it actually displaces.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    A["Technically feasible tasks"]
-    F1["1. Cost: cheaper than<br/>the human alternative?"]
-    F2["2. Reliability: good enough<br/>for the cost of errors?"]
-    F3["3. Integration: fits data,<br/>systems and workflow?"]
-    F4["4. Permission: law, regulators,<br/>customers and unions accept it?"]
-    F5["5. Redesign: organisation<br/>reorganises the work?"]
-    R["Tasks actually automated"]
-    D["Change in employment<br/>depends on demand"]
-    X["Tasks stay human<br/>for now"]
-
-    A ==> F1 ==> F2 ==> F3 ==> F4 ==> F5 ==> R ==> D
-    F1 -.-> X
-    F2 -.-> X
-    F3 -.-> X
-    F4 -.-> X
-
-    class A core
-    class F1,F2,F3,F4,F5 key
-    class R good
-    class D key
-    class X muted
-```
+![Figure 4. The filters between what AI can do and the jobs it actually displaces](fig-H1-filters.svg)
 
 ### The five filters
 
 - **Cost** — automation must be cheaper than labour once all costs are counted.
-  - *e.g.* a 2024 study by researchers at the Massachusetts Institute of Technology of computer-vision tasks in US firms estimated that only about a quarter of the wages paid for vision-based tasks would be economically worth automating at then-current costs.
+  - *e.g.* a 2024 working paper by researchers at MIT and collaborators (Svanberg and colleagues), on computer-vision tasks in US firms, found that although about 80% of such tasks were technically feasible, only about 23% of the wages paid for those tasks were cost-effective to automate at then-current costs.
 - **Reliability** — the tolerable error rate depends on the cost of an error.
   - A 95%-accurate draft email is useful; a 95%-accurate drug-dosage check is not.
 - **Integration** — data must be accessible, systems connected, and the output fit the next step in the process.
 - **Permission** — regulation, professional rules, liability, customer acceptance and collective agreements.
 - **Redesign** — the largest gains usually come only when the organisation reorganises the whole process, which takes years.
 
-> **Watch out:** the MIT computer-vision estimate applies to one family of tasks at one point in time; costs of AI systems fall quickly, so the economically viable share rises over time.
+> **Watch out:** the MIT computer-vision estimate applies to one family of tasks at one point in time; costs of AI systems fall quickly, so the economically viable share is expected to rise over time.
 
 ### Displacement and reinstatement
 
@@ -262,32 +202,7 @@ flowchart TD
 
 **Figure 5.** Three forces that together decide how automation changes employment.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-
-    AU["Automation of a task"]
-    DI["Displacement:<br/>fewer workers needed<br/>for that task"]
-    PR["Productivity:<br/>lower costs, higher output<br/>and incomes"]
-    RE["Reinstatement:<br/>new tasks where<br/>people have the edge"]
-    NET["Net effect on jobs<br/>and wages"]
-
-    AU ==> DI
-    AU ==> PR
-    AU -. "over time" .-> RE
-    DI -- "reduces" --> NET
-    PR -- "raises" --> NET
-    RE -- "raises" --> NET
-
-    class AU core
-    class DI caution
-    class PR,RE good
-    class NET key
-```
+![Figure 5. Three forces that together decide how automation changes employment](fig-H1-displacement.svg)
 
 > **Definition — Reinstatement effect:** the creation of new tasks and occupations in which human labour has a comparative advantage, offsetting the displacement caused by automation.
 
@@ -308,23 +223,23 @@ flowchart TD
 
 The early evidence on generative AI is still thin and contested. Three findings stand out.
 
-**Study card — Xiang Hui, Oren Reshef and Luofeng Zhou, online freelancing (published 2024)**
+**Study card — Xiang Hui, Oren Reshef and Luofeng Zhou, "The Short-Term Effects of Generative Artificial Intelligence on Employment" (working paper)**
 
-- **Setting:** a large online freelancing platform, before and after the release of ChatGPT in November 2022.
-- **Result:** freelancers in writing-related work saw a small but significant fall in the number of jobs won (about 2%) and in monthly earnings (about 5%) relative to other freelancers; image-generation tools had a similar effect on image-related work.
-- **Surprise:** the highest-quality freelancers were **not** protected; if anything, they lost more.
+- **Setting:** an online freelancing marketplace, before and after the release of ChatGPT in November 2022.
+- **Result:** freelancers in writing-related work won about 2% fewer jobs per month and earned about 5% less than freelancers in less-affected occupations.
+- **Surprise:** the declines did not shrink for more experienced or higher-rated freelancers; the authors describe this as suggestive rather than conclusive.
 - **Interpretation:** substitution showed up first in short, well-specified, digital tasks bought on a spot market — exactly the kind of work that scores highest on automatability.
 
 **Study card — Erik Brynjolfsson, Bharat Chandar and Ruyu Chen, Stanford University, "Canaries in the Coal Mine?" (2025)**
 
 - **Data:** monthly payroll records for millions of US workers from the payroll firm ADP.
 - **Result:**
-  - from late 2022, employment of workers aged **22–25** in the most AI-exposed occupations (such as software development and customer service) fell by roughly **13–16%** relative to the least exposed occupations, depending on version and specification;
+  - since generative AI spread from late 2022, employment of workers aged **22–25** in the most AI-exposed occupations (such as software development and customer service) fell by about **16%** relative to the least exposed occupations in the 2025 version; a 2026 revision reports a larger gap of about 19%;
   - employment of older workers in the same occupations held steady or grew;
-  - declines were concentrated where AI is used mainly to **automate** rather than to **augment** work.
+  - declines were concentrated where AI is used mainly to **automate** rather than to **augment** work, and the gap narrows when education is controlled for.
 - **Interpretation:** AI may first reduce **hiring at the entry level**, where tasks are most codified and least dependent on experience.
 
-> **Watch out:** this finding is **contested**. Other researchers argue that the decline in AI-exposed jobs began before ChatGPT, and that higher interest rates and the post-pandemic correction in technology hiring explain much of it. Payroll data also cover only firms using one provider. Treat it as an early warning, not a settled result.
+> **Watch out:** this finding is **contested**. Other researchers argue that some divergence began before ChatGPT, and that higher interest rates and the post-pandemic correction in technology hiring explain part of it. The authors themselves describe the results as early, descriptive indicators rather than causal estimates. Treat it as an early warning, not a settled result.
 
 ### Why entry-level work is exposed
 
@@ -336,7 +251,7 @@ The early evidence on generative AI is still thin and contested. Three findings 
 
 ### Case study: the telephone operators
 
-- **Situation:** in the early twentieth century, telephone exchanges in the United States were staffed by operators who connected every call by hand. The occupation employed a large share of young, white, native-born women with a high-school education.
+- **Situation:** in the early twentieth century, telephone exchanges in the United States were staffed by operators who connected every call by hand. The occupation employed a large number of young women with secondary schooling.
 - **Technology:** from the 1920s, the Bell System converted local exchanges to **mechanical (dial) switching**, which connected calls automatically.
 - **The task fit:** connecting calls was **codified** (one rule: link line A to line B), **high-volume**, **verifiable** (the call connects or it does not) and **cheap to get wrong** (a redial).
 - **Research — James Feigenbaum and Daniel Gross, *Quarterly Journal of Economics* (2024):**
@@ -432,11 +347,11 @@ A claims handler spends a typical week on five task groups. Each is given a 0–
 - Tasks are automatable when **codified, data-rich, digital, easy to verify, high-volume, bounded and cheap to get wrong** (CODE VBC).
 - **Polanyi's paradox** limited rule-based automation to explicit tasks; machine learning extends it to tasks with many examples.
 - **Generative AI** reaches **non-routine cognitive** tasks, so the most exposed work is now more educated and better paid than in earlier waves.
-- **Frey and Osborne** estimated 47% of US jobs at high risk by occupation; **task-based OECD studies** estimated about 9–14%, with a further 32% likely to change significantly.
+- **Frey and Osborne** estimated 47% of US jobs at high risk by occupation; **task-based OECD studies** estimated about 9–14% at high risk, with a further 32% likely to change significantly.
 - **Exposure** measures technical potential, not job loss; the **ILO** finds about one in four workers exposed, with clerical work highest and women over-represented.
 - Between feasibility and displacement lie **cost, reliability, integration, permission and redesign**.
 - Employment depends on **displacement, productivity and reinstatement** effects; robots reduced local US employment in 1990–2007.
-- Early generative AI evidence shows small declines for **online freelancers** and contested declines in **entry-level hiring** in exposed occupations.
+- Early generative AI evidence shows declines for **online freelancers** and contested declines in **entry-level hiring** in exposed occupations.
 - Automation costs fall most on **incumbent workers**; later cohorts adjust by choosing other paths.
 
 ---

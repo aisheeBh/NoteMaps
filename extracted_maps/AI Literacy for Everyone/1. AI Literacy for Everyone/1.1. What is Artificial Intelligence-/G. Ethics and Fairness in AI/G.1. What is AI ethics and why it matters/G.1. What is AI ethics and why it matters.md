@@ -90,40 +90,7 @@ Most ethical questions about AI are old questions — fairness, honesty, privacy
 
 **Figure 1.** How AI changes the path between a decision and the person it affects.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    subgraph HUMAN["Traditional decision"]
-        H1["Official or manager<br/>applies rules and judgement"]
-        H2["Affected person<br/>can ask why and appeal"]
-    end
-    subgraph AIPATH["AI-mediated decision"]
-        A1["Historical data<br/>collected for other purposes"]
-        A2["Developer chooses<br/>goal and method"]
-        A3["Vendor sells model<br/>to many deployers"]
-        A4["Deployer sets threshold<br/>and workflow"]
-        A5["Affected person<br/>often unaware AI was used"]
-    end
-    R1["Risk: inherited patterns<br/>of past injustice"]
-    R2["Risk: responsibility<br/>spread across many hands"]
-    R3["Risk: no explanation,<br/>no route to challenge"]
-
-    H1 ==> H2
-    A1 ==> A2 ==> A3 ==> A4 ==> A5
-    A1 -.-> R1
-    A3 -.-> R2
-    A5 -.-> R3
-
-    class H1,A2,A3,A4 key
-    class H2,A5 core
-    class A1 detail
-    class R1,R2,R3 caution
-```
+![Figure 1. How AI changes the path between a decision and the person it affects.](fig-G1-ai-path.svg)
 
 ### Old questions in a new setting
 
@@ -203,7 +170,7 @@ Moral philosophy offers several established ways of reasoning about what is righ
 
 ## The Recurring Themes of AI Ethics
 
-Hundreds of public statements on AI ethics have appeared since about 2016. They use different words but return to a small set of themes.
+Dozens of public statements on AI ethics have appeared since the mid-2010s. They use different words but return to a small set of themes.
 
 ### The core themes
 
@@ -221,32 +188,7 @@ Hundreds of public statements on AI ethics have appeared since about 2016. They 
 
 **Figure 3.** The recurring themes of AI ethics.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111','cScale0':'#BCD5EE','cScale1':'#D3ECD3','cScale2':'#FFE6A8','cScale3':'#F2F2F2','cScale4':'#BCD5EE','cScale5':'#D3ECD3','cScale6':'#FFE6A8','cScale7':'#F2F2F2','cScaleLabel0':'#000000','cScaleLabel1':'#000000','cScaleLabel2':'#000000','cScaleLabel3':'#000000','cScaleLabel4':'#000000','cScaleLabel5':'#000000','cScaleLabel6':'#000000','cScaleLabel7':'#000000'}}}%%
-mindmap
-  root((AI ethics))
-    Fairness
-      Equal treatment
-      Equal error burden
-    Transparency
-      Disclosure of AI use
-      Explanation of decisions
-    Accountability
-      Named owners
-      Redress
-    Privacy and consent
-      Data minimisation
-      Say over data use
-    Safety
-      Reliability
-      Safe failure
-    Human autonomy
-      Oversight
-      Freedom from manipulation
-    Wellbeing
-      Social benefit
-      Environmental cost
-```
+![Figure 3. The recurring themes of AI ethics.](fig-G1-themes.svg)
 
 ### Themes in tension
 
@@ -278,32 +220,7 @@ Ethical choices are made long before a model produces a single output. Each stag
 
 **Figure 4.** Ethical questions at each stage of an AI system's life.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    S1["1. Framing<br/>Should this be automated?"]
-    S2["2. Data<br/>Who is represented or missing?"]
-    S3["3. Design<br/>What proxy is optimised?"]
-    S4["4. Evaluation<br/>Who bears the errors?"]
-    S5["5. Deployment<br/>Who can override?"]
-    S6["6. Monitoring<br/>What harms appear in use?"]
-    S7["7. Retirement<br/>When to stop?"]
-    F["Feedback from affected<br/>people and complaints"]
-
-    S1 ==> S2 ==> S3 ==> S4 ==> S5 ==> S6 ==> S7
-    S6 -.-> F
-    F -. "revise framing,<br/>data or design" .-> S1
-
-    class S1 core
-    class S2,S3,S4,S5,S6 key
-    class S7 detail
-    class F accent
-```
+![Figure 4. Ethical questions at each stage of an AI system's life.](fig-G1-lifecycle.svg)
 
 > **Watch out:** the most consequential ethical decision is usually the **first** — what problem to solve and how to define success. A perfectly fair model of the wrong goal is still wrong.
 
@@ -405,13 +322,12 @@ Naming harms precisely makes them easier to find, measure and prevent.
   - The exams regulator, Ofqual, used a statistical **standardisation model** that adjusted grades to fit each school's results in previous years.
   - Where classes were very small, teachers' grades were used largely unchanged, because there was too little history to model.
 - **What happened on results day (13 August 2020):**
-  - Around **two in five** teacher-assessed grades were lowered by the model.
+  - About **two in five** A-level teacher estimates were lowered by at least one grade (about 39 per cent).
   - Students at schools with historically weaker results were capped by their school's past, however strong their own work.
   - Small classes — more common in independent, fee-paying schools — kept teachers' higher grades more often.
 - **Response:**
   - Public protest followed; students held signs criticising "the algorithm".
   - On **17 August** the government reversed course and allowed teacher-assessed grades; Scotland had made a similar reversal days earlier.
-  - Ofqual's chief regulator resigned later that month.
 - **Diagnosis through the five lenses:**
   - **Consequences:** the model achieved its aggregate goal — national grade distributions resembled previous years — while producing serious individual injustice.
   - **Duties:** individuals were judged largely by others' past performance, not their own.
@@ -421,36 +337,7 @@ Naming harms precisely makes them easier to find, measure and prevent.
 
 **Figure 6.** How the 2020 grading model turned an aggregate goal into individual harm.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    G["Goal: keep national grades<br/>in line with past years"]
-    D["Inputs: school's past results<br/>plus teacher rank order"]
-    M["Standardisation model"]
-    O1["Aggregate result:<br/>distribution looks normal"]
-    O2["Harm: strong students capped<br/>by their school's history"]
-    O3["Harm: small classes kept<br/>higher teacher grades"]
-    R["Reversal to teacher grades<br/>four days later"]
-
-    G ==> M
-    D ==> M
-    M ==> O1
-    M -- "for individuals" --> O2
-    M -- "by school type" --> O3
-    O2 -.-> R
-    O3 -.-> R
-
-    class G core
-    class D,M key
-    class O1 good
-    class O2,O3 caution
-    class R key
-```
+![Figure 6. How the 2020 grading model turned an aggregate goal into individual harm.](fig-G1-grading.svg)
 
 ---
 
@@ -493,7 +380,7 @@ flowchart TD
 - **Can ethical principles be made precise without losing their meaning?**
   - Turning "fairness" into a number forces choices that the principle itself does not settle.
 - **Who should decide the values built into widely used systems?**
-  - A model used in 150 countries cannot reflect every society's norms; the legitimate process for choosing remains unclear.
+  - A model sold to many countries cannot reflect every society's norms; the legitimate process for choosing remains unclear.
 - **How should responsibility work as systems become more autonomous?**
   - Agents that act over many steps strain existing ideas of who decided what.
 - **Should some applications simply not be built?**

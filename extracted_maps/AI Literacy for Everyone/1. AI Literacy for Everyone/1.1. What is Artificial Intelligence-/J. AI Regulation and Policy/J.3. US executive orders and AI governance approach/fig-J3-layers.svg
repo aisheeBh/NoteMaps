@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Five overlapping layers of US AI governance</title>
+  <desc>Five horizontal bands stacked from top to bottom: presidential directives, federal agency guidance, existing sector and consumer law, state law, and courts. Each band names the layer and gives its main instrument or actor.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Five overlapping layers of US AI governance</text>
+
+  <rect x="40" y="90" width="880" height="72" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="62" y="133" font-size="18" font-weight="bold" fill="#FFFFFF">Presidential directives</text>
+  <text x="380" y="133" font-size="16" fill="#FFFFFF">Executive orders and strategy set agency priorities</text>
+
+  <rect x="40" y="172" width="880" height="72" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="62" y="215" font-size="18" font-weight="bold" fill="#111111">Agency guidance and standards</text>
+  <text x="380" y="215" font-size="16" fill="#111111">NIST risk framework and OMB rules for federal use</text>
+
+  <rect x="40" y="254" width="880" height="72" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="62" y="297" font-size="18" font-weight="bold" fill="#111111">Existing sector and consumer law</text>
+  <text x="380" y="297" font-size="16" fill="#111111">FTC, EEOC, FDA and CFPB apply current powers</text>
+
+  <rect x="40" y="336" width="880" height="72" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="62" y="379" font-size="18" font-weight="bold" fill="#111111">State law</text>
+  <text x="380" y="379" font-size="16" fill="#111111">Statutes on automated decisions, deepfakes and frontier models</text>
+
+  <rect x="40" y="418" width="880" height="72" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="62" y="461" font-size="18" font-weight="bold" fill="#111111">Courts</text>
+  <text x="380" y="461" font-size="16" fill="#111111">Contract, tort, civil rights and IP claims decide liability</text>
+
+  <text x="480" y="520" text-anchor="middle" font-size="15" fill="#111111">Layers act independently; no single layer controls the whole field.</text>
+</svg>

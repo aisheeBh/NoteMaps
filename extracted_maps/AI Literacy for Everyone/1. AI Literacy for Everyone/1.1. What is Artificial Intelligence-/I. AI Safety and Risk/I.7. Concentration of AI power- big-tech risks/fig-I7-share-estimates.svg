@@ -1,37 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
   <rect width="100%" height="100%" fill="#FFFFFF"/>
-  <title>One firm's share of AI chip supply, by estimate method</title>
-  <desc>Three bars showing reported shares of AI chip supply for one dominant designer: 68 per cent by Epoch AI's compute-based tracking, a range of 80 to 95 per cent from analyst commentary, and 77 per cent as a wafer-use projection. The methods differ, so the bars are not directly comparable.</desc>
-  <defs>
-    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
-      <rect width="10" height="10" fill="#FFE6A8"/><circle cx="5" cy="5" r="1.6" fill="#7A5200"/>
-    </pattern>
-  </defs>
-  <text x="480" y="46" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">One firm's share of AI chip supply, by estimate method</text>
-  <text x="40" y="112" font-size="16" font-weight="bold" fill="#111111">Epoch AI, computing capacity</text>
-  <text x="40" y="134" font-size="15" fill="#111111">shipped in Q4 2025 (tracked designers)</text>
-  <rect x="340" y="98" width="367" height="48" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
-  <text x="697" y="128" text-anchor="end" font-size="18" font-weight="bold" fill="#111111">68%</text>
-  <text x="40" y="200" font-size="16" font-weight="bold" fill="#111111">Analyst estimates</text>
-  <text x="40" y="222" font-size="15" fill="#111111">units or revenue; methods vary</text>
-  <text x="760" y="186" text-anchor="end" font-size="18" font-weight="bold" fill="#111111">80 to 95%</text>
-  <rect x="772" y="164" width="81" height="48" fill="url(#dots)" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
-  <text x="40" y="288" font-size="16" font-weight="bold" fill="#111111">Morgan Stanley projection</text>
-  <text x="40" y="310" font-size="15" fill="#111111">share of AI wafer use, 2025</text>
-  <rect x="340" y="262" width="418" height="48" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
-  <text x="750" y="292" text-anchor="end" font-size="18" font-weight="bold" fill="#111111">77%</text>
-  <line x1="340" y1="330" x2="880" y2="330" stroke="#222222" stroke-width="2"/>
-  <line x1="340" y1="330" x2="340" y2="338" stroke="#222222" stroke-width="2"/>
-  <text x="340" y="358" text-anchor="middle" font-size="15" fill="#111111">0</text>
-  <line x1="475" y1="330" x2="475" y2="338" stroke="#222222" stroke-width="2"/>
-  <text x="475" y="358" text-anchor="middle" font-size="15" fill="#111111">25</text>
-  <line x1="610" y1="330" x2="610" y2="338" stroke="#222222" stroke-width="2"/>
-  <text x="610" y="358" text-anchor="middle" font-size="15" fill="#111111">50</text>
-  <line x1="745" y1="330" x2="745" y2="338" stroke="#222222" stroke-width="2"/>
-  <text x="745" y="358" text-anchor="middle" font-size="15" fill="#111111">75</text>
-  <line x1="880" y1="330" x2="880" y2="338" stroke="#222222" stroke-width="2"/>
-  <text x="880" y="358" text-anchor="middle" font-size="15" fill="#111111">100</text>
-  <text x="610" y="388" text-anchor="middle" font-size="16" fill="#111111">Share of supply (%)</text>
-  <text x="480" y="440" text-anchor="middle" font-size="15" fill="#111111">Schematic comparison of reported figures. Each measure counts something different.</text>
-  <text x="480" y="466" text-anchor="middle" font-size="15" fill="#111111">The bars are not directly comparable and should not be averaged.</text>
+  <title>Shares of tracked AI chip supply, Epoch AI, Q4 2025</title>
+  <desc>Two horizontal bars on a 0 to 100 per cent scale: Nvidia at 68 per cent and Google at 19 per cent of tracked AI chip supply in the fourth quarter of 2025, from Epoch AI's tracking of computing capacity shipped by tracked designers. Excluded designers mean each share is slightly overstated. Schematic of reported figures.</desc>
+  <text x="480" y="46" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">Shares of tracked AI chip supply, Q4 2025</text>
+  <text x="480" y="74" text-anchor="middle" font-size="15" fill="#111111">Epoch AI tracking of computing capacity shipped by tracked designers</text>
+
+  <text x="40" y="158" font-size="16" font-weight="bold" fill="#111111">Nvidia</text>
+  <rect x="200" y="132" width="370" height="48" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="582" y="162" text-anchor="start" font-size="18" font-weight="bold" fill="#111111">68%</text>
+
+  <text x="40" y="258" font-size="16" font-weight="bold" fill="#111111">Google</text>
+  <rect x="200" y="232" width="103" height="48" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="318" y="262" text-anchor="start" font-size="18" font-weight="bold" fill="#111111">19%</text>
+
+  <line x1="200" y1="330" x2="744" y2="330" stroke="#222222" stroke-width="2"/>
+  <line x1="200" y1="330" x2="200" y2="338" stroke="#222222" stroke-width="2"/>
+  <text x="200" y="358" text-anchor="middle" font-size="15" fill="#111111">0</text>
+  <line x1="336" y1="330" x2="336" y2="338" stroke="#222222" stroke-width="2"/>
+  <text x="336" y="358" text-anchor="middle" font-size="15" fill="#111111">25</text>
+  <line x1="472" y1="330" x2="472" y2="338" stroke="#222222" stroke-width="2"/>
+  <text x="472" y="358" text-anchor="middle" font-size="15" fill="#111111">50</text>
+  <line x1="608" y1="330" x2="608" y2="338" stroke="#222222" stroke-width="2"/>
+  <text x="608" y="358" text-anchor="middle" font-size="15" fill="#111111">75</text>
+  <line x1="744" y1="330" x2="744" y2="338" stroke="#222222" stroke-width="2"/>
+  <text x="744" y="358" text-anchor="middle" font-size="15" fill="#111111">100</text>
+  <text x="472" y="388" text-anchor="middle" font-size="16" fill="#111111">Share of tracked supply (%)</text>
+
+  <text x="480" y="440" text-anchor="middle" font-size="15" fill="#111111">Amazon, AMD, Huawei and others make up the remaining 13%.</text>
+  <text x="480" y="466" text-anchor="middle" font-size="15" fill="#111111">Excluded designers mean each tracked share is slightly overstated; other methods give other figures.</text>
 </svg>

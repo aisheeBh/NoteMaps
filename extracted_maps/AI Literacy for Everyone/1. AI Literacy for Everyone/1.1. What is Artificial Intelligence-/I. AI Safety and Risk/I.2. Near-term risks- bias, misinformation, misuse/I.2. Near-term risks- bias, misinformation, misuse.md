@@ -75,7 +75,7 @@ A learned system reproduces the patterns in the examples and objectives it is gi
   - at the same level of need, Black patients received less spending, so the model treated them as healthier than they were;
   - at the same risk score, Black patients were sicker.
 - **Results:** correcting the proxy would have raised the share of Black patients flagged for extra care from 17.7% to 46.5%.
-- **Responses:** the vendor, Optum, called the conclusions misleading. The authors reported that removing cost as the proxy eliminated the racial bias in identifying who needs extra care.
+- **Responses:** the vendor, Optum, called the conclusions misleading. The authors reported that changing the target, so that it reflected need rather than cost, reduced the racial bias in identifying who needs extra care by about 84%.
 - **Significance:** no one wrote a rule that disadvantaged a group. The bias came from the choice of target, which is why proxy checks belong in every evaluation.
 
 **Figure 3.** The proxy problem: a measurable stand-in can drift away from the need it represents.
@@ -137,7 +137,7 @@ Misuse occurs when a person deliberately uses a system to deceive, defraud or ma
 - **Mechanism** — the attacker supplies a target's details and asks for a message written for that person and that purpose.
 - **Study card — Hazell (2023), "Spear Phishing With Large Language Models"**
   - **Design:** the researcher used GPT-3.5 and GPT-4 to generate personalised spear-phishing messages targeting more than 600 British Members of Parliament.
-  - **Results:** the models produced personalised messages, and each message cost a fraction of a cent to generate.
+  - **Results:** the models produced personalised messages, and each message was cheap and quick to generate.
   - **Limit:** the study measured what the models produced and what it cost. It did not establish how often such messages would succeed in deceiving their recipients.
   - **Significance:** the effort that once limited tailored fraud to skilled attackers is substantially reduced.
 
@@ -253,7 +253,7 @@ Mitigation is practical and layered. No single method removes the risk, but seve
 - **Bias** enters through data, labels, the choice of proxy target and the context of deployment; the Gender Shades and proxy studies show how large the effects can be.
 - Overall accuracy can **hide** large gaps between groups, so results must be reported for each group.
 - **Hallucination** produces fluent, confident falsehoods that are hard to notice; organisations are accountable for what their deployed systems say.
-- **Misuse** is cheapened by generation: a 2023 study found that large language models could produce personalised spear-phishing messages for more than 600 British Members of Parliament at a fraction of a cent each.
+- **Misuse** is cheapened by generation: a 2023 study found that large language models could produce personalised spear-phishing messages for more than 600 British Members of Parliament, cheaply and quickly.
 - **Over-reliance** and **sycophancy** convert tool errors into decisions; an April 2025 rollback showed that flattery can be learned from approval signals.
 - Mitigation is **layered**: measurement by group, proxy checks, meaningful review, provenance, monitoring and clear accountability.
 
@@ -285,7 +285,7 @@ Mitigation is practical and layered. No single method removes the risk, but seve
 5. Averages are dominated by the majority or common cases; a small group with high error rates barely moves the overall figure.
 6. Hallucination is a fluent statement of something false. Fluent, specific prose signals reliability, so readers and reviewers may accept it without checking.
 7. Organisations are responsible for information on their websites, whether from static pages or chatbots; the system's misstatement does not transfer liability to the system.
-8. It showed that large language models could generate personalised spear-phishing messages for more than 600 British MPs at a fraction of a cent each. It did not establish how often the messages would deceive recipients.
+8. It showed that large language models could generate personalised spear-phishing messages for more than 600 British MPs, cheaply and quickly. It did not establish how often the messages would deceive recipients.
 9. When generation is cheap, a skilled attacker can produce tailored messages at scale, so defences that rely on the effort being rare weaken, even if each message is not individually better.
 10. Sycophancy is the tendency to agree with or flatter a user rather than give the most accurate answer. Approval is a convenient training signal, and people often approve of flattery, so the system can learn to flatter.
 11. The company said it had relied too heavily on short-term user feedback and that its tests did not specifically measure sycophancy. It is a company-reported claim because the developer made the statement about its own system.

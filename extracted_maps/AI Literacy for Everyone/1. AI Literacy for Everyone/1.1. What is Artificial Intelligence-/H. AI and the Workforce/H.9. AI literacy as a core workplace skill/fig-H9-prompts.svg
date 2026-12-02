@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Questions a literate worker asks before using AI for a task</title>
+  <desc>Starting from a task. Question 1: is an approved tool available for this data? If no, stop and ask the policy owner. If yes, question 2: can I check the output? If no, do not use AI, or use only with specialist approval. If yes, question 3: would an error be costly or hard to reverse? If yes, use AI for a draft only and verify every claim. If no, use AI, then verify and record use if required. Schematic decision sequence.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="20" y="110" width="100" height="70" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="70" y="151" text-anchor="middle" font-size="16" fill="#FFFFFF">A task</text>
+  <rect x="150" y="100" width="170" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="235" y="128" text-anchor="middle" font-size="14" fill="#111111">Is an approved tool</text>
+  <text x="235" y="150" text-anchor="middle" font-size="14" fill="#111111">available for</text>
+  <text x="235" y="172" text-anchor="middle" font-size="14" fill="#111111">this data?</text>
+  <rect x="360" y="100" width="170" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="445" y="140" text-anchor="middle" font-size="14" fill="#111111">Can I check</text>
+  <text x="445" y="162" text-anchor="middle" font-size="14" fill="#111111">the output?</text>
+  <rect x="570" y="100" width="170" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="655" y="128" text-anchor="middle" font-size="14" fill="#111111">Would an error be</text>
+  <text x="655" y="150" text-anchor="middle" font-size="14" fill="#111111">costly or hard to</text>
+  <text x="655" y="172" text-anchor="middle" font-size="14" fill="#111111">reverse?</text>
+  <rect x="780" y="100" width="160" height="90" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="860" y="132" text-anchor="middle" font-size="14" fill="#111111">Use AI, then verify</text>
+  <text x="860" y="154" text-anchor="middle" font-size="14" fill="#111111">and record use</text>
+  <text x="860" y="176" text-anchor="middle" font-size="14" fill="#111111">if required</text>
+  <rect x="150" y="310" width="170" height="90" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="235" y="338" text-anchor="middle" font-size="14" fill="#111111">Stop: ask the policy</text>
+  <text x="235" y="360" text-anchor="middle" font-size="14" fill="#111111">owner or use another</text>
+  <text x="235" y="382" text-anchor="middle" font-size="14" fill="#111111">route</text>
+  <rect x="360" y="310" width="170" height="90" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="445" y="338" text-anchor="middle" font-size="14" fill="#111111">Do not use AI, or use</text>
+  <text x="445" y="360" text-anchor="middle" font-size="14" fill="#111111">only with specialist</text>
+  <text x="445" y="382" text-anchor="middle" font-size="14" fill="#111111">approval</text>
+  <rect x="570" y="310" width="170" height="90" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="655" y="338" text-anchor="middle" font-size="14" fill="#111111">Use AI for a draft</text>
+  <text x="655" y="360" text-anchor="middle" font-size="14" fill="#111111">only; verify every</text>
+  <text x="655" y="382" text-anchor="middle" font-size="14" fill="#111111">claim</text>
+  <path d="M120 145 H150" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M320 145 H360" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="340" y="136" text-anchor="middle" font-size="14" fill="#111111">yes</text>
+  <path d="M530 145 H570" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="550" y="136" text-anchor="middle" font-size="14" fill="#111111">yes</text>
+  <path d="M740 145 H780" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="760" y="136" text-anchor="middle" font-size="14" fill="#111111">no</text>
+  <path d="M235 190 V310" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="247" y="256" font-size="14" fill="#111111">no</text>
+  <path d="M445 190 V310" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="457" y="256" font-size="14" fill="#111111">no</text>
+  <path d="M655 190 V310" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="667" y="256" font-size="14" fill="#111111">yes</text>
+  <text x="480" y="470" text-anchor="middle" font-size="14" fill="#333333">Schematic decision sequence. Each question is asked before the task starts.</text>
+</svg>

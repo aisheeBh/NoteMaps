@@ -33,30 +33,7 @@ The list followed a protest by thousands of its own employees against a Pentagon
 
 **Figure 1.** From principles to law: four kinds of framework and their relationship.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    V["Values and principles<br/>OECD, UNESCO"]
-    G["Requirements and guidelines<br/>EU trustworthy AI, IEEE"]
-    S["Management and risk standards<br/>NIST AI RMF, ISO/IEC 42001"]
-    L["Binding regulation<br/>EU AI Act"]
-    P["Practice inside an<br/>organisation"]
-
-    V ==> G ==> S ==> L
-    S -.-> P
-    L ==> P
-    V -.-> L
-
-    class V core
-    class G,S key
-    class L accent
-    class P good
-```
+![Figure 1. From principles to law: four kinds of framework and their relationship.](fig-G10-kinds.svg)
 
 ### What the frameworks have in common
 
@@ -179,29 +156,7 @@ A city council plans an AI tool that prioritises housing repairs. Using a value-
 
 **Figure 2.** From stakeholders' values to verified requirements.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    A["1. Identify stakeholders"]
-    B["2. Elicit and rank their values"]
-    C["3. Resolve conflicts<br/>between values"]
-    D["4. Write requirements<br/>with owners"]
-    E["5. Design and build<br/>to the requirements"]
-    F["6. Verify and monitor<br/>against each requirement"]
-    G["Value-aligned system<br/>with evidence"]
-
-    A ==> B ==> C ==> D ==> E ==> F ==> G
-    F -. "gaps found" .-> D
-
-    class A core
-    class B,C,D,E key
-    class F key
-    class G good
-```
+![Figure 2. From stakeholders' values to verified requirements.](fig-G10-values.svg)
 
 ---
 
@@ -222,26 +177,7 @@ flowchart TD
 
 **Figure 3.** The four functions of the NIST AI Risk Management Framework.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-
-    GV["GOVERN<br/>culture, roles, policies,<br/>accountability"]
-    MP["MAP<br/>context, purpose,<br/>stakeholders, impacts"]
-    MS["MEASURE<br/>tests, metrics,<br/>monitoring"]
-    MG["MANAGE<br/>prioritise, mitigate,<br/>respond, retire"]
-
-    GV ==> MP
-    GV ==> MS
-    GV ==> MG
-    MP ==> MS ==> MG
-    MG -. "lessons feed back" .-> MP
-
-    class GV core
-    class MP,MS,MG key
-```
+![Figure 3. The four functions of the NIST AI Risk Management Framework.](fig-G10-nist.svg)
 
 ### ISO/IEC 42001 (2023)
 
@@ -292,7 +228,7 @@ Separate rules apply to **general-purpose AI models**, including documentation, 
 ### Timing and caution
 
 - **Phased application:** prohibitions and AI-literacy duties from February 2025; general-purpose model rules from August 2025; most remaining rules from August 2026.
-- **Adjustment in 2026:** a simplification package agreed in 2026 postponed the application of the high-risk requirements — for the listed standalone systems to **December 2027**, and for AI embedded in regulated products to **August 2028** — while leaving transparency rules for synthetic content on their earlier timeline.
+- **Adjustment in 2026:** the Digital Omnibus on AI moves the high-risk requirements — for listed standalone systems to **2 December 2027**, and for AI embedded in regulated products to **2 August 2028**. Check the adopted text in the Official Journal before relying on these dates.
 - **Penalties:** the most serious infringements can attract fines of up to 7 % of worldwide annual turnover or €35 million, whichever is higher.
 
 > **Watch out:** dates and details of regulation change. Professionals should check the current position for their sector and country instead of relying on a summary — the principles of risk-based, rights-grounded regulation are more stable than the schedule.
@@ -356,38 +292,7 @@ An insurer lists five AI uses and applies an EU-style risk classification.
 
 **Figure 5.** A decision path for classifying an AI use.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    S["List the AI use"]
-    Q1{"A prohibited practice?"}
-    Q2{"In a listed high-risk area<br/>or a safety component?"}
-    Q3{"Does it interact with people<br/>or generate synthetic content?"}
-    X["Do not deploy"]
-    H["High risk: full requirements,<br/>assessment, oversight"]
-    L["Limited risk:<br/>transparency duties"]
-    M["Minimal risk:<br/>inventory and good practice"]
-
-    S ==> Q1
-    Q1 -- "yes" --> X
-    Q1 == "no" ==> Q2
-    Q2 -- "yes" --> H
-    Q2 == "no" ==> Q3
-    Q3 -- "yes" --> L
-    Q3 -- "no" --> M
-
-    class S core
-    class Q1,Q2,Q3 key
-    class X caution
-    class H accent
-    class L,M good
-```
+![Figure 5. A decision path for classifying an AI use.](fig-G10-classify.svg)
 
 ---
 
@@ -425,7 +330,7 @@ flowchart TD
 - **OECD** (2019, 2024) and **UNESCO** (2021) set intergovernmental principles; the **EU's trustworthy-AI guidelines** (2019) set seven requirements — lawful, ethical, robust.
 - **IEEE** contributes *Ethically Aligned Design* and the **7000 series**, including a model process for turning stakeholders' values into verified requirements.
 - **NIST AI RMF** (Govern, Map, Measure, Manage) and **ISO/IEC 42001** provide risk and management-system approaches; certification shows a process, not a safe product.
-- The **EU AI Act** (Regulation 2024/1689) classifies AI into **unacceptable, high, limited and minimal risk**; its requirements echo the ethical principles; high-risk obligations were pushed back to 2027–2028 in 2026.
+- The **EU AI Act** (Regulation 2024/1689) classifies AI into **unacceptable, high, limited and minimal risk**; its requirements echo the ethical principles; the 2026 Digital Omnibus on AI moved high-risk obligations to 2027–2028, subject to the adopted text.
 - Principles alone fail through vagueness, voluntariness, ethics washing and commercial pressure; Google's principles (2018, revised 2025) show how voluntary pledges can change.
 - Good practice: owner, requirements with tests, risk classification, impact assessments, documentation, training, monitoring and independent challenge.
 
@@ -442,7 +347,7 @@ flowchart TD
 7. What does ISO/IEC 42001 certify, and what does it not certify?
 8. Describe the four risk tiers of the EU AI Act, with one example of each.
 9. Which obligations apply to providers of high-risk AI systems?
-10. How did the 2026 changes affect the timetable of the EU AI Act?
+10. What does the 2026 Digital Omnibus on AI do to the timetable of the EU AI Act, and what should be checked?
 11. What does the Google/Project Maven case show about voluntary principles?
 12. Why does "convergence on words" not mean agreement on practice?
 13. Classify the following using an EU-style approach: (a) a chatbot answering shop-opening-hours queries; (b) software that ranks job applicants; (c) a game's non-player characters.
@@ -459,7 +364,7 @@ flowchart TD
 7. That an organisation runs a management system for AI — policies, roles, risk assessment and controls. It does not certify that any particular model is safe or fair.
 8. Unacceptable: social scoring (prohibited). High: CV screening or credit scoring (strict requirements). Limited: chatbots (transparency). Minimal: spam filters (no new obligations).
 9. Risk management, data governance, technical documentation, logging, transparency to deployers, human oversight, accuracy and robustness, conformity assessment and post-market monitoring.
-10. A 2026 simplification package delayed high-risk requirements for listed standalone systems to December 2027 and for AI in regulated products to August 2028, leaving some transparency rules on their original timeline.
+10. The Digital Omnibus on AI moves high-risk requirements for listed standalone systems to 2 December 2027 and for AI in regulated products to 2 August 2028. The adopted text in the Official Journal must be checked.
 11. Employee action and a public pledge changed a decision, but voluntary principles can be revised without outside enforcement — the 2025 update removed the list of applications the company would not pursue.
 12. The same word — such as fairness — can mean equal outcomes, equal opportunity or equal error rates, so agreeing on the word does not decide what to build or measure.
 13. (a) Limited risk — disclose that it is AI; (b) high risk — employment is a listed area; (c) minimal risk.

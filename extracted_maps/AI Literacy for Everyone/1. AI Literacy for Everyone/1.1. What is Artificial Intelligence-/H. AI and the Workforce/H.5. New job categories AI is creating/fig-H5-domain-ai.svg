@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Combining domain knowledge with AI capability to reach new roles</title>
+  <desc>Three rows. Each row combines a domain knowledge base with AI capability (model behaviour, evaluation and workflow design) to produce a new role. Clinical knowledge plus AI capability gives a clinical AI specialist. Legal knowledge plus AI capability gives a legal engineer. Claims or finance knowledge plus AI capability gives an AI operations analyst. Schematic.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="40" y="110" width="250" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="165" y="150" text-anchor="middle" font-size="16" fill="#111111">Clinical knowledge</text>
+  <rect x="40" y="235" width="250" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="165" y="275" text-anchor="middle" font-size="16" fill="#111111">Legal knowledge</text>
+  <rect x="40" y="360" width="250" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="165" y="400" text-anchor="middle" font-size="16" fill="#111111">Claims or finance knowledge</text>
+  <rect x="350" y="110" width="260" height="70" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="480" y="140" text-anchor="middle" font-size="15" fill="#111111">AI capability:</text>
+  <text x="480" y="162" text-anchor="middle" font-size="14" fill="#111111">model behaviour, evaluation, workflow</text>
+  <rect x="350" y="235" width="260" height="70" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="480" y="265" text-anchor="middle" font-size="15" fill="#111111">AI capability:</text>
+  <text x="480" y="287" text-anchor="middle" font-size="14" fill="#111111">model behaviour, evaluation, workflow</text>
+  <rect x="350" y="360" width="260" height="70" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="480" y="390" text-anchor="middle" font-size="15" fill="#111111">AI capability:</text>
+  <text x="480" y="412" text-anchor="middle" font-size="14" fill="#111111">model behaviour, evaluation, workflow</text>
+  <rect x="680" y="110" width="240" height="70" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="800" y="150" text-anchor="middle" font-size="16" fill="#111111">Clinical AI specialist</text>
+  <rect x="680" y="235" width="240" height="70" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="800" y="275" text-anchor="middle" font-size="16" fill="#111111">Legal engineer</text>
+  <rect x="680" y="360" width="240" height="70" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="800" y="400" text-anchor="middle" font-size="16" fill="#111111">AI operations analyst</text>
+  <path d="M290 145 H350" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M290 270 H350" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M290 395 H350" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M610 145 H680" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M610 270 H680" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M610 395 H680" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="480" y="510" text-anchor="middle" font-size="14" fill="#333333">Schematic. Each new role combines one domain with the same AI capability.</text>
+</svg>

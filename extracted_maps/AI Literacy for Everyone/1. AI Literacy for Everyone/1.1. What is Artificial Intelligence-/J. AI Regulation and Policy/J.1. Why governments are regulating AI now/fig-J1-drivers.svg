@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Four pressures that converge to prompt AI regulation</title>
+  <desc>Four pressure boxes on the left each feed by arrow into one central box labelled public pressure to regulate. Each pressure box has a bold title and one line of explanation.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Four pressures that converge to prompt regulation</text>
+
+  <rect x="40" y="95" width="420" height="82" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="250" y="127" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Capability outran existing law</text>
+  <text x="250" y="154" text-anchor="middle" font-size="16" fill="#111111">Older rules assume a human decision-maker</text>
+
+  <rect x="40" y="195" width="420" height="82" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="250" y="227" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Harm became visible and attributable</text>
+  <text x="250" y="254" text-anchor="middle" font-size="16" fill="#111111">Named victims and measurable costs</text>
+
+  <rect x="40" y="295" width="420" height="82" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="250" y="327" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Scale and speed of deployment</text>
+  <text x="250" y="354" text-anchor="middle" font-size="16" fill="#111111">One flawed system reaches millions</text>
+
+  <rect x="40" y="395" width="420" height="82" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="250" y="427" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Concentration of power</text>
+  <text x="250" y="454" text-anchor="middle" font-size="16" fill="#111111">A few developers control frontier models</text>
+
+  <rect x="620" y="200" width="300" height="140" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="770" y="262" text-anchor="middle" font-size="20" font-weight="bold" fill="#FFFFFF">Governments</text>
+  <text x="770" y="289" text-anchor="middle" font-size="20" font-weight="bold" fill="#FFFFFF">decide to regulate</text>
+
+  <line x1="462" y1="136" x2="618" y2="236" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="462" y1="236" x2="618" y2="262" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="462" y1="336" x2="618" y2="288" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="462" y1="436" x2="618" y2="314" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+</svg>

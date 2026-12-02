@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Four routes to liability for AI-caused harm</title>
+  <desc>A single box for harm from an AI system at the top, with four routes beneath it: negligence, product liability, contract, and statutory liability. Each route lists the elements the claimant must establish.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Four routes to liability for AI-caused harm</text>
+
+  <rect x="280" y="90" width="400" height="70" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="122" text-anchor="middle" font-size="17" font-weight="bold" fill="#FFFFFF">Harm caused by an AI system</text>
+  <text x="480" y="146" text-anchor="middle" font-size="15" fill="#FFFFFF">A claimant chooses the route it can prove</text>
+
+  <line x1="480" y1="160" x2="130" y2="238" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="480" y1="160" x2="360" y2="238" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="480" y1="160" x2="600" y2="238" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="480" y1="160" x2="830" y2="238" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="30" y="240" width="200" height="230" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="130" y="274" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Negligence</text>
+  <text x="130" y="308" text-anchor="middle" font-size="15" fill="#111111">Duty of care owed</text>
+  <text x="130" y="332" text-anchor="middle" font-size="15" fill="#111111">Breach of reasonable</text>
+  <text x="130" y="354" text-anchor="middle" font-size="15" fill="#111111">care</text>
+  <text x="130" y="384" text-anchor="middle" font-size="15" fill="#111111">Foreseeable harm</text>
+  <text x="130" y="406" text-anchor="middle" font-size="15" fill="#111111">caused by the breach</text>
+
+  <rect x="260" y="240" width="200" height="230" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="360" y="274" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Product liability</text>
+  <text x="360" y="308" text-anchor="middle" font-size="15" fill="#111111">Product was defective</text>
+  <text x="360" y="330" text-anchor="middle" font-size="15" fill="#111111">when supplied</text>
+  <text x="360" y="360" text-anchor="middle" font-size="15" fill="#111111">Damage suffered</text>
+  <text x="360" y="390" text-anchor="middle" font-size="15" fill="#111111">Causation shown</text>
+  <text x="360" y="420" text-anchor="middle" font-size="15" fill="#111111">Fault need not be proved</text>
+
+  <rect x="500" y="240" width="200" height="230" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="600" y="274" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Contract</text>
+  <text x="600" y="308" text-anchor="middle" font-size="15" fill="#111111">Promise or warranty</text>
+  <text x="600" y="330" text-anchor="middle" font-size="15" fill="#111111">about performance</text>
+  <text x="600" y="360" text-anchor="middle" font-size="15" fill="#111111">Performance breached</text>
+  <text x="600" y="390" text-anchor="middle" font-size="15" fill="#111111">Loss caused by the</text>
+  <text x="600" y="412" text-anchor="middle" font-size="15" fill="#111111">breach</text>
+
+  <rect x="730" y="240" width="200" height="230" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="830" y="274" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Statutory</text>
+  <text x="830" y="300" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">liability</text>
+  <text x="830" y="334" text-anchor="middle" font-size="15" fill="#111111">Duty set by law</text>
+  <text x="830" y="360" text-anchor="middle" font-size="15" fill="#111111">Breach of that duty</text>
+  <text x="830" y="390" text-anchor="middle" font-size="15" fill="#111111">Remedy or penalty</text>
+  <text x="830" y="412" text-anchor="middle" font-size="15" fill="#111111">set by the statute</text>
+
+  <text x="480" y="508" text-anchor="middle" font-size="15" fill="#111111">Schematic; the elements vary by jurisdiction and by the wording of each rule.</text>
+</svg>

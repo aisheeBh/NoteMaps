@@ -47,36 +47,7 @@ Nobody had to intend harm for the design to produce it: a technical choice about
 
 **Figure 1.** The core ideas of ethical AI and how they support one another.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-
-    H["Human dignity, rights<br/>and well-being"]
-    F["Fairness<br/>no unjustified discrimination"]
-    T["Transparency<br/>and explanation"]
-    A["Accountability<br/>and redress"]
-    P["Privacy, consent<br/>and data rights"]
-    I["Inclusion<br/>design with affected people"]
-    L["Liberties<br/>limits on surveillance and power"]
-
-    H ==> F
-    H ==> T
-    H ==> A
-    H ==> P
-    H ==> I
-    H ==> L
-    T -- "enables" --> A
-    A -- "enforces" --> F
-    I -- "improves" --> F
-    P -- "protects" --> L
-
-    class H core
-    class F,T,A key
-    class P,I,L detail
-```
+![Figure 1. The core ideas of ethical AI and how they support one another.](fig-G-core-ideas.svg)
 
 ---
 
@@ -107,7 +78,7 @@ flowchart TD
 - **2018–2020: scandals and activism.** Employee protests, civil-society campaigns and investigative journalism lead companies and cities to restrict some uses, such as facial recognition.
 - **2021–2024: from principles to rules.** UNESCO's global recommendation (2021); the EU AI Act (adopted 2024); national strategies, standards and sector rules; risk-management frameworks.
 - **2022 onwards: generative AI.** Large language models and image generators widen the agenda to include synthetic media, copyright and training data, emotional reliance, labour behind data labelling, and large-scale misinformation.
-- **2025–2026: implementation and recalibration.** Regulators begin enforcing, some deadlines are postponed, and debates continue about how much regulation innovation can bear.
+- **2025–2026: implementation and recalibration.** Regulators begin enforcing, some deadlines have been moved, and debates continue about how much regulation innovation can bear.
 
 **Figure 2.** A timeline of the development of AI ethics.
 
@@ -207,33 +178,7 @@ Mathematicians have shown that when groups differ in their base rates, several o
 
 **Figure 3.** The life of a responsible AI system, from the first question to retirement.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    Q["1. Should this be automated?<br/>What is the real goal?"]
-    R["2. Classify the risk and<br/>name an accountable owner"]
-    D["3. Design with affected people;<br/>choose data and labels with care"]
-    T["4. Test by group;<br/>document results and limits"]
-    C{"5. Approval gate:<br/>acceptable evidence?"}
-    L["6. Launch with notice,<br/>explanation and appeal"]
-    M["7. Monitor outcomes,<br/>complaints and drift"]
-    X["8. Retire or redesign<br/>when evidence demands"]
-
-    Q ==> R ==> D ==> T ==> C
-    C -- "yes" --> L ==> M ==> X
-    C -- "no" --> D
-    M -. "incident or gap found" .-> D
-
-    class Q,R core
-    class D,T,L,M key
-    class C accent
-    class X good
-```
+![Figure 3. The life of a responsible AI system, from the first question to retirement.](fig-G-lifecycle.svg)
 
 ---
 
@@ -304,7 +249,7 @@ flowchart TD
 | Strength | Shared vocabulary and values | Concrete requirements and processes | Enforceable, with penalties |
 | Weakness | Vague; easily ignored | Voluntary; compliance can be superficial | Slow; varies by country; details change |
 
-> **Watch out:** regulatory timetables and details change. The EU AI Act's high-risk obligations, for example, were postponed in 2026. Professionals should check the current position rather than assume dates.
+> **Watch out:** regulatory timetables and details change. The 2026 Digital Omnibus on AI moved the EU AI Act's high-risk obligations to 2 December 2027 (standalone systems) and 2 August 2028 (embedded systems). Professionals should check the current position rather than assume dates.
 
 ---
 
@@ -343,36 +288,7 @@ An organisation is considering a tool that scores recorded video interviews and 
 
 **Figure 5.** How the buyer's questions led to a decision.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    V["Vendor offers an<br/>interview-scoring tool"]
-    Q1{"Evidence that it predicts<br/>performance in this job?"}
-    Q2{"Results by group and an<br/>independent audit?"}
-    Q3{"Reasons, override and<br/>candidate notice possible?"}
-    N["Decline to buy"]
-    A["Alternative: structured,<br/>human-scored interviews"]
-    Y["Buy with conditions,<br/>monitoring and exit clause"]
-
-    V ==> Q1
-    Q1 -- "no" --> N
-    Q1 == "yes" ==> Q2
-    Q2 -- "no" --> N
-    Q2 == "yes" ==> Q3
-    Q3 -- "no" --> N
-    Q3 == "yes" ==> Y
-    N ==> A
-
-    class V core
-    class Q1,Q2,Q3 key
-    class N caution
-    class A,Y good
-```
+![Figure 5. How the buyer's questions led to a decision.](fig-G-vendor.svg)
 
 ---
 

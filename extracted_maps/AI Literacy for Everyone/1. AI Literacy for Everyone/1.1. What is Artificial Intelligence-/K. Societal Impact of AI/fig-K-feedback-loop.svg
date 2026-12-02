@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>A sociotechnical feedback loop around an AI system</title>
+  <desc>Four boxes in a loop: an AI system shapes choices; people adapt their behaviour; institutions change norms and practice; new records are produced and feed back into the AI system through retraining, shown as a dashed arrow.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="44" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">A sociotechnical feedback loop</text>
+  <rect x="60" y="120" width="300" height="110" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="210" y="165" text-anchor="middle" font-size="18" font-weight="bold" fill="#FFFFFF">AI system</text>
+  <text x="210" y="192" text-anchor="middle" font-size="14" fill="#FFFFFF">makes and ranks decisions</text>
+  <rect x="600" y="120" width="300" height="110" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="750" y="165" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">People adapt</text>
+  <text x="750" y="192" text-anchor="middle" font-size="14" fill="#111111">change behaviour to suit it</text>
+  <rect x="600" y="330" width="300" height="110" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="750" y="375" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Institutions change</text>
+  <text x="750" y="402" text-anchor="middle" font-size="14" fill="#111111">norms, rules and practice</text>
+  <rect x="60" y="330" width="300" height="110" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="210" y="375" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">New records</text>
+  <text x="210" y="402" text-anchor="middle" font-size="14" fill="#111111">data reflect the changed world</text>
+  <line x1="360" y1="175" x2="600" y2="175" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+  <text x="480" y="162" text-anchor="middle" font-size="14" fill="#111111">shapes choices</text>
+  <line x1="750" y1="230" x2="750" y2="330" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+  <text x="772" y="285" font-size="14" fill="#111111">changes norms</text>
+  <line x1="600" y1="385" x2="360" y2="385" stroke="#222222" stroke-width="3" marker-end="url(#arr)"/>
+  <text x="480" y="372" text-anchor="middle" font-size="14" fill="#111111">produces new inputs</text>
+  <line x1="210" y1="330" x2="210" y2="230" stroke="#333333" stroke-width="2" stroke-dasharray="10 6" marker-end="url(#arr)"/>
+  <text x="228" y="285" font-size="14" fill="#111111">retrained on records</text>
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#111111">Schematic; the loop can reinforce the original design or correct it.</text>
+</svg>

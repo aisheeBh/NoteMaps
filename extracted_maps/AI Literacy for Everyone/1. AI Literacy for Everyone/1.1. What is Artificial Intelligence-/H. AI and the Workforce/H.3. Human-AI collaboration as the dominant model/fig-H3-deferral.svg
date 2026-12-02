@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Deferral workflow that routes each case to the AI or to a person</title>
+  <desc>An incoming case is assessed by the AI, which gives its own confidence. If confidence is high and the case type is routine, the AI decides; otherwise a person decides with the AI view available. Both routes record the outcome. A random sample of AI decisions is audited; errors found update the thresholds and model, which feed back into the confidence rule. Schematic deferral workflow.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="20" y="100" width="150" height="50" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="95" y="131" text-anchor="middle" font-size="16" fill="#FFFFFF">Incoming case</text>
+  <rect x="200" y="100" width="170" height="50" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="285" y="122" text-anchor="middle" font-size="14" fill="#111111">AI assesses case</text>
+  <text x="285" y="142" text-anchor="middle" font-size="14" fill="#111111">and its confidence</text>
+  <rect x="400" y="100" width="170" height="50" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="485" y="122" text-anchor="middle" font-size="14" fill="#111111">Confidence high and</text>
+  <text x="485" y="142" text-anchor="middle" font-size="14" fill="#111111">case type routine?</text>
+  <rect x="600" y="100" width="140" height="50" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="670" y="131" text-anchor="middle" font-size="16" fill="#111111">AI decides</text>
+  <rect x="400" y="240" width="170" height="60" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="485" y="266" text-anchor="middle" font-size="14" fill="#111111">Person decides,</text>
+  <text x="485" y="288" text-anchor="middle" font-size="14" fill="#111111">with AI view available</text>
+  <rect x="780" y="240" width="150" height="60" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="855" y="275" text-anchor="middle" font-size="16" fill="#111111">Outcome recorded</text>
+  <rect x="600" y="360" width="140" height="50" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="670" y="382" text-anchor="middle" font-size="14" fill="#111111">Random sample of</text>
+  <text x="670" y="402" text-anchor="middle" font-size="14" fill="#111111">AI decisions audited</text>
+  <rect x="200" y="460" width="730" height="50" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="565" y="491" text-anchor="middle" font-size="16" fill="#111111">Thresholds and model updated from errors and outcomes</text>
+  <path d="M170 125 H200" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M370 125 H400" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M570 125 H600" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="585" y="116" text-anchor="middle" font-size="14" fill="#111111">yes</text>
+  <path d="M485 150 V240" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="497" y="200" font-size="14" fill="#111111">no</text>
+  <path d="M740 125 H855 V240" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M570 270 H780" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M670 150 V360" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="682" y="338" font-size="14" fill="#111111">sampled</text>
+  <path d="M670 410 V460" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="682" y="442" font-size="14" fill="#111111">errors found</text>
+  <path d="M855 300 V460" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="865" y="385" font-size="14" fill="#111111">outcomes</text>
+</svg>

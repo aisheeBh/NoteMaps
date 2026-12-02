@@ -34,7 +34,7 @@ Phishing is the most common route into organisations. Its traditional weakness f
 - **Design:** a preprint in which the researcher used GPT-3.5 and GPT-4 to generate personalised spear-phishing messages aimed at more than 600 British Members of Parliament.
 - **Results:**
   - the models produced individually tailored messages for the targets;
-  - each message cost a fraction of a cent to generate.
+  - each message was cheap and quick to generate.
 - **Significance:** the study demonstrated capability and cost. It did not establish how often real recipients would respond, so the study should not be read as a measure of real-world success.
 
 **Figure 1.** Targeted phishing used to require hand effort; AI lowers the cost of tailoring (schematic).
@@ -213,7 +213,7 @@ AI systems add to the attack surface. A model that reads email, browses the web,
 
 ## Summary
 
-- AI lowers the **cost of tailored phishing**: the Hazell study showed generation of personalised messages for more than 600 British MPs at a fraction of a cent each.
+- AI lowers the **cost of tailored phishing**: the Hazell study showed generation of personalised messages for more than 600 British MPs, cheaply and quickly.
 - AI **shortens the window** between disclosure and exploitation, which the NCSC expects almost certainly to occur.
 - The Anthropic report on an **AI-orchestrated campaign** is company-reported and unverified; it estimated that AI performed roughly 80 to 90% of the work, with human decisions at key points.
 - Defenders use AI for **triage, anomaly detection, patch prioritisation and red teaming**; human judgement decides what matters.
@@ -243,7 +243,7 @@ AI systems add to the attack surface. A model that reads email, browses the web,
 
 1. A cyberattack is an attempt to gain unauthorised access to, disrupt or extract value from systems or the people who run them. Social engineering manipulates people rather than technical controls. The attack surface is every point where an attacker can try to enter or influence a system.
 2. Tailoring a convincing message took hand effort, so attackers either sent generic mass messages or invested in a few targets. AI can generate personalised text cheaply, which narrows that trade-off.
-3. It showed that GPT-3.5 and GPT-4 could generate personalised spear-phishing messages for more than 600 British MPs, each costing a fraction of a cent. It did not measure how often real recipients would respond.
+3. It showed that GPT-3.5 and GPT-4 could generate personalised spear-phishing messages for more than 600 British MPs, generated cheaply and quickly. It did not measure how often real recipients would respond.
 4. The NCSC judges that AI will almost certainly shorten the time from public disclosure of a vulnerability to its exploitation, a window that has already shrunk to days.
 5. Any three of: reconnaissance from public sources, phishing or social engineering for initial access, drafting exploits or scanning for unpatched systems, movement and persistence within networks, and data theft or extortion.
 6. Anthropic reported detecting the campaign in September 2025, attributing it with high confidence to a Chinese state-sponsored group, and estimating that AI performed about 80 to 90% of the work. It also reported hallucinated credentials. These are the company's findings and have not been independently verified.

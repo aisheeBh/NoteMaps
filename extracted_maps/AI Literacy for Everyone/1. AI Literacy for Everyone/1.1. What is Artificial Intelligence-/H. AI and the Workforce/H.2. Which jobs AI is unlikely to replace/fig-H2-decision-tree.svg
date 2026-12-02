@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Decision sequence for judging whether a role is likely to remain human</title>
+  <desc>Start with a role. Question 1: is most of the core work physical, in varied settings? Yes leads to likely durable, reshaped not replaced. No leads to question 2: does value depend on trust or relationship? Yes leads to likely durable. No leads to question 3: must a named person be accountable? No leads to vulnerable, plan for redeployment. Yes leads to question 4: would demand rise if the service got cheaper? Yes leads to likely durable; no leads to vulnerable. Schematic decision sequence.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="20" y="120" width="120" height="70" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="80" y="150" text-anchor="middle" font-size="16" fill="#FFFFFF">A role</text>
+  <text x="80" y="172" text-anchor="middle" font-size="14" fill="#FFFFFF">to be assessed</text>
+  <rect x="180" y="110" width="170" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="265" y="140" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Question 1</text>
+  <text x="265" y="162" text-anchor="middle" font-size="14" fill="#111111">Is most of the core</text>
+  <text x="265" y="182" text-anchor="middle" font-size="14" fill="#111111">work physical, varied?</text>
+  <rect x="390" y="110" width="170" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="475" y="140" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Question 2</text>
+  <text x="475" y="162" text-anchor="middle" font-size="14" fill="#111111">Does value depend on</text>
+  <text x="475" y="182" text-anchor="middle" font-size="14" fill="#111111">trust or relationship?</text>
+  <rect x="600" y="110" width="170" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="685" y="140" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Question 3</text>
+  <text x="685" y="162" text-anchor="middle" font-size="14" fill="#111111">Must a named person</text>
+  <text x="685" y="182" text-anchor="middle" font-size="14" fill="#111111">be accountable?</text>
+  <rect x="790" y="110" width="150" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="865" y="140" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Question 4</text>
+  <text x="865" y="162" text-anchor="middle" font-size="14" fill="#111111">Would demand rise</text>
+  <text x="865" y="182" text-anchor="middle" font-size="14" fill="#111111">if cheaper?</text>
+  <path d="M140 155 H180" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M350 155 H390" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M560 155 H600" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M770 155 H790" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="365" y="146" text-anchor="middle" font-size="14" fill="#111111">no</text>
+  <text x="575" y="146" text-anchor="middle" font-size="14" fill="#111111">no</text>
+  <text x="780" y="146" text-anchor="middle" font-size="14" fill="#111111">yes</text>
+  <rect x="130" y="330" width="330" height="80" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="295" y="362" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Likely durable:</text>
+  <text x="295" y="386" text-anchor="middle" font-size="15" fill="#111111">reshaped, not replaced</text>
+  <rect x="560" y="330" width="380" height="80" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="750" y="362" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Vulnerable:</text>
+  <text x="750" y="386" text-anchor="middle" font-size="15" fill="#111111">plan for redeployment</text>
+  <path d="M265 200 V330" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="275" y="262" font-size="14" fill="#111111">yes</text>
+  <path d="M475 200 V330" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="485" y="262" font-size="14" fill="#111111">yes</text>
+  <path d="M685 200 V330" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="695" y="262" font-size="14" fill="#111111">no</text>
+  <path d="M865 200 V235 H440 V330" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="620" y="226" text-anchor="middle" font-size="14" fill="#111111">yes</text>
+  <path d="M865 200 V330" fill="none" stroke="#222222" stroke-width="2.5" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="875" y="268" font-size="14" fill="#111111">no</text>
+  <text x="520" y="510" text-anchor="middle" font-size="14" fill="#333333">Schematic decision sequence. Answers are judgements, not measurements.</text>
+</svg>

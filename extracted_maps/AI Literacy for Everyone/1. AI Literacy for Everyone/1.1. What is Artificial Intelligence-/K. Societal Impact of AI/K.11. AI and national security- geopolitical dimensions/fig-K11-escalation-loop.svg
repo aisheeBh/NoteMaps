@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>How AI could change crisis escalation dynamics</title>
+  <desc>A feedback loop with five stages: a shorter decision window, pressure to delegate, faster responses, misreading of an ambiguous event, and a visible action that the other side must answer. A dashed arrow returns from the last stage to the first, so the cycle can repeat.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="46" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">How AI can shift a crisis towards escalation</text>
+  <text x="480" y="74" text-anchor="middle" font-size="16" fill="#111111">A conceptual loop, not a forecast</text>
+
+  <!-- A: top-left -->
+  <rect x="40" y="110" width="260" height="100" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="170" y="150" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Shorter decision</text>
+  <text x="170" y="176" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">window</text>
+  <text x="170" y="198" text-anchor="middle" font-size="14" fill="#111111">sensors compress warning time</text>
+
+  <!-- B: top-centre -->
+  <rect x="350" y="110" width="260" height="100" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="150" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Pressure to delegate</text>
+  <text x="480" y="176" text-anchor="middle" font-size="15" fill="#111111">leaders hand off or</text>
+  <text x="480" y="198" text-anchor="middle" font-size="15" fill="#111111">automate responses</text>
+
+  <!-- C: top-right -->
+  <rect x="660" y="110" width="260" height="100" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="790" y="150" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Faster responses</text>
+  <text x="790" y="176" text-anchor="middle" font-size="15" fill="#111111">less time to check</text>
+  <text x="790" y="198" text-anchor="middle" font-size="15" fill="#111111">the picture first</text>
+
+  <!-- D: bottom-right -->
+  <rect x="660" y="330" width="260" height="100" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="790" y="370" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Misreading an</text>
+  <text x="790" y="396" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">ambiguous event</text>
+  <text x="790" y="418" text-anchor="middle" font-size="14" fill="#111111">a test seen as an attack</text>
+
+  <!-- E: bottom-centre -->
+  <rect x="350" y="330" width="260" height="100" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="480" y="370" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Visible action</text>
+  <text x="480" y="396" text-anchor="middle" font-size="15" fill="#111111">the other side</text>
+  <text x="480" y="418" text-anchor="middle" font-size="15" fill="#111111">must answer</text>
+
+  <!-- forward arrows -->
+  <line x1="300" y1="160" x2="346" y2="160" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="610" y1="160" x2="656" y2="160" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="790" y1="212" x2="790" y2="326" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="656" y1="380" x2="614" y2="380" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- feedback from E back to A -->
+  <path d="M 350 380 L 170 380 L 170 214" fill="none" stroke="#333333" stroke-width="2" stroke-dasharray="10 6" marker-end="url(#arrow)"/>
+  <text x="182" y="300" text-anchor="start" font-size="15" fill="#111111">the cycle restarts</text>
+
+  <text x="480" y="280" text-anchor="middle" font-size="15" fill="#111111">each step can speed up the next</text>
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#111111">Schematic only; the strength of each link in a real crisis is uncertain.</text>
+</svg>

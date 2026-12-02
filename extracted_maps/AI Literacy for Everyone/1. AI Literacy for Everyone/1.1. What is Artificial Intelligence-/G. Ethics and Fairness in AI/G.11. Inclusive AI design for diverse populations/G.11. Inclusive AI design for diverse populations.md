@@ -130,29 +130,7 @@ Public body-scanners at airports were designed around a simple question put to t
 
 **Figure 2.** Levels of participation in designing AI systems.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    L1["Inform<br/>people are told<br/>what was decided"]
-    L2["Consult<br/>people are asked<br/>for opinions"]
-    L3["Involve<br/>people work with the team<br/>throughout"]
-    L4["Collaborate<br/>decisions are shared"]
-    L5["Empower<br/>the community decides"]
-
-    L1 --> L2 --> L3 --> L4 --> L5
-
-    class L1 muted
-    class L2 detail
-    class L3 key
-    class L4 key
-    class L5 good
-```
+![Figure 2. Levels of participation in designing AI systems.](fig-G11-participation.svg)
 
 > **Watch out:** participation can be tokenistic: a single user on a panel, consulted after the design is fixed, unpaid, and without power to change anything. Real participation includes **payment, access arrangements and authority**.
 
@@ -244,35 +222,7 @@ flowchart TD
 
 **Figure 3.** An inclusive design and testing cycle.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    A["Define who is affected,<br/>including least-served groups"]
-    B["Co-design with<br/>affected people"]
-    C["Build and gather data<br/>with consent and fair pay"]
-    D["Test by group:<br/>task success, errors,<br/>assistive technology"]
-    E{"Gaps within the<br/>agreed tolerance?"}
-    F["Fix data, design<br/>or interface; add fallbacks"]
-    G["Release with accessible<br/>feedback routes"]
-    H["Monitor who leaves<br/>and who complains"]
-
-    A ==> B ==> C ==> D ==> E
-    E -- "no" --> F
-    F -.-> D
-    E == "yes" ==> G ==> H
-    H -. "new evidence" .-> A
-
-    class A core
-    class B,C,D key
-    class E accent
-    class F key
-    class G,H good
-```
+![Figure 3. An inclusive design and testing cycle.](fig-G11-cycle.svg)
 
 ### Worked example (illustrative): a telephone assistant for a pension service
 
@@ -289,7 +239,7 @@ A pension provider plans a voice assistant to answer routine questions.
 
 *Illustrative figures.*
 
-1. **Read the average.** About 76 % overall — apparently acceptable.
+1. **Read the average.** Overall completion is about 76 %, weighted by the many callers in the reference group — apparently acceptable.
 2. **Disaggregate.** Two groups complete fewer than half of their tasks, and they are the groups least able to cope with a failed call.
 3. **Diagnose.**
    - Pause tolerance and speaking-rate settings were tuned on young adults.
@@ -361,30 +311,7 @@ A pension provider plans a voice assistant to answer routine questions.
 
 **Figure 5.** Four routes by which an AI system can exclude people.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    X["A person is excluded<br/>from a service"]
-    R1["By data<br/>missing languages, ages,<br/>accents"]
-    R2["By assumption<br/>a narrow idea of the<br/>typical user"]
-    R3["By interface<br/>no access for assistive<br/>technology"]
-    R4["By process<br/>affected people were<br/>never involved"]
-
-    R1 --> X
-    R2 --> X
-    R3 --> X
-    R4 --> X
-    R4 -. "also causes" .-> R1
-    R4 -. "also causes" .-> R2
-
-    class X core
-    class R1,R2,R3 caution
-    class R4 key
-```
+![Figure 5. Four routes by which an AI system can exclude people.](fig-G11-routes.svg)
 
 ---
 

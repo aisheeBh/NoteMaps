@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Spectrum from closed to fully open AI systems</title>
+  <desc>Four stops along a line from closed, through restricted open and open weights, to fully open. Beneath each stop are the main regulatory questions it raises.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">From closed to fully open AI systems</text>
+
+  <line x1="40" y1="110" x2="920" y2="110" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="40" y="96" text-anchor="start" font-size="15" fill="#111111">Closed</text>
+  <text x="920" y="96" text-anchor="end" font-size="15" fill="#111111">Fully open</text>
+
+  <rect x="40" y="135" width="200" height="110" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="140" y="168" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Closed</text>
+  <text x="140" y="196" text-anchor="middle" font-size="15" fill="#111111">Service only;</text>
+  <text x="140" y="218" text-anchor="middle" font-size="15" fill="#111111">developer holds weights</text>
+
+  <rect x="260" y="135" width="200" height="110" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="360" y="168" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Restricted open</text>
+  <text x="360" y="196" text-anchor="middle" font-size="15" fill="#111111">Downloadable, with</text>
+  <text x="360" y="218" text-anchor="middle" font-size="15" fill="#111111">licence limits on use</text>
+
+  <rect x="480" y="135" width="200" height="110" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="580" y="168" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Open weights</text>
+  <text x="580" y="196" text-anchor="middle" font-size="15" fill="#111111">Parameters public;</text>
+  <text x="580" y="218" text-anchor="middle" font-size="15" fill="#111111">data may be undisclosed</text>
+
+  <rect x="700" y="135" width="220" height="110" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="810" y="168" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Fully open</text>
+  <text x="810" y="196" text-anchor="middle" font-size="15" fill="#111111">Code, weights and</text>
+  <text x="810" y="218" text-anchor="middle" font-size="15" fill="#111111">documentation released</text>
+
+  <rect x="40" y="290" width="200" height="150" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <text x="140" y="320" text-anchor="middle" font-size="15" fill="#111111">Who answers for</text>
+  <text x="140" y="342" text-anchor="middle" font-size="15" fill="#111111">misuse of the</text>
+  <text x="140" y="364" text-anchor="middle" font-size="15" fill="#111111">provider's service</text>
+  <text x="140" y="404" text-anchor="middle" font-size="15" fill="#111111">Safeguards stay</text>
+  <text x="140" y="426" text-anchor="middle" font-size="15" fill="#111111">under control</text>
+
+  <rect x="260" y="290" width="200" height="150" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <text x="360" y="320" text-anchor="middle" font-size="15" fill="#111111">Who enforces the</text>
+  <text x="360" y="342" text-anchor="middle" font-size="15" fill="#111111">licence limits?</text>
+  <text x="360" y="382" text-anchor="middle" font-size="15" fill="#111111">Downstream changes</text>
+  <text x="360" y="404" text-anchor="middle" font-size="15" fill="#111111">may ignore them</text>
+
+  <rect x="480" y="290" width="200" height="150" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <text x="580" y="320" text-anchor="middle" font-size="15" fill="#111111">Safeguards may be</text>
+  <text x="580" y="342" text-anchor="middle" font-size="15" fill="#111111">removed by tuning</text>
+  <text x="580" y="382" text-anchor="middle" font-size="15" fill="#111111">Training data may</text>
+  <text x="580" y="404" text-anchor="middle" font-size="15" fill="#111111">be hard to examine</text>
+
+  <rect x="700" y="290" width="220" height="150" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1"/>
+  <text x="810" y="320" text-anchor="middle" font-size="15" fill="#111111">Scrutiny is possible</text>
+  <text x="810" y="342" text-anchor="middle" font-size="15" fill="#111111">but recall is not</text>
+  <text x="810" y="382" text-anchor="middle" font-size="15" fill="#111111">Every copy stays</text>
+  <text x="810" y="404" text-anchor="middle" font-size="15" fill="#111111">in circulation</text>
+
+  <text x="480" y="490" text-anchor="middle" font-size="15" fill="#111111">Schematic ordering of release practices; real releases may combine features.</text>
+</svg>

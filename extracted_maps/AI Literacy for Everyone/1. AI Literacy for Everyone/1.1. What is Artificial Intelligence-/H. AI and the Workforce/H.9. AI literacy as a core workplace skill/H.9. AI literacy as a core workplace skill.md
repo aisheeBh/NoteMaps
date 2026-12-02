@@ -113,7 +113,7 @@ AI literacy is not all-or-nothing. Organisations find it useful to describe diff
 
 ![Figure 3. Workforce distribution across literacy levels in an organisation targeting broad capability](fig-H9-levels.svg)
 
-> **Key point:** the target is a **broad base** — nearly everyone at "aware" and most at "practitioner" — with small, deep pockets of advanced and specialist skill. A programme that trains only specialists leaves the organisation exposed through the everyday mistakes of everyone else.
+> **Key point:** the target is a **broad base** — everyone reaches "aware", and most reach "practitioner" — with small, deep pockets of advanced and specialist skill. A programme that trains only specialists leaves the organisation exposed through the everyday mistakes of everyone else.
 
 ---
 
@@ -133,7 +133,7 @@ AI literacy is not all-or-nothing. Organisations find it useful to describe diff
 
 ### What employers say they want
 
-- **Surveys of employers** (for example by Microsoft and LinkedIn in 2024) found that a majority of business leaders said they would prefer a less experienced candidate with AI skills to a more experienced one without, and many said they would not hire someone lacking them.
+- **Surveys of employers** (for example the 2024 Microsoft and LinkedIn workplace survey) found that a majority of business leaders said they would prefer a less experienced candidate with AI skills to a more experienced one without, and many said they would not hire someone lacking them.
 - **Analyses of job advertisements** (for example by PwC) have reported pay premiums for jobs requiring AI skills.
 - **Caveat:** employer surveys capture **stated** preferences; adverts may ask for AI skills without defining them, and pay premiums may reflect specialist roles rather than general literacy.
 
@@ -158,31 +158,7 @@ AI literacy is not all-or-nothing. Organisations find it useful to describe diff
 
 **Figure 4.** The cycle for building and maintaining AI literacy in an organisation.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    A["1. Set a policy:<br/>approved tools, data rules"]
-    B["2. Define target levels<br/>by role"]
-    C["3. Assess current<br/>capability"]
-    D["4. Train with real tasks<br/>and safe tools"]
-    E["5. Appoint champions<br/>and share practice"]
-    F["6. Measure outcomes<br/>and incidents"]
-    G["7. Update for new tools<br/>and rules"]
-
-    A ==> B ==> C ==> D ==> E ==> F ==> G
-    G -. "repeat" .-> B
-
-    class A core
-    class B,C key
-    class D accent
-    class E key
-    class F,G good
-```
+![Figure 4. The cycle for building and maintaining AI literacy in an organisation](fig-H9-cycle.svg)
 
 ### What good training contains
 
@@ -200,37 +176,7 @@ flowchart TD
 
 **Figure 5.** Questions a literate worker asks before using AI for a task.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    T["A task"]
-    Q1{"Is an approved tool<br/>available for this data?"}
-    Q2{"Can I check<br/>the output?"}
-    Q3{"Would an error<br/>be costly or<br/>hard to reverse?"}
-    U["Use AI, then verify<br/>and record use if required"]
-    V["Use AI for a draft only;<br/>verify every claim"]
-    N["Do not use AI,<br/>or use only with<br/>specialist approval"]
-    S["Stop: ask the policy owner<br/>or use another route"]
-
-    T ==> Q1
-    Q1 -- "no" --> S
-    Q1 -- "yes" --> Q2
-    Q2 -- "no" --> N
-    Q2 -- "yes" --> Q3
-    Q3 -- "yes" --> V
-    Q3 -- "no" --> U
-
-    class T core
-    class Q1,Q2,Q3 key
-    class U good
-    class V key
-    class N,S caution
-```
+![Figure 5. Questions a literate worker asks before using AI for a task](fig-H9-prompts.svg)
 
 ---
 
@@ -426,7 +372,7 @@ Calibrated trust is built through concrete routines. The right check depends on 
 10. Brief concepts; practice on real tasks; failure demonstrations; rules and reasons; verification routines; role-specific modules; refreshers.
 11. Six people at aware-only should become practitioners; one specialist role is unfilled. Actions: train the six on real tasks, fill the specialist role, use advanced users as champions, reassess in three months.
 12. They measure knowledge, which is weakly related to behaviour; performance tasks and scenarios show whether people verify and protect data.
-13. Appoint volunteer champions; run short sessions on real tasks using approved free-to-the-organisation tools; share a one-page policy; collect and circulate examples of failures and good practice; review incidents monthly.
+13. Appoint volunteer champions; run short sessions on real tasks using approved tools that cost little or nothing; share a one-page policy; collect and circulate examples of failures and good practice; review incidents monthly.
 
 ---
 

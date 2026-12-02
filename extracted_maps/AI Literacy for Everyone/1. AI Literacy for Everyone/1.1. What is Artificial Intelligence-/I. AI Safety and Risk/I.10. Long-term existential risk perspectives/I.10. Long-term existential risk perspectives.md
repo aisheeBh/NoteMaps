@@ -85,7 +85,7 @@ The case is built from a chain of premises. Each one is contested, and the concl
 - **Results:**
   - the median respondent gave a probability of about 5 per cent to human extinction or similarly permanent and severe disempowerment, in both the 2022 and 2023 rounds;
   - between roughly 38 and 51 per cent of respondents gave at least a 10 per cent chance to outcomes as bad as extinction;
-  - the preprint reports about 2,800 respondents, with small differences between sources.
+  - the preprint reports 2,778 respondents.
 - **Conclusion:** many researchers take the possibility seriously, although the spread of views is wide and the median is far from a consensus.
 - **Status:** a survey, not a measurement. Its results depend on how questions are framed, who responds and how the probabilities are interpreted. Some commentators have argued that the framing encouraged alarming answers. Researchers in the field have replied that the relevant point is whether many experts regard the risk as a concern at all.
 

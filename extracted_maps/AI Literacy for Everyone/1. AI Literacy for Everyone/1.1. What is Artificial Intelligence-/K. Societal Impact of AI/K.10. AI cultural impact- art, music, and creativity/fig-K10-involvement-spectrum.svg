@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>How the way AI is used changes the diversity of creative output</title>
+  <desc>Four workflows from full AI draft to human-led work. Full drafts and light editing are linked to lower diversity across a group; iterative co-creation with repeated human choices is linked to recovered diversity. Schematic; the arrangement reflects reported patterns, not measured values.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="44" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Human control and the diversity of output</text>
+  <text x="480" y="72" text-anchor="middle" font-size="16" fill="#111111">Less human choice at the left, more at the right</text>
+  <line x1="60" y1="120" x2="900" y2="120" stroke="#333333" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="10 6"/>
+  <text x="60" y="108" font-size="15" fill="#111111">AI makes most choices</text>
+  <text x="900" y="108" text-anchor="end" font-size="15" fill="#111111">Human makes most choices</text>
+
+  <rect x="40" y="150" width="200" height="170" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="140" y="184" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Full AI draft</text>
+  <text x="140" y="214" text-anchor="middle" font-size="15" fill="#111111">Prompt, then publish</text>
+  <text x="140" y="240" text-anchor="middle" font-size="15" fill="#111111">Outputs look alike</text>
+  <text x="140" y="290" text-anchor="middle" font-size="15" fill="#111111">Lowest group diversity</text>
+
+  <rect x="265" y="150" width="200" height="170" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="365" y="184" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Light editing</text>
+  <text x="365" y="214" text-anchor="middle" font-size="15" fill="#111111">Polish the AI draft</text>
+  <text x="365" y="240" text-anchor="middle" font-size="15" fill="#111111">Little change in shape</text>
+  <text x="365" y="290" text-anchor="middle" font-size="15" fill="#111111">Diversity stays low</text>
+
+  <rect x="490" y="150" width="200" height="170" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="590" y="184" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Iterative co-creation</text>
+  <text x="590" y="214" text-anchor="middle" font-size="15" fill="#111111">Reject and redirect</text>
+  <text x="590" y="240" text-anchor="middle" font-size="15" fill="#111111">Diversity recovers</text>
+  <text x="590" y="290" text-anchor="middle" font-size="15" fill="#111111">Partial recovery</text>
+
+  <rect x="715" y="150" width="205" height="170" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="817" y="184" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Human-led work</text>
+  <text x="817" y="214" text-anchor="middle" font-size="15" fill="#111111">Own sketch and draft</text>
+  <text x="817" y="240" text-anchor="middle" font-size="15" fill="#111111">AI checks or suggests</text>
+  <text x="817" y="290" text-anchor="middle" font-size="15" fill="#111111">Voice kept at the centre</text>
+
+  <rect x="60" y="370" width="840" height="144" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="402" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Pattern across the experiments</text>
+  <text x="480" y="432" text-anchor="middle" font-size="16" fill="#111111">Individual ratings can rise with AI use; group diversity</text>
+  <text x="480" y="458" text-anchor="middle" font-size="16" fill="#111111">falls most when drafts are generated whole and recovers as</text>
+  <text x="480" y="484" text-anchor="middle" font-size="16" fill="#111111">people edit, reject and co-create.</text>
+</svg>

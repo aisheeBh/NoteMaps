@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>From principles to law: four kinds of framework</title>
+  <desc>Four stacked boxes from values and principles, through requirements and guidelines and management and risk standards, to binding regulation. Standards and law both feed organisational practice, and values also influence law directly.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">From principles to law: four kinds of framework</text>
+  <rect x="330" y="70" width="300" height="60" rx="10" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480.0" y="93.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Values and principles</text>
+  <text x="480.0" y="114.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">OECD, UNESCO</text>
+  <rect x="330" y="150" width="300" height="60" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480.0" y="173.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Requirements and guidelines</text>
+  <text x="480.0" y="194.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">EU trustworthy AI, IEEE</text>
+  <rect x="330" y="230" width="300" height="60" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480.0" y="253.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Management and risk standards</text>
+  <text x="480.0" y="274.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">NIST AI RMF, ISO/IEC 42001</text>
+  <rect x="330" y="310" width="300" height="60" rx="10" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="480.0" y="333.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Binding regulation</text>
+  <text x="480.0" y="354.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">EU AI Act</text>
+  <rect x="330" y="400" width="300" height="56" rx="10" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="480.0" y="431.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Practice inside an organisation</text>
+  <line x1="480" y1="130" x2="480" y2="150" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="480" y1="210" x2="480" y2="230" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="480" y1="290" x2="480" y2="310" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="480" y1="370" x2="480" y2="400" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M630 260 H700 V428 H630" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <path d="M630 100 H750 V340 H630" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="790" y="230" text-anchor="start" font-size="14" font-weight="normal" fill="#111111">values shape law</text>
+  <text x="745" y="445" text-anchor="start" font-size="14" font-weight="normal" fill="#111111">standards and law</text>
+</svg>

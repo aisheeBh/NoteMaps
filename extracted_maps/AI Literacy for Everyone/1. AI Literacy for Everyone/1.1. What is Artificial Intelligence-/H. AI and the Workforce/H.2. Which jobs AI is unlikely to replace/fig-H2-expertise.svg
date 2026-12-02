@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Two ways automation changes the expertise content of an occupation</title>
+  <desc>Automation enters an occupation and asks which tasks it removes. If it removes inexpert, routine entry-level tasks, the remaining work needs more expertise, leading to fewer workers and higher pay. If it removes expert, specialised craft tasks, the remaining work needs less expertise, leading to more people able to do it and lower pay. Schematic conceptual diagram.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="290" y="40" width="380" height="60" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="76" text-anchor="middle" font-size="17" fill="#FFFFFF">Automation enters an occupation</text>
+  <rect x="360" y="130" width="240" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="160" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Which tasks does it</text>
+  <text x="480" y="180" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">remove?</text>
+  <path d="M480 100 V130" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M360 160 H240 V240" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M600 160 H720 V240" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="250" y="150" text-anchor="middle" font-size="15" fill="#111111">routine, entry-level</text>
+  <text x="660" y="150" text-anchor="middle" font-size="15" fill="#111111">specialised, craft</text>
+  <rect x="40" y="240" width="400" height="50" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="240" y="271" text-anchor="middle" font-size="16" fill="#111111">Inexpert tasks removed</text>
+  <rect x="520" y="240" width="400" height="50" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="720" y="271" text-anchor="middle" font-size="16" fill="#111111">Expert tasks removed</text>
+  <path d="M240 290 V320" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M720 290 V320" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="40" y="320" width="400" height="50" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="240" y="351" text-anchor="middle" font-size="16" fill="#111111">Remaining work needs more expertise</text>
+  <rect x="520" y="320" width="400" height="50" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="720" y="351" text-anchor="middle" font-size="16" fill="#111111">Remaining work needs less expertise</text>
+  <path d="M240 370 V400" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M720 370 V400" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="40" y="400" width="400" height="50" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="240" y="431" text-anchor="middle" font-size="16" fill="#111111">Fewer workers, higher pay</text>
+  <rect x="520" y="400" width="400" height="50" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="720" y="431" text-anchor="middle" font-size="16" fill="#111111">More people can do it, lower pay</text>
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#333333">Schematic conceptual diagram of the mechanism described by Autor and Thompson.</text>
+</svg>

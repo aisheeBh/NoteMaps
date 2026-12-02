@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Structure of a safety case for an AI system</title>
+  <desc>A claim at the top, that the system is acceptably safe for a stated use, is supported by three arguments: hazards identified and addressed, behaviour tested under realistic conditions, and monitoring that detects and corrects failure. Each argument rests on evidence: a hazard log, test results against thresholds, and incident records with audits. Stated assumptions and limits sit at the base. Schematic.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="44" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">Structure of a safety case</text>
+
+  <rect x="150" y="70" width="660" height="74" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="100" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Claim</text>
+  <text x="480" y="126" text-anchor="middle" font-size="15" fill="#FFFFFF">the system is acceptably safe for a stated use</text>
+
+  <line x1="480" y1="144" x2="480" y2="168" stroke="#222222" stroke-width="2.5"/>
+  <line x1="170" y1="168" x2="790" y2="168" stroke="#222222" stroke-width="2.5"/>
+  <line x1="170" y1="168" x2="170" y2="190" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="480" y1="168" x2="480" y2="190" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="790" y1="168" x2="790" y2="190" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="40" y="190" width="260" height="96" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="170" y="220" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Hazards are identified</text>
+  <text x="170" y="244" text-anchor="middle" font-size="14" fill="#111111">and addressed in design</text>
+  <text x="170" y="266" text-anchor="middle" font-size="14" fill="#111111">and restriction of use</text>
+
+  <rect x="350" y="190" width="260" height="96" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="220" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Behaviour is tested</text>
+  <text x="480" y="244" text-anchor="middle" font-size="14" fill="#111111">under realistic and hostile</text>
+  <text x="480" y="266" text-anchor="middle" font-size="14" fill="#111111">conditions</text>
+
+  <rect x="660" y="190" width="260" height="96" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="790" y="220" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Failures are detected</text>
+  <text x="790" y="244" text-anchor="middle" font-size="14" fill="#111111">and corrected after release</text>
+  <text x="790" y="266" text-anchor="middle" font-size="14" fill="#111111">through monitoring</text>
+
+  <line x1="170" y1="286" x2="170" y2="312" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <line x1="480" y1="286" x2="480" y2="312" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <line x1="790" y1="286" x2="790" y2="312" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+
+  <rect x="40" y="312" width="260" height="70" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="170" y="342" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Hazard log</text>
+  <text x="170" y="366" text-anchor="middle" font-size="14" fill="#111111">risks listed and ranked</text>
+
+  <rect x="350" y="312" width="260" height="70" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480" y="342" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Test results</text>
+  <text x="480" y="366" text-anchor="middle" font-size="14" fill="#111111">measured against thresholds</text>
+
+  <rect x="660" y="312" width="260" height="70" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="790" y="342" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Incident records</text>
+  <text x="790" y="366" text-anchor="middle" font-size="14" fill="#111111">and independent audits</text>
+
+  <rect x="40" y="410" width="880" height="54" rx="6" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="480" y="434" text-anchor="middle" font-size="15" fill="#222222">Stated assumptions and limits: the use, the users, the conditions</text>
+  <text x="480" y="454" text-anchor="middle" font-size="15" fill="#222222">the evidence does not cover, and who accepts the residual risk</text>
+
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#111111">Schematic. A safety case is only as strong as its evidence and its stated limits.</text>
+</svg>

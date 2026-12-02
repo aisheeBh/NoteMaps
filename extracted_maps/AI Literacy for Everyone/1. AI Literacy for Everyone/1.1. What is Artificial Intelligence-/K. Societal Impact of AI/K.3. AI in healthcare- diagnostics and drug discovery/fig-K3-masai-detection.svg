@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Cancers detected at screening, AI-supported versus standard reading</title>
+  <desc>Bar chart comparing the share of cancers detected at screening: 81 per cent (338 of 420) in the AI-supported arm and 74 per cent (262 of 355) in the standard double reading arm, from the MASAI randomised screening trial in Sweden.</desc>
+  <defs>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#BCD5EE"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#1F3B5C" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <text x="480" y="50" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Cancers detected at screening</text>
+  <text x="480" y="82" text-anchor="middle" font-size="16" fill="#111111">AI-supported reading compared with standard double reading</text>
+  <text x="160" y="124" font-size="16" fill="#111111">Share of cancers detected (%)</text>
+
+  <line x1="160" y1="430" x2="760" y2="430" stroke="#111111" stroke-width="1.5"/>
+  <line x1="160" y1="150" x2="160" y2="430" stroke="#111111" stroke-width="1.5"/>
+  <line x1="160" y1="360" x2="760" y2="360" stroke="#999999" stroke-width="1" stroke-dasharray="2 4"/>
+  <line x1="160" y1="290" x2="760" y2="290" stroke="#999999" stroke-width="1" stroke-dasharray="2 4"/>
+  <line x1="160" y1="220" x2="760" y2="220" stroke="#999999" stroke-width="1" stroke-dasharray="2 4"/>
+  <line x1="160" y1="150" x2="760" y2="150" stroke="#999999" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="145" y="436" text-anchor="end" font-size="15" fill="#111111">0</text>
+  <text x="145" y="366" text-anchor="end" font-size="15" fill="#111111">25</text>
+  <text x="145" y="296" text-anchor="end" font-size="15" fill="#111111">50</text>
+  <text x="145" y="226" text-anchor="end" font-size="15" fill="#111111">75</text>
+  <text x="145" y="156" text-anchor="end" font-size="15" fill="#111111">100</text>
+
+  <rect x="280" y="203" width="140" height="227" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <rect x="520" y="223" width="140" height="207" fill="url(#hatch)" stroke="#1F3B5C" stroke-width="2"/>
+
+  <text x="350" y="172" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">81%</text>
+  <text x="350" y="192" text-anchor="middle" font-size="15" fill="#111111">338 of 420</text>
+  <text x="590" y="192" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">74%</text>
+  <text x="590" y="212" text-anchor="middle" font-size="15" fill="#111111">262 of 355</text>
+
+  <text x="350" y="462" text-anchor="middle" font-size="16" fill="#111111">AI-supported reading</text>
+  <text x="590" y="462" text-anchor="middle" font-size="16" fill="#111111">Standard double reading</text>
+
+  <text x="480" y="505" text-anchor="middle" font-size="14" fill="#111111">Figures as reported for the randomised MASAI screening trial in Sweden (2026 analysis); one country, one device, one AI system.</text>
+</svg>

@@ -1,6 +1,8 @@
 # H.2. Which jobs AI is unlikely to replace
 
-In 2016 a pioneer of deep learning told an audience that hospitals should stop training radiologists, because within five years algorithms would read scans better than people. A decade later radiologists were still in short supply. Meanwhile a computer that can pass professional examinations still cannot fix a leaking pipe under a kitchen sink, sit with a frightened patient at three in the morning, or be held responsible in court for a decision.
+In 2016 a pioneer of deep learning told an audience that hospitals should stop training radiologists, because within five years algorithms would read scans better than people. A decade later radiology had become the specialty with by far the most AI-enabled medical devices authorised by the US Food and Drug Administration, yet radiologists were still needed to interpret, sign and act on findings.
+
+Meanwhile a computer that can pass professional examinations still cannot fix a leaking pipe under a kitchen sink, sit with a frightened patient at three in the morning, or be held responsible in court for a decision.
 
 Some work is far harder to replace than it looks — and the reasons are instructive.
 
@@ -29,35 +31,7 @@ Machines find hard what people find easy, and easy what people find hard.
 
 **Figure 1.** Moravec's paradox: human effort and machine difficulty run in opposite directions.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    subgraph EASYH["Easy for people, hard for machines"]
-        A1["Folding laundry"]
-        A2["Walking on a cluttered<br/>building site"]
-        A3["Reading a room<br/>and calming someone"]
-    end
-    subgraph HARDH["Hard for people, easy for machines"]
-        B1["Multiplying large numbers"]
-        B2["Searching millions<br/>of documents"]
-        B3["Playing chess<br/>at world-champion level"]
-    end
-    A1 -.-> R1["Slow to automate"]
-    A2 -.-> R1
-    A3 -.-> R1
-    B1 --> R2["Automated early"]
-    B2 --> R2
-    B3 --> R2
-
-    class A1,A2,A3 good
-    class B1,B2,B3 key
-    class R1 good
-    class R2 caution
-```
+![Figure 1. Moravec's paradox: human effort and machine difficulty run in opposite directions](fig-H2-moravec.svg)
 
 > **Key point:** the work that resists automation is not the work society labels most "skilled". It is work that depends on **perception and manipulation in messy settings**, **social understanding**, and **responsibility**.
 
@@ -167,35 +141,9 @@ Technical difficulty is only half the story. Economic forces also keep human job
 
 > **Definition — Baumol's cost disease:** the rise in the relative cost of services whose productivity grows slowly, because their wages must keep pace with sectors whose productivity grows fast.
 
-**Figure 3.** How fast productivity growth in automatable work shifts employment towards durable services.
+**Figure 3.** How faster productivity in automatable work shifts employment towards durable services.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    AI["AI raises productivity<br/>in automatable work"]
-    P1["Goods and digital services<br/>become cheaper"]
-    P2["Incomes rise across<br/>the economy"]
-    P3["Wages in care, trades<br/>and teaching must keep pace"]
-    P4["These services become<br/>relatively more expensive"]
-    E["Employment share of<br/>durable services grows"]
-    W["Pressure on public budgets<br/>for health and education"]
-
-    AI ==> P1 ==> P2 ==> P3 ==> P4
-    P2 -- "more spending on services" --> E
-    P4 --> E
-    P4 -.-> W
-
-    class AI core
-    class P1,P2,P3 key
-    class P4 key
-    class E good
-    class W caution
-```
+![Figure 3. How faster productivity in automatable work shifts employment towards durable services](fig-H2-baumol.svg)
 
 ### Job polarisation and the growth of service work
 
@@ -254,24 +202,22 @@ Almost every durable role is being **reshaped** by AI, even where its core is sa
 
 - **Situation:** in 2016 deep-learning pioneer Geoffrey Hinton said that people should stop training radiologists, because deep learning would soon outperform them at reading images.
 - **What happened next:**
-  - AI image-reading tools multiplied — radiology became the medical specialty with the most AI devices authorised by the US Food and Drug Administration;
-  - demand for imaging grew with ageing populations and cheaper scanning;
-  - many health systems reported **shortages** of radiologists rather than surpluses.
-- **Why the forecast failed:**
+  - AI image-reading tools multiplied — by 2025 radiology accounted for about three-quarters (about 77%) of the 1,430 AI-enabled medical devices listed by the US Food and Drug Administration since 1995;
+  - radiologists remained the professionals who sign reports and perform image-guided procedures, and the number of imaging examinations continued to grow.
+- **Why the forecast was incomplete:**
   1. **Task bundle** — radiologists do far more than detect findings: they protocol scans, consult clinicians, perform image-guided procedures, compare with history and communicate results.
-  2. **Reliability** — tools that perform well on curated test sets often perform worse on scans from other hospitals and machines.
+  2. **Reliability** — tools that perform well on curated test sets can perform worse on scans from other hospitals and machines.
   3. **Accountability** — reports must be signed by a responsible doctor.
   4. **Demand** — more scans were ordered than ever.
-  5. **Integration** — fitting tools into hospital systems and workflows proved slow and costly.
-- **Lesson:** forecasting job loss from performance on a single task ignores the bundle, the demand response and the institutions around the work. Hinton later said he had been wrong about the timing.
+  5. **Integration** — fitting tools into hospital systems and workflows is slow and costly.
+- **Lesson:** forecasting job loss from performance on a single task ignores the bundle, the demand response and the institutions around the work.
 
 **Study card — James Wright, *Robots Won't Save Japan* (2023)**
 
-- **Setting:** ethnographic fieldwork in a Japanese care home that trialled government-backed care robots, including a lifting robot, a communication robot and a seal-like therapy robot.
+- **Setting:** ethnographic fieldwork in a Japanese care home that trialled government-backed care robots.
 - **Findings:**
   - the robots often **created more work** for care staff, who had to move, set up, monitor and clean them;
   - residents' interest in the companion robots faded;
-  - several devices were set aside after the trial;
   - human relationships remained the centre of care.
 - **Lesson:** technology designed to "solve" labour shortages in care can add tasks rather than remove them when it does not fit the realities of the work.
 
@@ -283,37 +229,7 @@ Almost every durable role is being **reshaped** by AI, even where its core is sa
 
 **Figure 4.** Questions that indicate whether a role is likely to remain human.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    S["A role"]
-    Q1{"Is most of the core work<br/>physical, in varied settings?"}
-    Q2{"Does value depend on<br/>trust or relationship?"}
-    Q3{"Must a named person<br/>be accountable?"}
-    Q4{"Would demand rise if<br/>the service got cheaper?"}
-    D["Likely durable:<br/>reshaped, not replaced"]
-    V["Vulnerable:<br/>plan for redeployment"]
-
-    S ==> Q1
-    Q1 -- "yes" --> D
-    Q1 -- "no" --> Q2
-    Q2 -- "yes" --> D
-    Q2 -- "no" --> Q3
-    Q3 -- "yes" --> Q4
-    Q3 -- "no" --> V
-    Q4 -- "yes" --> D
-    Q4 -- "no" --> V
-
-    class S core
-    class Q1,Q2,Q3,Q4 key
-    class D good
-    class V caution
-```
+![Figure 4. Questions that indicate whether a role is likely to remain human](fig-H2-decision-tree.svg)
 
 ### Worked example (illustrative): three roles compared
 
@@ -366,37 +282,13 @@ The durability of a job depends not only on whether tasks are automated, but on 
 - **Core idea:** occupations are bundles of tasks that differ in the **expertise** they demand.
   - If automation removes the **inexpert** tasks, what remains is more expert work: fewer workers are needed, but each is scarcer and better paid.
   - If automation removes the **expert** tasks, what remains is inexpert work that many people can do: employment may rise but wages fall.
-- **Illustration:** the authors contrast occupations in which computerisation took away routine clerical tasks (leaving higher-skilled coordination and judgement) with occupations in which it took away specialised craft tasks (leaving simpler tending of machines).
+- **Illustration:** the authors' running example compares an accounting clerk with an inventory clerk. Both face similar automation exposure, but their non-automated core tasks differ, so automation can move their expertise demands in opposite directions.
+- **Reported result:** automation raised wages and cut employment where it removed inexpert tasks, and lowered wages and raised employment where it removed expert tasks.
 - **Lesson:** exposure alone does not predict whether workers gain or lose; the **kind of task removed** does.
 
 **Figure 6.** The two ways automation can change the expertise content of an occupation.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    A["Automation enters an occupation"]
-    Q{"Which tasks does it remove?"}
-    I["Inexpert tasks removed"]
-    E["Expert tasks removed"]
-    I1["Remaining work needs<br/>more expertise"]
-    I2["Fewer workers,<br/>higher pay"]
-    E1["Remaining work needs<br/>less expertise"]
-    E2["More people can do it,<br/>lower pay"]
-
-    A ==> Q
-    Q -- "routine, entry-level" --> I --> I1 --> I2
-    Q -- "specialised, craft" --> E --> E1 --> E2
-
-    class A core
-    class Q key
-    class I,I1,I2 good
-    class E,E1,E2 caution
-```
+![Figure 6. The two ways automation can change the expertise content of an occupation](fig-H2-expertise.svg)
 
 ### Applying the idea to AI
 
@@ -446,7 +338,7 @@ A domestic plumber's week is scored on four obstacles (1 = robot-friendly, 5 = r
 
 ## Skills, Shortages and Pay in Durable Work
 
-- **Shortages are common.**
+- **Shortages are commonly reported.**
   - Many durable occupations — nursing, skilled trades, social care — report persistent vacancies in ageing societies, so employment demand is likely to stay high even where AI helps.
 - **Pay does not always follow durability.**
   - Care work is often low-paid despite high social value; pay depends on funding models, bargaining power and who bears the cost.
@@ -483,7 +375,7 @@ A domestic plumber's week is scored on four obstacles (1 = robot-friendly, 5 = r
 - **Economics of persistence:** elastic demand (**Jevons paradox**) and **Baumol's cost disease** shift employment towards slow-productivity services.
 - **Autor and Dorn (2013):** many jobs that resisted computerisation were low-paid service jobs — durability is not the same as good pay.
 - Durable roles are **reshaped**: AI takes the paperwork; people keep the core.
-- The boundary moves — **driverless taxis** arrived late but did arrive; the **radiologist forecast** failed because it ignored the task bundle, demand, reliability and accountability; **care robots** in Japan often added work.
+- The boundary moves — **driverless taxis** arrived late but did arrive; the **radiologist forecast** was incomplete because it ignored the task bundle, demand, reliability and accountability; **care robots** in a Japanese care home often added work.
 
 ---
 
@@ -497,8 +389,8 @@ A domestic plumber's week is scored on four obstacles (1 = robot-friendly, 5 = r
 6. Explain Baumol's cost disease and its implication for employment in care and education.
 7. What did Autor and Dorn (2013) find, and what lesson does it hold about durability and pay?
 8. Give two examples of how AI reshapes a durable role without replacing it.
-9. Why did the 2016 forecast about radiologists fail? Give at least four reasons.
-10. What did ethnographic research on care robots in Japan find?
+9. Why was the 2016 forecast about radiologists incomplete? Give at least four reasons.
+10. What did ethnographic research on care robots in a Japanese care home find?
 11. Why must durability arguments be revisited regularly? Give one example of a boundary that has moved.
 12. Score a primary-school teacher on the HANDS sources and explain your reasoning.
 13. A government plans to solve care-worker shortages mainly by funding robots. Using the evidence above, advise it.
@@ -513,11 +405,11 @@ A domestic plumber's week is scored on four obstacles (1 = robot-friendly, 5 = r
 6. Wages in slow-productivity services must keep pace with wages elsewhere, so their relative cost rises and they take a growing share of employment. Care and education are likely to grow as shares of jobs as AI raises productivity elsewhere.
 7. Low-skill service jobs grew in employment and wages from 1980 to 2005 because they required flexible, in-person work. Durability does not guarantee good pay.
 8. Nurses: AI drafts notes and flags deterioration, bedside care stays human. Electricians: AI aids diagnosis and quoting, installation stays human.
-9. Radiologists do many tasks beyond detection; AI tools are less reliable on unfamiliar data; reports require an accountable doctor; demand for imaging grew; integration was slow and costly.
-10. The robots often created more work for staff, residents' interest faded, devices were set aside, and human relationships remained central.
+9. Radiologists do many tasks beyond detection; AI tools can be less reliable on unfamiliar data; reports require an accountable doctor; demand for imaging grew; integration into hospital systems is slow and costly.
+10. The robots often created more work for staff, residents' interest faded, and human relationships remained central.
 11. Technology and institutions change. Driverless taxis, long predicted and long delayed, began operating commercially in several US cities by 2025.
 12. Hands: 1 (physical classroom presence, but not dexterity-heavy); Accountability: 1 (safeguarding responsibility); Novel judgement: 1; Desire for the human: 2 (parents want a human teacher); Social skill: 2 (motivation, relationships). About 7/10 — durable, with AI taking marking and preparation.
-13. Robots tend to support rather than replace care; Japanese evidence shows they can add work and lose residents' interest. Fund robots only for tasks that genuinely remove load (such as lifting) after testing with staff; invest mainly in recruitment, pay, training and administrative AI that frees carers' time.
+13. Robots tend to support rather than replace care; the Japanese evidence shows they can add work and lose residents' interest. Fund robots only for tasks that genuinely remove load (such as lifting) after testing with staff; invest mainly in recruitment, pay, training and administrative AI that frees carers' time.
 
 ---
 

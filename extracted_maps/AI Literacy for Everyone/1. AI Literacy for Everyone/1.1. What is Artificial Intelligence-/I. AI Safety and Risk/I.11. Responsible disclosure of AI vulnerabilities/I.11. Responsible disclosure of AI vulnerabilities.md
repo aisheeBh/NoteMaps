@@ -37,7 +37,7 @@ Traditional software security assumes that a flaw is a defect in code, that the 
 - **A fix may not be a patch.** A model may need retraining, its instructions may need changing, or its filters may need adjusting. Each change can alter behaviour elsewhere, and verifying a fix is harder than checking that a line of code has been corrected.
 - **The owner is not always obvious.** A deployed product may combine a model from one developer, a hosting platform from another, and instructions written by a third. A flaw can sit in any of them.
 - **The line between flaw and behaviour is blurred.** A harmful output may be a security flaw, a safety failure or a misuse that the user chose. Whether it is in scope for a vulnerability report is contested.
-- **Testing is immature.** A CERT Coordination Center review of AI and machine learning reports noted that the field is still immature, and that a vendor's documentation has limited value in deciding whether a reported behaviour is a vulnerability.
+- **Testing is immature.** Evaluation methods for AI are young, and a vendor's own documentation is often not enough to decide whether a reported behaviour is a vulnerability.
 
 ---
 
@@ -155,6 +155,7 @@ AI products are assembled from several layers, and a flaw in one layer can affec
   2. The researcher reports privately, using a route found through the retailer's general contact page, and asks for a security contact.
   3. The retailer disables the order lookup for unauthenticated sessions, then fixes the permission check.
   4. The retailer and researcher agree a publication date after the fix is verified, and the retailer informs customers whose data was exposed, as data protection law requires.
+
 **Figure 5.** The four stages of the chatbot case, from the first finding to the public note.
 
 ![Figure 5. The four stages of the chatbot case, from the first finding to the public note](fig-I11-chatbot-case.svg)
@@ -251,7 +252,7 @@ AI products are assembled from several layers, and a flaw in one layer can affec
 6. It may be a security flaw, a safety failure or a user's choice, and the boundary is disputed. Treating every such output as a security flaw overloads vendors, while excluding all of them leaves real harms without a route to repair.
 7. It recommended standardised AI Flaw Reports, a Disclosure Coordination Center, bug-bounty-style programmes and legal safe harbours. The evidence base is a position analysis, and its recommendations have not been tested at scale.
 8. It extends coordinated disclosure to harms beyond security issues, which reflects the wider scope of AI reports.
-9. The steps are reproduce and record, classify, limit access to data, report privately, agree a timeline, mitigate, publish with judgement, and credit and inform. Researchers most often skip the careful limiting of data access, or they publish before agreeing a timeline.
+9. The steps are reproduce and record, classify, limit access to data, report privately, agree a timeline, mitigate, publish with judgement, and credit and inform. The steps most easily neglected are limiting access to data, which protects people, and agreeing a timeline, which prevents publication before a fix exists.
 10. Once the flaw is demonstrated, collecting more customer data increases the harm and the legal exposure. Limiting access protects the people whose data is exposed and keeps the researcher within the law.
 11. A weak safe harbour is a promise not to sue without defining scope. A stronger one states what testing is permitted, the reporting route and how personal data encountered during testing will be handled.
 12. Check whether the behaviour breaks a stated security or safety commitment, whether it exposes data or enables actions the user should not have, and whether the vendor's own documentation says the behaviour is intended. Dispute the answer if the behaviour allows harm the product claims to prevent.

@@ -57,7 +57,7 @@ Advanced AI is not one product. It is a stack of layers, and control at any laye
 Measuring concentration in AI is harder than measuring it in a conventional market, because the layers differ in what they count. Three measures illustrate the point.
 
 - **Notable models.** The 2025 Stanford AI Index reported that industry produced nearly 90 per cent of notable AI models in 2024, up from about 60 per cent in 2023. Academic institutions still lead on many highly cited research papers, so the shift is about who builds the largest systems rather than all research.
-- **Accelerator chips.** Estimates of Nvidia's share of AI accelerator supply differ widely. Epoch AI, which measures shipped computing capacity in equivalent units of one widely used chip, estimated that Nvidia held about 68 per cent of tracked AI chip supply in the fourth quarter of 2025, with Google about 19 per cent. Its figures exclude some designers, so each tracked share is slightly overstated. Investment commentary that uses other methods reports figures of 80 to 95 per cent.
+- **Accelerator chips.** Estimates of Nvidia's share of AI accelerator supply differ widely. Epoch AI, which measures shipped computing capacity in equivalent units of one widely used chip, estimated that Nvidia held about 68 per cent of tracked AI chip supply in the fourth quarter of 2025, with Google about 19 per cent. Its figures exclude some designers, so each tracked share is slightly overstated. Other methods, such as analyst estimates of units or revenue, give different shares, and their methods are often not fully disclosed.
 - **Cloud services.** The OECD's 2025 work on competition in AI infrastructure describes cloud services as highly concentrated, with few providers at each level of the supply chain.
 
 > **Watch out:** the figures measure different things, over different scopes and periods. A share of units, a share of computing capacity, a share of revenue and a share of wafers produced can all tell different stories. Compare methods before comparing numbers.
@@ -71,7 +71,7 @@ Measuring concentration in AI is harder than measuring it in a conventional mark
 | Share of accelerator market | Investment and analyst estimates | Units, revenue or wafers, by varying methods | Methods rarely disclosed in full |
 | Share of cloud services | Competition reviews | Revenue or capacity of major providers | Market definitions differ between reviews |
 
-**Figure 2.** Estimates of one firm's share of AI chip supply, by method. The bars differ because the methods differ.
+**Figure 2.** Epoch AI's estimates of two designers' shares of tracked AI chip supply in the fourth quarter of 2025.
 
 ![Figure 2. Estimates of one firm's share of AI chip supply, by method. The bars differ because the methods differ](fig-I7-share-estimates.svg)
 
@@ -95,7 +95,7 @@ Large firms do not always need to buy AI developers to shape them. Equity stakes
 
 - **Design:** a study by the staff of the US Federal Trade Commission, using orders issued under its powers to study industries (Section 6(b) of the FTC Act) in January 2024. It examined three partnerships: Microsoft with OpenAI, and Amazon and Google each with Anthropic.
 - **Findings:** the partnerships gave the cloud partners significant equity and, in some cases, revenue-sharing rights. The report discussed how such arrangements could create lock-in, deprive start-ups of key inputs such as compute and sensitive information, and weaken fair competition.
-- **Dissent:** one commissioner approved publication but dissented from the report's section on areas to watch, and urged readers to treat that section with scepticism. Another commissioner joined that statement.
+- **Dissent:** the Commission voted to allow publication, but two commissioners dissented from Section 5, which contains the staff's speculation about possible implications of the partnerships. They argued that the analysis was hedged and narrow, and that it was not well suited to predicting where the industry is heading.
 - **Conclusion:** the staff judged the partnerships to raise competition concerns that warranted watching. The conclusions are the views of a regulator's staff, not a court finding.
 - **Status:** published in January 2025, near the end of a US administration. Its concerns have been debated since, and the report does not decide whether any partnership broke the law.
 
@@ -222,7 +222,7 @@ A team estimates the cost of moving a document-review service to another provide
 - **Will the frontier remain concentrated?**
   - Scale economies pull towards concentration, while falling costs and open-weight models pull the other way. The balance is not yet clear.
 - **Do partnerships that stop short of ownership reduce competition?**
-  - The evidence is limited, and the FTC staff report's conclusions were disputed within the agency.
+  - The evidence is limited, and two commissioners dissented from the FTC staff report's speculative section.
 - **Can existing competition law reach AI markets in time?**
   - Enforcement is slow relative to the pace of product change, and the tools were designed for different markets.
 - **Who should decide default safety and values for widely used systems?**
@@ -237,7 +237,7 @@ A team estimates the cost of moving a document-review service to another provide
 - **Concentration of AI power** means that a few firms or states control the layers needed to build, host and distribute advanced AI, and so set the terms for others.
 - The stack has layers (chips, compute, data, models, distribution and talent), and control of one layer can give leverage over the rest.
 - Capital intensity, scale economies, specialised supply, data advantages and network effects all push towards concentration, though not inevitably.
-- Measures differ. Estimates of one firm's share of accelerator supply range from about 68 per cent to 80 to 95 per cent depending on method.
+- Measures differ. Epoch AI's tracking puts Nvidia at about 68 per cent of tracked accelerator supply in the fourth quarter of 2025, with Google at about 19 per cent; other methods give other shares.
 - Partnerships, equity stakes and acqui-hires can create dependence without a merger, as the 2025 FTC staff report examined.
 - Concentration works through price and terms, lock-in, access gatekeeping, agenda setting and political influence.
 - Single points of failure and correlated errors make concentration a resilience risk as well as a market risk.
@@ -254,7 +254,7 @@ A team estimates the cost of moving a document-review service to another provide
 4. List three forces that push AI towards concentration, and explain why concentration is not inevitable.
 5. Why do the estimates of Nvidia's share of accelerator supply differ so widely?
 6. What is an acqui-hire, and why can it escape merger review?
-7. What did the 2025 FTC staff report examine, and why did one commissioner urge scepticism about part of it?
+7. What did the 2025 FTC staff report examine, and why did two commissioners dissent from part of it?
 8. Explain lock-in with a workplace example.
 9. How can a dominant provider influence safety defaults without any formal rule?
 10. Why is a correlated error a resilience risk, not just a quality risk?
@@ -270,7 +270,7 @@ A team estimates the cost of moving a document-review service to another provide
 4. Capital intensity, scale economies, specialised supply, data advantages, network effects and vertical integration. Concentration is not inevitable because costs fall, new entrants appear and open-weight models narrow some gaps.
 5. The estimates use different measures (units, equivalent computing capacity, wafers, revenue), different scopes (some exclude designers) and different methods, which are often not fully disclosed.
 6. An acqui-hire is a hiring arrangement in which a large firm takes a startup's leadership and staff and often licenses its technology without buying the company. It can avoid merger review because it does not transfer control in the form that the thresholds measure.
-7. It examined three partnerships between cloud providers and AI developers, and found significant equity and revenue-sharing rights. A commissioner dissented from the section on areas to watch and advised scepticism, so the report's broader conclusions are contested within the agency.
+7. It examined three partnerships between cloud providers and AI developers, and found significant equity and revenue-sharing rights. Two commissioners dissented from Section 5, the staff's speculation about implications, arguing it was hedged and narrow; the report's concerns are therefore the staff's view rather than a Commission finding of wrongdoing.
 8. A business that builds prompts, integrations and staff training around one provider's tools faces high costs to switch. Even a better alternative may be rejected because moving would be slow and costly.
 9. By choosing which safety defaults ship, what the system refuses, how it reports uncertainty and what it is tested on. These choices are made by a few teams without an external process for scrutiny.
 10. If many services share one model or cloud, one fault or one flaw can appear in all of them simultaneously. The harm is systemic, not confined to one product.

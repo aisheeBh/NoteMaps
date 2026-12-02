@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Processing chain of a brain-computer interface with feedback to the user</title>
+  <desc>Five stages run left to right: acquisition, preprocessing, feature extraction, decoding and output. The decoding stage is highlighted as the only stage that learns from data. A dashed feedback path returns from the output to the user, who adjusts the attempt.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="48" text-anchor="middle" font-size="24" fill="#111111">From neural signal to output</text>
+
+  <!-- Stage 1 -->
+  <rect x="25" y="110" width="150" height="100" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="100" y="142" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">1. Acquisition</text>
+  <text x="100" y="168" text-anchor="middle" font-size="14" fill="#111111">sensors record</text>
+  <text x="100" y="188" text-anchor="middle" font-size="14" fill="#111111">brain activity</text>
+
+  <!-- Stage 2 -->
+  <rect x="215" y="110" width="150" height="100" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="290" y="142" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">2. Preprocessing</text>
+  <text x="290" y="168" text-anchor="middle" font-size="14" fill="#111111">filter and clean</text>
+  <text x="290" y="188" text-anchor="middle" font-size="14" fill="#111111">remove artefacts</text>
+
+  <!-- Stage 3 -->
+  <rect x="405" y="110" width="150" height="100" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="142" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">3. Features</text>
+  <text x="480" y="168" text-anchor="middle" font-size="14" fill="#111111">summary measures</text>
+  <text x="480" y="188" text-anchor="middle" font-size="14" fill="#111111">of the signal</text>
+
+  <!-- Stage 4: decoding, the learning stage -->
+  <rect x="595" y="110" width="150" height="100" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="670" y="142" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">4. Decoding</text>
+  <text x="670" y="168" text-anchor="middle" font-size="14" fill="#FFFFFF">model maps pattern</text>
+  <text x="670" y="188" text-anchor="middle" font-size="14" fill="#FFFFFF">to intended output</text>
+
+  <!-- Stage 5 -->
+  <rect x="785" y="110" width="150" height="100" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="860" y="142" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">5. Output</text>
+  <text x="860" y="168" text-anchor="middle" font-size="14" fill="#111111">cursor, text or</text>
+  <text x="860" y="188" text-anchor="middle" font-size="14" fill="#111111">movement of a device</text>
+
+  <!-- Forward arrows -->
+  <line x1="175" y1="160" x2="213" y2="160" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="365" y1="160" x2="403" y2="160" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="555" y1="160" x2="593" y2="160" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="745" y1="160" x2="783" y2="160" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Feedback path from output back to the user at the start -->
+  <path d="M 860 210 L 860 290 L 100 290 L 100 214" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="10 6" marker-end="url(#arrow)"/>
+  <rect x="240" y="270" width="480" height="40" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480" y="296" text-anchor="middle" font-size="15" fill="#111111">Feedback: the user sees the result and adjusts the attempt</text>
+
+  <!-- Key -->
+  <rect x="60" y="350" width="840" height="110" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="480" y="382" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Errors can enter at every stage</text>
+  <text x="480" y="408" text-anchor="middle" font-size="15" fill="#111111">Noise and drift at acquisition; wrong cleaning at preprocessing;</text>
+  <text x="480" y="432" text-anchor="middle" font-size="15" fill="#111111">poor features; a decoder trained on earlier data. Feedback helps the user, not the decoder.</text>
+
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#111111">Schematic of a generic brain-computer interface. Stage names are simplified; real systems vary in detail.</text>
+</svg>

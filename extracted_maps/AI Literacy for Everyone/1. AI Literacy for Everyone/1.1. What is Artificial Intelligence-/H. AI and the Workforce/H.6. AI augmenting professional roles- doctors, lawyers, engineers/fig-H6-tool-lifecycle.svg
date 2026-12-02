@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Life cycle of a professional AI tool, from inventory to retirement</title>
+  <desc>Steps: inventory and risk rating; local validation; approval with defined supervision; training and controlled rollout; monitoring for accuracy, drift and complaints. If a problem is found, the tool is paused and investigated, then either fixed and returned to monitoring, or, if not fixable, retired or replaced. Schematic.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="20" y="100" width="180" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="110" y="126" text-anchor="middle" font-size="14" fill="#111111">Inventory and</text>
+  <text x="110" y="148" text-anchor="middle" font-size="14" fill="#111111">risk rating</text>
+  <rect x="240" y="100" width="180" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="330" y="134" text-anchor="middle" font-size="14" fill="#111111">Local validation</text>
+  <rect x="460" y="100" width="180" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="550" y="126" text-anchor="middle" font-size="14" fill="#111111">Approval with defined</text>
+  <text x="550" y="148" text-anchor="middle" font-size="14" fill="#111111">supervision</text>
+  <rect x="680" y="100" width="240" height="60" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="800" y="126" text-anchor="middle" font-size="14" fill="#111111">Training and</text>
+  <text x="800" y="148" text-anchor="middle" font-size="14" fill="#111111">controlled rollout</text>
+  <rect x="680" y="230" width="240" height="70" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="800" y="258" text-anchor="middle" font-size="14" fill="#111111">Monitoring: accuracy,</text>
+  <text x="800" y="280" text-anchor="middle" font-size="14" fill="#111111">drift, complaints</text>
+  <rect x="400" y="235" width="200" height="60" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="500" y="261" text-anchor="middle" font-size="15" fill="#FFFFFF">Problem found?</text>
+  <rect x="20" y="230" width="250" height="70" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="145" y="258" text-anchor="middle" font-size="14" fill="#111111">Pause, investigate,</text>
+  <text x="145" y="280" text-anchor="middle" font-size="14" fill="#111111">report, retrain</text>
+  <rect x="20" y="390" width="250" height="70" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="145" y="420" text-anchor="middle" font-size="14" fill="#111111">Retire or replace</text>
+  <text x="145" y="442" text-anchor="middle" font-size="14" fill="#111111">the tool</text>
+  <path d="M200 130 H240" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M420 130 H460" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M640 130 H680" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M800 160 V230" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M680 265 H600" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M400 265 H270" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="372" y="252" text-anchor="middle" font-size="14" fill="#111111">yes</text>
+  <path d="M530 235 V200 H680" fill="none" stroke="#222222" stroke-width="0"/>
+  <path d="M500 295 V330 H740 V300" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="620" y="322" text-anchor="middle" font-size="14" fill="#111111">no: keep monitoring</text>
+  <path d="M145 300 V390" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="158" y="352" font-size="14" fill="#111111">not fixable</text>
+  <path d="M270 250 H330 V380 H900 V300" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="600" y="372" text-anchor="middle" font-size="14" fill="#111111">fixed: return to monitoring</text>
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#333333">Schematic life cycle. The loop from monitoring continues for as long as the tool is in use.</text>
+</svg>

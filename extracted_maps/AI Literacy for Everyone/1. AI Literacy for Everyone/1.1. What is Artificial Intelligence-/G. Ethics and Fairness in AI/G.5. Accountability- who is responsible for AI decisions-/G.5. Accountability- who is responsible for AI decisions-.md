@@ -118,40 +118,7 @@ Responsibility follows roles. A clear allocation of roles is the foundation of a
 
 **Figure 3.** The chain of actors behind a single AI-assisted decision.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    subgraph BUILD["Building"]
-        DS["Data suppliers"]
-        DV["Model developer"]
-        PR["Provider<br/>puts system on market"]
-    end
-    subgraph USE["Using"]
-        PC["Procurer<br/>decides to buy"]
-        DP["Deployer<br/>sets workflow, thresholds"]
-        OP["Operator<br/>acts on output"]
-    end
-    BD["Board and executives<br/>approve and answer"]
-    P["Affected person"]
-    F["Forums: regulator,<br/>court, auditor, public"]
-
-    DS ==> DV ==> PR ==> PC ==> DP ==> OP ==> P
-    BD -.-> PC
-    BD -.-> DP
-    P -- "complaint, appeal" --> F
-    F -. "questions and sanctions" .-> PR
-    F -. "questions and sanctions" .-> DP
-
-    class P core
-    class DS,DV,PR,PC,DP,OP key
-    class BD accent
-    class F detail
-```
+![Figure 3. The chain of actors behind a single AI-assisted decision.](fig-G5-chain.svg)
 
 ### Typical duties by role
 
@@ -181,33 +148,7 @@ Human oversight is the most common safeguard required by law and policy. Its val
 
 **Figure 4.** Degrees of human involvement and the conditions that make oversight real.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    C["Human in command<br/>decides whether to use AI"]
-    I["Human in the loop<br/>approves each decision"]
-    O["Human on the loop<br/>monitors, can intervene"]
-    X["Human out of the loop<br/>no real-time involvement"]
-    M["Meaningful oversight needs:<br/>time, information,<br/>competence, authority"]
-    R["Rubber stamp:<br/>approves without<br/>real scrutiny"]
-
-    C ==> I
-    C ==> O
-    C ==> X
-    I -- "with conditions met" --> M
-    I -- "without them" --> R
-    O -- "with conditions met" --> M
-
-    class C core
-    class I,O,X key
-    class M good
-    class R caution
-```
+![Figure 4. Degrees of human involvement and the conditions that make oversight real.](fig-G5-oversight.svg)
 
 **Study card — Ben Green (University of Michigan), "The Flaws of Policies Requiring Human Oversight of Government Algorithms" (*Computer Law & Security Review*, 2022)**
 
@@ -262,31 +203,7 @@ Accountability is built from concrete practices at each stage of a system's life
 
 **Figure 5.** How an accountable organisation responds when an AI system causes harm.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    H["Harm reported:<br/>complaint, audit or monitoring"]
-    C["Contain: pause or restrict<br/>the system if needed"]
-    I["Investigate: reconstruct<br/>from logs, find root causes"]
-    R["Remedy: correct decisions,<br/>apologise, compensate"]
-    D["Disclose: inform affected<br/>people and regulators"]
-    L["Learn: change data, design,<br/>process; share lessons"]
-    W["Warning sign: blaming the<br/>operator or the computer"]
-
-    H ==> C ==> I ==> R ==> L
-    I ==> D
-    I -.-> W
-
-    class H core
-    class C,I,D key
-    class R,L good
-    class W caution
-```
+![Figure 5. How an accountable organisation responds when an AI system causes harm.](fig-G5-harm-response.svg)
 
 ---
 
@@ -296,12 +213,12 @@ flowchart TD
 - **What happened:**
   - Horizon showed unexplained shortfalls in many branches.
   - Sub-postmasters who reported problems were told that no one else was experiencing them.
-  - Between 1999 and 2015 more than **900** were convicted of theft, fraud or false accounting, many after Post Office prosecutions relying on Horizon data; many others repaid "shortfalls" from their own savings.
+  - Between 1999 and 2015 **hundreds** were convicted of theft, fraud or false accounting, many after Post Office prosecutions relying on Horizon data; many others repaid "shortfalls" from their own savings.
 - **The legal presumption:** courts in England and Wales presumed that computer evidence was reliable unless shown otherwise — a burden almost impossible for an individual to meet without access to the system.
 - **Turning points:**
-  - In **2019**, in group litigation brought by 555 sub-postmasters, the High Court found that Horizon contained bugs, errors and defects capable of causing shortfalls, and that the Post Office's conduct had been oppressive.
-  - In **2021** the Court of Appeal quashed dozens of convictions, describing the prosecutions as an affront to the conscience of the court.
-  - In **2024**, after a television drama renewed public attention, Parliament passed an Act quashing the remaining relevant convictions in England, Wales and Northern Ireland; a public inquiry examined who knew what and when.
+  - In **2019**, in group litigation brought by 555 sub-postmasters, the High Court (Mr Justice Fraser) found that Horizon was "not remotely robust" in the period 2000 to 2010, and criticised the Post Office's conduct and the evidence given by its witnesses.
+  - In **2021** the Court of Appeal quashed dozens of convictions.
+  - In **2024**, after a television drama renewed public attention, Parliament passed the Post Office (Horizon System) Offences Act 2024, which quashed the relevant convictions in England and Wales; a public inquiry examined who knew what and when.
 - **Accountability failures (Nissenbaum's barriers in action):**
   - **Computer as scapegoat in reverse** — the system was presumed infallible, so the humans were blamed.
   - **Many hands** — the supplier, the Post Office's investigators, lawyers, executives and the government shareholder each held part of the picture.

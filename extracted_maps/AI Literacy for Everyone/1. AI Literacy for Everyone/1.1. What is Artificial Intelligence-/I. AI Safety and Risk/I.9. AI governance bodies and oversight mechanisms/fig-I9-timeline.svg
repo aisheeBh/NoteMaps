@@ -40,6 +40,7 @@
   <text x="750" y="168" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">June 2025</text>
   <text x="750" y="190" text-anchor="middle" font-size="15" fill="#111111">US institute renamed</text>
   <text x="750" y="210" text-anchor="middle" font-size="15" fill="#111111">Center for AI Standards</text>
+  <text x="750" y="230" text-anchor="middle" font-size="15" fill="#111111">and Innovation (CAISI)</text>
   <line x1="840" y1="300" x2="840" y2="340" stroke="#222222" stroke-width="1.5"/>
   <text x="840" y="362" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">July 2026</text>
   <text x="840" y="384" text-anchor="middle" font-size="15" fill="#111111">UN panel releases</text>

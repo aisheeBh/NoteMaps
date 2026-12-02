@@ -43,37 +43,7 @@ Several overlapping words are used loosely. Precision prevents false comfort —
 
 **Figure 1.** Five layers of transparency, from disclosure to full access.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    L1["1. Disclosure<br/>AI is being used here"]
-    L2["2. System information<br/>purpose, data, performance, limits"]
-    L3["3. Decision explanation<br/>why this outcome for this person"]
-    L4["4. Governance information<br/>who owns it, how it is checked"]
-    L5["5. Technical access<br/>code, model, data for auditors"]
-    A1["Everyone affected"]
-    A2["Users and the public"]
-    A3["The individual concerned"]
-    A4["Regulators and oversight bodies"]
-    A5["Independent auditors, courts"]
-
-    L1 ==> L2 ==> L3 ==> L4 ==> L5
-    L1 -.-> A1
-    L2 -.-> A2
-    L3 -.-> A3
-    L4 -.-> A4
-    L5 -.-> A5
-
-    class L1 core
-    class L2,L3,L4 key
-    class L5 detail
-    class A1,A2,A3,A4,A5 muted
-```
+![Figure 1. Five layers of transparency, from disclosure to full access.](fig-G4-layers.svg)
 
 ---
 
@@ -122,7 +92,7 @@ Different people need different explanations for different purposes. A single "e
   - For structured data — the tables of numbers used in credit, criminal justice and much of healthcare — carefully built interpretable models often perform **about as well** as black-box models.
   - Post-hoc explanations of black boxes are **approximations**; they may be wrong about what the model actually did.
   - Therefore, in high-stakes decisions, the burden should be on those who choose a black box to show that an interpretable model would be meaningfully worse.
-- **Evidence offered:** Rudin's group had built short, transparent rule lists for predicting rearrest that matched the accuracy of proprietary tools.
+- **Evidence offered:** Rudin's group had built short, transparent rule lists for predicting rearrest whose accuracy was comparable with that of a proprietary tool.
 - **Conclusion:** the supposed trade-off between accuracy and interpretability is **often a myth** for structured data — though not for perception tasks.
 
 > **Watch out:** "the more accurate model must be the more complex one" is a common assumption. For tabular data it should be **tested**, not presumed.
@@ -197,8 +167,7 @@ Several legal regimes now create duties to explain automated decisions, though t
   - The right to "meaningful information about the logic involved" means the controller must explain **the procedure and principles actually applied** so that the person can understand **which of their personal data were used and how**.
   - Handing over a complex mathematical formula, or describing every technical step, is **not** sufficient.
   - The explanation must allow the person to check whether the data were accurate and the processing lawful.
-  - Where trade secrets are genuinely at stake, the information must be given to the **supervisory authority or court**, which balances the interests — the controller cannot simply refuse.
-  - The court noted that explaining how a different input would have changed the outcome could be one helpful way to meet the duty.
+  - Where trade secrets are at stake, the national court or authority weighs the competing interests and decides what must be disclosed; a blanket refusal is not permitted.
 - **Conclusion:** in the European Union, an individualised, intelligible explanation of significant automated decisions is now firmly part of data-protection law.
 
 ### Other regimes
@@ -208,7 +177,7 @@ Several legal regimes now create duties to explain automated decisions, though t
   - **Article 50** requires people to be told when they are interacting with an AI system, and requires certain synthetic content to be marked or disclosed.
   - Deployers of high-risk systems must also follow providers' instructions, which include information on how to interpret outputs.
 - **The United Kingdom:**
-  - From February 2026, reformed rules replaced the old Article 22 approach: significant decisions based solely on automated processing are generally permitted, but only with safeguards — information about the decision, the ability to make representations, to obtain human intervention and to contest.
+  - From 5 February 2026, the Data (Use and Access) Act 2025 replaced the old Article 22 approach: significant decisions based solely on automated processing are permitted, subject to safeguards that include information about the decision and the chance to make representations. Further safeguards are set in regulations.
 - **United States consumer credit:**
   - Under the Equal Credit Opportunity Act, lenders must give applicants who are refused the **specific principal reasons**.
   - The Consumer Financial Protection Bureau stated in 2022 that this duty applies in full when lenders use complex algorithms; "the model is too complex to explain" is no defence.
@@ -216,41 +185,15 @@ Several legal regimes now create duties to explain automated decisions, though t
 | | GDPR (EU) | EU AI Act | UK (from 2026) | US credit law |
 |---|---|---|---|---|
 | Trigger | Solely automated decisions with legal or similarly significant effects | Decisions based on listed high-risk AI systems | Significant decisions based solely on automated processing | Adverse credit action |
-| What must be given | Meaningful information about the logic; individual explanation per 2025 ruling | Explanation of AI's role and main elements of the decision | Information, representations, human intervention, contest | Specific principal reasons |
-| Human involvement | Right to human intervention | Human oversight duties on deployers | Right to human intervention | Not required by this rule |
-| Trade secrets | Balanced by authority or court | Not a bar to explaining main elements | Similar balancing expected | No exemption from giving reasons |
+| What must be given | Meaningful information about the logic; individual explanation per 2025 ruling | Explanation of AI's role and main elements of the decision | Information and the chance to make representations, plus regulated safeguards | Specific principal reasons |
+| Human involvement | Right to human intervention | Human oversight duties on deployers | Set by regulations | Not required by this rule |
+| Trade secrets | Balanced by authority or court | Not a bar to explaining main elements | Not covered in this summary | No exemption from giving reasons |
 
 > **Key point:** across regimes the direction is the same — **"it's a black box" is no longer an acceptable answer** to a person affected by a significant decision.
 
 **Figure 4.** How an explanation request is handled when trade secrets are claimed, following the 2025 European ruling.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    R["Person requests explanation<br/>of an automated decision"]
-    E["Controller explains procedure<br/>and principles applied,<br/>data used and how"]
-    T{"Does a genuine trade<br/>secret block some detail?"}
-    A["Protected detail goes to<br/>regulator or court"]
-    B["Authority balances interests<br/>and decides what is disclosed"]
-    OK["Person can check accuracy<br/>and lawfulness, then contest"]
-    X["Not enough: formula alone,<br/>or blanket refusal"]
-
-    R ==> E ==> T
-    T -- "no" --> OK
-    T -- "yes" --> A ==> B ==> OK
-    E -.-> X
-
-    class R core
-    class E,T key
-    class A,B key
-    class OK good
-    class X caution
-```
+![Figure 4. How an explanation request is handled when trade secrets are claimed, following the 2025 European ruling.](fig-G4-trade-secret.svg)
 
 ---
 
@@ -361,33 +304,7 @@ A lender's model declines an online application for a £10,000 personal loan.
 
 **Figure 5.** The four parts of a usable explanation for an affected person.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    D["Decision affecting a person"]
-    R1["REASONS<br/>main factors, ranked,<br/>in plain language"]
-    R2["RECORDS<br/>which data about them<br/>was used, from where"]
-    R3["REMEDY<br/>what reasonable change<br/>would alter the outcome"]
-    R4["REVIEW<br/>how to correct data<br/>and reach a human"]
-    U["Person can understand,<br/>correct and contest"]
-
-    D ==> R1
-    D ==> R2
-    D ==> R3
-    D ==> R4
-    R1 --> U
-    R2 --> U
-    R3 --> U
-    R4 --> U
-
-    class D core
-    class R1,R2,R3,R4 key
-    class U good
-```
+![Figure 5. The four parts of a usable explanation for an affected person.](fig-G4-four-parts.svg)
 
 ---
 
@@ -412,7 +329,7 @@ flowchart TD
 - Distinguish **disclosure, transparency, interpretability, explainability and contestability**; transparency has layers from disclosure to technical access.
 - Different audiences — **affected person, operator, regulator, developer, public** — need different explanations. The affected person needs **"why me, based on what, what would change it, how do I challenge it"**.
 - Explanations come from **interpretable models**, **post-hoc attribution**, **counterfactuals** and **examples**. Rudin argued interpretable models often match black boxes on structured data.
-- **GDPR** requires "meaningful information about the logic involved"; the **2025 Dun & Bradstreet** ruling requires an intelligible, individual account and sends trade secrets to authorities, not refusal. The **EU AI Act** adds explanation (Article 86) and disclosure duties; the **UK** and **US credit** rules impose their own.
+- **GDPR** requires "meaningful information about the logic involved"; the **2025 Dun & Bradstreet** ruling requires an intelligible, individual account and leaves trade secrets to be weighed by a court or authority, not refused outright. The **EU AI Act** adds explanation (Article 86) and disclosure duties; the **UK** and **US credit** rules impose their own.
 - **Loomis (2016)** replaced transparency with warnings, leaving contestability weak.
 - Explanations can **mislead**, be **unfaithful**, enable **fairwashing** and increase **over-reliance**; legitimate limits include gaming, privacy and IP.
 - Instruments: **model cards, datasheets, system cards, algorithm registers, impact assessments**. A usable personal explanation covers **Reasons, Records, Remedy, Review**.
@@ -444,7 +361,7 @@ flowchart TD
 4. For high-stakes decisions on structured data, interpretable models often perform about as well as black boxes, and post-hoc explanations are unreliable approximations, so interpretable models should be preferred unless shown to be meaningfully worse. Strongest for tabular data; weakest for images, speech and language.
 5. The smallest change in inputs that would flip the decision. Advantages: understandable, actionable, needs no disclosure of the full model. Limits: many possible counterfactuals; some changes are not actionable or are unfair; it does not show whether the rule is fair.
 6. Wachter, Mittelstadt and Floridi read the binding text as giving only general information about system functionality; Selbst and Powles argued "meaningful information" must enable individual understanding and challenge. The binding articles do not use the word "explanation"; the recital does.
-7. Trade secrets do not permit refusal. Protected information must be provided to the supervisory authority or court, which balances interests and determines what the person receives.
+7. Trade secrets do not permit blanket refusal. The national court or authority weighs the interests and decides what must be disclosed.
 8. People affected by decisions based on certain high-risk AI systems can obtain clear and meaningful explanations of the AI's role and the main elements of the decision.
 9. Written warnings to judges about the tool's proprietary nature, group basis, possible disparities and lack of local validation. Warnings tell the judge the tool is opaque but do not let the defendant examine or rebut its reasoning.
 10. Transparent simple models helped people predict what the model would say, but did not significantly help them detect its mistakes; more detail could make obvious errors harder to notice.

@@ -10,10 +10,12 @@
   <text x="480" y="46" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">Escalation path for a concern about an AI system</text>
   <rect x="40" y="230" width="190" height="80" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
   <text x="135" y="262" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Concern raised</text>
-  <text x="135" y="288" text-anchor="middle" font-size="15" fill="#111111">by staff, users, researchers</text>
+  <text x="135" y="284" text-anchor="middle" font-size="15" fill="#111111">by staff, users</text>
+  <text x="135" y="302" text-anchor="middle" font-size="15" fill="#111111">or researchers</text>
   <rect x="270" y="230" width="190" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2.5"/>
   <text x="365" y="262" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Internal review</text>
-  <text x="365" y="288" text-anchor="middle" font-size="15" fill="#111111">named committee, set criteria</text>
+  <text x="365" y="284" text-anchor="middle" font-size="15" fill="#111111">named committee,</text>
+  <text x="365" y="302" text-anchor="middle" font-size="15" fill="#111111">set criteria</text>
   <rect x="500" y="230" width="190" height="80" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
   <text x="595" y="262" text-anchor="middle" font-size="17" font-weight="bold" fill="#FFFFFF">Decision</text>
   <text x="595" y="288" text-anchor="middle" font-size="15" fill="#FFFFFF">recorded with reasons</text>

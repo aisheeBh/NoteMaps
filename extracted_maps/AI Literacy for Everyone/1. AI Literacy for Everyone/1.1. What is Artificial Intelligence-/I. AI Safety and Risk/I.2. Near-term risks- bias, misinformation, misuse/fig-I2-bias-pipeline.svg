@@ -7,51 +7,57 @@
       <path d="M0 0L10 5L0 10z" fill="#222222"/>
     </marker>
   </defs>
-  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Where bias can enter an AI system</text>
-  <text x="480" y="66" text-anchor="middle" font-size="15" fill="#111111">Dashed red borders mark the stages where bias most often enters</text>
+  <text x="480" y="44" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Where bias can enter an AI system</text>
+  <text x="480" y="72" text-anchor="middle" font-size="15" fill="#111111">Dashed red borders mark the stages where bias most often enters</text>
 
-  <rect x="30" y="150" width="130" height="90" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
-  <text x="95" y="183" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">People in the</text>
-  <text x="95" y="203" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">world</text>
-  <text x="95" y="223" text-anchor="middle" font-size="13" fill="#111111">the real population</text>
+  <text x="246" y="136" text-anchor="middle" font-size="14" font-weight="bold" fill="#8B0000">bias enters here</text>
+  <text x="426" y="136" text-anchor="middle" font-size="14" font-weight="bold" fill="#8B0000">bias enters here</text>
+  <text x="606" y="136" text-anchor="middle" font-size="14" font-weight="bold" fill="#8B0000">bias enters here</text>
 
-  <rect x="184" y="150" width="130" height="90" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
-  <text x="249" y="183" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Data</text>
-  <text x="249" y="203" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">collection</text>
-  <text x="249" y="223" text-anchor="middle" font-size="13" fill="#111111">who is sampled</text>
+  <rect x="36" y="160" width="120" height="110" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="96" y="196" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">People in</text>
+  <text x="96" y="214" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">the world</text>
+  <text x="96" y="240" text-anchor="middle" font-size="13" fill="#111111">the real</text>
+  <text x="96" y="256" text-anchor="middle" font-size="13" fill="#111111">population</text>
 
-  <rect x="338" y="150" width="130" height="90" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
-  <text x="403" y="183" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Labels and</text>
-  <text x="403" y="203" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">measurement</text>
-  <text x="403" y="223" text-anchor="middle" font-size="13" fill="#111111">how cases are recorded</text>
+  <rect x="186" y="160" width="120" height="110" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="246" y="196" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Data</text>
+  <text x="246" y="214" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">collection</text>
+  <text x="246" y="240" text-anchor="middle" font-size="13" fill="#111111">who is</text>
+  <text x="246" y="256" text-anchor="middle" font-size="13" fill="#111111">sampled</text>
 
-  <rect x="492" y="150" width="130" height="90" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
-  <text x="557" y="183" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Target</text>
-  <text x="557" y="203" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">(proxy)</text>
-  <text x="557" y="223" text-anchor="middle" font-size="13" fill="#111111">what is predicted</text>
+  <rect x="336" y="160" width="120" height="110" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="396" y="196" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Labels and</text>
+  <text x="396" y="214" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">measurement</text>
+  <text x="396" y="240" text-anchor="middle" font-size="13" fill="#111111">how cases</text>
+  <text x="396" y="256" text-anchor="middle" font-size="13" fill="#111111">are recorded</text>
 
-  <rect x="646" y="150" width="130" height="90" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
-  <text x="711" y="183" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Model</text>
-  <text x="711" y="203" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">learns</text>
-  <text x="711" y="223" text-anchor="middle" font-size="13" fill="#111111">patterns from data</text>
+  <rect x="486" y="160" width="120" height="110" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="546" y="196" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Target</text>
+  <text x="546" y="214" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">(proxy)</text>
+  <text x="546" y="240" text-anchor="middle" font-size="13" fill="#111111">what is</text>
+  <text x="546" y="256" text-anchor="middle" font-size="13" fill="#111111">predicted</text>
 
-  <rect x="800" y="150" width="130" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
-  <text x="865" y="183" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Decision</text>
-  <text x="865" y="203" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">and outcome</text>
-  <text x="865" y="223" text-anchor="middle" font-size="13" fill="#111111">who is helped or harmed</text>
+  <rect x="636" y="160" width="120" height="110" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="696" y="196" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Model</text>
+  <text x="696" y="214" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">learns</text>
+  <text x="696" y="240" text-anchor="middle" font-size="13" fill="#111111">patterns</text>
+  <text x="696" y="256" text-anchor="middle" font-size="13" fill="#111111">from data</text>
 
-  <line x1="161" y1="195" x2="182" y2="195" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
-  <line x1="315" y1="195" x2="336" y2="195" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
-  <line x1="469" y1="195" x2="490" y2="195" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
-  <line x1="623" y1="195" x2="644" y2="195" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
-  <line x1="777" y1="195" x2="798" y2="195" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="786" y="160" width="120" height="110" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="846" y="196" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Decision</text>
+  <text x="846" y="214" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">and outcome</text>
+  <text x="846" y="240" text-anchor="middle" font-size="13" fill="#111111">who is helped</text>
+  <text x="846" y="256" text-anchor="middle" font-size="13" fill="#111111">or harmed</text>
 
-  <text x="249" y="272" text-anchor="middle" font-size="14" fill="#8B0000">bias enters here</text>
-  <text x="403" y="272" text-anchor="middle" font-size="14" fill="#8B0000">bias enters here</text>
-  <text x="557" y="272" text-anchor="middle" font-size="14" fill="#8B0000">bias enters here</text>
+  <line x1="158" y1="215" x2="184" y2="215" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="308" y1="215" x2="334" y2="215" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="458" y1="215" x2="484" y2="215" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="608" y1="215" x2="634" y2="215" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="758" y1="215" x2="784" y2="215" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
 
-  <path d="M865 240 V350 H249 V244" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
-  <text x="557" y="376" text-anchor="middle" font-size="14" fill="#111111">outcomes feed back into future data</text>
+  <path d="M846 272 V360 H246 V274" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="546" y="392" text-anchor="middle" font-size="14" fill="#111111">outcomes feed back into future data</text>
 
   <text x="480" y="500" text-anchor="middle" font-size="13" fill="#333333">Schematic: the stages are simplified, and bias can enter at more than one point.</text>
 </svg>

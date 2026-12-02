@@ -100,11 +100,11 @@ In the same year a robocall that imitated the voice of President Joe Biden urged
 - **Situation:** an employee of Arup, the engineering firm, in its Hong Kong operations was asked to make a confidential transaction.
 - **Problem:** the employee joined a video call with what appeared to be the company's chief financial officer and other staff. They were deepfake recreations.
 - **Actions by the attackers:**
-  1. they used publicly available footage of the executives to build convincing likenesses;
+  1. the attackers recreated the executives' likenesses and voices (the method has not been publicly detailed);
   2. they held a multi-person call, so the employee saw several familiar faces on screen;
-  3. the employee made **fifteen transfers** totalling **HK$200 million** (about **US$25.6 million**) to five bank accounts.
-- **Result:** Arup reported the fraud to the police in January 2024; the police disclosed it publicly in February 2024.
-- **Caveats:** the account rests on the police and company statements about the case.
+  3. the employee made **fifteen transfers**, over about a week in January 2024, totalling **HK$200 million** (about **US$25.6 million**) to five bank accounts.
+- **Result:** police first disclosed the case in February 2024 without naming the firm; Arup confirmed in May 2024 that it was the victim.
+- **Caveats:** the account rests on police and company statements, and the investigation was still ongoing when they were made.
 - **Lesson:** a video call is no longer proof of identity. Payments and access changes need verification through a channel the attacker does not control, such as calling a number already on record.
 
 ### Non-consensual intimate imagery
@@ -119,7 +119,7 @@ In the same year a robocall that imitated the voice of President Joe Biden urged
 
 - **Case study: the New Hampshire robocall (2024)**
   - **Situation:** in January 2024, before the New Hampshire presidential primary, voters received robocalls with an AI-generated voice imitating President Joe Biden, urging them not to vote in the primary.
-  - **Response:** the US Federal Communications Commission ruled in February 2024 that robocalls using AI-generated voices fall under the rules against unlawful robocalls. It proposed a **$6 million** fine in May 2024 and finalised it in September 2024 against the consultant Steve Kramer, who also faces criminal charges in New Hampshire.
+  - **Response:** the US Federal Communications Commission ruled in February 2024 that robocalls using AI-generated voices fall under the rules against unlawful robocalls. It proposed a **$6 million** fine in May 2024 and finalised it in September 2024 against the consultant Steve Kramer. A New Hampshire jury acquitted Kramer of the criminal charges in June 2025, and he has said he will not pay the FCC penalty.
   - **Lesson:** the cost of producing a convincing election fake is low, and a single call can reach thousands of people within hours. Regulators had to apply existing telecommunications rules to a new technology.
 - **Contested effect:** whether such material changes votes is hard to measure. Its more certain effects are confusion, harassment of officials and the drain on the time of election staff who must rebut it.
 
@@ -180,7 +180,6 @@ Provenance reverses the question. Rather than asking whether an item is fake, it
 - **Entry into force** — the EU AI Act entered into force on 1 August 2024.
 - **Transparency obligations** — Article 50 requires deployers to disclose that content is AI-generated or manipulated, including deepfakes. These obligations apply from **2 August 2026**.
 - **Creative and satirical works** — reduced disclosure duties apply where content is evidently artistic, creative, satirical or fictional, so that the disclosure does not spoil the work.
-- **Marking of legacy systems** — some marking obligations for generative systems already on the market have a later transition date, **2 December 2026**.
 - **Penalties** — breaches of the transparency rules can be fined up to **EUR 15 million or 3% of worldwide annual turnover**, whichever is higher.
 - **Guidance** — the European Commission's guidance on these duties is non-binding; the legal text governs.
 
@@ -260,7 +259,7 @@ Provenance reverses the question. Rather than asking whether an item is fake, it
 5. Detectors learn traces specific to the generators in their training data. New generators may leave different traces, so a detector's accuracy can fall. Re-encoding and compression also remove traces.
 6. Commercial gender-classification systems had error rates up to 34.7% for darker-skinned women and up to 0.8% for lighter-skinned men. It shows that average accuracy can hide large gaps, so detectors must be tested across groups and conditions.
 7. A score gives a likelihood with uncertainty. A verdict treats it as certain. Acting on a borderline score can wrongly accuse a genuine recording, so decisions need context and review.
-8. Attackers used publicly available footage to recreate executives and held a multi-person video call. The employee made fifteen transfers totalling HK$200 million. A control that confirms payment instructions through an independently established channel, such as calling a known number, would have stopped it.
+8. Attackers recreated executives' likenesses and voices and held a multi-person video call. The employee made fifteen transfers totalling HK$200 million. A control that confirms payment instructions through an independently established channel, such as calling a known number, would have stopped it.
 9. An AI-generated voice imitating President Biden urged voters not to take part in the January 2024 primary. The FCC ruled in February 2024 that AI-voice robocalls fall under the unlawful robocall rules, proposed a $6 million fine in May 2024 and finalised it in September 2024 against the consultant involved.
 10. The liar's dividend is the benefit gained by denying genuine evidence on the ground that fakes exist. Real victims, such as people whose genuine recordings show misconduct, can be disbelieved, and courts face contested evidence.
 11. Detection asks whether an item looks fake; provenance records and verifies where a real item came from. Credentials depend on adoption and survive only if metadata is kept. An unsigned item is unverified, not proven fake.
