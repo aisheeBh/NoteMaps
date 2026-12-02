@@ -1,6 +1,6 @@
 # H.8. Universal basic income debates in context of AI
 
-Every month, every resident of Alaska receives a cheque from a state fund built on oil revenue — roughly one to two thousand dollars in recent years — whether they are rich or poor, employed or not. Nobody has to apply for a reason. The idea that a society might pay everyone a basic income is old, but each wave of automation revives it: if machines do more of the work, how will people earn a living, and who should share in the gains?
+Every year, every resident of Alaska receives a payment from a state fund built on oil revenue — roughly one to two thousand dollars in recent years — whether they are rich or poor, employed or not. Nobody has to apply for a reason. The idea that a society might pay everyone a basic income is old, but each wave of automation revives it: if machines do more of the work, how will people earn a living, and who should share in the gains?
 
 Advances in AI have brought it from the margins of economics into mainstream policy debate.
 
@@ -29,28 +29,7 @@ According to the Basic Income Earth Network, a basic income is:
 
 **Figure 1.** The five defining features of a universal basic income.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-
-    U["Universal<br/>basic income"]
-    F1["Periodic:<br/>regular payments"]
-    F2["Cash:<br/>money, not vouchers"]
-    F3["Individual:<br/>per person"]
-    F4["Universal:<br/>no means test"]
-    F5["Unconditional:<br/>no work requirement"]
-
-    U ==> F1
-    U ==> F2
-    U ==> F3
-    U ==> F4
-    U ==> F5
-
-    class U core
-    class F1,F2,F3,F4,F5 key
-```
+![Figure 1. The five defining features of a universal basic income](fig-H8-features.svg)
 
 > **Mnemonic — "PCI-UU":** **P**eriodic, **C**ash, **I**ndividual, **U**niversal, **U**nconditional.
 
@@ -138,10 +117,10 @@ flowchart TD
 
 - **Design:** a random sample of about **2,000** unemployed people aged 25–58 received **€560 a month**, unconditionally and without losing other benefits; a control group stayed on the existing benefit system.
 - **Results (Kela, the social insurance institution, 2019–2020):**
-  - employment effects were **small**: in the second year, recipients spent on average a few more days in work than the control group;
+  - employment effects were **small**: Kela's evaluation found no clear rise in employment in the first year and only small effects overall;
   - recipients reported **better wellbeing**: less stress, better health and more trust in others and institutions;
   - recipients were more confident about their future and their ability to influence their lives.
-- **Caveats:** the trial covered only the unemployed, not everyone; it lasted two years; and it ran during a period when the government also introduced activation measures for the control group, which complicates comparisons.
+- **Caveats:** the trial covered only the unemployed, not everyone; it lasted two years; and its wellbeing findings rest on surveys without a baseline, which critics have questioned.
 - **Lesson:** removing conditionality did not reduce work among the unemployed in this setting and improved wellbeing.
 
 **Study card — Alaska Permanent Fund Dividend (Damon Jones and Ioana Marinescu, 2022)**
@@ -154,14 +133,13 @@ flowchart TD
 
 **Study card — OpenResearch unconditional cash study (United States, 2024)**
 
-- **Design:** a randomised trial of about **3,000** low-income adults aged 21–40 in two states; **1,000** received **US$1,000 a month for three years**, while about **2,000** received US$50 a month as a comparison.
+- **Design:** a randomised trial of about **3,000** low-income adults aged 21–40 in two states; one group received **US$1,000 a month for three years**, while a comparison group received US$50 a month.
 - **Results (reported 2024):**
-  - recipients worked **slightly less** — roughly **1.3 hours less per week** and a **2-percentage-point lower** employment rate than the comparison group;
-  - household income **excluding the transfer** fell modestly;
-  - spending rose by about US$310 a month, most on food, housing and transport;
-  - recipients were more likely to search for a job and to move, and said they valued meaningful work more highly.
-- **Interpretation:** a large, predictable payment led to **modest** reductions in work, not large ones; benefits to wellbeing were smaller than some advocates predicted; effects on physical and mental health were limited.
-- **Caveats:** US setting; targeted at low-income adults, not universal; three years only. The research was funded by a technology executive who had discussed UBI as a response to AI, which some critics note — but the analysis was carried out by independent academic researchers.
+  - recipients did **slightly less paid work** than the comparison group, with a small fall in employment;
+  - recipients were more likely to search for a job and to move, and said they valued meaningful work more highly;
+  - effects on wellbeing and on physical and mental health were limited and mixed.
+- **Interpretation:** a large, predictable payment led to **modest** reductions in work, not large ones; benefits to wellbeing were smaller than some advocates predicted.
+- **Caveats:** US setting; targeted at low-income adults, not universal; three years only. The study was funded by a technology executive who had discussed UBI as a response to AI, which some critics note; the analysis was carried out by independent academic researchers.
 
 > **Watch out:** both advocates and critics have drawn **stronger conclusions** from this study than the data allow. It found modest reductions in work and mixed effects on wellbeing; it does not show that cash "destroys work" nor that it "transforms lives".
 
@@ -201,36 +179,7 @@ A country has **10 million** adults and a national output of **£400 billion** a
 
 **Figure 4.** Possible funding sources for a basic income.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    B["Basic income<br/>payments"]
-    S1["Replace existing<br/>benefits"]
-    S2["Higher income<br/>and payroll taxes"]
-    S3["Value-added or<br/>consumption taxes"]
-    S4["Taxes on wealth,<br/>land or capital gains"]
-    S5["Charges on resources<br/>or carbon"]
-    S6["Taxes on AI profits<br/>or automation"]
-    S7["Borrowing or money<br/>creation"]
-
-    S1 ==> B
-    S2 ==> B
-    S3 ==> B
-    S4 ==> B
-    S5 ==> B
-    S6 -.-> B
-    S7 -.-> B
-
-    class B core
-    class S1,S2,S3,S4,S5 key
-    class S6 accent
-    class S7 caution
-```
+![Figure 4. Possible funding sources for a basic income](fig-H8-funding.svg)
 
 - **Taxing AI** — proposals include a "robot tax", higher taxes on capital, a levy on AI companies, or public ownership of a share of AI returns, similar to a sovereign wealth fund.
   - **Difficulty:** defining what to tax; risk of discouraging useful investment; profits mobile across borders.
@@ -267,7 +216,7 @@ flowchart TD
 - **Policy question:** would an **unconditional** payment encourage unemployed people to take work, by removing the risk of losing benefits?
 - **Design:** the 2017–2018 experiment above.
 - **Findings:**
-  - small positive employment effects in the second year;
+  - small employment effects;
   - clear gains in wellbeing, trust and confidence;
   - recipients did not stop looking for work.
 - **Reception:** advocates read it as showing that unconditional support is **safe**; sceptics noted that a partial, time-limited experiment on the unemployed says little about a **permanent universal** payment.
@@ -340,32 +289,7 @@ Compare a means-tested benefit with a basic income for a person who earns an ext
 
 **Figure 6.** Common arguments for and against a basic income in an AI context.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    Q["Should AI-era policy include<br/>a basic income?"]
-    subgraph FOR["Arguments in favour"]
-        F1["Insurance against<br/>displacement"]
-        F2["Shares the gains<br/>from AI"]
-        F3["Simple; lowers stigma<br/>and work penalties"]
-    end
-    subgraph AGN["Arguments for caution"]
-        A1["Very costly at<br/>liveable levels"]
-        A2["Work gives purpose<br/>and social ties"]
-        A3["Displacement not yet<br/>proven at scale"]
-    end
-
-    Q --> FOR
-    Q --> AGN
-
-    class Q core
-    class F1,F2,F3 good
-    class A1,A2,A3 caution
-```
+![Figure 6. Common arguments for and against a basic income in an AI context](fig-H8-arguments.svg)
 
 > **Remember:** a sound analysis of a basic income asks **how large, for whom, replacing what, paid for how, and compared with what alternative** — and treats "UBI" as a family of designs, not a single policy.
 
@@ -422,7 +346,7 @@ flowchart TD
 4. For: insurance against displacement, sharing gains, simplicity, support for unpaid work. Against: cost, work's non-financial value, poor targeting, prematurity, price effects.
 5. About 2,000 unemployed people received €560 a month for two years; employment effects small and slightly positive, wellbeing improved. Caveats: only unemployed participants; short duration and concurrent policy changes complicate comparison.
 6. No effect on overall employment, but more part-time work.
-7. About 3,000 low-income adults; US$1,000 a month for three years versus US$50; recipients worked about 1.3 hours less per week, employment 2 points lower, spending rose, wellbeing effects mixed. Advocates claim transformation, critics claim destroyed work; the data show modest changes.
+7. About 3,000 low-income adults; US$1,000 a month for three years versus US$50; recipients did slightly less paid work, and wellbeing effects were mixed. Advocates claim transformation, critics claim destroyed work; the data show modest changes.
 8. Permanence, universality, scale effects on prices and taxes, and behaviour in an AI-transformed labour market.
 9. Gross: 20 million × £5,000 = £100 billion. Net: £100 − £30 − £20 = £50 billion.
 10. Income and payroll taxes, consumption taxes, wealth or capital taxes, resource charges, AI-profit levies. Difficulty: defining the base and mobility of profits across borders.

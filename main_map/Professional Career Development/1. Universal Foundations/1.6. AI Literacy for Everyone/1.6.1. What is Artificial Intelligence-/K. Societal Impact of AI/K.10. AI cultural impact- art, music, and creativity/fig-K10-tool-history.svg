@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Earlier tools that changed art and music</title>
+  <desc>A timeline with four tool changes: photography announced in 1839, voltage-controlled synthesisers from the 1960s, digital sampling from the late 1970s, and generative AI tools in the 2020s. Each stage shows what the tool expanded and what it disputed. Schematic, not to scale.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="44" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Each new tool expanded forms and reopened disputes</text>
+  <line x1="60" y1="110" x2="900" y2="110" stroke="#333333" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="900" y="100" text-anchor="end" font-size="15" fill="#111111">time</text>
+
+  <line x1="150" y1="110" x2="150" y2="140" stroke="#333333" stroke-width="2"/>
+  <rect x="50" y="140" width="200" height="200" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="150" y="172" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Photography</text>
+  <text x="150" y="200" text-anchor="middle" font-size="15" fill="#111111">Announced 1839</text>
+  <text x="150" y="226" text-anchor="middle" font-size="15" fill="#111111">Expanded: painters</text>
+  <text x="150" y="246" text-anchor="middle" font-size="15" fill="#111111">moved to colour</text>
+  <text x="150" y="268" text-anchor="middle" font-size="15" fill="#111111">and gesture</text>
+  <text x="150" y="310" text-anchor="middle" font-size="15" fill="#111111">Disputed: portrait work</text>
+
+  <line x1="365" y1="110" x2="365" y2="140" stroke="#333333" stroke-width="2"/>
+  <rect x="265" y="140" width="200" height="200" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="365" y="172" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Synthesisers</text>
+  <text x="365" y="200" text-anchor="middle" font-size="15" fill="#111111">1960s onward</text>
+  <text x="365" y="226" text-anchor="middle" font-size="15" fill="#111111">Expanded: new sounds</text>
+  <text x="365" y="246" text-anchor="middle" font-size="15" fill="#111111">and sound design roles</text>
+  <text x="365" y="310" text-anchor="middle" font-size="15" fill="#111111">Disputed: emotional depth</text>
+
+  <line x1="580" y1="110" x2="580" y2="140" stroke="#333333" stroke-width="2"/>
+  <rect x="480" y="140" width="200" height="200" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="580" y="172" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Digital sampling</text>
+  <text x="580" y="200" text-anchor="middle" font-size="15" fill="#111111">Late 1970s onward</text>
+  <text x="580" y="226" text-anchor="middle" font-size="15" fill="#111111">Expanded: new genres</text>
+  <text x="580" y="246" text-anchor="middle" font-size="15" fill="#111111">built from fragments</text>
+  <text x="580" y="310" text-anchor="middle" font-size="15" fill="#111111">Disputed: credit, licence</text>
+
+  <line x1="800" y1="110" x2="800" y2="140" stroke="#333333" stroke-width="2"/>
+  <rect x="690" y="140" width="220" height="200" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="800" y="172" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Generative AI</text>
+  <text x="800" y="200" text-anchor="middle" font-size="15" fill="#111111">2020s</text>
+  <text x="800" y="226" text-anchor="middle" font-size="15" fill="#111111">Expanded: full outputs</text>
+  <text x="800" y="246" text-anchor="middle" font-size="15" fill="#111111">from short prompts</text>
+  <text x="800" y="310" text-anchor="middle" font-size="15" fill="#111111">Disputed: authorship</text>
+
+  <rect x="60" y="380" width="840" height="110" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480" y="412" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">What differs now</text>
+  <text x="480" y="440" text-anchor="middle" font-size="16" fill="#111111">Output volume and speed; learning from existing work; a tool that makes</text>
+  <text x="480" y="464" text-anchor="middle" font-size="16" fill="#111111">complete drafts rather than only extending the maker's hand.</text>
+  <text x="480" y="515" text-anchor="middle" font-size="14" fill="#111111">Schematic timeline; dates are approximate starts of each change.</text>
+</svg>

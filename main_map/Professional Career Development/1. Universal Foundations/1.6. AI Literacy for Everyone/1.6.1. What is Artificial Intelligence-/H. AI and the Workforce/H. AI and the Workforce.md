@@ -31,7 +31,7 @@ Artificial intelligence revives the worry in a sharper form, because it reaches 
 ### Episodes
 
 - **The Luddites (1811–1816).**
-  - Skilled textile workers in the English Midlands broke machines, mainly where employers used them to cut wages and bypass customary trade practice; the government sent troops and made machine-breaking a capital offence.
+  - Skilled textile workers in the English Midlands broke machines, mainly where employers used them to cut wages and bypass customary trade practice; the Frame Breaking Act of 1812 made machine-breaking a capital offence.
   - The episode is often misread as hostility to technology as such; it was a conflict over **who controlled work and shared its returns**.
 - **Engels' pause.**
   - The economic historian Robert Allen showed that in Britain, from about 1790 to 1840, output per worker rose substantially while real wages stagnated and profits grew.
@@ -54,12 +54,12 @@ Artificial intelligence revives the worry in a sharper form, because it reaches 
 ### Case study: ATMs and bank tellers
 
 - **Situation:** automated teller machines spread across the United States from the 1970s. Many predicted the end of the bank teller.
-- **What happened:**
-  - the number of tellers needed per branch fell by roughly a third, from about twenty to about a dozen;
+- **What happened (as reported by James Bessen):**
+  - the number of tellers needed per branch fell by about a third, from roughly twenty to roughly thirteen; the exact counts vary between sources;
   - this lowered the cost of running a branch, so banks opened many more branches;
-  - total teller employment **rose** between 1980 and 2010;
+  - total teller employment did **not** fall in the years after ATMs spread, and rose over the following decades;
   - the job changed from counting cash to **selling, advising and relationship work**.
-- **Later:** teller numbers began to decline after about 2010 as online and mobile banking spread.
+- **Later:** online and mobile banking reduced the need for branches and, with it, for tellers.
 - **Lesson (James Bessen; David Autor):** automating **one task** within a job can raise demand for the job by lowering costs and changing what the worker does — **until** a different technology removes the need for the branch itself. Predictions based on a single technology and a single job are unreliable.
 
 ---
@@ -79,36 +79,7 @@ Artificial intelligence revives the worry in a sharper form, because it reaches 
 
 **Figure 2.** The four forces through which technology changes the demand for labour.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    T["A new technology<br/>such as AI"]
-    S["Substitution:<br/>machine does the task"]
-    C["Complementarity:<br/>worker does it better"]
-    P["Productivity and demand:<br/>lower costs, higher incomes"]
-    N["New tasks and<br/>occupations"]
-    L["Demand for labour<br/>and wages"]
-
-    T ==> S
-    T ==> C
-    S -- "less labour" --> L
-    C -- "more valuable labour" --> L
-    S -.-> P
-    C -.-> P
-    P -- "more demand" --> L
-    P -.-> N
-    N -- "new work" --> L
-
-    class T core
-    class S caution
-    class C,P,N good
-    class L key
-```
+![Figure 2. The four forces through which technology changes the demand for labour](fig-H-forces.svg)
 
 ### Skill-biased and task-based explanations
 
@@ -146,7 +117,7 @@ flowchart TD
 - **The resisting core.**
   - Work that depends on dexterity in varied physical settings, on trust and relationships, on accountability, or on judgement in unstructured situations is harder to replace; Moravec's paradox explains why physical competence is harder than chess.
 - **Exposure is not loss.**
-  - Estimates of exposed jobs vary widely with method: from under a tenth to nearly a half of employment in earlier studies; about one in four workers globally in the ILO's generative-AI index; about 40% of jobs worldwide in the IMF's analysis, rising to about 60% in advanced economies.
+  - Estimates of exposed jobs vary widely with method: from about 9% to about 47% of jobs in earlier studies of the United States and OECD countries; about one in four workers globally has some exposure to generative AI in the ILO's 2025 refined index, with about 3% in the highest-exposure category; and almost 40% of global employment, rising to about 60% in advanced economies, is exposed in the IMF's 2024 analysis.
   - Exposure measures **technical potential**; adoption, cost, regulation and demand decide the outcome.
 
 ---
@@ -156,7 +127,7 @@ flowchart TD
 - **Most real use is augmentation.**
   - AI performs some tasks in a job; a person frames, checks, decides and remains accountable.
 - **Combinations are not automatically better.**
-  - A 2024 meta-analysis of 106 experiments found that human–AI teams on average did worse than the better of person or AI alone, though they did better in creative content tasks and where the human was the stronger partner.
+  - A 2024 meta-analysis of 106 experimental studies (Vaccaro, Almaatouq and Malone, *Nature Human Behaviour*) found that human–AI teams on average did worse than the better of person or AI working alone. Teams gained on creation tasks, such as producing content, and lost on decision tasks, such as choosing among options.
 - **Design decides.**
   - Giving people AI advice without good information or training can lower accuracy; routing clear cases to AI and hard cases to people can raise it.
 - **Professions illustrate it best.**
@@ -170,10 +141,10 @@ flowchart TD
 
 ### What has been observed since 2022
 
-- **Productivity studies at the task level** — experiments with writers, customer-service agents, consultants and programmers have found sizeable gains on suitable tasks, often larger for less experienced workers, but also errors when tools were used beyond their competence, and in one study a slowdown among experienced developers on their own projects.
+- **Productivity studies at the task level** — experiments with writers, customer-service agents, consultants and programmers have found sizeable gains on suitable tasks, often larger for less experienced workers, but also errors when tools were used beyond their competence, and in one study a slowdown among experienced developers working on their own projects.
 - **Labour market data:**
   - broad measures — unemployment, occupational mix — showed no clear economy-wide disruption in the first years after generative AI arrived, according to analyses in 2025;
-  - but studies of payroll data found **declines in employment of young workers in the most exposed occupations**, such as software development and customer service — a finding disputed because of other forces, such as interest rates and the post-pandemic correction in technology hiring;
+  - but a 2025 study of US payroll records (Brynjolfsson, Chandar and Chen, "Canaries in the Coal Mine?") found a relative decline of about 16% in the employment of workers aged 22–25 in the most AI-exposed occupations, with the adjustment running mainly through fewer hires; the authors call these early, descriptive indicators, and the gap shrinks when education is controlled for;
   - online freelancing platforms showed falling demand for some writing and translation work.
 - **Interpretation:** the pattern fits **early, concentrated effects at the entry level** more than mass displacement.
 
@@ -181,9 +152,8 @@ flowchart TD
 
 ### Why forecasts keep failing
 
-- **Predictions of "half of jobs gone"** were widely reported from an occupation-based study, while task-based studies found much lower numbers.
-- **Predictions that radiologists would be obsolete within years** proved wrong; imaging demand grew and radiologists remained scarce.
-- **Predictions that driverless trucks would end trucking** in the mid-2010s were wrong; driverless taxis arrived later and in a few cities only.
+- **Predictions of "half of jobs gone"** were widely reported from an occupation-based study (Frey and Osborne, 2013, which estimated about 47% of US employment at high risk), while task-based studies found much lower numbers.
+- **Predictions that driverless trucks would end trucking** in the mid-2010s did not come true on that timescale; driverless taxis arrived later and in a few cities only.
 - **Causes:** forecasters assume whole jobs are single tasks, ignore the demand response, ignore adoption costs and regulation, and overestimate how fast organisations change.
 
 ---
@@ -198,7 +168,7 @@ flowchart TD
 - **By occupation.**
   - Clerical, administrative, translation and routine writing roles face high exposure; skilled trades, care and many hands-on roles face little.
 - **By gender.**
-  - Women are over-represented in clerical work, which the ILO finds most exposed; they are also over-represented in care work, which is less exposed.
+  - Women are over-represented in clerical work, which the ILO finds most exposed (about 4.7% of female employment is in the highest-exposure category, against about 2.4% of male employment); they are also over-represented in care work, which is less exposed.
 - **By age.**
   - Young workers face a thinner entry route; older workers may find retraining harder.
 - **By place and country.**
@@ -280,38 +250,13 @@ A marketing analyst lists her weekly tasks. *Illustrative figures.*
 - **Transition** — job-search help, retraining that is demand-led and linked to employers, wage insurance, and regional development.
 - **Direction** — tax systems that favour capital over labour, rules about AI in hiring and monitoring, and worker voice through bargaining and consultation.
 - **Income floors** — proposals for a universal basic income have been revived, though evidence from cash experiments shows modest effects on work and the case depends on how severe displacement proves to be.
-- **Platform work** — new laws, such as the European Union's platform directive, aim to give gig workers rights to transparency and human review of automated decisions.
+- **Platform work** — new laws, such as the European Union's platform work directive, aim to give gig workers rights to transparency and human review of automated decisions.
 
 > **Key point:** the effect of AI on the workforce is **not predetermined**. Education, institutions, tax design and bargaining power influence whether AI is used to replace or to augment, and who benefits.
 
 **Figure 5.** How individual, organisational and public decisions together shape the outcome of AI for workers.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    TECH["AI capabilities<br/>and costs"]
-    IND["Individuals:<br/>skills, task choices,<br/>adaptability"]
-    ORG["Organisations:<br/>replace or augment,<br/>training, change management"]
-    PUB["Governments and social partners:<br/>education, safety nets,<br/>tax, rules, bargaining"]
-    OUT["Outcomes:<br/>employment, wages,<br/>job quality, inequality"]
-
-    TECH ==> OUT
-    IND --> OUT
-    ORG --> OUT
-    PUB --> OUT
-    PUB -. "shapes incentives" .-> ORG
-    ORG -. "shapes opportunities" .-> IND
-    OUT -. "feedback" .-> PUB
-
-    class TECH core
-    class IND,ORG,PUB key
-    class OUT good
-```
+![Figure 5. How individual, organisational and public decisions together shape the outcome of AI for workers](fig-H-decisions.svg)
 
 ---
 
@@ -428,12 +373,12 @@ An analyst sees three indicators for a software-services sector. *Illustrative f
 1. The study of how AI changes demand for labour — tasks, jobs, skills and wages — and how responses shape who gains. It recurs because each wave of automation raises fears of technological unemployment.
 2. Tasks automated before jobs vanish (weaving); productivity raises demand elsewhere (agriculture to industry and services); transitions are uneven (Engels' pause); institutions decide sharing (schooling and bargaining).
 3. Mainly the use of machines to cut wages and bypass trade customs — a conflict over control and the sharing of returns, not technology as such.
-4. ATMs reduced tellers per branch, which lowered branch costs and led to more branches, so teller employment rose to 2010 as the job shifted to relationship work; later online banking reduced it. Lesson: effects of automating one task depend on demand and on later technologies.
+4. ATMs reduced tellers per branch, which lowered branch costs and led to more branches, so teller employment did not fall in the following years; the job shifted towards relationship work, and later online banking reduced the need for branches. Lesson: the effect of automating one task depends on demand and on later technologies.
 5. Substitution: a machine does the task, reducing labour needed. Complementarity: makes workers more productive and valuable. Others: productivity and demand effects, new tasks.
 6. Skill-biased: technology favours educated workers; task-based: technology performs tasks, so effects depend on which tasks. The task view explains polarisation and AI's reach into educated work better.
 7. Automation that barely raises productivity but displaces workers, such as self-checkouts that shift work to customers.
-8. Exposure measures technical potential; adoption depends on cost, reliability, regulation and demand. Estimates range from 9% to 47% of US or OECD jobs by method, or about one in four workers (ILO) to about 40% worldwide (IMF).
-9. Large gains on suitable tasks in experiments; no clear economy-wide disruption through 2025; declines in employment of young workers in highly exposed occupations. Caveat: other causes, such as interest rates and technology-sector corrections, may explain declines.
+8. Exposure measures technical potential; adoption depends on cost, reliability, regulation and demand. Estimates range from about 9% to about 47% of jobs by method, or about one in four workers with some exposure (ILO, 2025) to almost 40% of global employment (IMF, 2024).
+9. Large gains on suitable tasks in experiments; no clear economy-wide disruption through 2025; a relative decline of about 16% in employment of workers aged 22–25 in the most exposed occupations (2025 payroll study). Caveat: the authors call these early, descriptive indicators, and the gap shrinks when education is controlled for.
 10. They treat jobs as single tasks, ignore demand responses, adoption costs and regulation, and overestimate organisational speed.
 11. Less experienced workers gain more within occupations but entry-level tasks are exposed; clerical work, where women are over-represented, is most exposed; young workers face thinner entry routes; advanced economies are more exposed but better placed, while low-income countries may lack infrastructure.
 12. Gradual augmentation, uneven disruption, broad displacement, directed augmentation. Signals: junior hiring in exposed occupations, wages and vacancies by occupation, labour share, broad productivity growth.

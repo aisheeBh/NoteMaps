@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>How five drivers combine to shape a sector's response to AI</title>
+  <desc>Five drivers: task mix (digital or physical), data (abundant or scarce), cost of error (low or high), regulation and liability, and demand and labour supply. The first four drive the pace and form of AI adoption in the sector. That adoption, together with demand and labour supply, shapes the effect on employment, skills and pay. Schematic conceptual diagram.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="20" y="90" width="160" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="100" y="118" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Task mix:</text>
+  <text x="100" y="140" text-anchor="middle" font-size="14" fill="#111111">digital or physical?</text>
+  <rect x="200" y="90" width="160" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="280" y="118" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Data:</text>
+  <text x="280" y="140" text-anchor="middle" font-size="14" fill="#111111">abundant or scarce?</text>
+  <rect x="380" y="90" width="160" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="460" y="118" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Cost of error:</text>
+  <text x="460" y="140" text-anchor="middle" font-size="14" fill="#111111">low or high?</text>
+  <rect x="560" y="90" width="160" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="640" y="118" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Regulation</text>
+  <text x="640" y="140" text-anchor="middle" font-size="14" fill="#111111">and liability</text>
+  <rect x="740" y="90" width="180" height="70" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="830" y="118" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Demand and</text>
+  <text x="830" y="140" text-anchor="middle" font-size="14" fill="#111111">labour supply</text>
+  <rect x="200" y="240" width="520" height="70" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="460" y="270" text-anchor="middle" font-size="16" fill="#FFFFFF">Pace and form of AI adoption</text>
+  <text x="460" y="294" text-anchor="middle" font-size="16" fill="#FFFFFF">in the sector</text>
+  <rect x="330" y="400" width="260" height="70" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="460" y="430" text-anchor="middle" font-size="16" fill="#111111">Effect on employment,</text>
+  <text x="460" y="452" text-anchor="middle" font-size="16" fill="#111111">skills and pay</text>
+  <path d="M100 160 V200 H250 V240" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M280 160 V240" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M460 160 V240" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M640 160 V240" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M830 160 V430 H590" fill="none" stroke="#222222" stroke-width="2.5" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <path d="M460 310 V400" fill="none" stroke="#222222" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="472" y="362" font-size="14" fill="#111111">adoption shapes the effect</text>
+  <text x="480" y="512" text-anchor="middle" font-size="14" fill="#333333">Schematic. Dashed arrow: demand and labour supply act on the effect directly.</text>
+</svg>

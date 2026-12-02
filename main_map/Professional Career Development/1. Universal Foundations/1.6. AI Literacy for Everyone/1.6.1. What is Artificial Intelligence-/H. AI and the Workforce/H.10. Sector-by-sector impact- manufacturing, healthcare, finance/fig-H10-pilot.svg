@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The path from an AI pilot to sustained workforce change</title>
+  <desc>A pilot succeeds in a controlled setting, then local validation on real data, then integration into systems and workflow, then process and roles are redesigned, then monitoring, controls and incident response, leading to sustained change in tasks, skills and headcount. Dashed arrows show that the pilot can stall at validation or integration because of data, integration or trust gaps. Schematic process.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="20" y="90" width="180" height="70" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="110" y="118" text-anchor="middle" font-size="14" fill="#FFFFFF">Pilot succeeds in a</text>
+  <text x="110" y="140" text-anchor="middle" font-size="14" fill="#FFFFFF">controlled setting</text>
+  <rect x="240" y="90" width="180" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="330" y="118" text-anchor="middle" font-size="14" fill="#111111">Local validation on</text>
+  <text x="330" y="140" text-anchor="middle" font-size="14" fill="#111111">real data</text>
+  <rect x="460" y="90" width="180" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="550" y="118" text-anchor="middle" font-size="14" fill="#111111">Integration into</text>
+  <text x="550" y="140" text-anchor="middle" font-size="14" fill="#111111">systems and workflow</text>
+  <rect x="680" y="90" width="180" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="770" y="118" text-anchor="middle" font-size="14" fill="#111111">Process and roles</text>
+  <text x="770" y="140" text-anchor="middle" font-size="14" fill="#111111">redesigned</text>
+  <rect x="680" y="240" width="180" height="70" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="770" y="268" text-anchor="middle" font-size="14" fill="#111111">Monitoring, controls,</text>
+  <text x="770" y="290" text-anchor="middle" font-size="14" fill="#111111">incident response</text>
+  <rect x="680" y="400" width="260" height="70" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="810" y="430" text-anchor="middle" font-size="15" fill="#111111">Sustained change in tasks,</text>
+  <text x="810" y="452" text-anchor="middle" font-size="15" fill="#111111">skills and headcount</text>
+  <rect x="20" y="400" width="540" height="70" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="290" y="430" text-anchor="middle" font-size="15" fill="#111111">Pilot stalls: data, integration or trust gaps</text>
+  <text x="290" y="452" text-anchor="middle" font-size="14" fill="#111111">a recurring outcome where local validation or integration is skipped</text>
+  <path d="M200 125 H240" fill="none" stroke="#222222" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M420 125 H460" fill="none" stroke="#222222" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M640 125 H680" fill="none" stroke="#222222" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M770 160 V240" fill="none" stroke="#222222" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M770 310 V400" fill="none" stroke="#222222" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M330 160 V400" fill="none" stroke="#8B0000" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <path d="M550 160 V400" fill="none" stroke="#8B0000" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="342" y="290" font-size="14" fill="#111111">stalls here</text>
+  <text x="562" y="290" font-size="14" fill="#111111">or here</text>
+  <text x="480" y="512" text-anchor="middle" font-size="14" fill="#333333">Schematic process. Solid arrows: the path that succeeds. Dashed arrows: where it can stall.</text>
+</svg>

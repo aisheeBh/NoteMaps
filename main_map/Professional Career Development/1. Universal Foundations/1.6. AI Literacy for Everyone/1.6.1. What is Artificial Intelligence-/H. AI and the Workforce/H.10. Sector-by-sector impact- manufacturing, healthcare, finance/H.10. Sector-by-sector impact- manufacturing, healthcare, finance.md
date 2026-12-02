@@ -27,32 +27,7 @@ In the bank, most work is already digital, so almost every task is a candidate f
 
 **Figure 1.** How the five drivers combine to shape a sector's response to AI.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    D1["Task mix:<br/>digital or physical?"]
-    D2["Data:<br/>abundant or scarce?"]
-    D3["Cost of error:<br/>low or high?"]
-    D4["Regulation<br/>and liability"]
-    D5["Demand and<br/>labour supply"]
-    S["Pace and form of AI adoption<br/>in the sector"]
-    E["Effect on employment,<br/>skills and pay"]
-
-    D1 --> S
-    D2 --> S
-    D3 --> S
-    D4 --> S
-    D5 --> E
-    S ==> E
-
-    class D1,D2,D3,D4,D5 key
-    class S core
-    class E good
-```
+![Figure 1. How the five drivers combine to shape a sector's response to AI](fig-H10-drivers.svg)
 
 ### A comparison
 
@@ -86,6 +61,7 @@ flowchart TD
 - **International Federation of Robotics (IFR):**
   - about **4.3 million** industrial robots were operating worldwide in 2023, with roughly **540,000** newly installed that year;
   - **robot density** (robots per 10,000 manufacturing employees) is highest in South Korea (over 1,000), followed by Singapore and some European countries; China passed Germany and Japan in density in 2023.
+
 **Figure 2.** Robot density in selected economies, 2023.
 
 ![Figure 2. Robot density in selected economies, 2023](fig-H10-robot-density.svg)
@@ -113,7 +89,7 @@ flowchart TD
 
 - **Situation:** in 2017–2018, Tesla was struggling to meet production targets for its Model 3 car. Its leader had championed a heavily automated production line.
 - **Problem:** parts of the automated system, including conveyors and robots handling delicate components, proved unreliable and slow; production lagged far behind schedule.
-- **Actions:** the company removed some automated systems and added human workers and manual stations; it built extra production capacity in a temporary tent.
+- **Actions:** the company scrapped a complex conveyor system built for the Model 3 line and relied more on human workers at some stations.
 - **Statement:** in April 2018 the chief executive wrote publicly that **excessive automation at Tesla was a mistake** and that humans had been underrated.
 - **Result:** production later ramped up.
 - **Lesson:** automation is not automatically better; **flexible, human-based** processes can outperform rigid automation while a design is immature. The best allocation depends on stage, stability and cost of failure.
@@ -197,13 +173,13 @@ flowchart TD
 
 **Reported example — contract review at a large bank**
 
-- **Claim:** in 2017 JPMorgan Chase described a software system, "COiN", that reviewed commercial loan agreements in seconds, work reported to have consumed hundreds of thousands of lawyer and loan-officer hours a year.
+- **Claim:** in 2017 JPMorgan Chase described a software system, "COiN", that reviewed commercial loan agreements in seconds, work reported in the press to have consumed hundreds of thousands of lawyer and loan-officer hours a year.
 - **Caveat:** the figure is the bank's own claim as reported in the press, and it describes a **narrow, well-defined** document task — the kind that suits automation.
 
 ### Workforce effects
 
 - **Large back-office workforces** — processing, operations and support — are most exposed.
-- **Surveys of banks** (for example by a major market-data firm in 2025) found that banks expected to reduce staffing in some functions over the following years, with operations and customer support most affected; such forecasts are uncertain.
+- **Surveys of banks** published in 2025 suggested that some banks expected to reduce staffing in certain functions over the following years, with operations and customer support most often mentioned; such forecasts are uncertain.
 - **Growth areas:** data and AI roles, model risk management, cyber-security, compliance technology and relationship roles.
 - **Branch and call-centre roles** shrank for a decade before generative AI because of online banking; generative AI continues the trend.
 - **Advice and sales** — AI-supported advisers handle more clients; fully automated advice ("robo-advice") has grown but has not replaced human advisers for complex needs.
@@ -219,7 +195,7 @@ flowchart TD
 
 - **Situation:** on 1 August 2012, the US trading firm Knight Capital deployed new trading software across its servers; one of eight servers did not receive the update and retained old code that was re-activated by the new release.
 - **Problem:** the old code began sending large volumes of unintended orders into the market at the opening.
-- **Result:** within about 45 minutes the firm accumulated roughly **US$440 million** in losses, nearly its entire capital; it needed an emergency rescue and was soon sold.
+- **Result:** within reportedly about 45 minutes the firm accumulated roughly **US$440 million** in losses; to stay in business it had to sell over 70% of its preferred stock.
 - **Cause:** a failure of deployment and control, not artificial intelligence — but it shows the stakes of **automated decision systems operating at speed** with inadequate monitoring and manual "kill switches".
 - **Lesson:** in finance, automation's value is bound to controls: testing, monitoring, limits and the ability for humans to stop the system quickly.
 
@@ -271,32 +247,7 @@ A diversified group has three divisions and scores one candidate project in each
 
 **Figure 5.** The path from an AI pilot to sustained workforce change.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    P["Pilot succeeds<br/>in a controlled setting"]
-    V["Local validation<br/>on real data"]
-    I["Integration into<br/>systems and workflow"]
-    R["Process and roles<br/>redesigned"]
-    M["Monitoring, controls,<br/>incident response"]
-    W["Sustained change in<br/>tasks, skills and headcount"]
-    X["Pilot stalls:<br/>data, integration or trust gaps"]
-
-    P ==> V ==> I ==> R ==> M ==> W
-    V -.-> X
-    I -.-> X
-    R -.-> X
-
-    class P core
-    class V,I,R key
-    class M,W good
-    class X caution
-```
+![Figure 5. The path from an AI pilot to sustained workforce change](fig-H10-pilot.svg)
 
 ---
 
@@ -446,7 +397,7 @@ A hospital trust and a bank each reduce the labour time needed per unit of work 
 10. Data and integration gaps, lack of local validation, unredesigned workflows, trust and change-management failures.
 11. Its error-cost score of 3 means mistakes are costly; it needs stronger controls and a gated pilot, so the total alone is misleading.
 12. Hospitals face shortages, so freed time relieves existing demand; banks face cost pressure and surplus back-office capacity, so savings can convert to fewer staff — unless demand grows.
-13. E.g. agriculture: tasks are physical and variable (low codification), data growing, error costs moderate, regulation light, seasonal labour shortages — leads to machinery and monitoring rather than wholesale replacement.
+13. For example, agriculture: tasks are physical and variable (low codification), data growing, error costs moderate, regulation light, seasonal labour shortages — leads to machinery and monitoring rather than wholesale replacement.
 
 ---
 

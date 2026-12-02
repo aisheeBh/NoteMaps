@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Four kinds of readiness indicator</title>
+  <desc>Four indicator types from inputs to outcomes, each with a limit. Counts of inputs show effort; outcomes show whether effort worked. Schematic.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="50" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">Four kinds of readiness indicator</text>
+  <text x="480" y="80" text-anchor="middle" font-size="16" fill="#111111">Read them together; each has a characteristic limit</text>
+
+  <rect x="30" y="120" width="200" height="150" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="130" y="155" text-anchor="middle" font-size="19" font-weight="bold" fill="#111111">Inputs</text>
+  <text x="130" y="190" text-anchor="middle" font-size="15" fill="#111111">funding, training</text>
+  <text x="130" y="212" text-anchor="middle" font-size="15" fill="#111111">places, compute</text>
+  <text x="130" y="244" text-anchor="middle" font-size="14" fill="#111111">easy to count</text>
+
+  <rect x="260" y="120" width="200" height="150" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="360" y="155" text-anchor="middle" font-size="19" font-weight="bold" fill="#111111">Capacity</text>
+  <text x="360" y="190" text-anchor="middle" font-size="15" fill="#111111">staff who can</text>
+  <text x="360" y="212" text-anchor="middle" font-size="15" fill="#111111">evaluate AI</text>
+  <text x="360" y="244" text-anchor="middle" font-size="14" fill="#111111">regulators with tech teams</text>
+
+  <rect x="490" y="120" width="200" height="150" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="590" y="155" text-anchor="middle" font-size="19" font-weight="bold" fill="#111111">Use</text>
+  <text x="590" y="190" text-anchor="middle" font-size="15" fill="#111111">share of people</text>
+  <text x="590" y="212" text-anchor="middle" font-size="15" fill="#111111">and organisations</text>
+  <text x="590" y="244" text-anchor="middle" font-size="14" fill="#111111">self-reports can inflate use</text>
+
+  <rect x="720" y="120" width="210" height="150" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="825" y="155" text-anchor="middle" font-size="19" font-weight="bold" fill="#111111">Outcomes</text>
+  <text x="825" y="190" text-anchor="middle" font-size="15" fill="#111111">errors caught,</text>
+  <text x="825" y="212" text-anchor="middle" font-size="15" fill="#111111">decisions overturned</text>
+  <text x="825" y="244" text-anchor="middle" font-size="14" fill="#111111">hardest to establish</text>
+
+  <line x1="230" y1="195" x2="258" y2="195" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="460" y1="195" x2="488" y2="195" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="690" y1="195" x2="718" y2="195" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="30" y="310" width="900" height="50" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="480" y="341" text-anchor="middle" font-size="16" fill="#111111">Inputs and use can rise while outcomes stay unchanged.</text>
+
+  <text x="30" y="400" font-size="16" font-weight="bold" fill="#111111">Limits to watch</text>
+  <text x="30" y="428" font-size="15" fill="#111111">Gaming: a published target can be met by activity that changes little.</text>
+  <text x="30" y="452" font-size="15" fill="#111111">Mismatch: national averages can hide gaps between regions and groups.</text>
+  <text x="30" y="476" font-size="15" fill="#111111">Lag: tools change faster than survey instruments can track them.</text>
+  <text x="30" y="500" font-size="15" fill="#111111">Attribution: many causes can produce one outcome, so links are hard to prove.</text>
+</svg>

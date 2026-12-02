@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Moravec's paradox: what is hard for people is often easy for machines, and the reverse</title>
+  <desc>Two panels. Left panel, easy for people and hard for machines: folding laundry, walking on a cluttered building site, reading a room and calming someone. These lead to tasks that are slow to automate. Right panel, hard for people and easy for machines: multiplying large numbers, searching millions of documents, playing chess at world-champion level. These lead to tasks that were automated early. Schematic conceptual diagram.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="40" y="70" width="400" height="260" rx="6" fill="#FFFFFF" stroke="#1E5E24" stroke-width="2"/>
+  <text x="240" y="100" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Easy for people, hard for machines</text>
+  <rect x="70" y="120" width="340" height="44" rx="4" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="240" y="148" text-anchor="middle" font-size="15" fill="#111111">Folding laundry</text>
+  <rect x="70" y="180" width="340" height="44" rx="4" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="240" y="208" text-anchor="middle" font-size="15" fill="#111111">Walking on a cluttered building site</text>
+  <rect x="70" y="240" width="340" height="44" rx="4" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="240" y="268" text-anchor="middle" font-size="15" fill="#111111">Reading a room and calming someone</text>
+  <rect x="520" y="70" width="400" height="260" rx="6" fill="#FFFFFF" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="720" y="100" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Hard for people, easy for machines</text>
+  <rect x="550" y="120" width="340" height="44" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="720" y="148" text-anchor="middle" font-size="15" fill="#111111">Multiplying large numbers</text>
+  <rect x="550" y="180" width="340" height="44" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="720" y="208" text-anchor="middle" font-size="15" fill="#111111">Searching millions of documents</text>
+  <rect x="550" y="240" width="340" height="44" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="720" y="268" text-anchor="middle" font-size="15" fill="#111111">Playing chess at world-champion level</text>
+  <rect x="40" y="380" width="400" height="60" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="240" y="416" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Slow to automate</text>
+  <rect x="520" y="380" width="400" height="60" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="720" y="416" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Automated early</text>
+  <path d="M240 330 V380" fill="none" stroke="#222222" stroke-width="2.5" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <path d="M720 330 V380" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#333333">Schematic conceptual diagram. Examples are illustrative.</text>
+</svg>

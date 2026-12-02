@@ -31,7 +31,7 @@ A bank's contact centre introduces an AI assistant that answers most balance and
 
 ### How fast skills change
 
-- **Employer surveys** expect substantial change: the World Economic Forum's 2025 survey suggested that a large share of workers' core skills will change by 2030 and that roughly six in ten workers will need some training in that period.
+- **Employer surveys** expect substantial change: the World Economic Forum's 2025 *Future of Jobs* survey estimated that roughly four in ten core skills would change by 2030, and that around six in ten workers would need some training in that period.
 - **Change is uneven:**
   - technical and digital skills change fastest;
   - foundational skills — reading, numeracy, reasoning, communication — change slowly and support new learning.
@@ -72,26 +72,7 @@ A bank's contact centre introduces an AI assistant that answers most balance and
 
 **Figure 1.** How unequal access to training widens skill gaps over time.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    subgraph HIGH["Higher-skilled workers"]
-        H1["More employer-funded training"] --> H2["Skills keep pace with AI"] --> H3["Move into growing roles"]
-        H3 -.-> H1
-    end
-    subgraph LOW["Lower-skilled workers"]
-        L1["Little training offered;<br/>time and cost barriers"] --> L2["Tasks automated;<br/>skills lose value"] --> L3["Displacement or<br/>low-wage work"]
-        L3 -.-> L1
-    end
-
-    class H1,H2 key
-    class H3 good
-    class L1,L2,L3 caution
-```
+![Figure 1. How unequal access to training widens skill gaps over time](fig-H4-matthew.svg)
 
 ---
 
@@ -116,7 +97,7 @@ The evidence on retraining is mixed: some programmes produce large, lasting gain
 **Study card — Lawrence Katz, Jonathan Roth, Richard Hendra and Kelsey Schaberg, "Why Do Sectoral Employment Programs Work?" (*Journal of Labor Economics*, 2022)**
 
 - **Evidence reviewed:** randomised trials of US **sectoral** programmes — such as Project QUEST, Year Up and Per Scholas — that train disadvantaged adults for specific in-demand occupations.
-- **Results:** several produced earnings gains for participants that were large by the standards of training programmes — in some cases between about 14% and 39% in follow-up years — and some lasted many years.
+- **Results:** several produced earnings gains for participants that were sizeable by the standards of training programmes, and some lasted for years.
 - **Common features:**
   1. **upfront screening** for basic skills and motivation;
   2. **occupational skills training** for jobs that local employers actually need;
@@ -130,7 +111,7 @@ The evidence on retraining is mixed: some programmes produce large, lasting gain
 | Who chooses the skills | Trainee or provider, often from a broad menu | Employers and providers together, for specific vacancies |
 | Link to jobs | Weak; graduates search alone | Strong; placement built in |
 | Support beyond training | Limited | Coaching, childcare, transport, mentoring |
-| Typical evidence | Small or no earnings gains | Substantial earnings gains in several randomised trials |
+| Typical evidence | Small or no earnings gains | Sizeable earnings gains in several randomised trials |
 | Cost per participant | Lower | Higher |
 
 > **Mnemonic — "SEEDS":** **S**creen, **E**mployer-linked, **E**ssential support, **D**emand-led skills, **S**upport into work — the features of retraining that works.
@@ -158,30 +139,7 @@ The evidence on retraining is mixed: some programmes produce large, lasting gain
 
 **Figure 2.** The stages of an organisational reskilling programme.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    S1["1. Forecast task change<br/>by role"]
-    S2["2. Map current skills<br/>of the workforce"]
-    S3["3. Identify adjacent<br/>destination roles"]
-    S4["4. Select and assess<br/>candidates"]
-    S5["5. Train with real work:<br/>projects, mentoring"]
-    S6["6. Place into roles<br/>with support"]
-    S7["7. Measure placement,<br/>performance, retention"]
-
-    S1 ==> S2 ==> S3 ==> S4 ==> S5 ==> S6 ==> S7
-    S7 -. "adjust forecasts<br/>and curricula" .-> S1
-
-    class S1 core
-    class S2,S3,S4 key
-    class S5 accent
-    class S6,S7 good
-```
+![Figure 2. The stages of an organisational reskilling programme](fig-H4-pipeline.svg)
 
 ### Skill adjacency
 
@@ -202,34 +160,7 @@ flowchart TD
 
 **Figure 4.** Choosing how to obtain a capability that AI has made necessary.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    N["A capability is needed"]
-    Q1{"Is the task codified<br/>and high-volume?"}
-    Q2{"Is the need short-term<br/>or experimental?"}
-    Q3{"Do current staff have<br/>adjacent skills?"}
-    BOT["Bot: automate"]
-    BOR["Borrow: contractors<br/>or partners"]
-    BUI["Build: upskill or<br/>reskill staff"]
-    BUY["Buy: hire externally"]
-
-    N ==> Q1
-    Q1 -- "yes" --> BOT
-    Q1 -- "no" --> Q2
-    Q2 -- "yes" --> BOR
-    Q2 -- "no" --> Q3
-    Q3 -- "yes" --> BUI
-    Q3 -- "no" --> BUY
-
-    class N core
-    class Q1,Q2,Q3 key
-    class BOT,BOR,BUI,BUY good
-```
+![Figure 4. Choosing how to obtain a capability that AI has made necessary](fig-H4-build-buy.svg)
 
 | Option | What it means | Speed | Cost profile | When it fits |
 |---|---|---|---|---|
@@ -272,7 +203,7 @@ A firm needs 20 data analysts and has 20 claims handlers whose roles will shrink
 ### Case study: AT&T's "Workforce 2020"
 
 - **Situation:** around 2013, AT&T's leadership concluded that its shift from hardware and cables to software-defined networks and cloud services would leave a large part of its workforce — reported at around 100,000 of about 250,000 employees — in roles the company would no longer need.
-- **Choice:** rather than replace them wholesale, the company launched a reskilling programme reported to cost around **US$1 billion**.
+- **Choice:** rather than replace them wholesale, the company launched a reskilling programme widely reported to cost about **US$1 billion**.
 - **Actions:**
   1. built an internal **career portal** showing which roles were growing and shrinking, with the skills and pay for each;
   2. offered online courses and short credentials, partly through partnerships with online learning providers and universities;
@@ -303,10 +234,10 @@ A firm needs 20 data analysts and has 20 claims handlers whose roles will shrink
 
 ### Individual learning accounts
 
-**Study card — Singapore's SkillsFuture (from 2015)**
+**Study card — Singapore's SkillsFuture (introduced 2015; the SkillsFuture Credit from 2016)**
 
-- **Design:** every Singaporean aged 25 and over receives a **SkillsFuture Credit** (initially S$500) to spend on approved courses, with periodic top-ups.
-- **Expansion:** in 2024 the government added a larger credit for citizens aged 40 and over to support mid-career reskilling, followed by a training allowance for those studying full-time.
+- **Design:** Singaporeans aged 25 and over receive a **SkillsFuture Credit** (initially S$500) to spend on approved courses, with periodic top-ups.
+- **Later additions:** subsidies and extra support for mid-career learners, linked to employers.
 - **Supporting elements:** subsidised courses, career guidance, mid-career job programmes linked to employers.
 - **Lessons:**
   - universal credits are simple and politically durable;
@@ -441,7 +372,7 @@ A 42-year-old accounts-payable clerk wants to move into data-driven finance role
 - Skill change is rapid in technical areas; the **"half-life" claim** lacks a firm basis.
 - **Becker:** firms under-invest in **general** skills because of poaching; AI-era skills are mostly general.
 - The **Matthew effect:** the highly skilled train most; the most exposed train least.
-- **Generic retraining** (as in US Trade Adjustment Assistance) often fails; **sectoral, demand-led programmes** have produced large earnings gains in randomised trials (**SEEDS**).
+- **Generic retraining** (as in US Trade Adjustment Assistance) often fails; **sectoral, demand-led programmes** have produced sizeable earnings gains in randomised trials (**SEEDS**).
 - **Apprenticeships** tie learning to work; short courses vary widely in value.
 - Organisations should forecast task change, map skills and **adjacency**, choose between **build, buy, borrow and bot**, and embed AI training in real work.
 - **AT&T's Workforce 2020** shows the power of transparency and funded routes — alongside the reality of continued redundancies.
@@ -476,9 +407,9 @@ A 42-year-old accounts-payable clerk wants to move into data-driven finance role
 6. Screening; employer links; essential wraparound support; demand-led skills; support into work.
 7. The overlap between the skills of two roles. Mapping roles in a common taxonomy identifies short, feasible moves and the training gap for each.
 8. Build: adjacent skills and an experienced workforce. Buy: scarce, very different skills needed quickly. Borrow: short-term or experimental needs. Bot: codified, high-volume tasks.
-9. Expected extra cost rises to 60% × £20,000 = £12,000, so reskilling costs about £34,000 — still slightly cheaper than £38,000, but the margin narrows sharply; better selection and support become decisive.
-10. AT&T forecast that many roles would become obsolete and invested around US$1 billion in a career portal, online courses and degree partnerships, filling more technical roles internally. Caveats: much learning was in employees' own time; headcount reductions continued; independent evaluation is limited.
-11. Citizens aged 25+ receive credits for approved courses, with extra support for those over 40. Credits work best with quality control, career guidance and employer links.
+9. The expected extra cost rises from £5,000 to £12,000 (60% of the £20,000 re-hire cost), so reskilling costs about £34,000 — still slightly cheaper than £38,000, but the margin narrows sharply; better selection and support then become decisive.
+10. AT&T reportedly expected many roles to become obsolete and invested around US$1 billion in a career portal, online courses and degree partnerships, filling more technical roles internally. Caveats: much learning was in employees' own time; headcount reductions continued; independent evaluation is limited.
+11. Singaporeans aged 25 and over receive credits for approved courses, with extra support for mid-career learners. Credits work best with quality control, career guidance and employer links.
 12. Assessed skill after a delay, placement in target roles, performance and retention, earnings compared with a control group, and cost per successful transition.
 13. Vouchers without guidance or employer links resemble generic retraining, which often fails; the low-skilled may not use them; course quality varies. Improve by linking to sectoral programmes with employers, adding guidance and wraparound support, accrediting quality, paying income support during training and measuring placements and earnings.
 

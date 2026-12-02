@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Four risk areas in school AI and their controls</title>
+  <desc>Four panels, each naming a risk area in school AI deployment with the risk and the control that addresses it: data, equity, integrity and workload. Risk boxes use dashed borders; control boxes use solid borders.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="38" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Four risk areas and the control each needs</text>
+
+  <!-- Panel 1: data -->
+  <rect x="40" y="62" width="420" height="200" rx="8" fill="#FFFFFF" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="60" y="98" font-size="20" font-weight="bold" fill="#111111">1. Student data</text>
+  <text x="60" y="130" font-size="16" fill="#111111">Risk: profiling, long retention and</text>
+  <text x="60" y="152" font-size="16" fill="#111111">reuse of children's data by vendors.</text>
+  <rect x="60" y="172" width="380" height="72" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="250" y="198" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Control: collect only what</text>
+  <text x="250" y="222" text-anchor="middle" font-size="16" fill="#111111">teaching needs; set deletion dates</text>
+
+  <!-- Panel 2: equity -->
+  <rect x="500" y="62" width="420" height="200" rx="8" fill="#FFFFFF" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="520" y="98" font-size="20" font-weight="bold" fill="#111111">2. Equity of access</text>
+  <text x="520" y="130" font-size="16" fill="#111111">Risk: learners without devices, quiet</text>
+  <text x="520" y="152" font-size="16" fill="#111111">space or support gain least.</text>
+  <rect x="520" y="172" width="380" height="72" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="710" y="198" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Control: in-school access</text>
+  <text x="710" y="222" text-anchor="middle" font-size="16" fill="#111111">and shared devices; check gaps</text>
+
+  <!-- Panel 3: integrity -->
+  <rect x="40" y="292" width="420" height="200" rx="8" fill="#FFFFFF" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="60" y="328" font-size="20" font-weight="bold" fill="#111111">3. Academic integrity</text>
+  <text x="60" y="360" font-size="16" fill="#111111">Risk: essays no longer show who wrote</text>
+  <text x="60" y="382" font-size="16" fill="#111111">them; detectors wrongly flag writers.</text>
+  <rect x="60" y="402" width="380" height="72" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="250" y="428" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Control: drafts, oral checks</text>
+  <text x="250" y="452" text-anchor="middle" font-size="16" fill="#111111">and controlled tasks, not scores alone</text>
+
+  <!-- Panel 4: workload -->
+  <rect x="500" y="292" width="420" height="200" rx="8" fill="#FFFFFF" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="520" y="328" font-size="20" font-weight="bold" fill="#111111">4. Teacher workload</text>
+  <text x="520" y="360" font-size="16" fill="#111111">Risk: time saved in drafting is spent</text>
+  <text x="520" y="382" font-size="16" fill="#111111">again on checking and supervision.</text>
+  <rect x="520" y="402" width="380" height="72" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="710" y="428" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Control: measure the whole</text>
+  <text x="710" y="452" text-anchor="middle" font-size="16" fill="#111111">cycle, not the drafting step alone</text>
+
+  <text x="480" y="518" text-anchor="middle" font-size="14" fill="#111111">Each risk is paired with the control that addresses it.</text>
+</svg>

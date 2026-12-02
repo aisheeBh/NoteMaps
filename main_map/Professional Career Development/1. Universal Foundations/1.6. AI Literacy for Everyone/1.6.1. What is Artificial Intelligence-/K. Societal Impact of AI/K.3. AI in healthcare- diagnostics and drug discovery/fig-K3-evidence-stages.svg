@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Four evidence stages for a clinical AI tool</title>
+  <desc>Four boxes in sequence, from retrospective testing on archived cases to a randomised trial with patient outcomes. Each step up tests a stronger claim about benefit to patients.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="50" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Four evidence stages for a clinical AI tool</text>
+  <text x="480" y="82" text-anchor="middle" font-size="16" fill="#111111">Each stage tests a stronger claim about patient benefit</text>
+
+  <rect x="30" y="150" width="180" height="150" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="120" y="190" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Retrospective</text>
+  <text x="120" y="216" text-anchor="middle" font-size="15" fill="#111111">test on archived</text>
+  <text x="120" y="238" text-anchor="middle" font-size="15" fill="#111111">cases</text>
+  <text x="120" y="270" text-anchor="middle" font-size="15" fill="#111111">shows accuracy only</text>
+
+  <rect x="270" y="150" width="180" height="150" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="360" y="190" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">External validation</text>
+  <text x="360" y="216" text-anchor="middle" font-size="15" fill="#111111">tests data from</text>
+  <text x="360" y="238" text-anchor="middle" font-size="15" fill="#111111">other sites</text>
+  <text x="360" y="270" text-anchor="middle" font-size="15" fill="#111111">shows transfer</text>
+
+  <rect x="510" y="150" width="180" height="150" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="600" y="190" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Prospective study</text>
+  <text x="600" y="216" text-anchor="middle" font-size="15" fill="#111111">measured during</text>
+  <text x="600" y="238" text-anchor="middle" font-size="15" fill="#111111">live clinical care</text>
+  <text x="600" y="270" text-anchor="middle" font-size="15" fill="#111111">shows use in practice</text>
+
+  <rect x="750" y="150" width="180" height="150" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="840" y="190" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Randomised trial</text>
+  <text x="840" y="216" text-anchor="middle" font-size="15" fill="#111111">compares care with</text>
+  <text x="840" y="238" text-anchor="middle" font-size="15" fill="#111111">and without the tool</text>
+  <text x="840" y="270" text-anchor="middle" font-size="15" fill="#111111">measures outcomes</text>
+
+  <line x1="212" y1="225" x2="266" y2="225" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="452" y1="225" x2="506" y2="225" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="692" y1="225" x2="746" y2="225" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <text x="480" y="368" text-anchor="middle" font-size="17" fill="#111111">Each step up tests a stronger claim about benefit to patients.</text>
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#111111">Schematic of evidence stages; not drawn from a single dataset.</text>
+</svg>

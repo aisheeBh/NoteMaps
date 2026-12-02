@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>How faster productivity in automatable work shifts employment towards durable services</title>
+  <desc>AI raises productivity in automatable work, which makes goods and digital services cheaper, which raises incomes across the economy. Wages in care, trades and teaching must keep pace, so these services become relatively more expensive. More spending on services and the relative price shift move employment share towards durable services. Pressure on public budgets for health and education follows. Schematic conceptual diagram.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="40" y="100" width="160" height="110" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="120" y="134" text-anchor="middle" font-size="14" fill="#FFFFFF">AI raises</text>
+  <text x="120" y="156" text-anchor="middle" font-size="14" fill="#FFFFFF">productivity in</text>
+  <text x="120" y="178" text-anchor="middle" font-size="14" fill="#FFFFFF">automatable work</text>
+  <rect x="220" y="100" width="160" height="110" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="300" y="140" text-anchor="middle" font-size="14" fill="#111111">Goods and digital</text>
+  <text x="300" y="162" text-anchor="middle" font-size="14" fill="#111111">services get</text>
+  <text x="300" y="184" text-anchor="middle" font-size="14" fill="#111111">cheaper</text>
+  <rect x="400" y="100" width="160" height="110" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="140" text-anchor="middle" font-size="14" fill="#111111">Incomes rise</text>
+  <text x="480" y="162" text-anchor="middle" font-size="14" fill="#111111">across the</text>
+  <text x="480" y="184" text-anchor="middle" font-size="14" fill="#111111">economy</text>
+  <rect x="580" y="100" width="160" height="110" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="660" y="140" text-anchor="middle" font-size="14" fill="#111111">Wages in care,</text>
+  <text x="660" y="162" text-anchor="middle" font-size="14" fill="#111111">trades and teaching</text>
+  <text x="660" y="184" text-anchor="middle" font-size="14" fill="#111111">must keep pace</text>
+  <rect x="760" y="100" width="160" height="110" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="840" y="140" text-anchor="middle" font-size="14" fill="#111111">These services</text>
+  <text x="840" y="162" text-anchor="middle" font-size="14" fill="#111111">become relatively</text>
+  <text x="840" y="184" text-anchor="middle" font-size="14" fill="#111111">more expensive</text>
+  <path d="M200 155 H220" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M380 155 H400" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M560 155 H580" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M740 155 H760" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="330" y="330" width="300" height="70" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="480" y="361" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Employment share of</text>
+  <text x="480" y="384" text-anchor="middle" font-size="16" fill="#111111">durable services grows</text>
+  <path d="M480 210 V330" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="472" y="272" text-anchor="end" font-size="15" fill="#111111">more spending on services</text>
+  <path d="M800 210 V365 H630" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="700" y="352" text-anchor="start" font-size="15" fill="#111111">relative price shift</text>
+  <rect x="560" y="440" width="300" height="60" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="710" y="466" text-anchor="middle" font-size="15" fill="#111111">Pressure on public budgets</text>
+  <text x="710" y="488" text-anchor="middle" font-size="15" fill="#111111">for health and education</text>
+  <path d="M840 210 V440" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="480" y="530" text-anchor="middle" font-size="14" fill="#333333">Schematic conceptual diagram of the mechanism, not a forecast of magnitudes.</text>
+</svg>

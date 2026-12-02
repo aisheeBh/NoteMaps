@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>From AI production to voters</title>
+  <desc>Five boxes joined by arrows show the path from production of AI content, through targeting and distribution, to exposure and to behaviour. Tags under each box show the evidence available for that stage. A caution box notes that trust erosion acts across all stages.</desc>
+  <defs>
+    <marker id="arrowK1a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="48" text-anchor="middle" font-size="24" fill="#111111">From AI production to voters</text>
+
+  <!-- Five stage boxes -->
+  <rect x="30" y="110" width="140" height="130" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="100" y="142" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Production</text>
+  <text x="100" y="172" text-anchor="middle" font-size="14" fill="#111111">Cheap text, images,</text>
+  <text x="100" y="192" text-anchor="middle" font-size="14" fill="#111111">voice and video</text>
+
+  <rect x="220" y="110" width="140" height="130" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="290" y="142" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Targeting</text>
+  <text x="290" y="172" text-anchor="middle" font-size="14" fill="#111111">Profiles and</text>
+  <text x="290" y="192" text-anchor="middle" font-size="14" fill="#111111">tailored messages</text>
+
+  <rect x="410" y="110" width="140" height="130" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480" y="142" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Distribution</text>
+  <text x="480" y="172" text-anchor="middle" font-size="14" fill="#111111">Feeds, apps and</text>
+  <text x="480" y="192" text-anchor="middle" font-size="14" fill="#111111">phone calls</text>
+
+  <rect x="600" y="110" width="140" height="130" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="670" y="142" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Exposure</text>
+  <text x="670" y="172" text-anchor="middle" font-size="14" fill="#111111">Attitude change</text>
+  <text x="670" y="192" text-anchor="middle" font-size="14" fill="#111111">or reinforcement</text>
+
+  <rect x="790" y="110" width="140" height="130" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="860" y="142" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Behaviour</text>
+  <text x="860" y="172" text-anchor="middle" font-size="14" fill="#111111">Turnout, vote</text>
+  <text x="860" y="192" text-anchor="middle" font-size="14" fill="#111111">and trust</text>
+
+  <!-- Connectors -->
+  <line x1="174" y1="175" x2="216" y2="175" stroke="#222222" stroke-width="3" marker-end="url(#arrowK1a)"/>
+  <line x1="364" y1="175" x2="406" y2="175" stroke="#222222" stroke-width="3" marker-end="url(#arrowK1a)"/>
+  <line x1="554" y1="175" x2="596" y2="175" stroke="#222222" stroke-width="3" marker-end="url(#arrowK1a)"/>
+  <line x1="744" y1="175" x2="786" y2="175" stroke="#222222" stroke-width="3" marker-end="url(#arrowK1a)"/>
+
+  <!-- Evidence tags -->
+  <text x="480" y="268" text-anchor="middle" font-size="14" font-style="italic" fill="#111111">Evidence available at each stage</text>
+  <rect x="30" y="280" width="140" height="80" rx="4" fill="#FFFFFF" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="100" y="312" text-anchor="middle" font-size="14" fill="#111111">Cost per message</text>
+  <text x="100" y="334" text-anchor="middle" font-size="14" fill="#111111">falls sharply</text>
+
+  <rect x="220" y="280" width="140" height="80" rx="4" fill="#FFFFFF" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="290" y="312" text-anchor="middle" font-size="14" fill="#111111">Tested in survey</text>
+  <text x="290" y="334" text-anchor="middle" font-size="14" fill="#111111">experiments</text>
+
+  <rect x="410" y="280" width="140" height="80" rx="4" fill="#FFFFFF" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="480" y="312" text-anchor="middle" font-size="14" fill="#111111">Reach from platform</text>
+  <text x="480" y="334" text-anchor="middle" font-size="14" fill="#111111">data, often partial</text>
+
+  <rect x="600" y="280" width="140" height="80" rx="4" fill="#FFFFFF" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="670" y="312" text-anchor="middle" font-size="14" fill="#111111">Attitude shifts in</text>
+  <text x="670" y="334" text-anchor="middle" font-size="14" fill="#111111">survey studies</text>
+
+  <rect x="790" y="280" width="140" height="80" rx="4" fill="#FFFFFF" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="860" y="312" text-anchor="middle" font-size="14" fill="#111111">No measured effect</text>
+  <text x="860" y="334" text-anchor="middle" font-size="14" fill="#111111">on 2024 results</text>
+
+  <!-- Cross-cutting caution -->
+  <rect x="30" y="392" width="900" height="64" rx="4" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="480" y="420" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Trust erosion acts across every stage</text>
+  <text x="480" y="443" text-anchor="middle" font-size="14" fill="#111111">Even where no fake is shown, doubt about genuine evidence can change behaviour.</text>
+
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#111111">Schematic: the arrows show a typical path, not measured flows of content.</text>
+</svg>

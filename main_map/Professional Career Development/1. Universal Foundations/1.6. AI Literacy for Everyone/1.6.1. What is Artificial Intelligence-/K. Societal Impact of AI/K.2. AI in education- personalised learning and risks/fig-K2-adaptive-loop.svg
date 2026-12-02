@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>The adaptive tutoring loop</title>
+  <desc>Five steps in a loop around a central learner model: present a task, read the response, update the learner model, choose the next task, give feedback. Schematic; not drawn from a dataset.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">The adaptive tutoring loop</text>
+
+  <!-- central learner model -->
+  <rect x="350" y="236" width="260" height="88" rx="8" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="272" text-anchor="middle" font-size="18" font-weight="bold" fill="#FFFFFF">Learner model</text>
+  <text x="480" y="298" text-anchor="middle" font-size="15" fill="#FFFFFF">estimated mastery of each skill</text>
+
+  <!-- 1 present task (top) -->
+  <rect x="380" y="90" width="200" height="72" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="122" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">1. Present task</text>
+  <text x="480" y="146" text-anchor="middle" font-size="15" fill="#111111">at estimated level</text>
+
+  <!-- 2 read response (right) -->
+  <rect x="680" y="216" width="236" height="72" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="798" y="248" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">2. Read the response</text>
+  <text x="798" y="272" text-anchor="middle" font-size="15" fill="#111111">answer, time, hints</text>
+
+  <!-- 3 update model (bottom right) -->
+  <rect x="610" y="400" width="250" height="72" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="735" y="432" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">3. Update the model</text>
+  <text x="735" y="456" text-anchor="middle" font-size="15" fill="#111111">revise mastery estimate</text>
+
+  <!-- 4 choose next (bottom left) -->
+  <rect x="100" y="400" width="260" height="72" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="230" y="432" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">4. Choose next step</text>
+  <text x="230" y="456" text-anchor="middle" font-size="15" fill="#111111">task, hint level or move on</text>
+
+  <!-- 5 feedback (left) -->
+  <rect x="24" y="216" width="236" height="72" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="142" y="248" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">5. Give feedback</text>
+  <text x="142" y="272" text-anchor="middle" font-size="15" fill="#111111">what, and why</text>
+
+  <!-- loop arrows -->
+  <path d="M580 124 L740 214" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M798 290 L770 398" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M610 436 L362 436" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M212 398 L190 290" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M142 214 L340 136" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <text x="480" y="512" text-anchor="middle" font-size="14" fill="#111111">Schematic of the loop; not drawn from a dataset.</text>
+</svg>

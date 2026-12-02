@@ -29,7 +29,7 @@
   <text x="393" y="198" font-size="15" text-anchor="start" fill="#111111" font-weight="bold">Job-search assistance</text>
   <path d="M120.0 320.5 L237.0 350.1 L354.0 327.9 L588.0 246.5 L900.0 183.6" fill="none" stroke="#111111" stroke-width="3.5" stroke-dasharray="10 6"/>
   <rect x="678" y="138" width="76" height="25" fill="#FFFFFF" stroke="none"/>
-  <text x="682" y="154" font-size="15" text-anchor="start" fill="#111111" font-weight="bold">Training</text>
+  <text x="760" y="172" font-size="15" text-anchor="start" fill="#111111" font-weight="bold">Training</text>
   <path d="M120.0 320.5 L237.0 376.0 L354.0 368.6 L588.0 350.1 L900.0 339.0" fill="none" stroke="#111111" stroke-width="3.5" stroke-dasharray="2 4"/>
   <rect x="467" y="371" width="166" height="25" fill="#FFFFFF" stroke="none"/>
   <text x="471" y="387" font-size="15" text-anchor="start" fill="#111111" font-weight="bold">Public job creation</text>

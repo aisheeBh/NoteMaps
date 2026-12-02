@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>The verification gap in an AI description</title>
+  <desc>An AI output reaches the user. If the user can check it against the source, errors are caught. If the user cannot check it, the output is accepted as fact and errors reach the decision.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="44" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">The verification gap in an AI description</text>
+  <text x="480" y="72" text-anchor="middle" font-size="16" fill="#111111">Whether a user can check an output decides what happens next</text>
+
+  <rect x="40" y="200" width="200" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="140" y="236" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">AI produces a</text>
+  <text x="140" y="258" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">description</text>
+  <text x="140" y="278" text-anchor="middle" font-size="14" fill="#111111">from an image or audio</text>
+
+  <line x1="240" y1="245" x2="296" y2="245" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="300" y="200" width="200" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="400" y="236" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">User receives</text>
+  <text x="400" y="258" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">the output</text>
+  <text x="400" y="278" text-anchor="middle" font-size="14" fill="#111111">as text or speech</text>
+
+  <line x1="500" y1="245" x2="556" y2="245" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="560" y="200" width="160" height="90" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="640" y="236" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Can the user</text>
+  <text x="640" y="258" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">check it?</text>
+  <text x="640" y="278" text-anchor="middle" font-size="14" fill="#111111">against the source</text>
+
+  <line x1="720" y1="230" x2="770" y2="170" stroke="#222222" stroke-width="2.5" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="698" y="192" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">yes</text>
+  <line x1="720" y1="260" x2="770" y2="330" stroke="#222222" stroke-width="2.5" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="728" y="308" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">no</text>
+
+  <rect x="770" y="110" width="170" height="130" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="855" y="148" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Errors are caught</text>
+  <text x="855" y="172" text-anchor="middle" font-size="14" fill="#111111">the user compares</text>
+  <text x="855" y="192" text-anchor="middle" font-size="14" fill="#111111">the output with</text>
+  <text x="855" y="212" text-anchor="middle" font-size="14" fill="#111111">what it describes</text>
+
+  <rect x="770" y="330" width="170" height="130" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="855" y="368" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Errors reach</text>
+  <text x="855" y="392" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">the decision</text>
+  <text x="855" y="416" text-anchor="middle" font-size="14" fill="#111111">the output is</text>
+  <text x="855" y="436" text-anchor="middle" font-size="14" fill="#111111">accepted as fact</text>
+
+  <text x="480" y="508" text-anchor="middle" font-size="14" fill="#111111">Schematic; the share of users who can check a given output is not measured here.</text>
+</svg>

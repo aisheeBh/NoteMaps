@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Spectrum of human control over weapons systems</title>
+  <desc>A horizontal spectrum with three stages, from a human approving every action, through a human who can override the system, to a system that selects and engages targets without a human decision. Labels describe the role of the human at each stage.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="50" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Where the human sits on the control spectrum</text>
+  <text x="480" y="78" text-anchor="middle" font-size="16" fill="#111111">The position describes the human role, not the sophistication of the technology</text>
+
+  <!-- arrow along the spectrum -->
+  <line x1="60" y1="130" x2="900" y2="130" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="480" y="118" text-anchor="middle" font-size="15" fill="#111111">less human control over each decision</text>
+
+  <!-- stage 1 -->
+  <rect x="50" y="170" width="260" height="220" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="180" y="210" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">Human in the loop</text>
+  <text x="180" y="248" text-anchor="middle" font-size="16" fill="#111111">System proposes;</text>
+  <text x="180" y="272" text-anchor="middle" font-size="16" fill="#111111">a person approves</text>
+  <text x="180" y="296" text-anchor="middle" font-size="16" fill="#111111">each action</text>
+  <text x="180" y="346" text-anchor="middle" font-size="15" fill="#111111">Decision stays human</text>
+
+  <!-- stage 2 -->
+  <rect x="350" y="170" width="260" height="220" rx="8" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="480" y="210" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">Human on the loop</text>
+  <text x="480" y="248" text-anchor="middle" font-size="16" fill="#111111">System acts on its own;</text>
+  <text x="480" y="272" text-anchor="middle" font-size="16" fill="#111111">a person monitors</text>
+  <text x="480" y="296" text-anchor="middle" font-size="16" fill="#111111">and can override</text>
+  <text x="480" y="346" text-anchor="middle" font-size="15" fill="#111111">Override depends on speed</text>
+
+  <!-- stage 3 -->
+  <rect x="650" y="170" width="260" height="220" rx="8" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="780" y="210" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">Human out of the loop</text>
+  <text x="780" y="248" text-anchor="middle" font-size="16" fill="#111111">System selects and</text>
+  <text x="780" y="272" text-anchor="middle" font-size="16" fill="#111111">engages targets with</text>
+  <text x="780" y="296" text-anchor="middle" font-size="16" fill="#111111">no human decision</text>
+  <text x="780" y="346" text-anchor="middle" font-size="15" fill="#111111">Contested in the UN debate</text>
+
+  <text x="480" y="450" text-anchor="middle" font-size="15" fill="#111111">Meaningful human control is the test applied across the spectrum; states disagree on where it must hold.</text>
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#111111">Schematic: the stages are simplified categories, not a measure of any real system.</text>
+</svg>

@@ -60,34 +60,7 @@ In the gig economy, **software performs the functions that managers once perform
 
 **Figure 1.** The continuous loop through which a platform manages work.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    DEM["Customer demand<br/>and supply of workers"]
-    ASG["Matching and<br/>task assignment"]
-    PAY["Dynamic pricing<br/>and pay setting"]
-    DIR["Direction:<br/>routes, targets, nudges"]
-    MON["Monitoring:<br/>location, speed, ratings"]
-    EVA["Scoring and ranking<br/>of each worker"]
-    DIS["Rewards or sanctions:<br/>better access or deactivation"]
-    APP["Appeal to a human?"]
-
-    DEM ==> ASG ==> PAY ==> DIR ==> MON ==> EVA ==> DIS
-    DIS -. "future offers of work" .-> ASG
-    DIS -.-> APP
-    MON -. "data trains the models" .-> DEM
-
-    class DEM core
-    class ASG,PAY,DIR key
-    class MON,EVA key
-    class DIS caution
-    class APP good
-```
+![Figure 1. The continuous loop through which a platform manages work](fig-H7-loop.svg)
 
 > **Key point:** the worker faces a manager that is **continuous, instantaneous and opaque**. The rules can change without notice, the reasons for a decision are rarely explained, and there is often no person to ask.
 
@@ -241,32 +214,7 @@ A driver works 40 hours in a week, of which 28 are spent carrying passengers. *I
 
 **Figure 4.** The route to challenge an automated deactivation under new platform rules.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    A["Automated system<br/>restricts or suspends an account"]
-    B["Worker receives a<br/>statement of reasons"]
-    C["Worker asks for<br/>human review"]
-    D["Human reviewer decides<br/>and replies in writing"]
-    E{"Decision upheld?"}
-    F["Account restored<br/>and pay corrected"]
-    G["Further appeal: regulator<br/>or court"]
-
-    A ==> B ==> C ==> D ==> E
-    E -- "no" --> F
-    E -- "yes" --> G
-
-    class A caution
-    class B,C,D key
-    class E core
-    class F good
-    class G key
-```
+![Figure 4. The route to challenge an automated deactivation under new platform rules](fig-H7-appeal.svg)
 
 ---
 
@@ -358,31 +306,7 @@ A delivery platform deactivates riders whose rating falls below 4.5. An audit co
 
 **Figure 6.** How biased customer ratings can pass into automated decisions.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    C["Customer rates a worker<br/>(possibly with bias)"]
-    R["Rating enters the<br/>worker's score"]
-    A["Algorithm ranks workers<br/>and offers work"]
-    L["Lower-rated worker<br/>gets fewer jobs"]
-    D["Deactivation if<br/>below threshold"]
-    F["Fixes: adjust for context,<br/>cap weight of ratings,<br/>audit by group, human review"]
-
-    C ==> R ==> A ==> L ==> D
-    F -.-> R
-    F -.-> A
-    F -.-> D
-
-    class C caution
-    class R,A key
-    class L,D caution
-    class F good
-```
+![Figure 6. How biased customer ratings can pass into automated decisions](fig-H7-bias.svg)
 
 ---
 

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Layers of the AI digital divide</title>
+  <desc>Five stacked layers, from devices and connectivity at the base up to who gains from AI at the top. Each layer depends on the one beneath it. Schematic ordering, not measured quantities.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Each layer must be in place before the next one helps</text>
+  <rect x="250" y="70" width="460" height="56" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="480" y="95" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Who gains from AI</text>
+  <text x="480" y="115" text-anchor="middle" font-size="14" fill="#111111">productivity, wages and services reach some groups first</text>
+  <line x1="480" y1="150" x2="480" y2="128" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="250" y="150" width="460" height="56" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="175" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Compute to build and run models</text>
+  <text x="480" y="195" text-anchor="middle" font-size="14" fill="#111111">large models need costly chips and data centres</text>
+  <line x1="480" y1="230" x2="480" y2="208" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="250" y="230" width="460" height="56" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="255" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Language and data</text>
+  <text x="480" y="275" text-anchor="middle" font-size="14" fill="#111111">models work best in the languages they were trained on</text>
+  <line x1="480" y1="310" x2="480" y2="288" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="250" y="310" width="460" height="56" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="335" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Skills and literacy</text>
+  <text x="480" y="355" text-anchor="middle" font-size="14" fill="#111111">people must know how to use and check the output</text>
+  <line x1="480" y1="390" x2="480" y2="368" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="250" y="390" width="460" height="56" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="415" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Devices and connectivity</text>
+  <text x="480" y="435" text-anchor="middle" font-size="14" fill="#111111">a device, online access and reliable electricity</text>
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#111111">Schematic ordering of the layers; not measured quantities.</text>
+</svg>

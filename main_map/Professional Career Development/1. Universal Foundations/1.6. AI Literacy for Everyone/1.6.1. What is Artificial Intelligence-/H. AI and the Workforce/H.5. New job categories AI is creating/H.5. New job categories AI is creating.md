@@ -21,7 +21,7 @@ The 1940 census of the United States had no category for computer programmers, w
 
 - **Method:** traced the job titles added to US census occupation manuals over almost eight decades, and linked them to patents and demand shifts.
 - **Results:**
-  - about **60%** of US employment in 2018 was in job titles that **did not exist in 1940**;
+  - the authors report that about **60%** of US employment in 2018 was in job titles that **did not exist in 1940**;
   - new work appeared where **augmenting** innovations created new tasks for people, and where demand for new goods and services grew;
   - **automating** innovations reduced employment in the occupations they affected;
   - after 1980, new work was concentrated in **highly paid professional** roles and **lower-paid personal-service** roles, with less in the middle.
@@ -31,40 +31,13 @@ The 1940 census of the United States had no category for computer programmers, w
 
 ### Where new work appears
 
-- **In cities with educated workforces** — research on US cities found that new job titles emerged disproportionately where many university graduates and diverse industries were already concentrated.
 - **Near the technology** — first in the firms that build it, then in firms that adopt it.
 - **At the boundary between disciplines** — new roles often combine two existing skill sets.
   - *e.g.* a clinical informatician combines medicine and data; a legal engineer combines law and software.
 
 **Figure 1.** How a new technology turns into new occupations over time.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    T["New technology<br/>such as generative AI"]
-    N1["New tasks appear<br/>inside existing jobs"]
-    N2["Specialists emerge<br/>with informal titles"]
-    N3["Job titles stabilise;<br/>training and pay bands form"]
-    N4["Official occupation<br/>classifications updated"]
-    A["Some tasks absorbed<br/>back into general roles"]
-    M["Statistics lag:<br/>new work is undercounted"]
-
-    T ==> N1 ==> N2 ==> N3 ==> N4
-    N2 -.-> A
-    N3 -.-> A
-    N1 -.-> M
-    N2 -.-> M
-
-    class T core
-    class N1,N2,N3 key
-    class N4 good
-    class A,M muted
-```
+![Figure 1. How a new technology turns into new occupations over time](fig-H5-new-work.svg)
 
 > **Watch out:** official statistics count new work late. Classifications are revised only every decade or so, so a new role may exist for years before it appears in the data. Early estimates come from job advertisements and professional networking sites, which over-represent office and technology work.
 
@@ -212,7 +185,7 @@ New AI roles do not all last. Many follow a recognisable path.
 
 - **Situation:** to make ChatGPT less likely to produce violent, sexual and hateful content, OpenAI contracted an outsourcing firm, Sama, whose workers in Nairobi labelled tens of thousands of text passages describing abuse and violence.
 - **Reporting (*Time* magazine, January 2023):**
-  - workers were reported to be paid roughly US$1.30–2 per hour after tax;
+  - workers were reported to be paid roughly US$1.30 to US$2 per hour after tax;
   - many described lasting psychological distress from reading disturbing material;
   - the outsourcing firm ended the contract early in 2022.
 - **Responses:**
@@ -225,48 +198,13 @@ New AI roles do not all last. Many follow a recognisable path.
 
 **Figure 4.** The supply chain of human data work behind an AI model.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-
-    M["AI developer<br/>needs labelled data"]
-    V["Data vendor or<br/>outsourcing firm"]
-    P["Online work platform"]
-    W1["Annotators and raters<br/>paid per task"]
-    W2["Expert trainers<br/>paid per hour or contract"]
-    W3["Content moderators<br/>exposed to harmful material"]
-    D["Labelled data and<br/>human feedback"]
-    MOD["Trained model<br/>appears automated"]
-
-    M ==> V
-    M ==> P
-    V --> W1
-    V --> W3
-    P --> W1
-    M --> W2
-    W1 --> D
-    W2 --> D
-    W3 --> D
-    D ==> MOD
-
-    class M core
-    class V,P key
-    class W1,W2 detail
-    class W3 caution
-    class D key
-    class MOD core
-```
+![Figure 4. The supply chain of human data work behind an AI model](fig-H5-supply-chain.svg)
 
 ---
 
 ## How Much New Work?
 
-- **Numbers so far are modest** relative to the work AI affects.
-  - Builders, governors and integrators number in the hundreds of thousands to low millions worldwide, against hundreds of millions of workers in exposed occupations.
+- **Numbers so far are modest** relative to the work AI affects. Builders, governors and integrators form a small share of employment, and reliable counts are scarce.
 - **Indirect new work** may be larger:
   - new products and services made possible by cheaper AI;
   - new firms founded around AI capabilities;
@@ -277,7 +215,7 @@ flowchart TD
 
 ### Worked example (illustrative): designing a new role in an insurer
 
-An insurer finds that its AI claims assistant needs constant tuning, monitoring and explanation. It designs a new role, **AI operations analyst**.
+An insurer finds that its AI claims assistant needs constant tuning, monitoring and explanation. It designs a new role, **AI operations analyst**. *Illustrative.*
 
 1. **List the tasks:**
    - monitor the assistant's accuracy weekly against a sample of human-reviewed claims;
@@ -291,6 +229,10 @@ An insurer finds that its AI claims assistant needs constant tuning, monitoring 
 5. **Plan the career path:** progression to AI product owner or model-risk specialist.
 
 > **Remember:** new AI roles are often built from **domain experts plus new technical skills**, not technical specialists plus domain training — because domain knowledge takes longest to acquire.
+
+**Figure 5.** Combining domain knowledge with AI capability to reach new roles.
+
+![Figure 5. Combining domain knowledge with AI capability to reach new roles](fig-H5-domain-ai.svg)
 
 ---
 
@@ -309,35 +251,6 @@ An insurer finds that its AI claims assistant needs constant tuning, monitoring 
 - **For governments:**
   - update occupational classifications faster;
   - set standards for data work and platform conditions.
-
-**Figure 5.** Combining domain knowledge with AI capability to reach new roles.
-
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    D1["Clinical knowledge"]
-    D2["Legal knowledge"]
-    D3["Claims or finance<br/>knowledge"]
-    AI["AI capability:<br/>model behaviour, evaluation,<br/>workflow design"]
-    R1["Clinical AI specialist"]
-    R2["Legal engineer"]
-    R3["AI operations analyst"]
-
-    D1 --> R1
-    D2 --> R2
-    D3 --> R3
-    AI ==> R1
-    AI ==> R2
-    AI ==> R3
-
-    class D1,D2,D3 key
-    class AI accent
-    class R1,R2,R3 good
-```
 
 ---
 
@@ -374,33 +287,7 @@ flowchart TD
 
 **Figure 6.** Which new roles are more and less likely to last.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    R["A new AI-related role"]
-    Q1{"Does it rest on domain<br/>judgement or accountability?"}
-    Q2{"Does it depend on a<br/>temporary tool weakness?"}
-    L["More likely to last:<br/>governors, domain integrators,<br/>expert trainers"]
-    S["Likely to be absorbed:<br/>prompt tricks, routine labelling"]
-    M["Uncertain:<br/>watch tool progress"]
-
-    R ==> Q1
-    Q1 -- "yes" --> L
-    Q1 -- "no" --> Q2
-    Q2 -- "yes" --> S
-    Q2 -- "no" --> M
-
-    class R core
-    class Q1,Q2 key
-    class L good
-    class S caution
-    class M key
-```
+![Figure 6. Which new roles are more and less likely to last](fig-H5-durability.svg)
 
 ### Worked example (illustrative): from nurse to clinical AI specialist
 
@@ -448,8 +335,8 @@ A ward nurse with ten years' experience considers a new role, **clinical AI spec
 
 ## Summary
 
-- **New work** — tasks and titles that did not exist before — accounts for much of modern employment: about **60%** of US jobs in 2018 were in titles that did not exist in 1940 (Autor and colleagues, 2024).
-- New work arises from **augmenting** innovations and new demand; it clusters in educated cities and at disciplinary boundaries; statistics count it late.
+- **New work** — tasks and titles that did not exist before — accounts for much of modern employment: the 2024 Autor and colleagues study reports about **60%** of US jobs in 2018 were in titles that did not exist in 1940.
+- New work arises from **augmenting** innovations and new demand; it appears near the technology and at disciplinary boundaries; statistics count it late.
 - Five families of AI-created work — **BIDIG**: builders, infrastructure workers, data workers, integrators, governors — beside the much larger group of **augmented existing roles**.
 - **Daugherty and Wilson:** trainers, explainers and sustainers.
 - New roles pass through **emergence, specialisation, standardisation and absorption** — the **prompt engineer** rose and was largely absorbed within a few years.
@@ -483,10 +370,10 @@ A ward nurse with ten years' experience considers a new role, **clinical AI spec
 5. Trainers teach AI systems with data and feedback; explainers interpret AI outputs for people; sustainers keep systems working safely and responsibly.
 6. Emergence, specialisation, standardisation, absorption. Prompt engineering emerged in 2022–23, gained dedicated titles and high pay, was spread by courses and templates, and was absorbed into many roles as models and tools improved.
 7. Hidden task work behind apparently automated services: image labelling for driverless cars, audio transcription, checking automated answers.
-8. Outsourced Kenyan workers labelled violent and abusive text for safety training at reported pay of about US$1.30–2 per hour, describing distress; the contract ended early; moderators later unionised. Lesson: AI's new work includes low-paid hidden work whose quality depends on contracts and worker power.
+8. Outsourced Kenyan workers labelled violent and abusive text for safety training at reported pay of roughly US$1.30 to US$2 per hour, and described distress; the contract ended early; moderators later unionised. Lesson: AI's new work includes low-paid hidden work whose quality depends on contracts and worker power.
 9. It rests on assumptions about demand, adoption and new products; past employer surveys have erred; and created jobs may need different skills in different places from those lost.
 10. Domain knowledge takes longest to acquire and is the hardest-to-teach element; technical AI skills can be learned in months.
-11. E.g. "clinical documentation AI lead": monitor accuracy of AI notes against samples; handle clinicians' feedback; configure templates; train staff; report safety incidents. Skills: clinical knowledge, data analysis, change management. Source: experienced nurses or doctors with an interest in informatics, given training and protected time.
+11. For example, a "clinical documentation AI lead": monitor the accuracy of AI notes against samples; handle clinicians' feedback; configure templates; train staff; report safety incidents. Skills: clinical knowledge, data analysis, change management. Source: experienced nurses or doctors with an interest in informatics, given training and protected time.
 12. Focus on the underlying capability rather than the title, which may be absorbed; combine it with a domain specialism; build a record of real projects; expect the title to change.
 
 ---

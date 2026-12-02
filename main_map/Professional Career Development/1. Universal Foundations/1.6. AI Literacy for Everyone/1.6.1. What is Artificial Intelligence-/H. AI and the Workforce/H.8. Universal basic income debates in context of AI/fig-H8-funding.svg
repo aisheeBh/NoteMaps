@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Possible funding sources for a basic income</title>
+  <desc>Seven sources feed a basic income payment. Solid arrows, the main routes: replacing existing benefits, higher income and payroll taxes, value-added or consumption taxes, taxes on wealth, land or capital gains, and charges on resources or carbon. Dashed arrows, the more contested routes: taxes on AI profits or automation, and borrowing or money creation. Schematic.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="40" y="80" width="260" height="48" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="170" y="109" text-anchor="middle" font-size="15" fill="#111111">Replace existing benefits</text>
+  <rect x="40" y="138" width="260" height="48" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="170" y="167" text-anchor="middle" font-size="15" fill="#111111">Higher income and payroll taxes</text>
+  <rect x="40" y="196" width="260" height="48" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="170" y="225" text-anchor="middle" font-size="15" fill="#111111">Value-added or consumption taxes</text>
+  <rect x="40" y="254" width="260" height="48" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="170" y="283" text-anchor="middle" font-size="15" fill="#111111">Taxes on wealth, land, capital gains</text>
+  <rect x="40" y="312" width="260" height="48" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="170" y="341" text-anchor="middle" font-size="15" fill="#111111">Charges on resources or carbon</text>
+  <rect x="40" y="370" width="260" height="48" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="170" y="399" text-anchor="middle" font-size="15" fill="#111111">Taxes on AI profits or automation</text>
+  <rect x="40" y="428" width="260" height="48" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="170" y="457" text-anchor="middle" font-size="15" fill="#111111">Borrowing or money creation</text>
+  <rect x="620" y="160" width="300" height="240" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="770" y="268" text-anchor="middle" font-size="18" fill="#FFFFFF">Basic income</text>
+  <text x="770" y="296" text-anchor="middle" font-size="18" fill="#FFFFFF">payments</text>
+  <path d="M300 104 H460 V170 H620" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M300 162 H470 V206 H620" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M300 220 H480 V242 H620" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M300 278 H490 V278 H620" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M300 336 H500 V314 H620" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M300 394 H520 V350 H620" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <path d="M300 452 H540 V386 H620" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="3 3" marker-end="url(#arrow)"/>
+  <text x="480" y="515" text-anchor="middle" font-size="14" fill="#333333">Solid arrows: main routes. Dashed arrows: contested routes. Schematic.</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Common arguments for and against a basic income in an AI context</title>
+  <desc>The question is whether AI-era policy should include a basic income. Arguments in favour: insurance against displacement; sharing the gains from AI; simplicity that lowers stigma and work penalties. Arguments for caution: very costly at liveable levels; work gives purpose and social ties; displacement not yet proven at scale. Schematic.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="340" y="40" width="280" height="60" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="66" text-anchor="middle" font-size="15" fill="#FFFFFF">Should AI-era policy include</text>
+  <text x="480" y="88" text-anchor="middle" font-size="15" fill="#FFFFFF">a basic income?</text>
+  <path d="M400 100 V130 H250 V160" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M560 100 V130 H710 V160" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="40" y="160" width="420" height="44" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="250" y="188" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Arguments in favour</text>
+  <rect x="60" y="225" width="380" height="54" rx="4" fill="#FFFFFF" stroke="#1E5E24" stroke-width="2"/>
+  <text x="250" y="250" text-anchor="middle" font-size="15" fill="#111111">Insurance against displacement</text>
+  <text x="250" y="270" text-anchor="middle" font-size="14" fill="#111111">a floor if labour demand falls sharply</text>
+  <rect x="60" y="298" width="380" height="54" rx="4" fill="#FFFFFF" stroke="#1E5E24" stroke-width="2"/>
+  <text x="250" y="323" text-anchor="middle" font-size="15" fill="#111111">Shares the gains from AI</text>
+  <text x="250" y="343" text-anchor="middle" font-size="14" fill="#111111">spreads returns beyond capital owners</text>
+  <rect x="60" y="371" width="380" height="54" rx="4" fill="#FFFFFF" stroke="#1E5E24" stroke-width="2"/>
+  <text x="250" y="396" text-anchor="middle" font-size="15" fill="#111111">Simple; lowers stigma and work penalties</text>
+  <text x="250" y="416" text-anchor="middle" font-size="14" fill="#111111">one payment, no eligibility test</text>
+  <rect x="500" y="160" width="420" height="44" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="710" y="188" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Arguments for caution</text>
+  <rect x="520" y="225" width="380" height="54" rx="4" fill="#FFFFFF" stroke="#8B0000" stroke-width="2"/>
+  <text x="710" y="250" text-anchor="middle" font-size="15" fill="#111111">Very costly at liveable levels</text>
+  <text x="710" y="270" text-anchor="middle" font-size="14" fill="#111111">large payments need large new taxes</text>
+  <rect x="520" y="298" width="380" height="54" rx="4" fill="#FFFFFF" stroke="#8B0000" stroke-width="2"/>
+  <text x="710" y="323" text-anchor="middle" font-size="15" fill="#111111">Work gives purpose and social ties</text>
+  <text x="710" y="343" text-anchor="middle" font-size="14" fill="#111111">income alone does not replace these</text>
+  <rect x="520" y="371" width="380" height="54" rx="4" fill="#FFFFFF" stroke="#8B0000" stroke-width="2"/>
+  <text x="710" y="396" text-anchor="middle" font-size="15" fill="#111111">Displacement not yet proven at scale</text>
+  <text x="710" y="416" text-anchor="middle" font-size="14" fill="#111111">a permanent floor may be premature</text>
+  <text x="480" y="492" text-anchor="middle" font-size="14" fill="#333333">Schematic summary of the debate. Positions are not ranked by strength.</text>
+</svg>

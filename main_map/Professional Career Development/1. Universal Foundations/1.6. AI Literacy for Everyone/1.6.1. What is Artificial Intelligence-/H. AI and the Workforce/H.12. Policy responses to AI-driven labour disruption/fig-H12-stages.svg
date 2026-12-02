@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Policy tools arranged by when they act in the course of disruption</title>
+  <desc>Three stages run left to right: before disruption (prepare: education and skills, labour market information and early warning, rules on notice and consultation); during disruption (cushion: unemployment insurance, short-time work and wage subsidies, income support and social protection); after disruption (transition: job-search and placement support, retraining and wage insurance, regional and sectoral development). A structural layer, covering tax treatment of labour and capital, rules on AI in employment, and worker voice and bargaining, shapes all three stages. Schematic.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="20" y="88" width="280" height="56" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="160" y="112" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Before disruption: prepare</text>
+  <text x="160" y="134" text-anchor="middle" font-size="14" fill="#111111">build capacity in advance</text>
+  <rect x="330" y="88" width="280" height="56" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="470" y="112" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">During disruption: cushion</text>
+  <text x="470" y="134" text-anchor="middle" font-size="14" fill="#111111">soften the immediate loss</text>
+  <rect x="640" y="88" width="280" height="56" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="780" y="112" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">After disruption: transition</text>
+  <text x="780" y="134" text-anchor="middle" font-size="14" fill="#111111">move people into new work</text>
+  <path d="M300 116 H330" fill="none" stroke="#222222" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M610 116 H640" fill="none" stroke="#222222" stroke-width="4" marker-end="url(#arrow)"/>
+  <rect x="20" y="180" width="280" height="50" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="160" y="210" text-anchor="middle" font-size="14" fill="#111111">Education and skills systems</text>
+  <rect x="20" y="240" width="280" height="50" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="160" y="270" text-anchor="middle" font-size="14" fill="#111111">Labour market information, early warning</text>
+  <rect x="20" y="300" width="280" height="50" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="160" y="330" text-anchor="middle" font-size="14" fill="#111111">Rules on notice and consultation</text>
+  <rect x="330" y="180" width="280" height="50" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="470" y="210" text-anchor="middle" font-size="14" fill="#111111">Unemployment insurance</text>
+  <rect x="330" y="240" width="280" height="50" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="470" y="270" text-anchor="middle" font-size="14" fill="#111111">Short-time work and wage subsidies</text>
+  <rect x="330" y="300" width="280" height="50" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="470" y="330" text-anchor="middle" font-size="14" fill="#111111">Income support and social protection</text>
+  <rect x="640" y="180" width="280" height="50" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="780" y="210" text-anchor="middle" font-size="14" fill="#111111">Job-search and placement support</text>
+  <rect x="640" y="240" width="280" height="50" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="780" y="270" text-anchor="middle" font-size="14" fill="#111111">Retraining and wage insurance</text>
+  <rect x="640" y="300" width="280" height="50" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="780" y="330" text-anchor="middle" font-size="14" fill="#111111">Regional and sectoral development</text>
+  <rect x="20" y="392" width="900" height="56" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="470" y="416" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">Structural layer: shape the direction</text>
+  <text x="470" y="438" text-anchor="middle" font-size="14" fill="#FFFFFF">tax treatment of labour and capital; rules on AI in employment; worker voice and bargaining</text>
+  <path d="M160 392 V356" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <path d="M470 392 V356" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <path d="M780 392 V356" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="480" y="512" text-anchor="middle" font-size="14" fill="#333333">Schematic. Tools in the structural layer act on all three stages.</text>
+</svg>
