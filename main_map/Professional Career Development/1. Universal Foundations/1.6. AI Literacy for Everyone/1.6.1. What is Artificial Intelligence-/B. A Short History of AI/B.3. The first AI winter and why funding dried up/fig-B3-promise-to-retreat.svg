@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Promise, review and retreat, 1954 to 1980</title>
+  <desc>A vertical timeline in four periods. 1954 to 1963: the Georgetown-IBM translation demonstration, Rosenblatt's perceptron publicity, and ARPA's flexible AI grants. 1966 to 1972: the ALPAC report, Minsky and Papert's Perceptrons, the Mansfield Amendment, and ARPA renamed DARPA. 1973 to 1976: the Lighthill report and televised debate, UK cuts to AI support, and the DARPA speech programme not renewed. 1977 to 1980: funding low while research continues and expert systems show commercial promise.</desc>
+
+  <!-- spine -->
+  <path d="M180 40 L180 440" fill="none" stroke="#1F3B5C" stroke-width="3"/>
+
+  <!-- 1954 to 1963 -->
+  <circle cx="180" cy="80" r="8" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="30" y="86" font-size="17" font-weight="bold" fill="#111111">1954 to 1963</text>
+  <rect x="200" y="40" width="720" height="92" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="215" y="66" font-size="14" fill="#000000">Georgetown-IBM translation demonstration</text>
+  <text x="215" y="86" font-size="14" fill="#000000">Perceptron and its newspaper publicity</text>
+  <text x="215" y="106" font-size="14" fill="#000000">ARPA begins large, flexible AI grants</text>
+
+  <!-- 1966 to 1972 -->
+  <circle cx="180" cy="180" r="8" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="30" y="186" font-size="17" font-weight="bold" fill="#111111">1966 to 1972</text>
+  <rect x="200" y="150" width="720" height="112" rx="4" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="215" y="176" font-size="14" fill="#000000">ALPAC report on machine translation</text>
+  <text x="215" y="196" font-size="14" fill="#000000">Minsky and Papert publish Perceptrons</text>
+  <text x="215" y="216" font-size="14" fill="#000000">Mansfield Amendment narrows military research</text>
+  <text x="215" y="236" font-size="14" fill="#000000">ARPA renamed DARPA</text>
+
+  <!-- 1973 to 1976 -->
+  <circle cx="180" cy="300" r="8" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="30" y="306" font-size="17" font-weight="bold" fill="#111111">1973 to 1976</text>
+  <rect x="200" y="272" width="720" height="92" rx="4" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="215" y="298" font-size="14" fill="#000000">Lighthill report and televised debate</text>
+  <text x="215" y="318" font-size="14" fill="#000000">UK cuts AI support</text>
+  <text x="215" y="338" font-size="14" fill="#000000">DARPA speech programme not renewed</text>
+
+  <!-- 1977 to 1980 -->
+  <circle cx="180" cy="410" r="8" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="30" y="416" font-size="17" font-weight="bold" fill="#111111">1977 to 1980</text>
+  <rect x="200" y="382" width="720" height="72" rx="4" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="215" y="408" font-size="14" fill="#000000">Funding low; research continues</text>
+  <text x="215" y="428" font-size="14" fill="#000000">Expert systems show commercial promise</text>
+</svg>
