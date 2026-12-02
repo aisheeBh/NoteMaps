@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Ethical questions at each stage of an AI system life cycle</title>
+  <desc>Seven stages run left to right: framing, data, design, evaluation, deployment, monitoring and retirement, each with its ethical question. Feedback from monitoring returns to framing, data or design.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Ethical questions at each stage of an AI system's life</text>
+  <rect x="20" y="110" width="120" height="120" rx="10" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="80.0" y="154.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">1. Framing</text>
+  <text x="80.0" y="175.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">Should this be</text>
+  <text x="80.0" y="194.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">automated?</text>
+  <line x1="140" y1="170" x2="156" y2="170" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="156" y="110" width="120" height="120" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="216.0" y="144.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">2. Data</text>
+  <text x="216.0" y="165.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Who is</text>
+  <text x="216.0" y="184.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">represented</text>
+  <text x="216.0" y="203.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">or missing?</text>
+  <line x1="276" y1="170" x2="292" y2="170" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="292" y="110" width="120" height="120" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="352.0" y="154.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">3. Design</text>
+  <text x="352.0" y="175.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">What proxy is</text>
+  <text x="352.0" y="194.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">optimised?</text>
+  <line x1="412" y1="170" x2="428" y2="170" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="428" y="110" width="120" height="120" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="488.0" y="154.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">4. Evaluation</text>
+  <text x="488.0" y="175.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Who bears the</text>
+  <text x="488.0" y="194.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">errors?</text>
+  <line x1="548" y1="170" x2="564" y2="170" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="564" y="110" width="120" height="120" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="624.0" y="154.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">5. Deployment</text>
+  <text x="624.0" y="175.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Who can</text>
+  <text x="624.0" y="194.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">override?</text>
+  <line x1="684" y1="170" x2="700" y2="170" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="700" y="110" width="120" height="120" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="760.0" y="154.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">6. Monitoring</text>
+  <text x="760.0" y="175.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">What harms</text>
+  <text x="760.0" y="194.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">appear in use?</text>
+  <line x1="820" y1="170" x2="836" y2="170" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="836" y="110" width="120" height="120" rx="10" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="896.0" y="163.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">7. Retirement</text>
+  <text x="896.0" y="184.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">When to stop?</text>
+  <line x1="760.0" y1="230" x2="760.0" y2="300" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <rect x="480" y="300" width="430" height="70" rx="10" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="695.0" y="329.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Feedback from affected</text>
+  <text x="695.0" y="348.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">people and complaints</text>
+  <path d="M480 335 H80.0 V230" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="300" y="326" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">revise framing, data or design</text>
+  <text x="480" y="470" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111" font-style="italic">Framing is the first and most consequential ethical decision.</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>An inclusive design and testing cycle</title>
+  <desc>Four steps across the top: define who is affected, co-design, build and gather data, and test by group. A decision asks whether gaps are within tolerance. If not, fix and retest. If so, release and monitor, with new evidence returning to the first step.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">An inclusive design and testing cycle</text>
+  <rect x="20" y="100" width="200" height="84" rx="10" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="120.0" y="135.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Define who is affected,</text>
+  <text x="120.0" y="156.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">including least-served groups</text>
+  <rect x="260" y="100" width="200" height="84" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="360.0" y="136.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Co-design with</text>
+  <text x="360.0" y="155.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">affected people</text>
+  <rect x="500" y="100" width="200" height="84" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="600.0" y="136.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Build and gather data</text>
+  <text x="600.0" y="155.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">with consent and fair pay</text>
+  <rect x="740" y="100" width="200" height="84" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="840.0" y="127.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Test by group:</text>
+  <text x="840.0" y="146.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">task success, errors,</text>
+  <text x="840.0" y="165.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">assistive technology</text>
+  <line x1="220" y1="142" x2="260" y2="142" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="460" y1="142" x2="500" y2="142" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="700" y1="142" x2="740" y2="142" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="740" y="240" width="200" height="64" rx="10" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="840.0" y="266.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Gaps within the</text>
+  <text x="840.0" y="285.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">agreed tolerance?</text>
+  <line x1="840" y1="184" x2="840" y2="240" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="450" y="240" width="220" height="64" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="560.0" y="266.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Fix data, design</text>
+  <text x="560.0" y="285.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">or interface; add fallbacks</text>
+  <line x1="740" y1="272" x2="670" y2="272" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="705" y="264" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">no</text>
+  <path d="M560 240 V214 H780 V184" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <rect x="740" y="370" width="200" height="64" rx="10" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="840.0" y="396.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Release with accessible</text>
+  <text x="840.0" y="415.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">feedback routes</text>
+  <line x1="840" y1="304" x2="840" y2="370" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="852" y="340" text-anchor="start" font-size="14" font-weight="normal" fill="#111111">yes</text>
+  <rect x="450" y="370" width="220" height="64" rx="10" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="560.0" y="396.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Monitor who leaves</text>
+  <text x="560.0" y="415.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">and who complains</text>
+  <line x1="740" y1="402" x2="670" y2="402" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M450 402 H130 V184" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="290" y="420" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">new evidence</text>
+</svg>

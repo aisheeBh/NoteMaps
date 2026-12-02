@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Which right helps with which problem</title>
+  <desc>Five problems on the left, each linked by an arrow to the right to the right that helps: disclosure, access and logic, rectification and restriction, equality law, and human intervention with the right to contest.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Which right helps with which problem</text>
+  <rect x="40" y="90" width="340" height="58" rx="10" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="210.0" y="113.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">I do not know whether</text>
+  <text x="210.0" y="132.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">AI was used</text>
+  <line x1="380" y1="119" x2="520" y2="119" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="520" y="90" width="400" height="58" rx="10" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="720.0" y="113.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Disclosure duties and</text>
+  <text x="720.0" y="132.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">the right to be informed</text>
+  <rect x="40" y="166" width="340" height="58" rx="10" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="210.0" y="189.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">I do not know why</text>
+  <text x="210.0" y="208.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">the decision was made</text>
+  <line x1="380" y1="195" x2="520" y2="195" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="520" y="166" width="400" height="58" rx="10" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="720.0" y="189.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Access, logic involved,</text>
+  <text x="720.0" y="208.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">explanation rights</text>
+  <rect x="40" y="242" width="340" height="58" rx="10" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="210.0" y="265.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">The data about me</text>
+  <text x="210.0" y="284.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">seems wrong</text>
+  <line x1="380" y1="271" x2="520" y2="271" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="520" y="242" width="400" height="58" rx="10" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="720.0" y="265.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Rectification and</text>
+  <text x="720.0" y="284.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">restriction</text>
+  <rect x="40" y="318" width="340" height="58" rx="10" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="210.0" y="341.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">I think the outcome</text>
+  <text x="210.0" y="360.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">is discriminatory</text>
+  <line x1="380" y1="347" x2="520" y2="347" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="520" y="318" width="400" height="58" rx="10" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="720.0" y="341.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Equality law and</text>
+  <text x="720.0" y="360.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">equality bodies</text>
+  <rect x="40" y="394" width="340" height="58" rx="10" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="210.0" y="417.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">I want a person</text>
+  <text x="210.0" y="436.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">to decide</text>
+  <line x1="380" y1="423" x2="520" y2="423" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="520" y="394" width="400" height="58" rx="10" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="720.0" y="417.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Human intervention and</text>
+  <text x="720.0" y="436.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">the right to contest</text>
+</svg>

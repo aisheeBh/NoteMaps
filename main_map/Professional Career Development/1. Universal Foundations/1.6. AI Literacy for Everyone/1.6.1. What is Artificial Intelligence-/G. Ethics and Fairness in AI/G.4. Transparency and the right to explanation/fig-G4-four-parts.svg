@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Four parts of a usable explanation for an affected person</title>
+  <desc>A decision affecting a person leads to four parts: reasons, records, remedy and review. Each part leads to a final outcome in which the person can understand, correct and contest the decision.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Four parts of a usable explanation for an affected person</text>
+  <rect x="330" y="62" width="300" height="60" rx="10" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480.0" y="96.8" text-anchor="middle" font-size="16" font-weight="normal" fill="#FFFFFF">Decision affecting a person</text>
+  <rect x="50" y="190" width="200" height="110" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="150.0" y="229.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">REASONS</text>
+  <text x="150.0" y="250.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">main factors, ranked,</text>
+  <text x="150.0" y="269.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">in plain language</text>
+  <rect x="270" y="190" width="200" height="110" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="370.0" y="229.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">RECORDS</text>
+  <text x="370.0" y="250.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">which data about them</text>
+  <text x="370.0" y="269.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">was used, and from where</text>
+  <rect x="490" y="190" width="200" height="110" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="590.0" y="229.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">REMEDY</text>
+  <text x="590.0" y="250.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">what reasonable change</text>
+  <text x="590.0" y="269.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">would alter the outcome</text>
+  <rect x="710" y="190" width="200" height="110" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="810.0" y="229.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">REVIEW</text>
+  <text x="810.0" y="250.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">how to correct data</text>
+  <text x="810.0" y="269.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">and reach a human</text>
+  <line x1="480" y1="122" x2="150" y2="190" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="480" y1="122" x2="370" y2="190" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="480" y1="122" x2="590" y2="190" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="480" y1="122" x2="810" y2="190" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="50" y="370" width="860" height="60" rx="10" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="480.0" y="403.8" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Person can understand, correct and contest the decision</text>
+  <line x1="150" y1="300" x2="150" y2="370" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="370" y1="300" x2="370" y2="370" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="590" y1="300" x2="590" y2="370" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="810" y1="300" x2="810" y2="370" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+</svg>

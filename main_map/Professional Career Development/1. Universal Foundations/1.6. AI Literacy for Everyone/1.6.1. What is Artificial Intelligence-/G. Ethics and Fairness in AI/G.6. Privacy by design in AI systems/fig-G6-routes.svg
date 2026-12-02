@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Routes by which an AI system can expose or create personal information</title>
+  <desc>A person data and behaviour flow into collection at scale, then model training. Five risks hang below: re-identification, repurposing and aggregation trace back to collection; memorisation and inference trace back to the trained model.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Routes by which an AI system can expose or create personal information</text>
+  <rect x="40" y="100" width="230" height="80" rx="10" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="155.0" y="134.3" text-anchor="middle" font-size="16" font-weight="normal" fill="#FFFFFF">A person's data</text>
+  <text x="155.0" y="155.3" text-anchor="middle" font-size="16" font-weight="normal" fill="#FFFFFF">and behaviour</text>
+  <rect x="365" y="100" width="230" height="80" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480.0" y="133.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Collection at scale</text>
+  <text x="480.0" y="154.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">scraping, sensors, logs</text>
+  <rect x="690" y="100" width="230" height="80" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="805.0" y="143.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Model training</text>
+  <line x1="270" y1="140" x2="365" y2="140" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="595" y1="140" x2="690" y2="140" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="31" y="280" width="170" height="100" rx="10" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="116.0" y="314.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Re-identification:</text>
+  <text x="116.0" y="335.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">matched with</text>
+  <text x="116.0" y="354.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">other data</text>
+  <rect x="213" y="280" width="170" height="100" rx="10" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="298.0" y="314.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Repurposing:</text>
+  <text x="298.0" y="335.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">reused for</text>
+  <text x="298.0" y="354.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">a new aim</text>
+  <rect x="395" y="280" width="170" height="100" rx="10" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="480.0" y="314.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Aggregation:</text>
+  <text x="480.0" y="335.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">patterns reveal</text>
+  <text x="480.0" y="354.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">secrets</text>
+  <rect x="577" y="280" width="170" height="100" rx="10" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="662.0" y="314.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Memorisation:</text>
+  <text x="662.0" y="335.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">model repeats</text>
+  <text x="662.0" y="354.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">training text</text>
+  <rect x="759" y="280" width="170" height="100" rx="10" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="844.0" y="314.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Inference:</text>
+  <text x="844.0" y="335.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">predicts</text>
+  <text x="844.0" y="354.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">undisclosed traits</text>
+  <line x1="480" y1="180" x2="116" y2="278" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <line x1="480" y1="180" x2="298" y2="278" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <line x1="480" y1="180" x2="480" y2="278" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <line x1="810" y1="180" x2="662" y2="278" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <line x1="810" y1="180" x2="844" y2="278" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="480" y="440" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111" font-style="italic">Each route needs its own safeguard; protecting the stored data does not stop inference.</text>
+</svg>

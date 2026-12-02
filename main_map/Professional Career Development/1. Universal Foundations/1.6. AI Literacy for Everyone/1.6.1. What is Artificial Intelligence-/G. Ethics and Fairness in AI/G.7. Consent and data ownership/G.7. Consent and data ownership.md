@@ -104,30 +104,7 @@ Under the European Union's General Data Protection Regulation (GDPR) and the sim
 
 **Figure 2.** How the 2014 quiz turned 270,000 agreements into data on tens of millions.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef muted   fill:#E6E6E6,stroke:#666666,stroke-width:1px,stroke-dasharray:2 4,color:#222222
-
-    U["About 270,000 users<br/>install a quiz app"]
-    P["Platform permissions<br/>then let apps read<br/>friends' profile data"]
-    F["Friends' data collected:<br/>up to 87 million people,<br/>none of whom agreed"]
-    C["Data passed to a<br/>political consultancy"]
-    T["Personality profiles<br/>for voter targeting"]
-    R["2018 revelations,<br/>fines and inquiries"]
-
-    U ==> P ==> F ==> C ==> T
-    T -.-> R
-
-    class U key
-    class P muted
-    class F,C caution
-    class T core
-    class R key
-```
+![Figure 2. How the 2014 quiz turned 270,000 agreements into data on tens of millions.](fig-G7-cambridge-chain.svg)
 
 ### Case study: Cambridge Analytica (revealed 2018)
 
@@ -172,36 +149,7 @@ In European and UK law, consent is one of **six** lawful bases for processing pe
 
 **Figure 3.** Choosing a lawful basis for using personal data in an AI system.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    S["Planned use of personal data<br/>in an AI system"]
-    Q1{"Special-category data?<br/>health, biometrics, beliefs"}
-    E["Need explicit consent or<br/>another specific condition"]
-    Q2{"Required by law, contract<br/>or a public task?"}
-    B1["Use that basis;<br/>document necessity"]
-    Q3{"Legitimate interest passes<br/>purpose, necessity, balance?"}
-    B2["Legitimate interests,<br/>with opt-out and safeguards"]
-    B3["Seek genuine consent,<br/>or do not proceed"]
-
-    S ==> Q1
-    Q1 -- "yes" --> E
-    Q1 == "no" ==> Q2
-    Q2 -- "yes" --> B1
-    Q2 == "no" ==> Q3
-    Q3 -- "yes" --> B2
-    Q3 -- "no" --> B3
-
-    class S core
-    class Q1,Q2,Q3 key
-    class B1,B2 accent
-    class E,B3 caution
-```
+![Figure 3. Choosing a lawful basis for using personal data in an AI system.](fig-G7-lawful-basis.svg)
 
 > **Watch out:** organisations sometimes ask for consent **and** rely on another basis "just in case". If consent is refused or withdrawn and processing continues on another basis, people are misled about the choice they were offered.
 
@@ -293,11 +241,11 @@ Generative AI raised a question that consent and data protection do not answer: 
 **Study card — Getty Images v Stability AI (High Court of England and Wales, November 2025)**
 
 - **Claim:** the image library alleged that an image-generation model had been trained on millions of its photographs without a licence, and that the model and its outputs infringed copyright and trade marks.
-- **Course of the case:** Getty abandoned its claim about the training itself, because the training had taken place outside the United Kingdom.
+- **Course of the case:** Getty later dropped its primary copyright and database claims, citing evidential weaknesses and jurisdictional hurdles.
 - **Ruling:**
   - The model's weights were held **not** to be an "infringing copy" of the photographs, because the model does not store or reproduce them.
   - Limited **trade-mark** infringement was found where older versions generated images bearing Getty-like watermarks.
-- **Significance:** the first UK judgment on generative-AI training; it left the central question — whether training in the UK on unlicensed works infringes — unanswered.
+- **Significance:** the first UK judgment on generative-AI training; it left open whether training in the UK on unlicensed works infringes, and the secondary-infringement finding was later granted leave to appeal.
 
 > **Watch out:** these decisions are **early, narrow and jurisdiction-specific**. Appeals, other cases and legislation may change the position; no professional should treat any of them as settled law everywhere.
 
@@ -332,39 +280,7 @@ A fitness app has five years of users' workout logs and heart-rate data, collect
 
 **Figure 5.** Testing whether a proposed reuse of data is compatible with its original purpose.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    O["Original purpose:<br/>personal training plans"]
-    N["Proposed purpose:<br/>insurer's health-risk model"]
-    F1["Link between purposes:<br/>weak"]
-    F2["Context and expectations:<br/>users expected coaching"]
-    F3["Nature of data:<br/>health data, special category"]
-    F4["Consequences:<br/>higher premiums possible"]
-    V["Incompatible: needs<br/>new explicit consent"]
-    G["Opt-in invitation,<br/>no penalty for refusal"]
-
-    O ==> N
-    N --> F1
-    N --> F2
-    N --> F3
-    N --> F4
-    F1 ==> V
-    F2 ==> V
-    F3 ==> V
-    F4 ==> V
-    V ==> G
-
-    class O,N core
-    class F1,F2,F3,F4 key
-    class V caution
-    class G good
-```
+![Figure 5. Testing whether a proposed reuse of data is compatible with its original purpose.](fig-G7-compatibility.svg)
 
 1. **Compatibility test.** Every factor points against compatibility: different purpose, different expectations, sensitive data, potentially serious consequences.
 2. **Lawful basis.** Heart-rate and workout data used to infer health is special-category data; **explicit consent** is needed.
@@ -437,7 +353,7 @@ flowchart TD
 9. Facts and personal data are generally not property; instead, overlapping rights — data protection, intellectual property, contract, confidentiality — give different parties different controls.
 10. Individual rights: each person holds non-waivable legal rights. Information fiduciaries: organisations owe loyalty and care duties to data subjects. Data sovereignty: a community holds collective authority over data about it.
 11. Training on lawfully acquired books was fair use; acquiring pirated copies was not. How data is obtained can create liability even where its use in training is permitted.
-12. Model weights did not store or reproduce the images, so were not an infringing copy; whether training in the UK on unlicensed works infringes was not decided because the training occurred abroad.
+12. Model weights were held not to be an infringing copy, because the model does not store or reproduce the images in a way that counts; whether training in the UK on unlicensed works infringes was left open, because Getty dropped its primary copyright claims.
 13. For example: "Can we use the documents you upload to train our AI models? This helps improve features for all users. You can change this at any time in Settings. [Yes, allow] [No, don't allow]" — with refusal not affecting the service.
 14. Whether acceptance was the default; whether rejection was equally easy; whether the request was separate from other terms; whether users understood it concerned AI training; whether refusing affected the service; whether withdrawal works; and what users say when asked neutrally.
 

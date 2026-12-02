@@ -46,33 +46,7 @@ Traditional privacy thinking focused on keeping recorded facts secret. AI adds n
 
 **Figure 1.** Routes by which an AI system can expose or create personal information.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    P["A person's data<br/>and behaviour"]
-    C["Collection at scale<br/>scraping, sensors, logs"]
-    M["Model training"]
-    R1["Memorisation:<br/>model repeats training text"]
-    R2["Inference:<br/>predicts undisclosed traits"]
-    R3["Re-identification:<br/>matched with other data"]
-    R4["Repurposing:<br/>reused for a new aim"]
-    R5["Aggregation:<br/>patterns reveal secrets"]
-
-    P ==> C ==> M
-    C -.-> R4
-    C -.-> R5
-    M -.-> R1
-    M -.-> R2
-    C -.-> R3
-
-    class P core
-    class C,M key
-    class R1,R2,R3,R4,R5 caution
-```
+![Figure 1. Routes by which an AI system can expose or create personal information.](fig-G6-routes.svg)
 
 ### The limits of anonymisation
 
@@ -131,7 +105,7 @@ flowchart TD
 
 ### Memorisation and extraction
 
-**Study card — Carlini and colleagues (Google, OpenAI, Apple, Stanford, Berkeley and Northeastern; USENIX Security Symposium, 2021), "Extracting Training Data from Large Language Models"**
+**Study card — Carlini and colleagues (researchers from industry and universities; USENIX Security Symposium, 2021), "Extracting Training Data from Large Language Models"**
 
 - **Design:** the researchers generated large amounts of text from GPT-2, a publicly released language model trained on web pages, and searched the output for passages that the model appeared to have memorised.
 - **Results:**
@@ -271,29 +245,7 @@ A professional body wants to know what share of its members have used a generati
 
 **Figure 4.** Privacy safeguards at each stage of an AI system's life.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    S1["1. Purpose<br/>specify and record"]
-    S2["2. Impact assessment<br/>before any collection"]
-    S3["3. Collection<br/>minimise, aggregate, on-device"]
-    S4["4. Preparation<br/>redact, de-duplicate, separate"]
-    S5["5. Training<br/>privacy techniques,<br/>memorisation tests"]
-    S6["6. Deployment<br/>output filters, defaults,<br/>access control"]
-    S7["7. Operation<br/>retention limits,<br/>honour rights"]
-    S8["8. Retirement<br/>secure deletion"]
-
-    S1 ==> S2 ==> S3 ==> S4 ==> S5 ==> S6 ==> S7 ==> S8
-    S7 -. "new purpose needs<br/>new assessment" .-> S2
-
-    class S1 core
-    class S2,S3,S4,S5,S6,S7 key
-    class S8 good
-```
+![Figure 4. Privacy safeguards at each stage of an AI system's life.](fig-G6-lifecycle.svg)
 
 ### The problem of deletion
 
@@ -328,40 +280,7 @@ A bank wants to fine-tune a language model on three years of customer-support ch
 
 **Figure 5.** Choosing a privacy technique for an AI project.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    Q0{"Is personal data<br/>needed at all?"}
-    N["Do not collect it"]
-    Q1{"Can processing stay<br/>on the user's device?"}
-    D["On-device processing"]
-    Q2{"Is data spread across<br/>organisations or devices?"}
-    F["Federated learning plus<br/>secure aggregation"]
-    Q3{"Will statistics or a model<br/>be released widely?"}
-    DP["Differential privacy"]
-    M["Minimise, pseudonymise,<br/>control access, test leakage"]
-
-    Q0 -- "no" --> N
-    Q0 == "yes" ==> Q1
-    Q1 -- "yes" --> D
-    Q1 == "no" ==> Q2
-    Q2 -- "yes" --> F
-    Q2 == "no" ==> Q3
-    Q3 -- "yes" --> DP
-    Q3 -- "no" --> M
-    F -.-> DP
-
-    class Q0 core
-    class Q1,Q2,Q3 key
-    class D,F,DP accent
-    class N good
-    class M key
-```
+![Figure 5. Choosing a privacy technique for an AI project.](fig-G6-technique.svg)
 
 ---
 

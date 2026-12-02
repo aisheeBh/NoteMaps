@@ -117,36 +117,7 @@ Researchers Solon Barocas, Moritz Hardt and Arvind Narayanan grouped the many pr
 
 **Figure 2.** Three families of group fairness and what each equalises.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef detail  fill:#FFFFFF,stroke:#333333,stroke-width:1.5px,color:#000000
-
-    G["Group fairness"]
-    I["INDEPENDENCE<br/>equal selection rates"]
-    S["SEPARATION<br/>equal error rates"]
-    U["SUFFICIENCY<br/>equal meaning of a score"]
-    I1["Demographic parity"]
-    S1["Equalised odds:<br/>equal TPR and FPR"]
-    S2["Equal opportunity:<br/>equal TPR"]
-    U1["Predictive parity:<br/>equal PPV"]
-    U2["Calibration<br/>within groups"]
-
-    G ==> I
-    G ==> S
-    G ==> U
-    I --> I1
-    S --> S1
-    S --> S2
-    U --> U1
-    U --> U2
-
-    class G core
-    class I,S,U key
-    class I1,S1,S2,U1,U2 detail
-```
+![Figure 2. Three families of group fairness and what each equalises.](fig-G3-families.svg)
 
 | | Independence | Separation | Sufficiency |
 |---|---|---|---|
@@ -190,7 +161,7 @@ Group metrics say nothing about whether a particular person was treated fairly.
 
 ### The impossibility results
 
-**Study card — Kleinberg, Mullainathan and Raghavan (Cornell, Harvard and Cornell, 2016), "Inherent Trade-Offs in the Fair Determination of Risk Scores"**
+**Study card — Kleinberg, Mullainathan and Raghavan (ITCS 2017), "Inherent Trade-Offs in the Fair Determination of Risk Scores"**
 
 - **Question:** can a risk score simultaneously be calibrated within groups and give equal error burdens to the groups?
 - **Result (a mathematical proof):** three natural conditions — calibration within groups, balance for the positive class and balance for the negative class (close relatives of equal TPR and FPR) — **cannot all hold** at once, except in two special cases:
@@ -198,7 +169,7 @@ Group metrics say nothing about whether a particular person was treated fairly.
   - the predictor is **perfect**, making no errors.
 - **Conclusion:** in almost every real application, some form of fairness must be traded for another.
 
-**Study card — Alexandra Chouldechova (Carnegie Mellon University, 2017), "Fair Prediction with Disparate Impact"**
+**Study card — Alexandra Chouldechova (Carnegie Mellon University; *Big Data*, 2017), "Fair Prediction with Disparate Impact"**
 
 - **Setting:** recidivism prediction instruments.
 - **Result:** when base rates differ, a tool that has **equal positive predictive value** across groups must have **unequal false positive or false negative rates**.
@@ -207,35 +178,7 @@ Group metrics say nothing about whether a particular person was treated fairly.
 
 **Figure 3.** Why calibration and equal error rates cannot usually coexist.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    B["Groups have different<br/>base rates"]
-    C["Score is calibrated:<br/>equal PPV in each group"]
-    E["Equal false positive and<br/>false negative rates"]
-    X["Cannot all hold<br/>unless predictions are perfect"]
-    E1["Exception: equal base rates"]
-    E2["Exception: perfect predictor"]
-    CH["A value choice:<br/>which fairness to prioritise"]
-
-    B ==> X
-    C ==> X
-    E ==> X
-    X -.-> E1
-    X -.-> E2
-    X ==> CH
-
-    class B core
-    class C,E key
-    class X caution
-    class E1,E2 key
-    class CH good
-```
+![Figure 3. Why calibration and equal error rates cannot usually coexist.](fig-G3-impossibility.svg)
 
 > **Key point:** the impossibility results do not show that fairness is impossible. They show that **"fair" must be specified**, and that the choice between specifications is an ethical and political decision, not a technical one.
 
@@ -245,7 +188,6 @@ flowchart TD
 - **The ProPublica analysis (May 2016):**
   - Journalists obtained scores for thousands of defendants in Broward County, Florida, and checked who was charged with a new offence within two years.
   - **Black defendants who did not reoffend** were labelled higher-risk about **45 %** of the time, compared with about **23 %** for white defendants who did not reoffend — nearly twice as often.
-  - **White defendants who did reoffend** were labelled lower-risk about **48 %** of the time, compared with about **28 %** for Black defendants who reoffended.
   - Conclusion drawn: the tool was biased — its **false positive rate** was much higher for Black defendants.
 - **The company's response:**
   - Among defendants given the same score, Black defendants and white defendants reoffended at roughly similar rates — the score was approximately **calibrated** and had similar **predictive value** for both groups.
@@ -351,38 +293,7 @@ No definition is correct everywhere. The right choice depends on the decision, t
 
 **Figure 6.** A guide to choosing a fairness criterion.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-
-    S["A decision about people"]
-    Q1{"Are recorded outcomes<br/>trustworthy?"}
-    Q2{"Benefit or burden?"}
-    A1["Improve labels, or consider<br/>equal selection rates"]
-    A2["Benefit: equal true<br/>positive rates"]
-    A3["Burden: equal false<br/>positive rates"]
-    A4["If scores are read as risks,<br/>also check calibration"]
-    A5["Always: individual review,<br/>appeal, legal check"]
-
-    S ==> Q1
-    Q1 -- "no" --> A1
-    Q1 == "yes" ==> Q2
-    Q2 -- "benefit" --> A2
-    Q2 -- "burden" --> A3
-    A2 -.-> A4
-    A3 -.-> A4
-    A1 -.-> A5
-    A4 ==> A5
-
-    class S core
-    class Q1,Q2 key
-    class A1,A2,A3,A4 accent
-    class A5 good
-```
+![Figure 6. A guide to choosing a fairness criterion.](fig-G3-guide.svg)
 
 > **Remember:** state the chosen definition, the reasons for it, the definitions rejected and the expected cost — **in writing, before deployment**.
 

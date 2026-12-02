@@ -45,36 +45,7 @@ Facial recognition is a family of tasks with different risks. Mixing them up is 
 
 **Figure 1.** From camera image to match decision.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    I["Camera image<br/>or photograph"]
-    D["Detect and crop<br/>each face"]
-    T["Convert to a template<br/>list of numbers"]
-    C["Compare with stored<br/>templates: similarity score"]
-    TH{"Score above<br/>the threshold?"}
-    M["Reported as a match"]
-    N["No match"]
-    H["Human review<br/>and decision"]
-    E["Error risk: a look-alike<br/>or poor image scores high"]
-
-    I ==> D ==> T ==> C ==> TH
-    TH -- "yes" --> M
-    TH -- "no" --> N
-    M ==> H
-    C -.-> E
-
-    class I,D,T,C key
-    class TH accent
-    class M core
-    class H key
-    class E caution
-```
+![Figure 1. From camera image to match decision.](fig-G9-matching.svg)
 
 ### Errors and thresholds
 
@@ -153,40 +124,7 @@ Courts and legislatures commonly ask whether an interference with rights is lawf
 
 **Figure 3.** A proportionality test for a surveillance technology.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-    classDef caution fill:#F6CACA,stroke:#8B0000,stroke-width:2.5px,stroke-dasharray:3 3,color:#000000
-
-    P["Proposed surveillance use"]
-    Q1{"Clear law governing<br/>who, when, why?"}
-    Q2{"Legitimate and<br/>specific aim?"}
-    Q3{"Less intrusive means<br/>unable to achieve it?"}
-    Q4{"Benefits outweigh harm<br/>to everyone scanned?"}
-    Q5{"Oversight, retention limits,<br/>audit and remedy in place?"}
-    OK["May be justified,<br/>with ongoing review"]
-    NO["Not justified as proposed:<br/>narrow, redesign or drop"]
-
-    P ==> Q1
-    Q1 == "yes" ==> Q2
-    Q2 == "yes" ==> Q3
-    Q3 == "yes" ==> Q4
-    Q4 == "yes" ==> Q5
-    Q5 == "yes" ==> OK
-    Q1 -- "no" --> NO
-    Q2 -- "no" --> NO
-    Q3 -- "no" --> NO
-    Q4 -- "no" --> NO
-    Q5 -- "no" --> NO
-
-    class P core
-    class Q1,Q2,Q3,Q4,Q5 key
-    class OK good
-    class NO caution
-```
+![Figure 3. A proportionality test for a surveillance technology.](fig-G9-proportionality.svg)
 
 ---
 
@@ -223,12 +161,10 @@ flowchart TD
 
 ### Case study: Clearview AI
 
-- **Situation:** Clearview AI, a US company, built a database of billions of facial images **scraped from social media and websites** without the knowledge or consent of the people shown, and sold search access to law-enforcement agencies and others.
-- **Responses across the world:**
-  - Regulators in the **European Union, the United Kingdom, Canada, Australia** and elsewhere found that its processing of biometric data breached privacy law.
+- **Situation:** Clearview AI, a US company, built a large database of facial images **scraped from social media and websites** without the knowledge or consent of the people shown, and sold search access to law-enforcement agencies and others.
+- **Responses:**
   - The UK Information Commissioner fined the company **£7.5 million** in 2022 and ordered it to stop processing UK residents' data and delete it.
-  - The company challenged jurisdiction, arguing that it served foreign agencies only. In **October 2025** the UK Upper Tribunal held that the regulator **did** have jurisdiction, because the processing related to monitoring the behaviour of people in the UK, reinstating the enforcement against the company; further proceedings may follow.
-  - In the United States, a settlement of lawsuits brought under the Illinois biometric privacy law (2022–2025) gave claimants a share in the company's value instead of cash.
+  - In October 2025 the Upper Tribunal held that the Information Commissioner's Office did have jurisdiction, sending the fine back to the First-tier Tribunal; Clearview was given permission to appeal.
 - **Why it matters:**
   - It shows that **publicly available** does not mean **free to use** for biometric identification.
   - It tests how far national law reaches over foreign companies.
@@ -326,32 +262,7 @@ A supermarket chain loses revenue to repeat shoplifting and asks whether to use 
 
 **Figure 5.** Reviewing a retail proposal using the proportionality questions.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'Arial, Helvetica, sans-serif','fontSize':'15px','primaryColor':'#FFFFFF','primaryTextColor':'#111111','primaryBorderColor':'#222222','lineColor':'#333333','secondaryColor':'#F2F2F2','tertiaryColor':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#555555','edgeLabelBackground':'#FFFFFF','titleColor':'#111111'}}}%%
-flowchart TD
-    classDef core    fill:#1F3B5C,stroke:#000000,stroke-width:3px,color:#FFFFFF
-    classDef key     fill:#BCD5EE,stroke:#1F3B5C,stroke-width:2px,color:#000000
-    classDef accent  fill:#FFE6A8,stroke:#7A5200,stroke-width:2px,stroke-dasharray:8 4,color:#000000
-    classDef good    fill:#D3ECD3,stroke:#1E5E24,stroke-width:3px,color:#000000
-
-    A["Problem: repeat theft<br/>costs revenue and<br/>endangers staff"]
-    B["Alternatives first:<br/>layout, tagging, staffing,<br/>incident sharing with police"]
-    C{"Residual problem<br/>serious enough?"}
-    D["Pilot at two stores only,<br/>narrow watchlist of people<br/>with prior formal bans"]
-    E["Safeguards: signage,<br/>immediate deletion of non-matches,<br/>human check, no confrontation"]
-    F["Measure: true alerts, false alerts,<br/>by demographic group"]
-    G["Scale up, narrow or stop"]
-
-    A ==> B ==> C
-    C -- "no" --> G
-    C == "yes" ==> D ==> E ==> F ==> G
-
-    class A core
-    class B,C key
-    class D,E accent
-    class F key
-    class G good
-```
+![Figure 5. Reviewing a retail proposal using the proportionality questions.](fig-G9-retail.svg)
 
 1. **Alternatives.** Improved shelf layout, product tagging and incident-sharing with local police cut losses by a third in a trial.
 2. **Residual problem.** Losses from a small number of repeat offenders remain.

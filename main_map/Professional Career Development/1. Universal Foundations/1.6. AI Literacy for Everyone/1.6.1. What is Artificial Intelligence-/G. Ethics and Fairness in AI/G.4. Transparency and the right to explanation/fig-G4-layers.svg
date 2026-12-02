@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Five layers of transparency, from disclosure to full access</title>
+  <desc>Five boxes stacked top to bottom: disclosure, system information, decision explanation, governance information and technical access. Each layer points to an audience on the right: everyone affected, users and the public, the individual, regulators, and independent auditors and courts.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Five layers of transparency, from disclosure to full access</text>
+  <rect x="40" y="80" width="400" height="56" rx="10" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="240.0" y="101.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">1. Disclosure</text>
+  <text x="240.0" y="122.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">AI is being used here</text>
+  <line x1="240" y1="136" x2="240" y2="156" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="440" y1="108" x2="540" y2="108" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <rect x="540" y="80" width="380" height="56" rx="10" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="730.0" y="112.8" text-anchor="middle" font-size="16" font-weight="normal" fill="#222222">Everyone affected</text>
+  <rect x="40" y="156" width="400" height="56" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="240.0" y="177.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">2. System information</text>
+  <text x="240.0" y="198.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">purpose, data, performance, limits</text>
+  <line x1="240" y1="212" x2="240" y2="232" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="440" y1="184" x2="540" y2="184" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <rect x="540" y="156" width="380" height="56" rx="10" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="730.0" y="188.8" text-anchor="middle" font-size="16" font-weight="normal" fill="#222222">Users and the public</text>
+  <rect x="40" y="232" width="400" height="56" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="240.0" y="253.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">3. Decision explanation</text>
+  <text x="240.0" y="274.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">why this outcome for this person</text>
+  <line x1="240" y1="288" x2="240" y2="308" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="440" y1="260" x2="540" y2="260" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <rect x="540" y="232" width="380" height="56" rx="10" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="730.0" y="264.8" text-anchor="middle" font-size="16" font-weight="normal" fill="#222222">The individual concerned</text>
+  <rect x="40" y="308" width="400" height="56" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="240.0" y="329.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">4. Governance information</text>
+  <text x="240.0" y="350.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">who owns it, how it is checked</text>
+  <line x1="240" y1="364" x2="240" y2="384" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="440" y1="336" x2="540" y2="336" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <rect x="540" y="308" width="380" height="56" rx="10" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="730.0" y="340.8" text-anchor="middle" font-size="16" font-weight="normal" fill="#222222">Regulators and oversight bodies</text>
+  <rect x="40" y="384" width="400" height="56" rx="10" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="240.0" y="405.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">5. Technical access</text>
+  <text x="240.0" y="426.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">code, model and data for auditors</text>
+  <line x1="440" y1="412" x2="540" y2="412" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <rect x="540" y="384" width="380" height="56" rx="10" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="730.0" y="416.8" text-anchor="middle" font-size="16" font-weight="normal" fill="#222222">Independent auditors, courts</text>
+  <text x="540" y="74" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Audience</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Where automated tools can introduce or amplify hiring discrimination</title>
+  <desc>Five hiring stages in a row: sourcing, screening, assessment, selection and management. A risk box beneath each stage: adverts shown mostly to one group; proxies such as postcode or career gaps; tests that disadvantage disabled or non-native speakers; pay and offers that copy past inequality; monitoring that penalises caring duties.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="36" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">Where automated tools can introduce or amplify hiring discrimination</text>
+  <rect x="27" y="100" width="165" height="100" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="109.5" y="143.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Sourcing</text>
+  <text x="109.5" y="164.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">who sees the advert</text>
+  <rect x="212" y="100" width="165" height="100" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="294.5" y="143.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Screening</text>
+  <text x="294.5" y="164.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">CV ranking and filters</text>
+  <rect x="397" y="100" width="165" height="100" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="479.5" y="134.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Assessment</text>
+  <text x="479.5" y="155.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">tests, games, video</text>
+  <text x="479.5" y="174.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">scoring</text>
+  <rect x="582" y="100" width="165" height="100" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="664.5" y="143.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Selection</text>
+  <text x="664.5" y="164.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">shortlist, offer, pay</text>
+  <rect x="767" y="100" width="165" height="100" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="849.5" y="143.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Management</text>
+  <text x="849.5" y="164.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">monitoring, promotion</text>
+  <line x1="192" y1="150" x2="212" y2="150" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="377" y1="150" x2="397" y2="150" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="562" y1="150" x2="582" y2="150" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="747" y1="150" x2="767" y2="150" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="109.5" y1="200" x2="109.5" y2="260" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <rect x="27" y="260" width="165" height="100" rx="10" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="109.5" y="304.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Risk: adverts shown</text>
+  <text x="109.5" y="323.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">mostly to one group</text>
+  <line x1="294.5" y1="200" x2="294.5" y2="260" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <rect x="212" y="260" width="165" height="100" rx="10" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="294.5" y="304.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Risk: proxies, e.g.</text>
+  <text x="294.5" y="323.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">postcode, career gaps</text>
+  <line x1="479.5" y1="200" x2="479.5" y2="260" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <rect x="397" y="260" width="165" height="100" rx="10" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="479.5" y="295.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Risk: tests that</text>
+  <text x="479.5" y="314.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">disadvantage disabled</text>
+  <text x="479.5" y="333.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">or non-native speakers</text>
+  <line x1="664.5" y1="200" x2="664.5" y2="260" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <rect x="582" y="260" width="165" height="100" rx="10" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="664.5" y="304.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Risk: pay and offers</text>
+  <text x="664.5" y="323.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">copy past inequality</text>
+  <line x1="849.5" y1="200" x2="849.5" y2="260" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <rect x="767" y="260" width="165" height="100" rx="10" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="849.5" y="304.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Risk: monitoring that</text>
+  <text x="849.5" y="323.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">penalises caring duties</text>
+  <text x="480" y="420" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111" font-style="italic">Each stage can add discrimination even when the stage before it looked fair.</text>
+</svg>
