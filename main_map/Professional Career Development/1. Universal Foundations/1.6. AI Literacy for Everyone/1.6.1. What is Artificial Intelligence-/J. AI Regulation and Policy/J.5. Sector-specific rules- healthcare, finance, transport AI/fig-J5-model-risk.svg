@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Model risk management lifecycle</title>
+  <desc>Four stages in a row: development, independent validation, implementation and use, and monitoring and review. A governance band runs beneath all four stages, and a dashed return path runs from monitoring back to development.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Model risk management across the model lifecycle</text>
+
+  <path d="M810 150 L810 112 L135 112 L135 148" fill="none" stroke="#333333" stroke-width="2" stroke-dasharray="10 6" marker-end="url(#arrow)"/>
+  <text x="480" y="104" text-anchor="middle" font-size="15" fill="#111111">Revise and redevelop when performance drifts</text>
+
+  <rect x="40" y="150" width="190" height="120" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="135" y="190" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">1. Development</text>
+  <text x="135" y="218" text-anchor="middle" font-size="15" fill="#111111">data, design and</text>
+  <text x="135" y="240" text-anchor="middle" font-size="15" fill="#111111">documented choices</text>
+
+  <rect x="265" y="150" width="190" height="120" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="360" y="190" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">2. Validation</text>
+  <text x="360" y="218" text-anchor="middle" font-size="15" fill="#111111">independent testing</text>
+  <text x="360" y="240" text-anchor="middle" font-size="15" fill="#111111">of accuracy and fit</text>
+
+  <rect x="490" y="150" width="190" height="120" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="585" y="190" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">3. Use</text>
+  <text x="585" y="218" text-anchor="middle" font-size="15" fill="#111111">implementation within</text>
+  <text x="585" y="240" text-anchor="middle" font-size="15" fill="#111111">the intended purpose</text>
+
+  <rect x="715" y="150" width="190" height="120" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="810" y="190" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">4. Monitoring</text>
+  <text x="810" y="218" text-anchor="middle" font-size="15" fill="#111111">performance tracked</text>
+  <text x="810" y="240" text-anchor="middle" font-size="15" fill="#111111">and reviewed</text>
+
+  <line x1="232" y1="210" x2="262" y2="210" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="457" y1="210" x2="487" y2="210" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="682" y1="210" x2="712" y2="210" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="40" y="330" width="865" height="80" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="365" text-anchor="middle" font-size="18" font-weight="bold" fill="#FFFFFF">Governance across all stages</text>
+  <text x="480" y="391" text-anchor="middle" font-size="16" fill="#FFFFFF">Ownership, policies, independent challenge and clear accountability</text>
+
+  <text x="480" y="470" text-anchor="middle" font-size="15" fill="#111111">Schematic of the lifecycle; the supervisory guidance sets the detailed expectations.</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>How a system's classification can drift over its life</title>
+  <desc>Four stages in a row for one illustrative meeting-notes tool: launch, use for employee ratings, extension to a new population, and performance degradation. Each stage has a risk category beneath it, which changes from low to high and then calls for review.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">How a classification can drift over a system's life</text>
+
+  <rect x="30" y="100" width="200" height="150" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="130" y="134" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">1. Launch</text>
+  <text x="130" y="162" text-anchor="middle" font-size="15" fill="#111111">Summarises meeting</text>
+  <text x="130" y="184" text-anchor="middle" font-size="15" fill="#111111">notes for teams</text>
+
+  <rect x="262" y="100" width="200" height="150" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="362" y="134" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">2. Purpose change</text>
+  <text x="362" y="162" text-anchor="middle" font-size="15" fill="#111111">Used to rate</text>
+  <text x="362" y="184" text-anchor="middle" font-size="15" fill="#111111">employee performance</text>
+
+  <rect x="494" y="100" width="200" height="150" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="594" y="134" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">3. Population change</text>
+  <text x="594" y="162" text-anchor="middle" font-size="15" fill="#111111">Extended to</text>
+  <text x="594" y="184" text-anchor="middle" font-size="15" fill="#111111">a new group of users</text>
+
+  <rect x="726" y="100" width="204" height="150" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="828" y="134" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">4. Performance change</text>
+  <text x="828" y="162" text-anchor="middle" font-size="15" fill="#111111">Accuracy falls after</text>
+  <text x="828" y="184" text-anchor="middle" font-size="15" fill="#111111">a model update</text>
+
+  <line x1="232" y1="175" x2="260" y2="175" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="464" y1="175" x2="492" y2="175" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="696" y1="175" x2="724" y2="175" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="30" y="290" width="200" height="90" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="130" y="326" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Low risk</text>
+  <text x="130" y="352" text-anchor="middle" font-size="15" fill="#111111">Basic duties only</text>
+
+  <rect x="262" y="290" width="200" height="90" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="362" y="326" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">High risk</text>
+  <text x="362" y="352" text-anchor="middle" font-size="15" fill="#111111">Employment decisions</text>
+
+  <rect x="494" y="290" width="200" height="90" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="594" y="326" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">High risk</text>
+  <text x="594" y="352" text-anchor="middle" font-size="15" fill="#111111">New group affected</text>
+
+  <rect x="726" y="290" width="204" height="90" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="828" y="326" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Review</text>
+  <text x="828" y="352" text-anchor="middle" font-size="15" fill="#111111">Re-test and reclassify</text>
+
+  <text x="480" y="440" text-anchor="middle" font-size="15" fill="#111111">Illustrative tool; the category shown at each stage depends on the use at that stage.</text>
+  <text x="480" y="470" text-anchor="middle" font-size="15" fill="#111111">A change in purpose, population or performance can each move the classification.</text>
+</svg>

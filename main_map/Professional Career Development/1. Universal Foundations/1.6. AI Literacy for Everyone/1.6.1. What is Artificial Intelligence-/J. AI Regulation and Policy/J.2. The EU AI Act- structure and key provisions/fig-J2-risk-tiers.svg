@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>The four risk tiers of the EU AI Act</title>
+  <desc>Four stacked tiers, narrowing toward the top. From the base upward: minimal risk, limited risk, high risk, and unacceptable risk at the apex, each with a label and an example.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">The four risk tiers of the EU AI Act</text>
+
+  <rect x="300" y="95" width="360" height="90" rx="4" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="480" y="128" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Unacceptable risk</text>
+  <text x="480" y="156" text-anchor="middle" font-size="15" fill="#111111">Social scoring, harmful manipulation</text>
+
+  <rect x="220" y="195" width="520" height="90" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="228" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">High risk</text>
+  <text x="480" y="256" text-anchor="middle" font-size="15" fill="#111111">Annex I products, Annex III uses such as hiring and credit</text>
+
+  <rect x="140" y="295" width="680" height="90" rx="4" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="480" y="328" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Limited risk</text>
+  <text x="480" y="356" text-anchor="middle" font-size="15" fill="#111111">Chatbots and synthetic content that must be disclosed</text>
+
+  <rect x="60" y="395" width="840" height="90" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480" y="428" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Minimal risk</text>
+  <text x="480" y="456" text-anchor="middle" font-size="15" fill="#111111">Most AI uses, such as spam filters and game AI; no specific duties</text>
+
+  <text x="480" y="515" text-anchor="middle" font-size="15" fill="#111111">Schematic; tiers are not drawn to scale.</text>
+</svg>

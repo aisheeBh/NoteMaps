@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Three AI governance models compared</title>
+  <desc>Three models placed on a two-axis chart. The vertical axis runs from low to high binding force of core instruments, and the horizontal axis from sector-based organisation to a single statute. The horizontal rules-based model sits top right, the sector-led executive model bottom left, and the targeted filing-based model in the middle top.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Three AI governance models compared</text>
+
+  <line x1="120" y1="440" x2="900" y2="440" stroke="#222222" stroke-width="2.5"/>
+  <line x1="120" y1="440" x2="120" y2="100" stroke="#222222" stroke-width="2.5"/>
+  <text x="510" y="478" text-anchor="middle" font-size="16" fill="#111111">Organised around a single statute, from sector-based to unified</text>
+  <text x="60" y="270" text-anchor="middle" font-size="16" fill="#111111" transform="rotate(-90 60 270)">Binding force of core instruments</text>
+
+  <rect x="580" y="120" width="300" height="110" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="730" y="155" text-anchor="middle" font-size="17" font-weight="bold" fill="#FFFFFF">Horizontal rules-based</text>
+  <text x="730" y="182" text-anchor="middle" font-size="15" fill="#FFFFFF">One statute, risk tiers,</text>
+  <text x="730" y="204" text-anchor="middle" font-size="15" fill="#FFFFFF">detailed duties</text>
+
+  <rect x="310" y="200" width="250" height="110" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="435" y="235" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Targeted filing-based</text>
+  <text x="435" y="262" text-anchor="middle" font-size="15" fill="#111111">Specific rules, filing and</text>
+  <text x="435" y="284" text-anchor="middle" font-size="15" fill="#111111">assessment for services</text>
+
+  <rect x="150" y="330" width="300" height="100" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="300" y="364" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Sector-led executive</text>
+  <text x="300" y="390" text-anchor="middle" font-size="15" fill="#111111">Executive action, sector law,</text>
+  <text x="300" y="412" text-anchor="middle" font-size="15" fill="#111111">voluntary frameworks, states</text>
+
+  <text x="140" y="160" text-anchor="start" font-size="15" fill="#111111">Stronger</text>
+  <text x="56" y="426" text-anchor="start" font-size="15" fill="#111111">Weaker</text>
+
+  <text x="480" y="515" text-anchor="middle" font-size="15" fill="#111111">Schematic placement of ideal types; real systems combine features of several models.</text>
+</svg>

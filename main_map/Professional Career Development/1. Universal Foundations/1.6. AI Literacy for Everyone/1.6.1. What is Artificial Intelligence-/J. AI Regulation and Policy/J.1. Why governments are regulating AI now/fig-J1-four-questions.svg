@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Four questions that structure a policy judgement about AI</title>
+  <desc>A start box on the left leads through four question boxes in a row to a response box. The four questions are who bears the harm, whether it can be reversed, whether evidence exists, and whether existing law provides a remedy.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Four questions before drafting a rule</text>
+
+  <rect x="25" y="200" width="140" height="110" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="95" y="236" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Possible AI</text>
+  <text x="95" y="260" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">harm identified</text>
+
+  <rect x="200" y="160" width="160" height="190" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="280" y="200" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Question 1</text>
+  <text x="280" y="228" text-anchor="middle" font-size="16" fill="#111111">Who bears</text>
+  <text x="280" y="250" text-anchor="middle" font-size="16" fill="#111111">the harm?</text>
+
+  <rect x="390" y="160" width="160" height="190" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="470" y="200" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Question 2</text>
+  <text x="470" y="228" text-anchor="middle" font-size="16" fill="#111111">Can it be</text>
+  <text x="470" y="250" text-anchor="middle" font-size="16" fill="#111111">reversed?</text>
+
+  <rect x="580" y="160" width="160" height="190" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="660" y="200" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Question 3</text>
+  <text x="660" y="228" text-anchor="middle" font-size="16" fill="#111111">Is there evidence</text>
+  <text x="660" y="250" text-anchor="middle" font-size="16" fill="#111111">it is happening?</text>
+
+  <rect x="770" y="160" width="165" height="190" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="852" y="200" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Question 4</text>
+  <text x="852" y="228" text-anchor="middle" font-size="16" fill="#111111">Do existing laws</text>
+  <text x="852" y="250" text-anchor="middle" font-size="16" fill="#111111">provide a remedy?</text>
+
+  <line x1="165" y1="255" x2="198" y2="255" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="360" y1="255" x2="388" y2="255" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="550" y1="255" x2="578" y2="255" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="740" y1="255" x2="768" y2="255" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="200" y="395" width="735" height="95" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="567" y="430" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Answers point to one of three responses</text>
+  <text x="567" y="458" text-anchor="middle" font-size="16" fill="#111111">Enforce existing law, revise or add a rule, or gather evidence first</text>
+  <line x1="852" y1="352" x2="852" y2="372" stroke="#222222" stroke-width="2.5"/>
+  <line x1="852" y1="372" x2="567" y2="372" stroke="#222222" stroke-width="2.5"/>
+  <line x1="567" y1="372" x2="567" y2="393" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Decision path for classifying an AI system under the EU AI Act</title>
+  <desc>Four questions in a column, each with a yes outcome to the right. Questions cover prohibited practice, Annex I product route, Annex III use, and profiling of natural persons. Answers lead to prohibited, high-risk, or not high-risk outcomes.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Classifying an AI system under the EU AI Act</text>
+
+  <rect x="60" y="92" width="400" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="260" y="128" text-anchor="middle" font-size="16" fill="#111111">Is it a prohibited practice?</text>
+  <rect x="560" y="92" width="360" height="60" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="740" y="128" text-anchor="middle" font-size="16" fill="#111111">Prohibited: not placed on the market</text>
+
+  <rect x="60" y="182" width="400" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="260" y="208" text-anchor="middle" font-size="16" fill="#111111">Product safety component needing</text>
+  <text x="260" y="230" text-anchor="middle" font-size="16" fill="#111111">third-party assessment under Annex I law?</text>
+  <rect x="560" y="182" width="360" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="740" y="218" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">High risk: product route</text>
+
+  <rect x="60" y="272" width="400" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="260" y="298" text-anchor="middle" font-size="16" fill="#111111">Used in an Annex III area</text>
+  <text x="260" y="320" text-anchor="middle" font-size="16" fill="#111111">for a listed purpose?</text>
+  <rect x="560" y="272" width="360" height="60" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="740" y="298" text-anchor="middle" font-size="16" fill="#111111">Not high risk by this route;</text>
+  <text x="740" y="320" text-anchor="middle" font-size="16" fill="#111111">other duties may still apply</text>
+
+  <rect x="60" y="362" width="400" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="260" y="388" text-anchor="middle" font-size="16" fill="#111111">Does it profile natural persons?</text>
+  <text x="260" y="410" text-anchor="middle" font-size="15" fill="#111111">If not, check the significant-risk exemption</text>
+  <rect x="560" y="362" width="360" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="740" y="398" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">High risk: Annex III route</text>
+
+  <line x1="460" y1="122" x2="558" y2="122" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="508" y="114" text-anchor="middle" font-size="15" fill="#111111">Yes</text>
+  <line x1="260" y1="152" x2="260" y2="180" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="272" y="170" text-anchor="start" font-size="15" fill="#111111">No</text>
+
+  <line x1="460" y1="212" x2="558" y2="212" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="508" y="204" text-anchor="middle" font-size="15" fill="#111111">Yes</text>
+  <line x1="260" y1="242" x2="260" y2="270" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="272" y="260" text-anchor="start" font-size="15" fill="#111111">No</text>
+
+  <line x1="460" y1="302" x2="558" y2="302" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="508" y="294" text-anchor="middle" font-size="15" fill="#111111">No</text>
+  <line x1="260" y1="332" x2="260" y2="360" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="272" y="350" text-anchor="start" font-size="15" fill="#111111">Yes</text>
+
+  <line x1="460" y1="392" x2="558" y2="392" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="508" y="384" text-anchor="middle" font-size="15" fill="#111111">Yes</text>
+
+  <text x="480" y="480" text-anchor="middle" font-size="15" fill="#111111">Simplified sequence; the Act's full classification rules contain further conditions.</text>
+</svg>
