@@ -1,0 +1,1885 @@
+[
+  {
+    "title": "1. What is Artificial Intelligence?",
+    "source": [
+      "Professional Career Development",
+      "1. Universal Foundations",
+      "1.6. AI Literacy for Everyone",
+      "1.6.1. What is Artificial Intelligence?"
+    ],
+    "children": [
+      {
+        "title": "A. Defining Intelligence and Machines",
+        "source": [
+          "Professional Career Development",
+          "1. Universal Foundations",
+          "1.6. AI Literacy for Everyone",
+          "1.6.1. What is Artificial Intelligence?",
+          "A. Defining Intelligence and Machines"
+        ],
+        "children": [
+          {
+            "title": "A.1. What does intelligence mean in everyday life?",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "A. Defining Intelligence and Machines",
+              "A.1. What does intelligence mean in everyday life?"
+            ],
+            "children": []
+          },
+          {
+            "title": "A.2. How humans solve problems vs. how machines do",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "A. Defining Intelligence and Machines",
+              "A.2. How humans solve problems vs. how machines do"
+            ],
+            "children": []
+          },
+          {
+            "title": "A.3. The idea of teaching a machine to think",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "A. Defining Intelligence and Machines",
+              "A.3. The idea of teaching a machine to think"
+            ],
+            "children": []
+          },
+          {
+            "title": "A.4. Brief history: from calculators to computers",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "A. Defining Intelligence and Machines",
+              "A.4. Brief history: from calculators to computers"
+            ],
+            "children": []
+          },
+          {
+            "title": "A.5. What makes a machine intelligent?",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "A. Defining Intelligence and Machines",
+              "A.5. What makes a machine intelligent?"
+            ],
+            "children": []
+          },
+          {
+            "title": "A.6. Difference between automation and intelligence",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "A. Defining Intelligence and Machines",
+              "A.6. Difference between automation and intelligence"
+            ],
+            "children": []
+          },
+          {
+            "title": "A.7. Early rule-based systems and their limits",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "A. Defining Intelligence and Machines",
+              "A.7. Early rule-based systems and their limits"
+            ],
+            "children": []
+          },
+          {
+            "title": "A.8. Alan Turing and the question of machine thinking",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "A. Defining Intelligence and Machines",
+              "A.8. Alan Turing and the question of machine thinking"
+            ],
+            "children": []
+          },
+          {
+            "title": "A.9. The Turing Test explained simply",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "A. Defining Intelligence and Machines",
+              "A.9. The Turing Test explained simply"
+            ],
+            "children": []
+          },
+          {
+            "title": "A.10. Common myths about AI being magic",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "A. Defining Intelligence and Machines",
+              "A.10. Common myths about AI being magic"
+            ],
+            "children": []
+          },
+          {
+            "title": "A.11. AI as a tool built by humans, not a sentient being",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "A. Defining Intelligence and Machines",
+              "A.11. AI as a tool built by humans, not a sentient being"
+            ],
+            "children": []
+          },
+          {
+            "title": "A.12. Setting realistic expectations for AI capabilities",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "A. Defining Intelligence and Machines",
+              "A.12. Setting realistic expectations for AI capabilities"
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "B. A Short History of AI",
+        "source": [
+          "Professional Career Development",
+          "1. Universal Foundations",
+          "1.6. AI Literacy for Everyone",
+          "1.6.1. What is Artificial Intelligence?",
+          "B. A Short History of AI"
+        ],
+        "children": [
+          {
+            "title": "B.1. The 1956 Dartmouth Conference: AI is born",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "B. A Short History of AI",
+              "B.1. The 1956 Dartmouth Conference: AI is born"
+            ],
+            "children": []
+          },
+          {
+            "title": "B.2. Early symbolic AI and expert systems",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "B. A Short History of AI",
+              "B.2. Early symbolic AI and expert systems"
+            ],
+            "children": []
+          },
+          {
+            "title": "B.3. The first AI winter and why funding dried up",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "B. A Short History of AI",
+              "B.3. The first AI winter and why funding dried up"
+            ],
+            "children": []
+          },
+          {
+            "title": "B.4. Rise of machine learning in the 1980s and 90s",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "B. A Short History of AI",
+              "B.4. Rise of machine learning in the 1980s and 90s"
+            ],
+            "children": []
+          },
+          {
+            "title": "B.5. The second AI winter and lessons learned",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "B. A Short History of AI",
+              "B.5. The second AI winter and lessons learned"
+            ],
+            "children": []
+          },
+          {
+            "title": "B.6. Deep learning renaissance after 2010",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "B. A Short History of AI",
+              "B.6. Deep learning renaissance after 2010"
+            ],
+            "children": []
+          },
+          {
+            "title": "B.7. ImageNet and the breakthrough in computer vision",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "B. A Short History of AI",
+              "B.7. ImageNet and the breakthrough in computer vision"
+            ],
+            "children": []
+          },
+          {
+            "title": "B.8. AlphaGo and game-playing milestones",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "B. A Short History of AI",
+              "B.8. AlphaGo and game-playing milestones"
+            ],
+            "children": []
+          },
+          {
+            "title": "B.9. GPT models and the language revolution",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "B. A Short History of AI",
+              "B.9. GPT models and the language revolution"
+            ],
+            "children": []
+          },
+          {
+            "title": "B.10. AI in mainstream products: Siri, Alexa, recommendations",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "B. A Short History of AI",
+              "B.10. AI in mainstream products: Siri, Alexa, recommendations"
+            ],
+            "children": []
+          },
+          {
+            "title": "B.11. Generative AI explosion from 2022 onward",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "B. A Short History of AI",
+              "B.11. Generative AI explosion from 2022 onward"
+            ],
+            "children": []
+          },
+          {
+            "title": "B.12. Where AI stands today globally",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "B. A Short History of AI",
+              "B.12. Where AI stands today globally"
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "C. Types of AI",
+        "source": [
+          "Professional Career Development",
+          "1. Universal Foundations",
+          "1.6. AI Literacy for Everyone",
+          "1.6.1. What is Artificial Intelligence?",
+          "C. Types of AI"
+        ],
+        "children": [
+          {
+            "title": "C.1. Narrow AI vs. General AI vs. Super AI",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "C. Types of AI",
+              "C.1. Narrow AI vs. General AI vs. Super AI"
+            ],
+            "children": []
+          },
+          {
+            "title": "C.2. What narrow AI can and cannot do",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "C. Types of AI",
+              "C.2. What narrow AI can and cannot do"
+            ],
+            "children": []
+          },
+          {
+            "title": "C.3. Rule-based systems: if-then logic",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "C. Types of AI",
+              "C.3. Rule-based systems: if-then logic"
+            ],
+            "children": []
+          },
+          {
+            "title": "C.4. Machine learning: learning from data",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "C. Types of AI",
+              "C.4. Machine learning: learning from data"
+            ],
+            "children": []
+          },
+          {
+            "title": "C.5. Deep learning: neural networks explained simply",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "C. Types of AI",
+              "C.5. Deep learning: neural networks explained simply"
+            ],
+            "children": []
+          },
+          {
+            "title": "C.6. Computer vision: teaching machines to see",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "C. Types of AI",
+              "C.6. Computer vision: teaching machines to see"
+            ],
+            "children": []
+          },
+          {
+            "title": "C.7. Natural language processing: teaching machines to read",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "C. Types of AI",
+              "C.7. Natural language processing: teaching machines to read"
+            ],
+            "children": []
+          },
+          {
+            "title": "C.8. Robotics and physical AI",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "C. Types of AI",
+              "C.8. Robotics and physical AI"
+            ],
+            "children": []
+          },
+          {
+            "title": "C.9. Generative AI: creating new content",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "C. Types of AI",
+              "C.9. Generative AI: creating new content"
+            ],
+            "children": []
+          },
+          {
+            "title": "C.10. Reinforcement learning: learning by trial and error",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "C. Types of AI",
+              "C.10. Reinforcement learning: learning by trial and error"
+            ],
+            "children": []
+          },
+          {
+            "title": "C.11. Hybrid AI systems combining multiple approaches",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "C. Types of AI",
+              "C.11. Hybrid AI systems combining multiple approaches"
+            ],
+            "children": []
+          },
+          {
+            "title": "C.12. Artificial General Intelligence: current reality vs. speculation",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "C. Types of AI",
+              "C.12. Artificial General Intelligence: current reality vs. speculation"
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "D. How AI Learns",
+        "source": [
+          "Professional Career Development",
+          "1. Universal Foundations",
+          "1.6. AI Literacy for Everyone",
+          "1.6.1. What is Artificial Intelligence?",
+          "D. How AI Learns"
+        ],
+        "children": [
+          {
+            "title": "D.1. Data as the fuel of AI",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "D. How AI Learns",
+              "D.1. Data as the fuel of AI"
+            ],
+            "children": []
+          },
+          {
+            "title": "D.2. Training vs. inference: learning vs. using",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "D. How AI Learns",
+              "D.2. Training vs. inference: learning vs. using"
+            ],
+            "children": []
+          },
+          {
+            "title": "D.3. Supervised learning explained with examples",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "D. How AI Learns",
+              "D.3. Supervised learning explained with examples"
+            ],
+            "children": []
+          },
+          {
+            "title": "D.4. Unsupervised learning: finding hidden patterns",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "D. How AI Learns",
+              "D.4. Unsupervised learning: finding hidden patterns"
+            ],
+            "children": []
+          },
+          {
+            "title": "D.5. Labels, features, and what they mean",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "D. How AI Learns",
+              "D.5. Labels, features, and what they mean"
+            ],
+            "children": []
+          },
+          {
+            "title": "D.6. How a model improves through iterations",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "D. How AI Learns",
+              "D.6. How a model improves through iterations"
+            ],
+            "children": []
+          },
+          {
+            "title": "D.7. Overfitting: when AI memorises instead of learning",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "D. How AI Learns",
+              "D.7. Overfitting: when AI memorises instead of learning"
+            ],
+            "children": []
+          },
+          {
+            "title": "D.8. Validation and test sets: checking AI honestly",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "D. How AI Learns",
+              "D.8. Validation and test sets: checking AI honestly"
+            ],
+            "children": []
+          },
+          {
+            "title": "D.9. Transfer learning: reusing what AI already knows",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "D. How AI Learns",
+              "D.9. Transfer learning: reusing what AI already knows"
+            ],
+            "children": []
+          },
+          {
+            "title": "D.10. Data quality and its impact on AI accuracy",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "D. How AI Learns",
+              "D.10. Data quality and its impact on AI accuracy"
+            ],
+            "children": []
+          },
+          {
+            "title": "D.11. Model evaluation metrics: accuracy, precision, recall",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "D. How AI Learns",
+              "D.11. Model evaluation metrics: accuracy, precision, recall"
+            ],
+            "children": []
+          },
+          {
+            "title": "D.12. Continual learning and model updates over time",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "D. How AI Learns",
+              "D.12. Continual learning and model updates over time"
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "E. AI in Everyday Products",
+        "source": [
+          "Professional Career Development",
+          "1. Universal Foundations",
+          "1.6. AI Literacy for Everyone",
+          "1.6.1. What is Artificial Intelligence?",
+          "E. AI in Everyday Products"
+        ],
+        "children": [
+          {
+            "title": "E.1. Spam filters as your first AI experience",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "E. AI in Everyday Products",
+              "E.1. Spam filters as your first AI experience"
+            ],
+            "children": []
+          },
+          {
+            "title": "E.2. Recommendation engines on Netflix and YouTube",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "E. AI in Everyday Products",
+              "E.2. Recommendation engines on Netflix and YouTube"
+            ],
+            "children": []
+          },
+          {
+            "title": "E.3. Voice assistants: Siri, Alexa, Google Assistant",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "E. AI in Everyday Products",
+              "E.3. Voice assistants: Siri, Alexa, Google Assistant"
+            ],
+            "children": []
+          },
+          {
+            "title": "E.4. Face unlock and photo organisation on phones",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "E. AI in Everyday Products",
+              "E.4. Face unlock and photo organisation on phones"
+            ],
+            "children": []
+          },
+          {
+            "title": "E.5. Predictive text and autocorrect",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "E. AI in Everyday Products",
+              "E.5. Predictive text and autocorrect"
+            ],
+            "children": []
+          },
+          {
+            "title": "E.6. Maps and real-time traffic prediction",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "E. AI in Everyday Products",
+              "E.6. Maps and real-time traffic prediction"
+            ],
+            "children": []
+          },
+          {
+            "title": "E.7. Fraud detection on your bank card",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "E. AI in Everyday Products",
+              "E.7. Fraud detection on your bank card"
+            ],
+            "children": []
+          },
+          {
+            "title": "E.8. Search engines and AI-ranked results",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "E. AI in Everyday Products",
+              "E.8. Search engines and AI-ranked results"
+            ],
+            "children": []
+          },
+          {
+            "title": "E.9. Social media feed curation algorithms",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "E. AI in Everyday Products",
+              "E.9. Social media feed curation algorithms"
+            ],
+            "children": []
+          },
+          {
+            "title": "E.10. AI in e-commerce: pricing and personalisation",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "E. AI in Everyday Products",
+              "E.10. AI in e-commerce: pricing and personalisation"
+            ],
+            "children": []
+          },
+          {
+            "title": "E.11. Health apps: step counters to symptom checkers",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "E. AI in Everyday Products",
+              "E.11. Health apps: step counters to symptom checkers"
+            ],
+            "children": []
+          },
+          {
+            "title": "E.12. AI customer chatbots and virtual agents",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "E. AI in Everyday Products",
+              "E.12. AI customer chatbots and virtual agents"
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "F. AI Strengths and Weaknesses",
+        "source": [
+          "Professional Career Development",
+          "1. Universal Foundations",
+          "1.6. AI Literacy for Everyone",
+          "1.6.1. What is Artificial Intelligence?",
+          "F. AI Strengths and Weaknesses"
+        ],
+        "children": [
+          {
+            "title": "F.1. Tasks AI does better than humans: speed and scale",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "F. AI Strengths and Weaknesses",
+              "F.1. Tasks AI does better than humans: speed and scale"
+            ],
+            "children": []
+          },
+          {
+            "title": "F.2. Tasks humans still do better: creativity and empathy",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "F. AI Strengths and Weaknesses",
+              "F.2. Tasks humans still do better: creativity and empathy"
+            ],
+            "children": []
+          },
+          {
+            "title": "F.3. AI and pattern recognition at superhuman levels",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "F. AI Strengths and Weaknesses",
+              "F.3. AI and pattern recognition at superhuman levels"
+            ],
+            "children": []
+          },
+          {
+            "title": "F.4. AI brittleness: failing on edge cases",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "F. AI Strengths and Weaknesses",
+              "F.4. AI brittleness: failing on edge cases"
+            ],
+            "children": []
+          },
+          {
+            "title": "F.5. Lack of common sense in current AI systems",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "F. AI Strengths and Weaknesses",
+              "F.5. Lack of common sense in current AI systems"
+            ],
+            "children": []
+          },
+          {
+            "title": "F.6. Hallucination: when AI makes things up",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "F. AI Strengths and Weaknesses",
+              "F.6. Hallucination: when AI makes things up"
+            ],
+            "children": []
+          },
+          {
+            "title": "F.7. Bias in AI: reflecting flawed training data",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "F. AI Strengths and Weaknesses",
+              "F.7. Bias in AI: reflecting flawed training data"
+            ],
+            "children": []
+          },
+          {
+            "title": "F.8. AI explainability: why decisions are often a black box",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "F. AI Strengths and Weaknesses",
+              "F.8. AI explainability: why decisions are often a black box"
+            ],
+            "children": []
+          },
+          {
+            "title": "F.9. Energy and compute costs of large AI models",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "F. AI Strengths and Weaknesses",
+              "F.9. Energy and compute costs of large AI models"
+            ],
+            "children": []
+          },
+          {
+            "title": "F.10. Robustness challenges under adversarial inputs",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "F. AI Strengths and Weaknesses",
+              "F.10. Robustness challenges under adversarial inputs"
+            ],
+            "children": []
+          },
+          {
+            "title": "F.11. Data privacy risks in AI systems",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "F. AI Strengths and Weaknesses",
+              "F.11. Data privacy risks in AI systems"
+            ],
+            "children": []
+          },
+          {
+            "title": "F.12. When NOT to rely on AI output",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "F. AI Strengths and Weaknesses",
+              "F.12. When NOT to rely on AI output"
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "G. Ethics and Fairness in AI",
+        "source": [
+          "Professional Career Development",
+          "1. Universal Foundations",
+          "1.6. AI Literacy for Everyone",
+          "1.6.1. What is Artificial Intelligence?",
+          "G. Ethics and Fairness in AI"
+        ],
+        "children": [
+          {
+            "title": "G.1. What is AI ethics and why it matters",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "G. Ethics and Fairness in AI",
+              "G.1. What is AI ethics and why it matters"
+            ],
+            "children": []
+          },
+          {
+            "title": "G.2. Algorithmic bias: causes and real-world examples",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "G. Ethics and Fairness in AI",
+              "G.2. Algorithmic bias: causes and real-world examples"
+            ],
+            "children": []
+          },
+          {
+            "title": "G.3. Fairness definitions and trade-offs",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "G. Ethics and Fairness in AI",
+              "G.3. Fairness definitions and trade-offs"
+            ],
+            "children": []
+          },
+          {
+            "title": "G.4. Transparency and the right to explanation",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "G. Ethics and Fairness in AI",
+              "G.4. Transparency and the right to explanation"
+            ],
+            "children": []
+          },
+          {
+            "title": "G.5. Accountability: who is responsible for AI decisions?",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "G. Ethics and Fairness in AI",
+              "G.5. Accountability: who is responsible for AI decisions?"
+            ],
+            "children": []
+          },
+          {
+            "title": "G.6. Privacy by design in AI systems",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "G. Ethics and Fairness in AI",
+              "G.6. Privacy by design in AI systems"
+            ],
+            "children": []
+          },
+          {
+            "title": "G.7. Consent and data ownership",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "G. Ethics and Fairness in AI",
+              "G.7. Consent and data ownership"
+            ],
+            "children": []
+          },
+          {
+            "title": "G.8. AI and discrimination in hiring, lending, justice",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "G. Ethics and Fairness in AI",
+              "G.8. AI and discrimination in hiring, lending, justice"
+            ],
+            "children": []
+          },
+          {
+            "title": "G.9. Surveillance, facial recognition, and civil liberties",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "G. Ethics and Fairness in AI",
+              "G.9. Surveillance, facial recognition, and civil liberties"
+            ],
+            "children": []
+          },
+          {
+            "title": "G.10. Ethical AI frameworks: EU AI Act, IEEE guidelines",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "G. Ethics and Fairness in AI",
+              "G.10. Ethical AI frameworks: EU AI Act, IEEE guidelines"
+            ],
+            "children": []
+          },
+          {
+            "title": "G.11. Inclusive AI design for diverse populations",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "G. Ethics and Fairness in AI",
+              "G.11. Inclusive AI design for diverse populations"
+            ],
+            "children": []
+          },
+          {
+            "title": "G.12. Your rights as a citizen in an AI-driven society",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "G. Ethics and Fairness in AI",
+              "G.12. Your rights as a citizen in an AI-driven society"
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "H. AI and the Workforce",
+        "source": [
+          "Professional Career Development",
+          "1. Universal Foundations",
+          "1.6. AI Literacy for Everyone",
+          "1.6.1. What is Artificial Intelligence?",
+          "H. AI and the Workforce"
+        ],
+        "children": [
+          {
+            "title": "H.1. Which jobs AI is likely to automate and why",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "H. AI and the Workforce",
+              "H.1. Which jobs AI is likely to automate and why"
+            ],
+            "children": []
+          },
+          {
+            "title": "H.2. Which jobs AI is unlikely to replace",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "H. AI and the Workforce",
+              "H.2. Which jobs AI is unlikely to replace"
+            ],
+            "children": []
+          },
+          {
+            "title": "H.3. Human-AI collaboration as the dominant model",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "H. AI and the Workforce",
+              "H.3. Human-AI collaboration as the dominant model"
+            ],
+            "children": []
+          },
+          {
+            "title": "H.4. Upskilling and reskilling for an AI economy",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "H. AI and the Workforce",
+              "H.4. Upskilling and reskilling for an AI economy"
+            ],
+            "children": []
+          },
+          {
+            "title": "H.5. New job categories AI is creating",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "H. AI and the Workforce",
+              "H.5. New job categories AI is creating"
+            ],
+            "children": []
+          },
+          {
+            "title": "H.6. AI augmenting professional roles: doctors, lawyers, engineers",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "H. AI and the Workforce",
+              "H.6. AI augmenting professional roles: doctors, lawyers, engineers"
+            ],
+            "children": []
+          },
+          {
+            "title": "H.7. The gig economy and AI-managed platforms",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "H. AI and the Workforce",
+              "H.7. The gig economy and AI-managed platforms"
+            ],
+            "children": []
+          },
+          {
+            "title": "H.8. Universal basic income debates in context of AI",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "H. AI and the Workforce",
+              "H.8. Universal basic income debates in context of AI"
+            ],
+            "children": []
+          },
+          {
+            "title": "H.9. AI literacy as a core workplace skill",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "H. AI and the Workforce",
+              "H.9. AI literacy as a core workplace skill"
+            ],
+            "children": []
+          },
+          {
+            "title": "H.10. Sector-by-sector impact: manufacturing, healthcare, finance",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "H. AI and the Workforce",
+              "H.10. Sector-by-sector impact: manufacturing, healthcare, finance"
+            ],
+            "children": []
+          },
+          {
+            "title": "H.11. Managing AI-driven change in organisations",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "H. AI and the Workforce",
+              "H.11. Managing AI-driven change in organisations"
+            ],
+            "children": []
+          },
+          {
+            "title": "H.12. Policy responses to AI-driven labour disruption",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "H. AI and the Workforce",
+              "H.12. Policy responses to AI-driven labour disruption"
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "I. AI Safety and Risk",
+        "source": [
+          "Professional Career Development",
+          "1. Universal Foundations",
+          "1.6. AI Literacy for Everyone",
+          "1.6.1. What is Artificial Intelligence?",
+          "I. AI Safety and Risk"
+        ],
+        "children": [
+          {
+            "title": "I.1. What is AI safety and who studies it?",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "I. AI Safety and Risk",
+              "I.1. What is AI safety and who studies it?"
+            ],
+            "children": []
+          },
+          {
+            "title": "I.2. Near-term risks: bias, misinformation, misuse",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "I. AI Safety and Risk",
+              "I.2. Near-term risks: bias, misinformation, misuse"
+            ],
+            "children": []
+          },
+          {
+            "title": "I.3. Deepfakes and synthetic media threats",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "I. AI Safety and Risk",
+              "I.3. Deepfakes and synthetic media threats"
+            ],
+            "children": []
+          },
+          {
+            "title": "I.4. AI-powered cyberattacks and defences",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "I. AI Safety and Risk",
+              "I.4. AI-powered cyberattacks and defences"
+            ],
+            "children": []
+          },
+          {
+            "title": "I.5. Autonomous weapons and lethal AI debate",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "I. AI Safety and Risk",
+              "I.5. Autonomous weapons and lethal AI debate"
+            ],
+            "children": []
+          },
+          {
+            "title": "I.6. Misalignment: AI pursuing unintended goals",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "I. AI Safety and Risk",
+              "I.6. Misalignment: AI pursuing unintended goals"
+            ],
+            "children": []
+          },
+          {
+            "title": "I.7. Concentration of AI power: big-tech risks",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "I. AI Safety and Risk",
+              "I.7. Concentration of AI power: big-tech risks"
+            ],
+            "children": []
+          },
+          {
+            "title": "I.8. Red-teaming and adversarial testing of AI systems",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "I. AI Safety and Risk",
+              "I.8. Red-teaming and adversarial testing of AI systems"
+            ],
+            "children": []
+          },
+          {
+            "title": "I.9. AI governance bodies and oversight mechanisms",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "I. AI Safety and Risk",
+              "I.9. AI governance bodies and oversight mechanisms"
+            ],
+            "children": []
+          },
+          {
+            "title": "I.10. Long-term existential risk perspectives",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "I. AI Safety and Risk",
+              "I.10. Long-term existential risk perspectives"
+            ],
+            "children": []
+          },
+          {
+            "title": "I.11. Responsible disclosure of AI vulnerabilities",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "I. AI Safety and Risk",
+              "I.11. Responsible disclosure of AI vulnerabilities"
+            ],
+            "children": []
+          },
+          {
+            "title": "I.12. Building safer AI: interpretability and alignment research",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "I. AI Safety and Risk",
+              "I.12. Building safer AI: interpretability and alignment research"
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "J. AI Regulation and Policy",
+        "source": [
+          "Professional Career Development",
+          "1. Universal Foundations",
+          "1.6. AI Literacy for Everyone",
+          "1.6.1. What is Artificial Intelligence?",
+          "J. AI Regulation and Policy"
+        ],
+        "children": [
+          {
+            "title": "J.1. Why governments are regulating AI now",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "J. AI Regulation and Policy",
+              "J.1. Why governments are regulating AI now"
+            ],
+            "children": []
+          },
+          {
+            "title": "J.2. The EU AI Act: structure and key provisions",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "J. AI Regulation and Policy",
+              "J.2. The EU AI Act: structure and key provisions"
+            ],
+            "children": []
+          },
+          {
+            "title": "J.3. US executive orders and AI governance approach",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "J. AI Regulation and Policy",
+              "J.3. US executive orders and AI governance approach"
+            ],
+            "children": []
+          },
+          {
+            "title": "J.4. China's AI regulations and national strategy",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "J. AI Regulation and Policy",
+              "J.4. China's AI regulations and national strategy"
+            ],
+            "children": []
+          },
+          {
+            "title": "J.5. Sector-specific rules: healthcare, finance, transport AI",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "J. AI Regulation and Policy",
+              "J.5. Sector-specific rules: healthcare, finance, transport AI"
+            ],
+            "children": []
+          },
+          {
+            "title": "J.6. High-risk vs. low-risk AI classification systems",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "J. AI Regulation and Policy",
+              "J.6. High-risk vs. low-risk AI classification systems"
+            ],
+            "children": []
+          },
+          {
+            "title": "J.7. Conformity assessments and AI certification",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "J. AI Regulation and Policy",
+              "J.7. Conformity assessments and AI certification"
+            ],
+            "children": []
+          },
+          {
+            "title": "J.8. Intellectual property challenges with AI-generated content",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "J. AI Regulation and Policy",
+              "J.8. Intellectual property challenges with AI-generated content"
+            ],
+            "children": []
+          },
+          {
+            "title": "J.9. Liability for AI-caused harm",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "J. AI Regulation and Policy",
+              "J.9. Liability for AI-caused harm"
+            ],
+            "children": []
+          },
+          {
+            "title": "J.10. International AI governance coordination efforts",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "J. AI Regulation and Policy",
+              "J.10. International AI governance coordination efforts"
+            ],
+            "children": []
+          },
+          {
+            "title": "J.11. Open-source AI: regulatory tensions and benefits",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "J. AI Regulation and Policy",
+              "J.11. Open-source AI: regulatory tensions and benefits"
+            ],
+            "children": []
+          },
+          {
+            "title": "J.12. How to engage with AI policy as a citizen or professional",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "J. AI Regulation and Policy",
+              "J.12. How to engage with AI policy as a citizen or professional"
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "K. Societal Impact of AI",
+        "source": [
+          "Professional Career Development",
+          "1. Universal Foundations",
+          "1.6. AI Literacy for Everyone",
+          "1.6.1. What is Artificial Intelligence?",
+          "K. Societal Impact of AI"
+        ],
+        "children": [
+          {
+            "title": "K.1. AI and democratic processes: risks and tools",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "K. Societal Impact of AI",
+              "K.1. AI and democratic processes: risks and tools"
+            ],
+            "children": []
+          },
+          {
+            "title": "K.2. AI in education: personalised learning and risks",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "K. Societal Impact of AI",
+              "K.2. AI in education: personalised learning and risks"
+            ],
+            "children": []
+          },
+          {
+            "title": "K.3. AI in healthcare: diagnostics and drug discovery",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "K. Societal Impact of AI",
+              "K.3. AI in healthcare: diagnostics and drug discovery"
+            ],
+            "children": []
+          },
+          {
+            "title": "K.4. AI and climate change: both problem and solution",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "K. Societal Impact of AI",
+              "K.4. AI and climate change: both problem and solution"
+            ],
+            "children": []
+          },
+          {
+            "title": "K.5. AI in criminal justice: risk scores and controversy",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "K. Societal Impact of AI",
+              "K.5. AI in criminal justice: risk scores and controversy"
+            ],
+            "children": []
+          },
+          {
+            "title": "K.6. AI and mental health: therapy bots and concerns",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "K. Societal Impact of AI",
+              "K.6. AI and mental health: therapy bots and concerns"
+            ],
+            "children": []
+          },
+          {
+            "title": "K.7. AI and accessibility for people with disabilities",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "K. Societal Impact of AI",
+              "K.7. AI and accessibility for people with disabilities"
+            ],
+            "children": []
+          },
+          {
+            "title": "K.8. Digital divide: who benefits from AI and who does not",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "K. Societal Impact of AI",
+              "K.8. Digital divide: who benefits from AI and who does not"
+            ],
+            "children": []
+          },
+          {
+            "title": "K.9. AI and misinformation at scale",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "K. Societal Impact of AI",
+              "K.9. AI and misinformation at scale"
+            ],
+            "children": []
+          },
+          {
+            "title": "K.10. AI cultural impact: art, music, and creativity",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "K. Societal Impact of AI",
+              "K.10. AI cultural impact: art, music, and creativity"
+            ],
+            "children": []
+          },
+          {
+            "title": "K.11. AI and national security: geopolitical dimensions",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "K. Societal Impact of AI",
+              "K.11. AI and national security: geopolitical dimensions"
+            ],
+            "children": []
+          },
+          {
+            "title": "K.12. Building an AI-ready society: policy and education agenda",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "K. Societal Impact of AI",
+              "K.12. Building an AI-ready society: policy and education agenda"
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "L. The Future of AI",
+        "source": [
+          "Professional Career Development",
+          "1. Universal Foundations",
+          "1.6. AI Literacy for Everyone",
+          "1.6.1. What is Artificial Intelligence?",
+          "L. The Future of AI"
+        ],
+        "children": [
+          {
+            "title": "L.1. Trends driving AI progress: compute, data, algorithms",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "L. The Future of AI",
+              "L.1. Trends driving AI progress: compute, data, algorithms"
+            ],
+            "children": []
+          },
+          {
+            "title": "L.2. Multimodal AI: text, image, audio, video combined",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "L. The Future of AI",
+              "L.2. Multimodal AI: text, image, audio, video combined"
+            ],
+            "children": []
+          },
+          {
+            "title": "L.3. AI agents acting autonomously in the world",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "L. The Future of AI",
+              "L.3. AI agents acting autonomously in the world"
+            ],
+            "children": []
+          },
+          {
+            "title": "L.4. Brain-computer interfaces and AI",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "L. The Future of AI",
+              "L.4. Brain-computer interfaces and AI"
+            ],
+            "children": []
+          },
+          {
+            "title": "L.5. Quantum computing and its potential AI impact",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "L. The Future of AI",
+              "L.5. Quantum computing and its potential AI impact"
+            ],
+            "children": []
+          },
+          {
+            "title": "L.6. Neuromorphic chips and energy-efficient AI",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "L. The Future of AI",
+              "L.6. Neuromorphic chips and energy-efficient AI"
+            ],
+            "children": []
+          },
+          {
+            "title": "L.7. Artificial General Intelligence: timelines and debate",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "L. The Future of AI",
+              "L.7. Artificial General Intelligence: timelines and debate"
+            ],
+            "children": []
+          },
+          {
+            "title": "L.8. Post-AGI scenarios and societal preparation",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "L. The Future of AI",
+              "L.8. Post-AGI scenarios and societal preparation"
+            ],
+            "children": []
+          },
+          {
+            "title": "L.9. AI and scientific discovery acceleration",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "L. The Future of AI",
+              "L.9. AI and scientific discovery acceleration"
+            ],
+            "children": []
+          },
+          {
+            "title": "L.10. Human values alignment in superintelligent systems",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "L. The Future of AI",
+              "L.10. Human values alignment in superintelligent systems"
+            ],
+            "children": []
+          },
+          {
+            "title": "L.11. Forecasting AI: what experts agree and disagree on",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "L. The Future of AI",
+              "L.11. Forecasting AI: what experts agree and disagree on"
+            ],
+            "children": []
+          },
+          {
+            "title": "L.12. Your personal roadmap for navigating an AI future",
+            "source": [
+              "Professional Career Development",
+              "1. Universal Foundations",
+              "1.6. AI Literacy for Everyone",
+              "1.6.1. What is Artificial Intelligence?",
+              "L. The Future of AI",
+              "L.12. Your personal roadmap for navigating an AI future"
+            ],
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+]
