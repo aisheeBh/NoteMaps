@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Chain of parties that can contribute to an AI-caused harm</title>
+  <desc>Six boxes in a row from left to right: data supplier, developer, product vendor, deployer, professional user, and affected person. Each box names the responsibility that party may carry.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Parties that can contribute to an AI-caused harm</text>
+
+  <rect x="25" y="120" width="135" height="170" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="92" y="150" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Data supplier</text>
+  <text x="92" y="186" text-anchor="middle" font-size="14" fill="#111111">Accuracy and</text>
+  <text x="92" y="206" text-anchor="middle" font-size="14" fill="#111111">lawfulness of the</text>
+  <text x="92" y="226" text-anchor="middle" font-size="14" fill="#111111">data supplied</text>
+
+  <rect x="180" y="120" width="135" height="170" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="247" y="150" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Developer</text>
+  <text x="247" y="186" text-anchor="middle" font-size="14" fill="#111111">Design, training,</text>
+  <text x="247" y="206" text-anchor="middle" font-size="14" fill="#111111">testing and the</text>
+  <text x="247" y="226" text-anchor="middle" font-size="14" fill="#111111">warnings given</text>
+
+  <rect x="335" y="120" width="135" height="170" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="402" y="150" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Vendor</text>
+  <text x="402" y="186" text-anchor="middle" font-size="14" fill="#111111">Configuration and</text>
+  <text x="402" y="206" text-anchor="middle" font-size="14" fill="#111111">packaging of the</text>
+  <text x="402" y="226" text-anchor="middle" font-size="14" fill="#111111">product</text>
+
+  <rect x="490" y="120" width="135" height="170" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="557" y="150" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Deployer</text>
+  <text x="557" y="186" text-anchor="middle" font-size="14" fill="#111111">Use in a process,</text>
+  <text x="557" y="206" text-anchor="middle" font-size="14" fill="#111111">oversight and the</text>
+  <text x="557" y="226" text-anchor="middle" font-size="14" fill="#111111">choice of reliance</text>
+
+  <rect x="645" y="120" width="135" height="170" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="712" y="150" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Professional</text>
+  <text x="712" y="186" text-anchor="middle" font-size="14" fill="#111111">user</text>
+  <text x="712" y="206" text-anchor="middle" font-size="14" fill="#111111">Professional care</text>
+  <text x="712" y="226" text-anchor="middle" font-size="14" fill="#111111">in acting on output</text>
+
+  <rect x="800" y="120" width="135" height="170" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="867" y="150" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Affected</text>
+  <text x="867" y="174" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">person</text>
+  <text x="867" y="210" text-anchor="middle" font-size="14" fill="#111111">Suffers the harm</text>
+  <text x="867" y="230" text-anchor="middle" font-size="14" fill="#111111">and must prove it</text>
+
+  <line x1="160" y1="205" x2="178" y2="205" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="315" y1="205" x2="333" y2="205" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="470" y1="205" x2="488" y2="205" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="625" y1="205" x2="643" y2="205" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="780" y1="205" x2="798" y2="205" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="120" y="340" width="720" height="70" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="480" y="370" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Courts look for the party best placed to prevent the harm</text>
+  <text x="480" y="394" text-anchor="middle" font-size="15" fill="#111111">and often allocate responsibility across several parties</text>
+
+  <text x="480" y="470" text-anchor="middle" font-size="15" fill="#111111">Schematic; the chain differs for each product and deployment.</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Layers of control from data collection to deployment</title>
+  <desc>Six steps in sequence: collect less and minimise the data; prepare by de-identifying, de-duplicating and separating sensitive data; train while testing for memorisation and considering differential privacy; deploy with limited outputs and permissions enforced at retrieval; operate with contracts, logging, audit and incident response; the result is lower exposure with the same useful capability.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Layers of control from collection to deployment</text>
+
+  <rect x="220" y="70" width="520" height="52" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="92" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Collect less</text>
+  <text x="480" y="112" text-anchor="middle" font-size="14" fill="#111111">minimise and justify the data</text>
+
+  <rect x="220" y="148" width="520" height="52" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="170" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Prepare</text>
+  <text x="480" y="190" text-anchor="middle" font-size="14" fill="#111111">de-identify, de-duplicate, separate sensitive data</text>
+
+  <rect x="220" y="226" width="520" height="52" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="248" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Train</text>
+  <text x="480" y="268" text-anchor="middle" font-size="14" fill="#111111">test for memorisation; consider differential privacy</text>
+
+  <rect x="220" y="304" width="520" height="52" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="326" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Deploy</text>
+  <text x="480" y="346" text-anchor="middle" font-size="14" fill="#111111">limit outputs; enforce permissions at retrieval</text>
+
+  <rect x="220" y="382" width="520" height="52" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="404" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Operate</text>
+  <text x="480" y="424" text-anchor="middle" font-size="14" fill="#111111">contracts, logging, audit and incident response</text>
+
+  <rect x="220" y="460" width="520" height="52" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="480" y="491" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Lower exposure with the same useful capability</text>
+
+  <g stroke="#222222" stroke-width="3" fill="none" marker-end="url(#arrow)">
+    <path d="M480 122 V148"/>
+    <path d="M480 200 V226"/>
+    <path d="M480 278 V304"/>
+    <path d="M480 356 V382"/>
+    <path d="M480 434 V460"/>
+  </g>
+</svg>

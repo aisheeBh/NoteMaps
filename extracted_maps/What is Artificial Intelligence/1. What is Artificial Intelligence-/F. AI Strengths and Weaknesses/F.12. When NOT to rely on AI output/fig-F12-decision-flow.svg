@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Deciding whether to rely on one AI output</title>
+  <desc>Questions in sequence. Would an undetected error cause serious or irreversible harm? If no, is the system proven for this task and setting? If yes, use with spot checks; if not, use as a draft and verify what matters. If yes, can the output be checked cheaply against a trusted source or test? If not, do not rely. If yes, do I have the expertise to judge it? If not, do not rely; if yes, use as a draft and verify what matters.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="30" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Deciding whether to rely on one AI output</text>
+
+  <rect x="40" y="50" width="300" height="46" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="190" y="79" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">AI output ready to use</text>
+
+  <rect x="40" y="120" width="300" height="56" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="190" y="143" text-anchor="middle" font-size="15" fill="#111111">Would an undetected error</text>
+  <text x="190" y="163" text-anchor="middle" font-size="15" fill="#111111">cause serious or irreversible harm?</text>
+
+  <rect x="40" y="220" width="300" height="56" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="190" y="243" text-anchor="middle" font-size="15" fill="#111111">Can I check it cheaply against</text>
+  <text x="190" y="263" text-anchor="middle" font-size="15" fill="#111111">a trusted source or test?</text>
+
+  <rect x="40" y="320" width="300" height="56" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="190" y="353" text-anchor="middle" font-size="15" fill="#111111">Do I have the expertise to judge it?</text>
+
+  <rect x="40" y="420" width="300" height="56" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="190" y="443" text-anchor="middle" font-size="15" fill="#111111">Use as a draft;</text>
+  <text x="190" y="463" text-anchor="middle" font-size="15" fill="#111111">verify what matters</text>
+
+  <rect x="620" y="120" width="300" height="56" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="770" y="143" text-anchor="middle" font-size="15" fill="#111111">Is the system proven for</text>
+  <text x="770" y="163" text-anchor="middle" font-size="15" fill="#111111">this task and setting?</text>
+
+  <rect x="620" y="226" width="130" height="56" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="685" y="249" text-anchor="middle" font-size="15" fill="#111111">Use, with</text>
+  <text x="685" y="269" text-anchor="middle" font-size="15" fill="#111111">spot checks</text>
+
+  <rect x="770" y="226" width="150" height="56" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="845" y="249" text-anchor="middle" font-size="15" fill="#111111">Use as a draft;</text>
+  <text x="845" y="269" text-anchor="middle" font-size="15" fill="#111111">verify what matters</text>
+
+  <rect x="620" y="340" width="300" height="56" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="770" y="363" text-anchor="middle" font-size="15" fill="#111111">Do not rely: involve a qualified</text>
+  <text x="770" y="383" text-anchor="middle" font-size="15" fill="#111111">person or do the task another way</text>
+
+  <g stroke="#222222" stroke-width="2.5" fill="none" marker-end="url(#arrow)">
+    <path d="M190 96 V120"/>
+    <path d="M190 176 V220"/>
+    <path d="M190 276 V320"/>
+    <path d="M190 376 V420"/>
+    <path d="M340 148 H620"/>
+    <path d="M685 176 V226"/>
+    <path d="M845 176 V226"/>
+    <path d="M340 248 H600 V368 H620"/>
+    <path d="M340 348 H600"/>
+  </g>
+  <text x="200" y="205" font-size="14" font-weight="bold" fill="#111111">yes</text>
+  <text x="200" y="305" font-size="14" font-weight="bold" fill="#111111">yes</text>
+  <text x="200" y="405" font-size="14" font-weight="bold" fill="#111111">yes</text>
+  <text x="480" y="140" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">no</text>
+  <text x="700" y="210" font-size="14" font-weight="bold" fill="#111111">yes</text>
+  <text x="855" y="210" font-size="14" font-weight="bold" fill="#111111">no</text>
+  <text x="355" y="240" font-size="14" font-weight="bold" fill="#111111">no</text>
+  <text x="355" y="340" font-size="14" font-weight="bold" fill="#111111">no</text>
+</svg>

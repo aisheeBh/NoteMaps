@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Risk-based routing of mammograms in an AI-supported screening pathway</title>
+  <desc>Each screening mammogram receives an AI risk score. Lower-risk examinations are read by one radiologist and higher-risk examinations by two radiologists with AI markings shown; both routes lead to a recall decision, and the pathway ends with fewer readings overall and more cancers detected.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="15.0" y="234.0" width="170" height="72" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="100" y="265.9" text-anchor="middle" font-size="14" font-weight="bold" fill="#000000">Screening</text>
+  <text x="100" y="283.9" text-anchor="middle" font-size="14" fill="#000000">mammogram</text>
+  <rect x="215.0" y="234.0" width="170" height="72" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="300" y="265.9" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">AI assigns a</text>
+  <text x="300" y="283.9" text-anchor="middle" font-size="14" fill="#FFFFFF">risk score</text>
+  <rect x="450.0" y="134.0" width="220" height="72" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="560" y="165.9" text-anchor="middle" font-size="14" font-weight="bold" fill="#000000">Low risk:</text>
+  <text x="560" y="183.9" text-anchor="middle" font-size="14" fill="#000000">one radiologist reads</text>
+  <rect x="445.0" y="338.0" width="230" height="84" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="560" y="375.9" text-anchor="middle" font-size="14" fill="#000000">High risk: two radiologists</text>
+  <text x="560" y="393.9" text-anchor="middle" font-size="14" fill="#000000">read, AI markings shown</text>
+  <rect x="715.0" y="230.0" width="170" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="800" y="274.9" text-anchor="middle" font-size="14" fill="#000000">Recall decision</text>
+  <rect x="680.0" y="420.0" width="240" height="64" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="800" y="447.9" text-anchor="middle" font-size="14" fill="#000000">Fewer readings overall,</text>
+  <text x="800" y="465.9" text-anchor="middle" font-size="14" fill="#000000">more cancers detected</text>
+  <line x1="190.0" y1="270.0" x2="210.0" y2="270.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="389.7" y1="235.5" x2="461.7" y2="207.8" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="389.6" y1="307.9" x2="456.1" y2="336.1" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="382" y="200" text-anchor="middle" font-size="14" fill="#111111">lower-risk</text>
+  <text x="400" y="346" text-anchor="middle" font-size="14" fill="#111111">higher-risk</text>
+  <line x1="651.0" y1="207.9" x2="710.4" y2="232.7" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="656.2" y1="335.9" x2="710.5" y2="311.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="800.0" y1="315.0" x2="800.0" y2="415.0" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="480" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">Risk-based routing of mammograms in an AI-supported screening pathway</text>
+</svg>

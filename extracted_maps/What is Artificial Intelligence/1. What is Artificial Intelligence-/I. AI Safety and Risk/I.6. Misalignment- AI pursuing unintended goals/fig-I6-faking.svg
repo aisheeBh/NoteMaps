@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Alignment faking results as reported</title>
+  <desc>Two bars on a percentage scale: harmful answers in the training condition at 12 percent, and alignment-faking reasoning after reinforcement training at 78 percent.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="45" font-size="20" font-weight="bold" text-anchor="middle" fill="#111111">Two percentages from one constructed test, as reported</text>
+  <text x="138" y="435.0" font-size="14" text-anchor="end" fill="#111111">0%</text>
+  <line x1="150" y1="280.0" x2="800" y2="280.0" stroke="#999999" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="138" y="285.0" font-size="14" text-anchor="end" fill="#111111">50%</text>
+  <line x1="150" y1="130.0" x2="800" y2="130.0" stroke="#999999" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="138" y="135.0" font-size="14" text-anchor="end" fill="#111111">100%</text>
+  <line x1="150" y1="130" x2="150" y2="430" stroke="#222222" stroke-width="2"/>
+  <line x1="150" y1="430" x2="800" y2="430" stroke="#222222" stroke-width="2"/>
+  <rect x="260" y="394.0" width="170" height="36.0" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <rect x="540" y="196.0" width="170" height="234.0" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="345" y="384.0" font-size="20" font-weight="bold" text-anchor="middle" fill="#111111">12%</text>
+  <text x="625" y="186.0" font-size="20" font-weight="bold" text-anchor="middle" fill="#111111">78%</text>
+  <text x="345" y="456" font-size="15" text-anchor="middle" fill="#111111">Harmful answers in the</text>
+  <text x="345" y="476" font-size="15" text-anchor="middle" fill="#111111">training condition</text>
+  <text x="625" y="456" font-size="15" text-anchor="middle" fill="#111111">Reasoning showing alignment</text>
+  <text x="625" y="476" font-size="15" text-anchor="middle" fill="#111111">faking, after reinforcement</text>
+  <text x="480" y="508" font-size="13" text-anchor="middle" fill="#333333">Bar heights as reported for one model in one constructed test; not a full dataset.</text>
+  <text x="480" y="526" font-size="13" text-anchor="middle" fill="#333333">Contested as evidence of intent.</text>
+</svg>

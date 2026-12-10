@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Decision referral: the machine decides only where it is most reliable</title>
+  <desc>A new case receives a model score and confidence. A very confident case is decided by the model and later audited; any other case goes to a human expert with full context. Audit results adjust the confidence threshold.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="40.0" y="242.0" width="110" height="56" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="95" y="274.9" text-anchor="middle" font-size="14" fill="#000000">New case</text>
+  <rect x="180.0" y="234.0" width="150" height="72" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="255" y="265.9" text-anchor="middle" font-size="14" fill="#FFFFFF">Model score and</text>
+  <text x="255" y="283.9" text-anchor="middle" font-size="14" fill="#FFFFFF">confidence</text>
+  <polygon points="450,215.0 560.0,270 450,325.0 340.0,270" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="450" y="274.9" text-anchor="middle" font-size="14" fill="#000000">Very confident?</text>
+  <rect x="555.0" y="138.0" width="190" height="64" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="650" y="174.9" text-anchor="middle" font-size="14" fill="#000000">Model decides</text>
+  <rect x="550.0" y="334.0" width="200" height="72" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="650" y="365.9" text-anchor="middle" font-size="14" fill="#000000">Human expert decides,</text>
+  <text x="650" y="383.9" text-anchor="middle" font-size="14" fill="#000000">with full context</text>
+  <rect x="785.0" y="228.0" width="150" height="84" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="860" y="256.9" text-anchor="middle" font-size="14" fill="#000000">Periodic audit of</text>
+  <text x="860" y="274.9" text-anchor="middle" font-size="14" fill="#000000">model-decided</text>
+  <text x="860" y="292.9" text-anchor="middle" font-size="14" fill="#000000">cases</text>
+  <line x1="155.0" y1="270.0" x2="175.0" y2="270.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="333.0" y1="270.0" x2="339.0" y2="270.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="505" y1="242" x2="555" y2="190" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <text x="500" y="206" text-anchor="end" font-size="14" fill="#111111">yes</text>
+  <line x1="505" y1="298" x2="550" y2="355" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <text x="470" y="346" text-anchor="middle" font-size="14" fill="#111111">no</text>
+  <line x1="721.7" y1="204.1" x2="780.5" y2="232.1" stroke="#222222" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <line x1="785" y1="270" x2="562" y2="270" stroke="#222222" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <text x="672" y="258" text-anchor="middle" font-size="14" fill="#111111">adjust threshold</text>
+  <text x="480" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">Decision referral: the machine decides only where it is most reliable</text>
+</svg>

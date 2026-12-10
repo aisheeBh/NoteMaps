@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The fairness-accuracy frontier</title>
+  <desc>A curve from high accuracy with a large fairness gap on the left to lower accuracy with a small gap on the right. Large early reductions in the gap cost little accuracy; later gains cost more. Points below the curve are inferior models.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">The fairness-accuracy frontier</text>
+  <path d="M140.0 127.2 L325.0 140.8 L510.0 168.0 L695.0 222.4 L787.5 290.4 L843.0 372.0 L880.0 440.0" fill="none" stroke="#1F3B5C" stroke-width="4"/>
+  <text x="540" y="160" text-anchor="start" font-size="16" font-weight="bold" fill="#111111">Frontier</text>
+  <circle cx="510.0" cy="249.6" r="7" fill="#E6E6E6" stroke="#666666" stroke-width="2"/>
+  <text x="524.0" y="254.6" text-anchor="start" font-size="14" font-weight="normal" fill="#111111">inferior model</text>
+  <circle cx="695.0" cy="331.2" r="7" fill="#E6E6E6" stroke="#666666" stroke-width="2"/>
+  <text x="709.0000000000001" y="336.19999999999993" text-anchor="start" font-size="14" font-weight="normal" fill="#111111">inferior model</text>
+  <path d="M140 440 V90" fill="none" stroke="#222222" stroke-width="2"/>
+  <path d="M140 440 H900" fill="none" stroke="#222222" stroke-width="2"/>
+  <text x="0" y="0" transform="translate(100 265) rotate(-90)" text-anchor="middle" font-size="14" fill="#111111">Accuracy on historical labels</text>
+  <text x="520" y="472" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Fairness gap between groups: large on the left, small on the right</text>
+  <text x="480" y="515" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111" font-style="italic">Schematic curve; not plotted from a single dataset.</text>
+</svg>

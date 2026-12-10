@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>How ImageNet was assembled</title>
+  <desc>A two-row flow: a WordNet hierarchy guides image search, candidate images are verified by crowd workers, agreement checks lead to the ImageNet database and then to the 1,000-category challenge subset; labelling errors remain.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">How ImageNet was assembled</text>
+  <rect x="28" y="100" width="196" height="110" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="126.0" y="140.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">WordNet hierarchy</text>
+  <text x="126.0" y="160.2" text-anchor="middle" font-size="15" fill="#111111">tens of thousands</text>
+  <text x="126.0" y="180.2" text-anchor="middle" font-size="15" fill="#111111">of categories</text>
+  <rect x="264" y="100" width="196" height="110" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="362.0" y="140.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Image search engines</text>
+  <text x="362.0" y="160.2" text-anchor="middle" font-size="15" fill="#111111">queried in several</text>
+  <text x="362.0" y="180.2" text-anchor="middle" font-size="15" fill="#111111">languages</text>
+  <rect x="500" y="100" width="196" height="110" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="598.0" y="150.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Millions of candidates</text>
+  <text x="598.0" y="170.2" text-anchor="middle" font-size="15" fill="#111111">images, many wrong</text>
+  <rect x="736" y="100" width="196" height="110" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="834.0" y="140.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Crowd workers verify</text>
+  <text x="834.0" y="160.2" text-anchor="middle" font-size="15" fill="#111111">does this image show</text>
+  <text x="834.0" y="180.2" text-anchor="middle" font-size="15" fill="#111111">the category?</text>
+  <path d="M224 155 L264 155" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M460 155 L500 155" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M696 155 L736 155" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M834 210 L834 300" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="736" y="300" width="196" height="110" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="834.0" y="340.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Agreement checks</text>
+  <text x="834.0" y="360.2" text-anchor="middle" font-size="15" fill="#111111">across several</text>
+  <text x="834.0" y="380.2" text-anchor="middle" font-size="15" fill="#111111">workers</text>
+  <path d="M736 355 L696 355" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="500" y="300" width="196" height="110" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="598.0" y="340.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">ImageNet</text>
+  <text x="598.0" y="360.2" text-anchor="middle" font-size="15" fill="#FFFFFF">over 14 million</text>
+  <text x="598.0" y="380.2" text-anchor="middle" font-size="15" fill="#FFFFFF">labelled images</text>
+  <path d="M500 355 L460 355" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="264" y="300" width="196" height="110" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="362.0" y="330.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Challenge subset</text>
+  <text x="362.0" y="350.2" text-anchor="middle" font-size="15" fill="#111111">1,000 categories,</text>
+  <text x="362.0" y="370.2" text-anchor="middle" font-size="15" fill="#111111">about 1.2 million</text>
+  <text x="362.0" y="390.2" text-anchor="middle" font-size="15" fill="#111111">images</text>
+  <path d="M598 410 L598 440" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+  <rect x="500" y="440" width="196" height="60" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="598.0" y="465.2" text-anchor="middle" font-size="15" fill="#111111">Errors and biased</text>
+  <text x="598.0" y="485.2" text-anchor="middle" font-size="15" fill="#111111">labels remain</text>
+</svg>

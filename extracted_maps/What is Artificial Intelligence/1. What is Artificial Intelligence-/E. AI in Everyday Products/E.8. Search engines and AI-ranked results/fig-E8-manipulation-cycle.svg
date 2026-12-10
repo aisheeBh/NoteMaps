@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The cycle of manipulation and response in ranking</title>
+  <desc>Four boxes form a loop. A ranking signal such as words, links or clicks is faked by manipulators, which lowers results quality. Engines respond with updates to ranking, which change the signals again.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">A continuing contest over ranking</text>
+
+  <rect x="120" y="120" width="320" height="110" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="280" y="158" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Ranking relies on a signal</text>
+  <text x="280" y="184" text-anchor="middle" font-size="16" fill="#111111">words, links, clicks</text>
+
+  <rect x="520" y="120" width="320" height="110" rx="4" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="680" y="158" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Manipulators fake the signal</text>
+  <text x="680" y="184" text-anchor="middle" font-size="14" fill="#000000">keyword stuffing, link farms,</text>
+  <text x="680" y="204" text-anchor="middle" font-size="14" fill="#000000">mass-produced pages</text>
+
+  <rect x="520" y="310" width="320" height="110" rx="4" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="680" y="348" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Results quality falls</text>
+  <text x="680" y="374" text-anchor="middle" font-size="16" fill="#000000">raters and users notice</text>
+
+  <rect x="120" y="310" width="320" height="110" rx="4" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="280" y="348" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Engine updates ranking</text>
+  <text x="280" y="374" text-anchor="middle" font-size="16" fill="#000000">new signals, spam models</text>
+
+  <line x1="442" y1="175" x2="518" y2="175" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="680" y1="232" x2="680" y2="308" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="518" y1="365" x2="442" y2="365" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="280" y1="308" x2="280" y2="234" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#333333">Simplified cycle. Each side adapts to the other, so the loop repeats.</text>
+</svg>

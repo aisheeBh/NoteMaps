@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Layers of protection that apply to a person affected by an AI-assisted decision</title>
+  <desc>A person affected by an AI-assisted decision sits at the top. Five layers of protection lie beneath: fundamental rights, data-protection law, equality law, consumer, employment and sector law, and AI-specific rules.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="36" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">Layers of protection for a person affected by an AI decision</text>
+  <rect x="330" y="80" width="300" height="60" rx="10" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480.0" y="104.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">A person affected by an</text>
+  <text x="480.0" y="123.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">AI-assisted decision</text>
+  <rect x="36" y="230" width="168" height="110" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="120.0" y="269.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Fundamental rights</text>
+  <text x="120.0" y="290.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">privacy, equality,</text>
+  <text x="120.0" y="309.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">fair trial</text>
+  <line x1="480" y1="140" x2="120" y2="230" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="216" y="230" width="168" height="110" rx="10" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="300.0" y="269.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Data-protection law</text>
+  <text x="300.0" y="290.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">access, correction,</text>
+  <text x="300.0" y="309.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">objection, human review</text>
+  <line x1="480" y1="140" x2="300" y2="230" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="396" y="230" width="168" height="110" rx="10" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480.0" y="269.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Equality law</text>
+  <text x="480.0" y="290.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">no unjustified</text>
+  <text x="480.0" y="309.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">discrimination</text>
+  <line x1="480" y1="140" x2="480" y2="230" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="576" y="230" width="168" height="110" rx="10" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="660.0" y="269.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Consumer,</text>
+  <text x="660.0" y="290.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">employment and</text>
+  <text x="660.0" y="309.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">sector law</text>
+  <line x1="480" y1="140" x2="660" y2="230" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="756" y="230" width="168" height="110" rx="10" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="840.0" y="269.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">AI-specific rules</text>
+  <text x="840.0" y="290.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">disclosure, explanation,</text>
+  <text x="840.0" y="309.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">oversight</text>
+  <line x1="480" y1="140" x2="840" y2="230" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="480" y="400" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111" font-style="italic">Data-protection law is often the most useful route, because almost every AI system processes personal data.</text>
+</svg>

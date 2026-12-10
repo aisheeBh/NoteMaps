@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Three layers of defence: the model, the system around it and the user</title>
+  <desc>Defence against hallucination has three layers: the model (cleaner data and training that rewards honest uncertainty), the system (retrieval from trusted sources, citations and tool use) and the user (supplying facts and checking what matters). Some hallucination always remains.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="40" y="110" width="260" height="190" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="170.0" y="136" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Layer 1: the model</text>
+  <rect x="60.0" y="158.0" width="220" height="44" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="170.0" y="184.9" text-anchor="middle" font-size="14" fill="#000000">Cleaner data</text>
+  <rect x="60.0" y="228.0" width="220" height="56" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="170.0" y="251.9" text-anchor="middle" font-size="14" fill="#000000">Training that rewards</text>
+  <text x="170.0" y="269.9" text-anchor="middle" font-size="14" fill="#000000">honest uncertainty</text>
+  <rect x="340" y="110" width="280" height="190" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480.0" y="136" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Layer 2: the system</text>
+  <rect x="370.0" y="158.0" width="220" height="44" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480.0" y="184.9" text-anchor="middle" font-size="14" fill="#000000">Retrieval from trusted sources</text>
+  <rect x="370.0" y="234.0" width="220" height="44" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480.0" y="260.9" text-anchor="middle" font-size="14" fill="#000000">Citations and tool use</text>
+  <rect x="660" y="110" width="260" height="190" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="790.0" y="136" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Layer 3: the user</text>
+  <rect x="680.0" y="158.0" width="220" height="44" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="790.0" y="184.9" text-anchor="middle" font-size="14" fill="#000000">Supply the facts</text>
+  <rect x="680.0" y="234.0" width="220" height="44" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="790.0" y="260.9" text-anchor="middle" font-size="14" fill="#000000">Check what matters</text>
+  <rect x="270.0" y="430.0" width="420" height="60" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="480" y="455.9" text-anchor="middle" font-size="14" fill="#000000">Residual risk:</text>
+  <text x="480" y="473.9" text-anchor="middle" font-size="14" fill="#000000">some hallucination always remains</text>
+  <line x1="305.0" y1="205.0" x2="335.0" y2="205.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="625.0" y1="205.0" x2="655.0" y2="205.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="670.6" y1="303.2" x2="520.3" y2="426.8" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <text x="480" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">Three layers of defence: the model, the system around it and the user</text>
+</svg>

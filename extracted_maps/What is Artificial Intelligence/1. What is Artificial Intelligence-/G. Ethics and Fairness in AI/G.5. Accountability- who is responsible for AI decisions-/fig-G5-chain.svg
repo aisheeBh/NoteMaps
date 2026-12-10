@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The chain of actors behind a single AI-assisted decision</title>
+  <desc>Six roles in a row: data suppliers, model developer, provider, procurer, deployer and operator, leading to the affected person. A board of executives sits beneath the chain; forums of regulator, court, auditor and public sit beneath the provider, and the affected person complains to them.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">The chain of actors behind a single AI-assisted decision</text>
+  <rect x="22" y="120" width="136" height="100" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="90.0" y="154.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Data suppliers</text>
+  <text x="90.0" y="175.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">collect or</text>
+  <text x="90.0" y="194.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">license data</text>
+  <rect x="178" y="120" width="136" height="100" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="246.0" y="154.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Model developer</text>
+  <text x="246.0" y="175.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">designs and</text>
+  <text x="246.0" y="194.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">tests</text>
+  <rect x="334" y="120" width="136" height="100" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="402.0" y="154.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Provider</text>
+  <text x="402.0" y="175.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">puts system</text>
+  <text x="402.0" y="194.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">on the market</text>
+  <rect x="490" y="120" width="136" height="100" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="558.0" y="154.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Procurer</text>
+  <text x="558.0" y="175.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">decides</text>
+  <text x="558.0" y="194.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">to buy</text>
+  <rect x="646" y="120" width="136" height="100" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="714.0" y="154.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Deployer</text>
+  <text x="714.0" y="175.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">sets workflow,</text>
+  <text x="714.0" y="194.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">thresholds</text>
+  <rect x="802" y="120" width="136" height="100" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="870.0" y="154.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Operator</text>
+  <text x="870.0" y="175.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">acts on</text>
+  <text x="870.0" y="194.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">output</text>
+  <line x1="158" y1="170" x2="178" y2="170" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="314" y1="170" x2="334" y2="170" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="470" y1="170" x2="490" y2="170" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="626" y1="170" x2="646" y2="170" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="782" y1="170" x2="802" y2="170" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="158" y="102" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Building</text>
+  <text x="626" y="102" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Using</text>
+  <rect x="380" y="260" width="320" height="56" rx="10" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="540.0" y="282.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Board and executives</text>
+  <text x="540.0" y="301.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">approve and answer</text>
+  <line x1="540" y1="260" x2="558" y2="222" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <line x1="660" y1="260" x2="714" y2="222" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <rect x="700" y="380" width="230" height="60" rx="10" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="815.0" y="413.8" text-anchor="middle" font-size="18" font-weight="bold" fill="#FFFFFF">Affected person</text>
+  <line x1="870" y1="222" x2="820" y2="380" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="40" y="380" width="260" height="60" rx="10" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="170.0" y="404.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Forums: regulator,</text>
+  <text x="170.0" y="423.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">court, auditor, public</text>
+  <line x1="300" y1="380" x2="402" y2="222" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <line x1="700" y1="410" x2="300" y2="410" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="500" y="402" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">complaint, appeal</text>
+</svg>

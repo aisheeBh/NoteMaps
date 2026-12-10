@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>How the 2020 grading model turned an aggregate goal into individual harm</title>
+  <desc>Goal and school inputs feed a statistical standardisation model. It produced a normal-looking national distribution, but capped strong students by their school history and kept higher teacher grades in small classes. Both harms led to a reversal on 17 August 2020.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">How the 2020 grading model turned an aggregate goal into harm</text>
+  <rect x="60" y="60" width="280" height="90" rx="10" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="200.0" y="99.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">Goal: keep national grades</text>
+  <text x="200.0" y="118.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">in line with past years</text>
+  <rect x="620" y="60" width="280" height="90" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="760.0" y="99.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Inputs: school's past results</text>
+  <text x="760.0" y="118.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">plus teacher rank order</text>
+  <rect x="330" y="190" width="300" height="80" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480.0" y="223.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Standardisation model</text>
+  <text x="480.0" y="244.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">(statistical, not machine learning)</text>
+  <line x1="200" y1="150" x2="400" y2="190" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="760" y1="150" x2="560" y2="190" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="30" y="330" width="270" height="90" rx="10" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="165.0" y="369.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Aggregate result:</text>
+  <text x="165.0" y="388.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">national distribution looks normal</text>
+  <rect x="330" y="330" width="300" height="90" rx="10" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="480.0" y="369.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Harm: strong students capped</text>
+  <text x="480.0" y="388.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">by their school's history</text>
+  <rect x="660" y="330" width="270" height="90" rx="10" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="795.0" y="369.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Harm: small classes kept</text>
+  <text x="795.0" y="388.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">higher teacher grades</text>
+  <path d="M330 230 H165 V330" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="480" y1="270" x2="480" y2="330" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="630" y1="230" x2="795" y2="230" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="795" y1="230" x2="795" y2="330" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="492" y="306" text-anchor="start" font-size="14" font-weight="normal" fill="#111111">for individuals</text>
+  <text x="700" y="222" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">by school type</text>
+  <rect x="330" y="445" width="600" height="70" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="630.0" y="474.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Reversal to teacher grades on 17 August</text>
+  <text x="630.0" y="493.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">(four days after results day on 13 August)</text>
+  <line x1="480" y1="420" x2="480" y2="445" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <line x1="795" y1="420" x2="795" y2="445" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+</svg>

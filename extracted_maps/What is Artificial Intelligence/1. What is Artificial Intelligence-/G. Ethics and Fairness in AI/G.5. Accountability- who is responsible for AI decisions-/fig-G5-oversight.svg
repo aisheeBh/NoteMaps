@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Degrees of human involvement and the conditions that make oversight real</title>
+  <desc>Human in command leads to three arrangements: human in the loop, human on the loop and human out of the loop. In the loop and on the loop lead to meaningful oversight when time, information, competence and authority are present; without them they become a rubber stamp.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Degrees of human involvement and the conditions that make oversight real</text>
+  <rect x="330" y="56" width="300" height="60" rx="10" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480.0" y="79.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Human in command</text>
+  <text x="480.0" y="100.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">decides whether to use AI</text>
+  <rect x="40" y="170" width="250" height="60" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="165.0" y="193.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Human in the loop</text>
+  <text x="165.0" y="214.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">approves each decision</text>
+  <rect x="335" y="170" width="250" height="60" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="460.0" y="193.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Human on the loop</text>
+  <text x="460.0" y="214.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">monitors, can intervene</text>
+  <rect x="630" y="170" width="290" height="60" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="775.0" y="193.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Human out of the loop</text>
+  <text x="775.0" y="214.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">no real-time involvement</text>
+  <rect x="40" y="310" width="250" height="70" rx="10" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="165.0" y="330.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Rubber stamp:</text>
+  <text x="165.0" y="349.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">approves without</text>
+  <text x="165.0" y="368.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">real scrutiny</text>
+  <rect x="335" y="310" width="250" height="70" rx="10" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="460.0" y="330.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Meaningful oversight needs:</text>
+  <text x="460.0" y="349.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">time, information,</text>
+  <text x="460.0" y="368.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">competence, authority</text>
+  <line x1="400" y1="116" x2="165" y2="170" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="480" y1="116" x2="460" y2="170" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="560" y1="116" x2="775" y2="170" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="100" y1="230" x2="100" y2="310" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="108" y="284" text-anchor="start" font-size="14" font-weight="normal" fill="#111111">without them</text>
+  <line x1="290" y1="215" x2="345" y2="310" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="240" y="250" text-anchor="end" font-size="14" font-weight="normal" fill="#111111">with conditions met</text>
+  <line x1="460" y1="230" x2="460" y2="310" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="470" y="275" text-anchor="start" font-size="14" font-weight="normal" fill="#111111">with conditions met</text>
+  <text x="480" y="440" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111" font-style="italic">Oversight that exists only on paper gives the appearance of a safeguard.</text>
+</svg>

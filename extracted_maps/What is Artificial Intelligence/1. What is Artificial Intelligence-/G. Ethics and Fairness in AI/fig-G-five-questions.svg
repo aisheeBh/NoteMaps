@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Five questions for any AI system that affects people</title>
+  <desc>Five boxes in a row, each a question to ask before adopting an AI system that affects people: what is it for, what data does it use, how was it tested and on whom, who can override it, and how can an affected person challenge it.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Five questions for any AI system that affects people</text>
+  <rect x="32" y="130" width="160" height="170" rx="10" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="112.0" y="218.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">1. What is it for?</text>
+  <rect x="216" y="130" width="160" height="170" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="296.0" y="208.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">2. What data</text>
+  <text x="296.0" y="229.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">does it use?</text>
+  <rect x="400" y="130" width="160" height="170" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480.0" y="208.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">3. How was it</text>
+  <text x="480.0" y="229.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">tested, and on whom?</text>
+  <rect x="584" y="130" width="160" height="170" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="664.0" y="208.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">4. Who can</text>
+  <text x="664.0" y="229.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">override it?</text>
+  <rect x="768" y="130" width="160" height="170" rx="10" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="848.0" y="199.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">5. How can an</text>
+  <text x="848.0" y="220.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">affected person</text>
+  <text x="848.0" y="239.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">challenge it?</text>
+  <text x="480" y="360" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111" font-style="italic">Put these questions to a vendor or internal team before the system is used on real people.</text>
+</svg>

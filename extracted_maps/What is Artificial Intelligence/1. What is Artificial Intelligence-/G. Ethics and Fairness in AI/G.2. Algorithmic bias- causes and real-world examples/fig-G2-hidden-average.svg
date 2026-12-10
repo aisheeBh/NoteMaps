@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>An acceptable average concealing unequal error rates</title>
+  <desc>A bar chart of the share of photographs wrongly rejected by an automated checker. The overall bar is 6 per cent and lies under an acceptability line of 8 per cent. Four group bars range from 3 per cent for lighter-skinned men to 19 per cent for darker-skinned women, well above the line. Figures are illustrative.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">An acceptable average concealing unequal error rates</text>
+  <text x="0" y="0" transform="translate(62 280) rotate(-90)" text-anchor="middle" font-size="14" fill="#111111">Photographs wrongly rejected</text>
+  <line x1="110" y1="120" x2="110" y2="440" stroke="#222222" stroke-width="1.5"/>
+  <line x1="110" y1="440" x2="900" y2="440" stroke="#222222" stroke-width="1.5"/>
+  <text x="100" y="445" text-anchor="end" font-size="14" font-weight="normal" fill="#111111">0%</text>
+  <text x="100" y="285" text-anchor="end" font-size="14" font-weight="normal" fill="#111111">10%</text>
+  <text x="100" y="125" text-anchor="end" font-size="14" font-weight="normal" fill="#111111">20%</text>
+  <rect x="145" y="344" width="110" height="96" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="200" y="336" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">6%</text>
+  <text x="200" y="462" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Overall</text>
+  <rect x="300" y="392" width="110" height="48" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="355" y="384" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">3%</text>
+  <text x="355" y="462" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Lighter-skinned</text>
+  <text x="355" y="480" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">men</text>
+  <rect x="455" y="360" width="110" height="80" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="510" y="352" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">5%</text>
+  <text x="510" y="462" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Lighter-skinned</text>
+  <text x="510" y="480" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">women</text>
+  <rect x="610" y="264" width="110" height="176" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="665" y="256" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">11%</text>
+  <text x="665" y="462" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Darker-skinned</text>
+  <text x="665" y="480" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">men</text>
+  <rect x="765" y="136" width="110" height="304" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="820" y="128" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">19%</text>
+  <text x="820" y="462" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Darker-skinned</text>
+  <text x="820" y="480" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">women</text>
+  <line x1="120" y1="312" x2="900" y2="312" stroke="#222222" stroke-width="2" stroke-dasharray="10 6"/>
+  <text x="128" y="304" text-anchor="start" font-size="14" font-weight="bold" fill="#111111">Acceptability line: 8%</text>
+  <text x="480" y="512" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111" font-style="italic">Figures are illustrative, not measured results.</text>
+</svg>

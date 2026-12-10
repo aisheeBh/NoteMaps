@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Forward and backward chaining on the same travel-insurance rules</title>
+  <desc>Top band, forward chaining from facts: the fact that the applicant is 74 fires rule 1 (senior traveller), then rule 2 (medical screening required), then rule 3 (refer to underwriter). Bottom band, backward chaining from the goal: refer to underwriter needs screening required and not completed, which needs senior traveller and a heart condition, so the system asks only for age, heart condition and screening.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- forward band -->
+  <rect x="40" y="85" width="880" height="150" rx="8" fill="#FFFFFF" stroke="#666666" stroke-width="1"/>
+  <text x="60" y="114" font-size="16" font-weight="bold" fill="#111111">Forward chaining: facts first</text>
+
+  <rect x="60" y="140" width="180" height="70" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="150" y="170" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Fact: age 74</text>
+  <text x="150" y="192" text-anchor="middle" font-size="14" fill="#000000">heart condition yes</text>
+
+  <rect x="280" y="140" width="180" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="370" y="170" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">R1 fires:</text>
+  <text x="370" y="192" text-anchor="middle" font-size="14" fill="#000000">senior traveller</text>
+
+  <rect x="500" y="140" width="180" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="590" y="170" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">R2 fires:</text>
+  <text x="590" y="192" text-anchor="middle" font-size="14" fill="#000000">screening required</text>
+
+  <rect x="720" y="140" width="180" height="70" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="810" y="170" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">R3 fires:</text>
+  <text x="810" y="192" text-anchor="middle" font-size="14" fill="#000000">refer to underwriter</text>
+
+  <path d="M240 175 L280 175" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M460 175 L500 175" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M680 175 L720 175" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- backward band -->
+  <rect x="40" y="265" width="880" height="170" rx="8" fill="#FFFFFF" stroke="#666666" stroke-width="1"/>
+  <text x="60" y="294" font-size="16" font-weight="bold" fill="#111111">Backward chaining: goal first</text>
+
+  <rect x="60" y="320" width="180" height="70" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="150" y="350" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">Goal: refer</text>
+  <text x="150" y="372" text-anchor="middle" font-size="14" fill="#FFFFFF">to underwriter?</text>
+
+  <rect x="280" y="320" width="180" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="370" y="346" text-anchor="middle" font-size="14" fill="#000000">Needs: screening required</text>
+  <text x="370" y="368" text-anchor="middle" font-size="14" fill="#000000">and not completed</text>
+
+  <rect x="500" y="320" width="180" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="590" y="346" text-anchor="middle" font-size="14" fill="#000000">Needs: senior traveller</text>
+  <text x="590" y="368" text-anchor="middle" font-size="14" fill="#000000">and heart condition</text>
+
+  <rect x="720" y="320" width="180" height="70" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="810" y="346" text-anchor="middle" font-size="14" font-weight="bold" fill="#000000">Ask: age, heart</text>
+  <text x="810" y="368" text-anchor="middle" font-size="14" fill="#000000">condition, screening</text>
+
+  <path d="M240 355 L280 355" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M460 355 L500 355" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M680 355 L720 355" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+</svg>

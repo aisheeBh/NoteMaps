@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Safe-response pathway for a message that may signal risk</title>
+  <desc>A user message goes to automated risk checking. If a risk signal is found, the bot acknowledges it, asks about safety and gives crisis contacts, with human handoff where staff are available. If no signal is found, an ordinary reply follows. A cue that is not recognised leads to an ordinary reply with no safety question, which is the main failure to avoid.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+    <pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#F6CACA"/>
+      <path d="M0 5H10" stroke="#8B0000" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <text x="480" y="44" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">A safe-response pathway for a message that may signal risk</text>
+
+  <!-- A: user message -->
+  <rect x="30" y="100" width="200" height="100" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="130" y="142" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">User message</text>
+  <text x="130" y="166" text-anchor="middle" font-size="14" fill="#111111">may signal distress</text>
+  <text x="130" y="186" text-anchor="middle" font-size="14" fill="#111111">or risk</text>
+
+  <!-- B: automated risk check -->
+  <rect x="330" y="100" width="220" height="100" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="440" y="142" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Automated risk check</text>
+  <text x="440" y="166" text-anchor="middle" font-size="14" fill="#111111">keywords and</text>
+  <text x="440" y="186" text-anchor="middle" font-size="14" fill="#111111">conversation context</text>
+
+  <!-- C: risk signal found -->
+  <rect x="660" y="100" width="270" height="100" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="795" y="130" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Risk signal found</text>
+  <text x="795" y="152" text-anchor="middle" font-size="14" fill="#111111">acknowledge distress and</text>
+  <text x="795" y="171" text-anchor="middle" font-size="14" fill="#111111">ask about safety, then give</text>
+  <text x="795" y="190" text-anchor="middle" font-size="14" fill="#111111">local crisis contacts</text>
+
+  <!-- D: human handoff -->
+  <rect x="660" y="290" width="270" height="100" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="795" y="332" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Human handoff</text>
+  <text x="795" y="356" text-anchor="middle" font-size="14" fill="#111111">where the service has staff,</text>
+  <text x="795" y="376" text-anchor="middle" font-size="14" fill="#111111">with a named responsible person</text>
+
+  <!-- E: no signal -->
+  <rect x="330" y="290" width="220" height="100" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="440" y="332" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">No signal found</text>
+  <text x="440" y="356" text-anchor="middle" font-size="14" fill="#111111">ordinary supportive</text>
+  <text x="440" y="376" text-anchor="middle" font-size="14" fill="#111111">reply follows</text>
+
+  <!-- F: missed cue -->
+  <rect x="30" y="290" width="200" height="100" rx="6" fill="url(#lines)" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <rect x="40" y="300" width="180" height="80" fill="#FFFFFF" fill-opacity="0.85"/>
+  <text x="130" y="332" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Missed cue</text>
+  <text x="130" y="356" text-anchor="middle" font-size="14" fill="#111111">ordinary reply, no</text>
+  <text x="130" y="376" text-anchor="middle" font-size="14" fill="#111111">safety question</text>
+
+  <!-- arrows -->
+  <line x1="230" y1="150" x2="326" y2="150" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="280" y="140" text-anchor="middle" font-size="14" fill="#111111">sends</text>
+  <line x1="550" y1="150" x2="656" y2="150" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="603" y="140" text-anchor="middle" font-size="14" fill="#111111">signal</text>
+  <line x1="795" y1="200" x2="795" y2="286" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="808" y="248" font-size="14" fill="#111111">if staffed</text>
+  <line x1="440" y1="200" x2="440" y2="286" stroke="#333333" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="452" y="248" font-size="14" fill="#111111">no signal</text>
+  <line x1="326" y1="340" x2="234" y2="340" stroke="#8B0000" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="280" y="326" text-anchor="middle" font-size="14" fill="#111111">missed</text>
+
+  <!-- takeaway -->
+  <text x="480" y="440" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">The main failure is the dashed route: a cue the check does not recognise.</text>
+  <text x="480" y="466" text-anchor="middle" font-size="14" fill="#111111">Testing should therefore use indirect and multi-turn messages, not only obvious phrases.</text>
+  <text x="480" y="520" text-anchor="middle" font-size="14" fill="#111111">Schematic of a safety pathway; not a clinical protocol.</text>
+</svg>

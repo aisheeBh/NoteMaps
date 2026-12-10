@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Explicit and implicit labels for AI-generated content</title>
+  <desc>Two kinds of label for AI-generated content, one visible and one embedded, both feeding a platform duty box.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Two kinds of label for AI-generated content</text>
+
+  <rect x="290" y="95" width="380" height="60" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="131" text-anchor="middle" font-size="17" font-weight="bold" fill="#FFFFFF">AI-generated text, image, audio or video</text>
+
+  <line x1="400" y1="155" x2="240" y2="228" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="560" y1="155" x2="720" y2="228" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="60" y="230" width="360" height="120" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="240" y="264" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Explicit label</text>
+  <text x="240" y="292" text-anchor="middle" font-size="15" fill="#111111">Visible to the user, such as</text>
+  <text x="240" y="314" text-anchor="middle" font-size="15" fill="#111111">a notice or icon on the content</text>
+
+  <rect x="540" y="230" width="360" height="120" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="720" y="264" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Implicit label</text>
+  <text x="720" y="292" text-anchor="middle" font-size="15" fill="#111111">Embedded in file data, not easily</text>
+  <text x="720" y="314" text-anchor="middle" font-size="15" fill="#111111">perceived by users; read by tools</text>
+
+  <line x1="240" y1="352" x2="330" y2="398" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="720" y1="352" x2="630" y2="398" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="200" y="400" width="560" height="70" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="480" y="433" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Platforms check for labels and remind users</text>
+  <text x="480" y="457" text-anchor="middle" font-size="16" fill="#111111">to declare AI-generated content they publish</text>
+
+  <text x="480" y="514" text-anchor="middle" font-size="15" fill="#111111">Schematic; the technical standard sets the label formats.</text>
+</svg>

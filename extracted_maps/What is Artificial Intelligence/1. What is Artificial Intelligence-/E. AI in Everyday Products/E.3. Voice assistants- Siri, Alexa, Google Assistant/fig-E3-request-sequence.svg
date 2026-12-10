@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>One request, step by step, across the device and the cloud</title>
+  <desc>Four participants: the user, the speaker device, the assistant cloud and a heating service. The user says the wake word and a request; the device detects the wake word locally and sends the audio after it to the cloud. The cloud converts speech to text, works out the intent and slots, and sets the heating. The heating service confirms, and the cloud sends a spoken reply through the device back to the user.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="30" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">One request, step by step, across the device and the cloud</text>
+
+  <line x1="120" y1="90" x2="120" y2="462" stroke="#666666" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="340" y1="90" x2="340" y2="462" stroke="#666666" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="560" y1="90" x2="560" y2="462" stroke="#666666" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="780" y1="90" x2="780" y2="462" stroke="#666666" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+  <rect x="35" y="50" width="170" height="40" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="120" y="76" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">User</text>
+  <rect x="255" y="50" width="170" height="40" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="340" y="76" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Speaker device</text>
+  <rect x="475" y="50" width="170" height="40" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="560" y="76" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Assistant cloud</text>
+  <rect x="695" y="50" width="170" height="40" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="780" y="76" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Heating service</text>
+
+  <text x="230" y="122" text-anchor="middle" font-size="14" fill="#111111">Alexa, set heating to 20</text>
+  <line x1="120" y1="130" x2="340" y2="130" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="215" y="148" width="250" height="30" rx="4" fill="#FFE6A8" stroke="#7A5200" stroke-width="1.5"/>
+  <text x="340" y="168" text-anchor="middle" font-size="14" fill="#000000">Wake word detected on the device</text>
+
+  <text x="450" y="212" text-anchor="middle" font-size="14" fill="#111111">Audio after the wake word</text>
+  <line x1="340" y1="220" x2="560" y2="220" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="430" y="236" width="260" height="30" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="1.5"/>
+  <text x="560" y="256" text-anchor="middle" font-size="14" fill="#000000">Speech to text, intent and slots</text>
+
+  <text x="670" y="292" text-anchor="middle" font-size="14" fill="#111111">Set to 20 C, living room</text>
+  <line x1="560" y1="300" x2="780" y2="300" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <text x="670" y="332" text-anchor="middle" font-size="14" fill="#111111">Done</text>
+  <line x1="780" y1="340" x2="560" y2="340" stroke="#222222" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+
+  <text x="450" y="372" text-anchor="middle" font-size="14" fill="#111111">Reply: heating set to 20</text>
+  <line x1="560" y1="380" x2="340" y2="380" stroke="#222222" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+
+  <text x="230" y="412" text-anchor="middle" font-size="14" fill="#111111">Heating set to 20 degrees</text>
+  <line x1="340" y1="420" x2="120" y2="420" stroke="#222222" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+
+</svg>

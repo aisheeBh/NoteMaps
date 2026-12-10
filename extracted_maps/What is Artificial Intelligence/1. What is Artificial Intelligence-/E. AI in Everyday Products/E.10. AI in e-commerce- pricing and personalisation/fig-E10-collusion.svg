@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Two pricing algorithms settling on high prices without communicating</title>
+  <desc>Seller A's algorithm raises its price and seller B's algorithm observes and follows, so both earn more at high prices. A dashed box shows the risk that a price cut by A would be undercut sharply by B. Over time the algorithms learn that cutting prices does not pay, and customers pay more, although no agreement was made.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <rect x="40" y="110" width="220" height="90" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="150" y="144" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Seller A's algorithm</text>
+  <text x="150" y="166" text-anchor="middle" font-size="16" fill="#111111">raises price</text>
+
+  <rect x="300" y="110" width="220" height="90" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="410" y="144" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Seller B's algorithm</text>
+  <text x="410" y="166" text-anchor="middle" font-size="16" fill="#111111">observes and follows</text>
+
+  <rect x="560" y="110" width="220" height="90" rx="4" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="670" y="144" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Both earn more</text>
+  <text x="670" y="166" text-anchor="middle" font-size="16" fill="#111111">at high prices</text>
+
+  <rect x="300" y="300" width="220" height="90" rx="4" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="410" y="334" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">If A cuts its price</text>
+  <text x="410" y="356" text-anchor="middle" font-size="16" fill="#111111">B undercuts sharply</text>
+
+  <rect x="560" y="300" width="220" height="90" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="670" y="334" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Algorithms learn that</text>
+  <text x="670" y="356" text-anchor="middle" font-size="16" fill="#111111">cutting prices does not pay</text>
+
+  <rect x="560" y="430" width="220" height="80" rx="4" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="670" y="462" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Customers pay more;</text>
+  <text x="670" y="486" text-anchor="middle" font-size="16" fill="#000000">no agreement was made</text>
+
+  <line x1="262" y1="155" x2="298" y2="155" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="522" y1="155" x2="558" y2="155" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="670" y1="202" x2="670" y2="298" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="522" y1="345" x2="558" y2="345" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <line x1="670" y1="392" x2="670" y2="428" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+</svg>

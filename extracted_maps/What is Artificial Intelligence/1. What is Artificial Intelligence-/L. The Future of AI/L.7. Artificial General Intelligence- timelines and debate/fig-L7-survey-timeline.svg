@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Median expert timing for a 50 per cent chance of high-level machine intelligence</title>
+  <desc>A horizontal year axis from 2025 to 2070 marks two survey medians: 2059 from the 2022 AI Impacts survey, as reported, and about 2047 from the 2024 paper on a survey fielded in 2023. An arrow shows the thirteen-year shift between them.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="44" text-anchor="middle" font-size="22" fill="#111111">Median expert timing for high-level machine intelligence</text>
+  <text x="480" y="70" text-anchor="middle" font-size="16" fill="#111111">Year by which experts put a 50 per cent chance</text>
+
+  <!-- Axis: 2025 at x=100, 2070 at x=860 (16.9 px per year) -->
+  <line x1="100" y1="300" x2="860" y2="300" stroke="#222222" stroke-width="2"/>
+  <line x1="100" y1="294" x2="100" y2="306" stroke="#222222" stroke-width="2"/>
+  <text x="100" y="326" text-anchor="middle" font-size="14" fill="#111111">2025</text>
+  <line x1="268.5" y1="294" x2="268.5" y2="306" stroke="#222222" stroke-width="2"/>
+  <text x="268.5" y="326" text-anchor="middle" font-size="14" fill="#111111">2035</text>
+  <line x1="437" y1="294" x2="437" y2="306" stroke="#222222" stroke-width="2"/>
+  <text x="437" y="326" text-anchor="middle" font-size="14" fill="#111111">2045</text>
+  <line x1="605.5" y1="294" x2="605.5" y2="306" stroke="#222222" stroke-width="2"/>
+  <text x="605.5" y="326" text-anchor="middle" font-size="14" fill="#111111">2055</text>
+  <line x1="774" y1="294" x2="774" y2="306" stroke="#222222" stroke-width="2"/>
+  <text x="774" y="326" text-anchor="middle" font-size="14" fill="#111111">2065</text>
+  <line x1="860" y1="294" x2="860" y2="306" stroke="#222222" stroke-width="2"/>
+  <text x="860" y="326" text-anchor="middle" font-size="14" fill="#111111">2070</text>
+
+  <!-- Marker: 2047 (2024 paper, survey fielded 2023) at x = 100 + 22*16.9 = 471.8 -->
+  <line x1="471.8" y1="150" x2="471.8" y2="300" stroke="#1F3B5C" stroke-width="3"/>
+  <rect x="330" y="104" width="284" height="46" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="472" y="124" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">2024 paper: about 2047</text>
+  <text x="472" y="143" text-anchor="middle" font-size="14" fill="#111111">survey fielded in autumn 2023</text>
+
+  <!-- Marker: 2059 (2022 AI Impacts survey) at x = 100 + 35*16.9 = 691.5 -->
+  <line x1="691.5" y1="208" x2="691.5" y2="300" stroke="#000000" stroke-width="2" stroke-dasharray="8 4"/>
+  <rect x="560" y="164" width="264" height="46" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <text x="692" y="184" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Earlier survey: 2059</text>
+  <text x="692" y="203" text-anchor="middle" font-size="14" fill="#111111">AI Impacts, 2022 survey</text>
+
+  <!-- Shift arrow between the two medians -->
+  <line x1="688" y1="262" x2="476" y2="262" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="582" y="252" text-anchor="middle" font-size="14" fill="#111111">about 13 years earlier</text>
+
+  <!-- Reading notes -->
+  <rect x="100" y="372" width="760" height="96" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="480" y="400" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">A median is not the whole picture</text>
+  <text x="480" y="424" text-anchor="middle" font-size="14" fill="#111111">Responses ranged from a few years to centuries.</text>
+  <text x="480" y="446" text-anchor="middle" font-size="14" fill="#111111">Survey answers depend on how the threshold is worded.</text>
+
+  <text x="480" y="508" text-anchor="middle" font-size="14" fill="#111111">Schematic timeline of two survey medians. Not a plotted dataset; the spread of responses is omitted.</text>
+</svg>

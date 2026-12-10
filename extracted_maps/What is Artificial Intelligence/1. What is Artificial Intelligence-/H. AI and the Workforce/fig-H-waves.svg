@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Waves of technology and the work they changed</title>
+  <desc>A timeline from the 1790s to the 2020s. Above the line: output per worker rises while wages lag, 1790 to 1840 (Engels' pause); about four in ten American workers farm, 1900; computers automate routine office and factory tasks from the 1980s. Below the line: Luddite protests, 1811 to 1816; ATMs reduce tellers per branch while branches multiply, 1970 to 2010; generative AI reaches writing, analysis and coding tasks, from 2022. Schematic timeline with approximate dates.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="36" font-size="22" text-anchor="middle" fill="#111111" font-weight="bold">Technology waves and the work they changed</text>
+  <text x="60" y="78" font-size="16" fill="#111111" font-weight="bold">Earlier</text>
+  <text x="900" y="78" font-size="16" text-anchor="end" fill="#111111" font-weight="bold">Later</text>
+  <line x1="60" y1="92" x2="905" y2="92" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="60" y="224" width="840" height="12" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <line x1="120" y1="200" x2="120" y2="224" stroke="#333333" stroke-width="1.5"/>
+  <rect x="40" y="110" width="160" height="90" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="120" y="134" font-size="15" text-anchor="middle" fill="#111111">1790 to 1840:</text>
+  <text x="120" y="155" font-size="15" text-anchor="middle" fill="#111111">output rises, wages</text>
+  <text x="120" y="176" font-size="15" text-anchor="middle" fill="#111111">lag (Engels' pause)</text>
+  <circle cx="120" cy="230" r="7" fill="#000000" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="265" y1="236" x2="265" y2="260" stroke="#333333" stroke-width="1.5"/>
+  <rect x="185" y="260" width="160" height="90" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="265" y="284" font-size="15" text-anchor="middle" fill="#111111">1811 to 1816:</text>
+  <text x="265" y="305" font-size="15" text-anchor="middle" fill="#111111">Luddite protests</text>
+  <text x="265" y="326" font-size="15" text-anchor="middle" fill="#111111">over control of work</text>
+  <circle cx="265" cy="230" r="7" fill="#000000" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="410" y1="200" x2="410" y2="224" stroke="#333333" stroke-width="1.5"/>
+  <rect x="330" y="110" width="160" height="90" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="410" y="134" font-size="15" text-anchor="middle" fill="#111111">1900:</text>
+  <text x="410" y="155" font-size="15" text-anchor="middle" fill="#111111">about four in ten</text>
+  <text x="410" y="176" font-size="15" text-anchor="middle" fill="#111111">Americans farm</text>
+  <circle cx="410" cy="230" r="7" fill="#000000" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="555" y1="236" x2="555" y2="260" stroke="#333333" stroke-width="1.5"/>
+  <rect x="475" y="260" width="160" height="90" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="555" y="284" font-size="15" text-anchor="middle" fill="#111111">1970 to 2010:</text>
+  <text x="555" y="305" font-size="15" text-anchor="middle" fill="#111111">ATMs: fewer tellers</text>
+  <text x="555" y="326" font-size="15" text-anchor="middle" fill="#111111">per branch, more branches</text>
+  <circle cx="555" cy="230" r="7" fill="#000000" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="700" y1="200" x2="700" y2="224" stroke="#333333" stroke-width="1.5"/>
+  <rect x="620" y="110" width="160" height="90" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="700" y="134" font-size="15" text-anchor="middle" fill="#111111">1980s onward:</text>
+  <text x="700" y="155" font-size="15" text-anchor="middle" fill="#111111">computers automate</text>
+  <text x="700" y="176" font-size="15" text-anchor="middle" fill="#111111">routine tasks</text>
+  <circle cx="700" cy="230" r="7" fill="#000000" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="845" y1="236" x2="845" y2="260" stroke="#333333" stroke-width="1.5"/>
+  <rect x="765" y="260" width="160" height="90" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="845" y="284" font-size="15" text-anchor="middle" fill="#111111">2022 onward:</text>
+  <text x="845" y="305" font-size="15" text-anchor="middle" fill="#111111">generative AI reaches</text>
+  <text x="845" y="326" font-size="15" text-anchor="middle" fill="#111111">writing, analysis, code</text>
+  <circle cx="845" cy="230" r="7" fill="#000000" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="480" y="410" font-size="14" text-anchor="middle" fill="#333333">Schematic timeline with approximate dates.</text>
+</svg>

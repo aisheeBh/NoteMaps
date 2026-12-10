@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Same error rates, different predictive values</title>
+  <desc>Two 2 by 2 tables for one illustrative test applied to two groups. Both groups have a false positive rate of 30 per cent and a false negative rate of 30 per cent. Group A has a base rate of 30 per cent and 50 per cent of flagged people reoffend. Group B has a base rate of 50 per cent and 70 per cent of flagged people reoffend. Illustrative counts only.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="34" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Same error rates, different predictive values</text>
+  <text x="480" y="60" text-anchor="middle" font-size="15" fill="#111111">Illustrative: 1,000 people per group; the test has 70% sensitivity and 70% specificity in both</text>
+
+  <!-- Panel A -->
+  <text x="50" y="104" font-size="18" font-weight="bold" fill="#111111">Group A: base rate 30%</text>
+  <text x="190" y="132" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Flagged high risk</text>
+  <text x="385" y="132" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Not flagged</text>
+  <text x="120" y="190" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Reoffended</text>
+  <text x="120" y="290" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Did not</text>
+  <rect x="190" y="140" width="130" height="100" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <rect x="320" y="140" width="130" height="100" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <rect x="190" y="240" width="130" height="100" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <rect x="320" y="240" width="130" height="100" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="255" y="180" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">210</text>
+  <text x="255" y="202" text-anchor="middle" font-size="14" fill="#111111">true positives</text>
+  <text x="385" y="180" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">90</text>
+  <text x="385" y="202" text-anchor="middle" font-size="14" fill="#111111">false negatives</text>
+  <text x="255" y="280" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">210</text>
+  <text x="255" y="302" text-anchor="middle" font-size="14" fill="#111111">false positives</text>
+  <text x="385" y="280" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">490</text>
+  <text x="385" y="302" text-anchor="middle" font-size="14" fill="#111111">true negatives</text>
+  <text x="50" y="372" font-size="15" fill="#111111">False positive rate 30%; false negative rate 30%.</text>
+  <text x="50" y="394" font-size="15" font-weight="bold" fill="#111111">Share of flagged people who reoffend: 50%</text>
+
+  <!-- Panel B -->
+  <text x="510" y="104" font-size="18" font-weight="bold" fill="#111111">Group B: base rate 50%</text>
+  <text x="650" y="132" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Flagged high risk</text>
+  <text x="845" y="132" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Not flagged</text>
+  <text x="580" y="190" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Reoffended</text>
+  <text x="580" y="290" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">Did not</text>
+  <rect x="650" y="140" width="130" height="100" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <rect x="780" y="140" width="130" height="100" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <rect x="650" y="240" width="130" height="100" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <rect x="780" y="240" width="130" height="100" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="715" y="180" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">350</text>
+  <text x="715" y="202" text-anchor="middle" font-size="14" fill="#111111">true positives</text>
+  <text x="845" y="180" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">150</text>
+  <text x="845" y="202" text-anchor="middle" font-size="14" fill="#111111">false negatives</text>
+  <text x="715" y="280" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">150</text>
+  <text x="715" y="302" text-anchor="middle" font-size="14" fill="#111111">false positives</text>
+  <text x="845" y="280" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">350</text>
+  <text x="845" y="302" text-anchor="middle" font-size="14" fill="#111111">true negatives</text>
+  <text x="510" y="372" font-size="15" fill="#111111">False positive rate 30%; false negative rate 30%.</text>
+  <text x="510" y="394" font-size="15" font-weight="bold" fill="#111111">Share of flagged people who reoffend: 70%</text>
+
+  <!-- Key -->
+  <rect x="50" y="420" width="28" height="18" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="90" y="435" font-size="15" fill="#111111">Correct decision (solid border)</text>
+  <rect x="380" y="420" width="28" height="18" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="420" y="435" font-size="15" fill="#111111">Error (dotted border)</text>
+
+  <text x="480" y="492" text-anchor="middle" font-size="15" fill="#111111">Schematic counts for illustration only; they are not drawn from any real risk tool.</text>
+</svg>

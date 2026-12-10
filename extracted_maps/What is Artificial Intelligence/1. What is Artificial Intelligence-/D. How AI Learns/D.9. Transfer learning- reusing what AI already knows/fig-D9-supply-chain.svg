@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The model supply chain and what each stage inherits</title>
+  <desc>A supply chain runs left to right: pre-training data, then a base model from a provider, then an adapted model, then a deployed product. The base model passes on inherited biases, gaps and licence terms; the organisation's own fine-tuning data adds local coverage and local errors. Checks on the organisation's own data, by subgroup and setting, are applied before deployment.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="36" font-size="22" font-weight="bold" fill="#111111" text-anchor="middle">The model supply chain and what each stage inherits</text>
+
+  <!-- main chain -->
+  <rect x="28" y="165" width="196" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="126" y="205" font-size="15" font-weight="bold" fill="#111111" text-anchor="middle">Pre-training data:</text>
+  <text x="126" y="225" font-size="14" fill="#111111" text-anchor="middle">broad, often undocumented</text>
+
+  <rect x="264" y="165" width="196" height="90" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="362" y="205" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Base model</text>
+  <text x="362" y="225" font-size="14" fill="#FFFFFF" text-anchor="middle">from a provider</text>
+
+  <rect x="500" y="165" width="196" height="90" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="598" y="215" font-size="15" font-weight="bold" fill="#111111" text-anchor="middle">Adapted model</text>
+
+  <rect x="736" y="165" width="196" height="90" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="834" y="215" font-size="15" font-weight="bold" fill="#111111" text-anchor="middle">Deployed product</text>
+
+  <line x1="224" y1="210" x2="262" y2="210" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="460" y1="210" x2="498" y2="210" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="696" y1="210" x2="734" y2="210" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- inherited from base model -->
+  <line x1="362" y1="255" x2="362" y2="338" stroke="#333333" stroke-width="2" stroke-dasharray="10 6" marker-end="url(#arrow)"/>
+  <rect x="264" y="340" width="196" height="60" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="362" y="364" font-size="14" fill="#111111" text-anchor="middle">Inherits: biases, gaps,</text>
+  <text x="362" y="382" font-size="14" fill="#111111" text-anchor="middle">licence terms</text>
+  <path d="M460 370 H520 V255" fill="none" stroke="#333333" stroke-width="2" stroke-dasharray="10 6" marker-end="url(#arrow)"/>
+
+  <!-- added by the organisation's own data -->
+  <rect x="736" y="340" width="196" height="60" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="834" y="364" font-size="14" fill="#111111" text-anchor="middle">Adds: local coverage</text>
+  <text x="834" y="382" font-size="14" fill="#111111" text-anchor="middle">and local errors</text>
+  <path d="M736 370 H676 V255" fill="none" stroke="#333333" stroke-width="2" stroke-dasharray="10 6" marker-end="url(#arrow)"/>
+
+  <rect x="500" y="440" width="196" height="56" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="598" y="463" font-size="14" fill="#111111" text-anchor="middle">Organisation's</text>
+  <text x="598" y="481" font-size="14" fill="#111111" text-anchor="middle">fine-tuning data</text>
+  <line x1="598" y1="438" x2="598" y2="258" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="606" y="402" font-size="14" fill="#111111">fine-tunes</text>
+  <path d="M696 468 H834 V402" fill="none" stroke="#333333" stroke-width="2" stroke-dasharray="10 6" marker-end="url(#arrow)"/>
+
+  <!-- checks -->
+  <rect x="736" y="70" width="196" height="60" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="834" y="95" font-size="14" fill="#111111" text-anchor="middle">Checks: test on own data,</text>
+  <text x="834" y="113" font-size="14" fill="#111111" text-anchor="middle">by subgroup and setting</text>
+  <line x1="834" y1="130" x2="834" y2="163" stroke="#333333" stroke-width="2" stroke-dasharray="10 6" marker-end="url(#arrow)"/>
+</svg>

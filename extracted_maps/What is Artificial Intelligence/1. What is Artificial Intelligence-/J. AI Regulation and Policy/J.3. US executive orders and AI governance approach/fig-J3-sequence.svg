@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Sequence of presidential AI actions, 2023 to 2025</title>
+  <desc>Five cards in a row from left to right, showing presidential AI actions from October 2023 to December 2025. The first card shows an order later revoked. The others show the January 2025 orders, the July 2025 action plan and the December 2025 order on state laws.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Sequence of presidential AI actions, 2023 to 2025</text>
+
+  <line x1="40" y1="120" x2="920" y2="120" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="40" y="106" text-anchor="start" font-size="15" fill="#111111">Earlier</text>
+  <text x="920" y="106" text-anchor="end" font-size="15" fill="#111111">Later</text>
+
+  <rect x="40" y="150" width="160" height="220" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="120" y="185" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">October 2023</text>
+  <text x="120" y="211" text-anchor="middle" font-size="15" fill="#111111">Executive Order</text>
+  <text x="120" y="237" text-anchor="middle" font-size="15" fill="#111111">14110: AI safety</text>
+  <text x="120" y="263" text-anchor="middle" font-size="15" fill="#111111">Revoked in</text>
+  <text x="120" y="289" text-anchor="middle" font-size="15" fill="#111111">January 2025</text>
+
+  <rect x="220" y="150" width="160" height="220" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="300" y="185" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">January 2025</text>
+  <text x="300" y="211" text-anchor="middle" font-size="15" fill="#111111">Executive Order</text>
+  <text x="300" y="237" text-anchor="middle" font-size="15" fill="#111111">14148: rescinds</text>
+  <text x="300" y="263" text-anchor="middle" font-size="15" fill="#111111">many earlier</text>
+  <text x="300" y="289" text-anchor="middle" font-size="15" fill="#111111">actions</text>
+
+  <rect x="400" y="150" width="160" height="220" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="185" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">23 January 2025</text>
+  <text x="480" y="211" text-anchor="middle" font-size="15" fill="#111111">Executive Order</text>
+  <text x="480" y="237" text-anchor="middle" font-size="15" fill="#111111">14179: removes</text>
+  <text x="480" y="263" text-anchor="middle" font-size="15" fill="#111111">barriers to AI</text>
+  <text x="480" y="289" text-anchor="middle" font-size="15" fill="#111111">innovation</text>
+
+  <rect x="580" y="150" width="160" height="220" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="660" y="185" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">23 July 2025</text>
+  <text x="660" y="211" text-anchor="middle" font-size="15" fill="#111111">AI Action Plan</text>
+  <text x="660" y="237" text-anchor="middle" font-size="15" fill="#111111">Innovation,</text>
+  <text x="660" y="263" text-anchor="middle" font-size="15" fill="#111111">infrastructure,</text>
+  <text x="660" y="289" text-anchor="middle" font-size="15" fill="#111111">diplomacy</text>
+
+  <rect x="760" y="150" width="160" height="220" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="840" y="185" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">11 December 2025</text>
+  <text x="840" y="211" text-anchor="middle" font-size="15" fill="#111111">Executive order on</text>
+  <text x="840" y="237" text-anchor="middle" font-size="15" fill="#111111">a national framework</text>
+  <text x="840" y="263" text-anchor="middle" font-size="15" fill="#111111">that targets</text>
+  <text x="840" y="289" text-anchor="middle" font-size="15" fill="#111111">state AI laws</text>
+
+  <text x="480" y="440" text-anchor="middle" font-size="15" fill="#111111">Selected presidential actions only; not a complete list of federal AI measures.</text>
+</svg>

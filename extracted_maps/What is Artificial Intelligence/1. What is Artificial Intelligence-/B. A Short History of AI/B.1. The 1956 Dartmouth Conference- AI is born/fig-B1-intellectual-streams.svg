@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Intellectual streams converging on the 1956 workshop</title>
+  <desc>Two groups of streams feed the Dartmouth workshop of summer 1956. The ideas group, 1936 to 1950, holds formal logic, computability, artificial neurons, information theory and cybernetics. The machines group, 1948 to 1955, holds stored-program computers and game and learning programs. Cybernetics reaches the workshop by a dashed line, as influence rather than direct contribution. The workshop leads to a named field: artificial intelligence.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- group headers -->
+  <text x="40" y="36" font-size="16" font-weight="bold" fill="#111111">Ideas, 1936 to 1950</text>
+  <text x="40" y="358" font-size="16" font-weight="bold" fill="#111111">Machines, 1948 to 1955</text>
+
+  <!-- ideas -->
+  <rect x="40" y="46" width="260" height="50" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="170" y="67" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Formal logic</text>
+  <text x="170" y="85" text-anchor="middle" font-size="14" fill="#000000">reasoning as symbol rules</text>
+
+  <rect x="40" y="104" width="260" height="50" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="170" y="125" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Computability</text>
+  <text x="170" y="143" text-anchor="middle" font-size="14" fill="#000000">Turing, 1936 and 1950</text>
+
+  <rect x="40" y="162" width="260" height="50" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="170" y="183" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Artificial neurons</text>
+  <text x="170" y="201" text-anchor="middle" font-size="14" fill="#000000">McCulloch and Pitts, 1943</text>
+
+  <rect x="40" y="220" width="260" height="50" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="170" y="241" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Information theory</text>
+  <text x="170" y="259" text-anchor="middle" font-size="14" fill="#000000">Shannon, 1948</text>
+
+  <rect x="40" y="278" width="260" height="50" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="170" y="299" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Cybernetics</text>
+  <text x="170" y="317" text-anchor="middle" font-size="14" fill="#000000">Wiener, 1948</text>
+
+  <!-- machines -->
+  <rect x="40" y="368" width="260" height="50" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="170" y="389" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Stored-program computers</text>
+  <text x="170" y="407" text-anchor="middle" font-size="14" fill="#000000">Manchester Baby to IBM 701</text>
+
+  <rect x="40" y="426" width="260" height="50" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="170" y="447" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Game and learning programs</text>
+  <text x="170" y="465" text-anchor="middle" font-size="14" fill="#000000">draughts and checkers, early 1950s</text>
+
+  <!-- connectors to the workshop -->
+  <path d="M300 71 L470 251" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M300 129 L470 251" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M300 187 L470 251" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M300 245 L470 251" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M300 303 L470 251" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <path d="M300 393 L470 251" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M300 451 L470 251" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="385" y="300" text-anchor="middle" font-size="14" fill="#111111">influence</text>
+
+  <!-- workshop and outcome -->
+  <rect x="470" y="206" width="210" height="90" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="575" y="244" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Dartmouth workshop</text>
+  <text x="575" y="266" text-anchor="middle" font-size="14" fill="#FFFFFF">summer 1956</text>
+
+  <path d="M680 251 L730 251" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="730" y="206" width="200" height="90" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="830" y="244" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">A named field:</text>
+  <text x="830" y="266" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">artificial intelligence</text>
+</svg>

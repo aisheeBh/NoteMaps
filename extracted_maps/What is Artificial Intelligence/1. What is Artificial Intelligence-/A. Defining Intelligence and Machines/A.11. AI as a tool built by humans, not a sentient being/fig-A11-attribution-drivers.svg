@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Why people attribute minds to machines</title>
+  <desc>Three design cues, first-person language, names and voices, and emotional expressions, and three human drivers, using ourselves as the model, wanting to explain and predict, and wanting connection, all lead to the attribution of a mind: it feels, it cares. That attribution carries risks of misplaced trust, dependence and blurred responsibility.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <rect x="30" y="60" width="270" height="300" rx="6" fill="#FAFAFA" stroke="#555555" stroke-width="1.5"/>
+  <text x="46" y="84" font-size="15" font-weight="bold" fill="#111111">Design cues</text>
+  <rect x="50" y="98" width="230" height="36" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="165" y="121" text-anchor="middle" font-size="14" fill="#000000">First-person language</text>
+  <rect x="50" y="202" width="230" height="36" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="165" y="225" text-anchor="middle" font-size="14" fill="#000000">Names, voices, avatars</text>
+  <rect x="50" y="306" width="230" height="36" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="165" y="329" text-anchor="middle" font-size="14" fill="#000000">Emotional expressions</text>
+
+  <rect x="660" y="60" width="270" height="300" rx="6" fill="#FAFAFA" stroke="#555555" stroke-width="1.5"/>
+  <text x="676" y="84" font-size="15" font-weight="bold" fill="#111111">Human drivers</text>
+  <rect x="680" y="98" width="230" height="36" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="795" y="121" text-anchor="middle" font-size="14" fill="#000000">Using ourselves as the model</text>
+  <rect x="680" y="202" width="230" height="36" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="795" y="225" text-anchor="middle" font-size="14" fill="#000000">Wanting to explain and predict</text>
+  <rect x="680" y="306" width="230" height="36" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="795" y="329" text-anchor="middle" font-size="14" fill="#000000">Wanting connection</text>
+
+  <rect x="360" y="170" width="240" height="100" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="214" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">ATTRIBUTION OF A MIND</text>
+  <text x="480" y="240" text-anchor="middle" font-size="15" fill="#FFFFFF">it feels, it cares</text>
+
+  <rect x="310" y="340" width="340" height="60" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="480" y="366" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Risks: misplaced trust,</text>
+  <text x="480" y="386" text-anchor="middle" font-size="14" fill="#000000">dependence, blurred responsibility</text>
+
+  <line x1="280" y1="116" x2="360" y2="190" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="280" y1="220" x2="360" y2="220" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="280" y1="324" x2="360" y2="250" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="680" y1="116" x2="600" y2="190" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="680" y1="220" x2="600" y2="220" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="680" y1="324" x2="600" y2="250" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="480" y1="270" x2="480" y2="338" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+</svg>

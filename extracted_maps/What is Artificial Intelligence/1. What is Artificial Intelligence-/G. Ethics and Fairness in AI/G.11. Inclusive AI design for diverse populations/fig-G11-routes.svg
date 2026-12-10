@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Four routes by which an AI system can exclude people</title>
+  <desc>Four routes lead to exclusion of a person from a service: by process, by data, by assumption and by interface. The process route also causes the data and assumption routes, shown by a dashed link.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Four routes by which an AI system can exclude people</text>
+  <rect x="20" y="110" width="200" height="96" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="120.0" y="142.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">By process</text>
+  <text x="120.0" y="163.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">affected people were</text>
+  <text x="120.0" y="182.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">never involved</text>
+  <rect x="260" y="110" width="200" height="96" rx="10" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="360.0" y="142.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">By data</text>
+  <text x="360.0" y="163.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">missing languages, ages,</text>
+  <text x="360.0" y="182.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">accents</text>
+  <rect x="500" y="110" width="200" height="96" rx="10" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="600.0" y="142.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">By assumption</text>
+  <text x="600.0" y="163.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">a narrow idea of the</text>
+  <text x="600.0" y="182.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">typical user</text>
+  <rect x="740" y="110" width="200" height="96" rx="10" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="840.0" y="142.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">By interface</text>
+  <text x="840.0" y="163.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">no access for assistive</text>
+  <text x="840.0" y="182.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">technology</text>
+  <rect x="330" y="330" width="300" height="60" rx="10" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480.0" y="354.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">A person is excluded</text>
+  <text x="480.0" y="373.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">from a service</text>
+  <line x1="120" y1="206" x2="420" y2="330" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="360" y1="206" x2="440" y2="330" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="600" y1="206" x2="520" y2="330" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="840" y1="206" x2="540" y2="330" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M120 110 V84 H600 V110" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <path d="M220 158 H260" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="360" y="78" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">also causes</text>
+</svg>

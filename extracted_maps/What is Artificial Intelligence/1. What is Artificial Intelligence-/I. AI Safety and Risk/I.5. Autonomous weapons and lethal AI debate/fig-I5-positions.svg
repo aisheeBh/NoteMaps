@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Positions in the debate</title>
+  <desc>Four positions ordered from prohibition to development under existing policy, with a horizontal arrow showing the ordering.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="50" font-size="22" font-weight="bold" text-anchor="middle" fill="#111111">Positions in the debate, ordered by how far they go</text>
+  <rect x="40" y="110" width="200" height="180" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="140.0" y="169.2" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">Prohibition</text>
+  <text x="140.0" y="193.2" font-size="15" text-anchor="middle" fill="#111111">A binding treaty</text>
+  <text x="140.0" y="217.2" font-size="15" text-anchor="middle" fill="#111111">banning some or all</text>
+  <text x="140.0" y="241.2" font-size="15" text-anchor="middle" fill="#111111">autonomous weapons.</text>
+  <rect x="260" y="110" width="200" height="180" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="360.0" y="169.2" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">Restriction</text>
+  <text x="360.0" y="193.2" font-size="15" text-anchor="middle" fill="#111111">Bans on the most</text>
+  <text x="360.0" y="217.2" font-size="15" text-anchor="middle" fill="#111111">dangerous categories,</text>
+  <text x="360.0" y="241.2" font-size="15" text-anchor="middle" fill="#111111">limits on the rest.</text>
+  <rect x="480" y="110" width="200" height="180" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="580.0" y="169.2" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">Existing law</text>
+  <text x="580.0" y="193.2" font-size="15" text-anchor="middle" fill="#111111">No new treaty; compliance</text>
+  <text x="580.0" y="217.2" font-size="15" text-anchor="middle" fill="#111111">rules and national</text>
+  <text x="580.0" y="241.2" font-size="15" text-anchor="middle" fill="#111111">policy.</text>
+  <rect x="700" y="110" width="220" height="180" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="810.0" y="169.2" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">Development</text>
+  <text x="810.0" y="193.2" font-size="15" text-anchor="middle" fill="#111111">Development and use under</text>
+  <text x="810.0" y="217.2" font-size="15" text-anchor="middle" fill="#111111">policy, testing and</text>
+  <text x="810.0" y="241.2" font-size="15" text-anchor="middle" fill="#111111">defence value.</text>
+  <line x1="40" y1="330" x2="920" y2="330" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="40" y="358" font-size="15" text-anchor="start" fill="#111111">More restrictive</text>
+  <text x="920" y="358" font-size="15" text-anchor="end" fill="#111111">More permissive</text>
+  <text x="480" y="500" font-size="13" text-anchor="middle" fill="#333333">Schematic ordering of positions; not a count of states.</text>
+</svg>

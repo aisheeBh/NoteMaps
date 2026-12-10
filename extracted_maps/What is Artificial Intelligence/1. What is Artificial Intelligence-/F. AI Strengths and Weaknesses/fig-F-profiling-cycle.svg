@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>A cycle for building and maintaining a capability profile</title>
+  <desc>Seven steps in a ring: define the task, build a test set, score by slice, trial in the workflow, measure outcomes, write the profile and monitor in use, with a return from monitoring to the start.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="385.0" y="64.0" width="190" height="72" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480.0" y="95.9" text-anchor="middle" font-size="14" fill="#000000">Define the task</text>
+  <text x="480.0" y="113.9" text-anchor="middle" font-size="14" fill="#000000">and conditions of use</text>
+  <rect x="588.3" y="135.5" width="190" height="72" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="683.3" y="167.4" text-anchor="middle" font-size="14" fill="#000000">Build a test set from</text>
+  <text x="683.3" y="185.4" text-anchor="middle" font-size="14" fill="#000000">real, rare and hard cases</text>
+  <rect x="638.5" y="296.3" width="190" height="72" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="733.5" y="328.2" text-anchor="middle" font-size="14" fill="#000000">Score by slice,</text>
+  <text x="733.5" y="346.2" text-anchor="middle" font-size="14" fill="#000000">not only overall</text>
+  <rect x="497.79999999999995" y="425.2" width="190" height="72" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="592.8" y="448.1" text-anchor="middle" font-size="14" fill="#000000">Trial in the real</text>
+  <text x="592.8" y="466.1" text-anchor="middle" font-size="14" fill="#000000">workflow, silently,</text>
+  <text x="592.8" y="484.1" text-anchor="middle" font-size="14" fill="#000000">then supervised</text>
+  <rect x="272.2" y="425.2" width="190" height="72" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="367.2" y="457.1" text-anchor="middle" font-size="14" fill="#000000">Measure outcomes</text>
+  <text x="367.2" y="475.1" text-anchor="middle" font-size="14" fill="#000000">against the alternative</text>
+  <rect x="131.5" y="296.3" width="190" height="72" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="226.5" y="328.2" text-anchor="middle" font-size="14" fill="#000000">Profile: where to</text>
+  <text x="226.5" y="346.2" text-anchor="middle" font-size="14" fill="#000000">trust, verify or withhold</text>
+  <rect x="181.7" y="135.5" width="190" height="72" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="276.7" y="167.4" text-anchor="middle" font-size="14" fill="#000000">Monitor in use and</text>
+  <text x="276.7" y="185.4" text-anchor="middle" font-size="14" fill="#000000">revisit when things change</text>
+  <line x1="579.7" y1="135.1" x2="583.6" y2="136.4" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="696.0" y1="212.3" x2="720.8" y2="291.5" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="690.5" y1="371.7" x2="635.8" y2="421.8" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="492.8" y1="461.2" x2="467.2" y2="461.2" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="324.2" y1="421.8" x2="269.5" y2="371.7" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="239.2" y1="291.5" x2="264.0" y2="212.3" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <path d="M276.7 131.5 L276.7 54 L480.0 54 L480.0 59.0" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <text x="480" y="288" text-anchor="middle" font-size="15" font-style="italic" fill="#111111">Repeat as the</text>
+  <text x="480" y="310" text-anchor="middle" font-size="15" font-style="italic" fill="#111111">conditions change</text>
+  <text x="480" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">A cycle for building and maintaining a capability profile</text>
+</svg>

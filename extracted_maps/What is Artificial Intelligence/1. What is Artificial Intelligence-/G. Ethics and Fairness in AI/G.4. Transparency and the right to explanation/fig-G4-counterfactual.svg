@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>A counterfactual explanation finds the nearest point across the decision boundary</title>
+  <desc>A scatter diagram with a diagonal decision boundary. Approved applicants lie above and to the right of the line; declined applicants lie below and to the left. The current applicant is just below the line; the nearest approved point is a small income increase away.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">A counterfactual explanation finds the nearest point across the boundary</text>
+  <path d="M80 90 V440 H540" fill="none" stroke="#222222" stroke-width="2"/>
+  <line x1="120" y1="400" x2="480" y2="120" stroke="#1F3B5C" stroke-width="3"/>
+  <text x="300" y="160" text-anchor="start" font-size="16" font-weight="bold" fill="#111111">Approved</text>
+  <text x="330" y="425" text-anchor="start" font-size="16" font-weight="bold" fill="#111111">Declined</text>
+  <text x="310" y="470" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Income (higher to the right)</text>
+  <text x="0" y="0" transform="translate(40 265) rotate(-90)" text-anchor="middle" font-size="14" fill="#111111">Debt relative to income (higher is worse)</text>
+  <circle cx="250" cy="330" r="8" fill="#8B0000" stroke="#000000" stroke-width="1.5"/>
+  <text x="262" y="352" text-anchor="start" font-size="14" font-weight="bold" fill="#111111">Current applicant</text>
+  <circle cx="228" cy="300" r="8" fill="#FFFFFF" stroke="#1E5E24" stroke-width="3"/>
+  <line x1="250" y1="330" x2="232" y2="303" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="282" y="296" text-anchor="start" font-size="14" font-weight="normal" fill="#111111">Income up by £3,000</text>
+  <text x="282" y="314" text-anchor="start" font-size="14" font-weight="normal" fill="#111111">is the smallest change</text>
+</svg>

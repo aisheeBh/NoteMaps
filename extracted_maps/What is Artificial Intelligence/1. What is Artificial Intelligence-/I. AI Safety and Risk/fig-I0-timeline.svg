@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Milestones in the development of AI safety, 1960 to 2025</title>
+  <desc>A horizontal timeline with nine milestones alternating above and below a line: Wiener's warning of 1960, Good's ultraintelligent machine of 1965, Bostrom's Superintelligence of 2014, the 2015 open letter, the Tay chatbot shutdown of 2016, the Asilomar AI Principles of 2017, the 2023 Bletchley Declaration and extinction statement, the 2024 Seoul commitments, and the 2025 Paris statement that the US and UK did not sign. Schematic and not to scale.</desc>
+  <text x="480" y="46" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">Milestones in the development of AI safety</text>
+  <line x1="50" y1="290" x2="910" y2="290" stroke="#222222" stroke-width="3"/>
+
+  <circle cx="90" cy="290" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="180" cy="290" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="270" cy="290" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="360" cy="290" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="450" cy="290" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="540" cy="290" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="630" cy="290" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="720" cy="290" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="810" cy="290" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+
+  <line x1="90" y1="240" x2="90" y2="280" stroke="#222222" stroke-width="1.5"/>
+  <text x="90" y="168" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">1960</text>
+  <text x="90" y="190" text-anchor="middle" font-size="14" fill="#111111">Wiener warns of</text>
+  <text x="90" y="210" text-anchor="middle" font-size="14" fill="#111111">machines serving</text>
+  <text x="90" y="230" text-anchor="middle" font-size="14" fill="#111111">purposes not ours</text>
+
+  <line x1="180" y1="300" x2="180" y2="340" stroke="#222222" stroke-width="1.5"/>
+  <text x="180" y="362" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">1965</text>
+  <text x="180" y="384" text-anchor="middle" font-size="14" fill="#111111">Good describes an</text>
+  <text x="180" y="404" text-anchor="middle" font-size="14" fill="#111111">ultraintelligent machine</text>
+
+  <line x1="270" y1="240" x2="270" y2="280" stroke="#222222" stroke-width="1.5"/>
+  <text x="270" y="168" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">2014</text>
+  <text x="270" y="190" text-anchor="middle" font-size="14" fill="#111111">Bostrom sets out</text>
+  <text x="270" y="210" text-anchor="middle" font-size="14" fill="#111111">the control problem</text>
+
+  <line x1="360" y1="300" x2="360" y2="340" stroke="#222222" stroke-width="1.5"/>
+  <text x="360" y="362" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">2015</text>
+  <text x="360" y="384" text-anchor="middle" font-size="14" fill="#111111">Open letter on</text>
+  <text x="360" y="404" text-anchor="middle" font-size="14" fill="#111111">robust AI research</text>
+
+  <line x1="450" y1="240" x2="450" y2="280" stroke="#222222" stroke-width="1.5"/>
+  <text x="450" y="168" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">2016</text>
+  <text x="450" y="190" text-anchor="middle" font-size="14" fill="#111111">Tay chatbot taken</text>
+  <text x="450" y="210" text-anchor="middle" font-size="14" fill="#111111">offline within a day</text>
+
+  <line x1="540" y1="300" x2="540" y2="340" stroke="#222222" stroke-width="1.5"/>
+  <text x="540" y="362" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">2017</text>
+  <text x="540" y="384" text-anchor="middle" font-size="14" fill="#111111">Asilomar</text>
+  <text x="540" y="404" text-anchor="middle" font-size="14" fill="#111111">AI Principles</text>
+
+  <line x1="630" y1="240" x2="630" y2="280" stroke="#222222" stroke-width="1.5"/>
+  <text x="630" y="168" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">2023</text>
+  <text x="630" y="190" text-anchor="middle" font-size="14" fill="#111111">Bletchley Declaration;</text>
+  <text x="630" y="210" text-anchor="middle" font-size="14" fill="#111111">extinction statement</text>
+
+  <line x1="720" y1="300" x2="720" y2="340" stroke="#222222" stroke-width="1.5"/>
+  <text x="720" y="362" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">2024</text>
+  <text x="720" y="384" text-anchor="middle" font-size="14" fill="#111111">Seoul: 16 companies</text>
+  <text x="720" y="404" text-anchor="middle" font-size="14" fill="#111111">make safety commitments</text>
+
+  <line x1="810" y1="240" x2="810" y2="280" stroke="#222222" stroke-width="1.5"/>
+  <text x="810" y="168" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">2025</text>
+  <text x="810" y="190" text-anchor="middle" font-size="14" fill="#111111">Paris statement:</text>
+  <text x="810" y="210" text-anchor="middle" font-size="14" fill="#111111">US and UK do not sign</text>
+
+  <text x="480" y="480" text-anchor="middle" font-size="14" fill="#111111">Selected events only; spacing is even and not to scale. Dates are of the event or publication.</text>
+</svg>

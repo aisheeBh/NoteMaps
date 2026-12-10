@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Milestones of symbolic AI, 1956 to 1984</title>
+  <desc>Four columns, one for each period. 1956 to 1959: Logic Theorist, General Problem Solver, LISP. 1964 to 1972: ELIZA, Dendral, SHRDLU, Shakey with A* search and STRIPS, Prolog. 1972 to 1980: MYCIN, frames, scripts and semantic networks, PROSPECTOR. 1980 to 1984: XCON, expert-system shells, Cyc. Columns run left to right in time.</desc>
+
+  <!-- period headers -->
+  <rect x="30" y="40" width="210" height="60" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="135" y="66" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">1956 to 1959</text>
+  <text x="135" y="88" text-anchor="middle" font-size="14" fill="#FFFFFF">General methods</text>
+
+  <rect x="255" y="40" width="210" height="60" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="360" y="66" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">1964 to 1972</text>
+  <text x="360" y="88" text-anchor="middle" font-size="14" fill="#FFFFFF">Language and robots</text>
+
+  <rect x="480" y="40" width="210" height="60" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="585" y="66" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">1972 to 1980</text>
+  <text x="585" y="88" text-anchor="middle" font-size="14" fill="#FFFFFF">Knowledge and medicine</text>
+
+  <rect x="705" y="40" width="210" height="60" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="810" y="66" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">1980 to 1984</text>
+  <text x="810" y="88" text-anchor="middle" font-size="14" fill="#FFFFFF">Commercial systems</text>
+
+  <!-- column 1 -->
+  <rect x="30" y="120" width="210" height="330" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <rect x="50" y="145" width="170" height="44" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="135" y="172" text-anchor="middle" font-size="15" fill="#000000">Logic Theorist</text>
+  <rect x="50" y="205" width="170" height="44" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="135" y="232" text-anchor="middle" font-size="14" fill="#000000">General Problem Solver</text>
+  <rect x="50" y="265" width="170" height="44" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="135" y="292" text-anchor="middle" font-size="15" fill="#000000">LISP language</text>
+
+  <!-- column 2 -->
+  <rect x="255" y="120" width="210" height="330" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <rect x="275" y="145" width="170" height="44" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="360" y="172" text-anchor="middle" font-size="15" fill="#000000">ELIZA chatbot</text>
+  <rect x="275" y="199" width="170" height="44" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="360" y="218" text-anchor="middle" font-size="15" fill="#000000">Dendral begins</text>
+  <text x="360" y="236" text-anchor="middle" font-size="14" fill="#000000">chemistry, 1965</text>
+  <rect x="275" y="253" width="170" height="44" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="360" y="280" text-anchor="middle" font-size="15" fill="#000000">SHRDLU blocks world</text>
+  <rect x="275" y="307" width="170" height="58" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="360" y="330" text-anchor="middle" font-size="15" fill="#000000">Shakey robot,</text>
+  <text x="360" y="350" text-anchor="middle" font-size="14" fill="#000000">A* search, STRIPS</text>
+  <rect x="275" y="375" width="170" height="44" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="360" y="402" text-anchor="middle" font-size="15" fill="#000000">Prolog language</text>
+
+  <!-- column 3 -->
+  <rect x="480" y="120" width="210" height="330" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <rect x="500" y="145" width="170" height="44" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="585" y="172" text-anchor="middle" font-size="15" fill="#000000">MYCIN for infections</text>
+  <rect x="500" y="205" width="170" height="58" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="585" y="228" text-anchor="middle" font-size="15" fill="#000000">Frames, scripts and</text>
+  <text x="585" y="248" text-anchor="middle" font-size="15" fill="#000000">semantic networks</text>
+  <rect x="500" y="277" width="170" height="58" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="585" y="301" text-anchor="middle" font-size="15" fill="#000000">PROSPECTOR for</text>
+  <text x="585" y="321" text-anchor="middle" font-size="15" fill="#000000">geology</text>
+
+  <!-- column 4 -->
+  <rect x="705" y="120" width="210" height="330" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <rect x="725" y="145" width="170" height="58" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="810" y="168" text-anchor="middle" font-size="15" fill="#000000">XCON configures</text>
+  <text x="810" y="188" text-anchor="middle" font-size="15" fill="#000000">computers at DEC</text>
+  <rect x="725" y="217" width="170" height="44" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="810" y="244" text-anchor="middle" font-size="15" fill="#000000">Expert-system shells</text>
+  <rect x="725" y="275" width="170" height="58" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="810" y="298" text-anchor="middle" font-size="15" fill="#000000">Cyc common-sense</text>
+  <text x="810" y="318" text-anchor="middle" font-size="15" fill="#000000">project begins</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The proxy problem in a health-care risk algorithm</title>
+  <desc>A schematic grid with four columns: group, actual need which is not measured directly, spending used as the proxy, and the outcome of being flagged for extra care. In the first row, a group with moderate need has high spending and is flagged. In the second row, a group with high need has the same spending, so the proxy scores both alike, and the second group is not flagged though sicker. Schematic illustration of a mechanism described in a study, not data.</desc>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">When a proxy drifts from the need it stands for</text>
+
+  <rect x="170" y="84" width="230" height="50" rx="6" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="285" y="106" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Actual need</text>
+  <text x="285" y="124" text-anchor="middle" font-size="13" fill="#111111">not measured directly</text>
+
+  <rect x="430" y="84" width="230" height="50" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="545" y="106" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Proxy used by the system</text>
+  <text x="545" y="124" text-anchor="middle" font-size="13" fill="#111111">spending on care</text>
+
+  <rect x="690" y="84" width="230" height="50" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="805" y="106" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Outcome</text>
+  <text x="805" y="124" text-anchor="middle" font-size="13" fill="#111111">flagged for extra care</text>
+
+  <rect x="30" y="160" width="130" height="110" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="95" y="210" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Group A</text>
+  <text x="95" y="232" text-anchor="middle" font-size="13" fill="#111111">same spending</text>
+
+  <rect x="170" y="160" width="230" height="110" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="285" y="210" text-anchor="middle" font-size="15" fill="#111111">Moderate need</text>
+  <rect x="430" y="160" width="230" height="110" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="545" y="210" text-anchor="middle" font-size="15" fill="#111111">High spending</text>
+  <rect x="690" y="160" width="230" height="110" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="805" y="210" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Flagged for care</text>
+
+  <rect x="30" y="290" width="130" height="110" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="95" y="340" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Group B</text>
+  <text x="95" y="362" text-anchor="middle" font-size="13" fill="#111111">same spending</text>
+
+  <rect x="170" y="290" width="230" height="110" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="285" y="333" text-anchor="middle" font-size="15" fill="#111111">High need</text>
+  <text x="285" y="355" text-anchor="middle" font-size="14" fill="#111111">more than Group A</text>
+  <rect x="430" y="290" width="230" height="110" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="545" y="340" text-anchor="middle" font-size="15" fill="#111111">High spending</text>
+  <text x="545" y="362" text-anchor="middle" font-size="14" fill="#111111">the same score</text>
+  <rect x="690" y="290" width="230" height="110" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="805" y="333" text-anchor="middle" font-size="15" fill="#111111">Not flagged</text>
+  <text x="805" y="355" text-anchor="middle" font-size="14" fill="#111111">though sicker</text>
+
+  <text x="480" y="440" text-anchor="middle" font-size="15" fill="#111111">At the same spending, the patients in Group B were sicker than those in Group A.</text>
+
+  <text x="480" y="500" text-anchor="middle" font-size="13" fill="#333333">Schematic of the mechanism reported in the study; group labels are generic and the figures are not data.</text>
+</svg>

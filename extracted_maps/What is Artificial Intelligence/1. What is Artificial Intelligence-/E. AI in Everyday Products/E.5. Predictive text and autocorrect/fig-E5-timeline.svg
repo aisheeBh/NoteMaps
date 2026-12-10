@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Typing assistance on phones, from keypad prediction to transformer models</title>
+  <desc>A timeline with four periods. In the 1990s, T9 guessed words on keypad phones and word processors had spell checkers and autocorrect. In 2007 to 2010 touch-screen keyboards gained autocorrect, gesture typing and third-party predictive keyboards. From 2014 to 2018 suggestion bars appeared on major phone keyboards, neural network prediction arrived and federated learning was used for keyboard models. From 2023 transformer language models began running in phone keyboards, with whole-phrase suggestions.</desc>
+  <text x="480" y="46" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Typing assistance on phones, from keypad to transformers</text>
+
+  <line x1="40" y1="262" x2="920" y2="262" stroke="#222222" stroke-width="3"/>
+
+  <text x="125" y="232" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">1990s</text>
+  <circle cx="125" cy="262" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <rect x="15" y="290" width="220" height="200" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="30" y="316" font-size="14" fill="#000000">T9 on keypad phones guesses</text>
+  <text x="30" y="338" font-size="14" fill="#000000">words from key sequences</text>
+  <text x="30" y="368" font-size="14" fill="#000000">Word-processor spell checkers</text>
+  <text x="30" y="390" font-size="14" fill="#000000">and autocorrect</text>
+
+  <text x="355" y="232" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">2007 to 2010</text>
+  <circle cx="355" cy="262" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <rect x="245" y="290" width="220" height="200" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="260" y="316" font-size="14" fill="#000000">Touch-screen keyboards with</text>
+  <text x="260" y="338" font-size="14" fill="#000000">autocorrect</text>
+  <text x="260" y="368" font-size="14" fill="#000000">Gesture typing by swiping</text>
+  <text x="260" y="390" font-size="14" fill="#000000">across keys</text>
+  <text x="260" y="420" font-size="14" fill="#000000">Third-party keyboards</text>
+
+  <text x="585" y="232" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">2014 to 2018</text>
+  <circle cx="585" cy="262" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <rect x="475" y="290" width="220" height="200" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="490" y="316" font-size="14" fill="#000000">Suggestion bars on major</text>
+  <text x="490" y="338" font-size="14" fill="#000000">phone keyboards</text>
+  <text x="490" y="368" font-size="14" fill="#000000">Neural network prediction</text>
+  <text x="490" y="398" font-size="14" fill="#000000">Federated learning for</text>
+  <text x="490" y="420" font-size="14" fill="#000000">keyboard models</text>
+
+  <text x="815" y="232" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">2023 onwards</text>
+  <circle cx="815" cy="262" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <rect x="705" y="290" width="220" height="200" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="720" y="316" font-size="14" fill="#000000">Transformer language models</text>
+  <text x="720" y="338" font-size="14" fill="#000000">in phone keyboards</text>
+  <text x="720" y="368" font-size="14" fill="#000000">Whole-phrase suggestions</text>
+</svg>

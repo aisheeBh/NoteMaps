@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Four steps for managing dependence on an AI provider</title>
+  <desc>Four boxes in sequence: map the stack, read the terms, test portability, and keep a tested alternative. A dashed return arrow shows that the cycle is repeated after each change by the provider.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="46" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">Four steps for managing dependence on an AI provider</text>
+  <rect x="45" y="130" width="180" height="180" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2.5"/>
+  <text x="135" y="164" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">1. Map the stack</text>
+  <text x="135" y="196" text-anchor="middle" font-size="15" fill="#111111">Model, cloud, data</text>
+  <text x="135" y="216" text-anchor="middle" font-size="15" fill="#111111">and people who can</text>
+  <text x="135" y="236" text-anchor="middle" font-size="15" fill="#111111">change settings</text>
+  <rect x="275" y="130" width="180" height="180" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2.5"/>
+  <text x="365" y="164" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">2. Read the terms</text>
+  <text x="365" y="196" text-anchor="middle" font-size="15" fill="#111111">Price changes, notice,</text>
+  <text x="365" y="216" text-anchor="middle" font-size="15" fill="#111111">data retention and</text>
+  <text x="365" y="236" text-anchor="middle" font-size="15" fill="#111111">the exit route</text>
+  <rect x="505" y="130" width="180" height="180" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2.5"/>
+  <text x="595" y="164" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">3. Test portability</text>
+  <text x="595" y="196" text-anchor="middle" font-size="15" fill="#111111">Estimate the cost of</text>
+  <text x="595" y="216" text-anchor="middle" font-size="15" fill="#111111">moving prompts, tests</text>
+  <text x="595" y="236" text-anchor="middle" font-size="15" fill="#111111">and staff training</text>
+  <rect x="735" y="130" width="180" height="180" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="825" y="164" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">4. Keep an option</text>
+  <text x="825" y="196" text-anchor="middle" font-size="15" fill="#111111">Run a small share on</text>
+  <text x="825" y="216" text-anchor="middle" font-size="15" fill="#111111">a second provider so</text>
+  <text x="825" y="236" text-anchor="middle" font-size="15" fill="#111111">switching is tested</text>
+  <line x1="227" y1="220" x2="271" y2="220" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="457" y1="220" x2="501" y2="220" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="687" y1="220" x2="731" y2="220" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M825 310 L825 390 L135 390 L135 316" fill="none" stroke="#222222" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#arrow)"/>
+  <text x="480" y="420" text-anchor="middle" font-size="17" fill="#111111">Repeat after each change in terms, models or safety settings</text>
+  <text x="480" y="492" text-anchor="middle" font-size="14" fill="#111111">Schematic of a review cycle. The steps are the same for any provider.</text>
+</svg>

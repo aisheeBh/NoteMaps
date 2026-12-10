@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>How a shortcut learned from typical data produces a confident error</title>
+  <desc>Training photographs show cows on grass, so the model learns that a green background means cow. A test set of similar photographs gives high accuracy that hides the shortcut; an edge case, a cow on a beach, produces a confident wrong answer.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="25.0" y="214.0" width="170" height="72" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="110" y="245.9" text-anchor="middle" font-size="14" fill="#000000">Training data: most cows</text>
+  <text x="110" y="263.9" text-anchor="middle" font-size="14" fill="#000000">photographed on grass</text>
+  <rect x="230.0" y="210.0" width="200" height="80" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="330" y="245.9" text-anchor="middle" font-size="14" fill="#FFFFFF">Model learns a shortcut:</text>
+  <text x="330" y="263.9" text-anchor="middle" font-size="14" fill="#FFFFFF">green background means cow</text>
+  <rect x="500.0" y="98.0" width="200" height="64" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="600" y="125.9" text-anchor="middle" font-size="14" fill="#000000">Test set drawn from</text>
+  <text x="600" y="143.9" text-anchor="middle" font-size="14" fill="#000000">the same kind of photos</text>
+  <rect x="765.0" y="98.0" width="170" height="64" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="850" y="134.9" text-anchor="middle" font-size="14" fill="#000000">High test accuracy</text>
+  <rect x="500.0" y="338.0" width="200" height="64" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="600" y="365.9" text-anchor="middle" font-size="14" font-weight="bold" fill="#000000">Edge case:</text>
+  <text x="600" y="383.9" text-anchor="middle" font-size="14" fill="#000000">a cow on a beach</text>
+  <rect x="760.0" y="334.0" width="180" height="72" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="850" y="365.9" text-anchor="middle" font-size="14" fill="#000000">Confident wrong answer:</text>
+  <text x="850" y="383.9" text-anchor="middle" font-size="14" fill="#000000">no cow</text>
+  <line x1="200.0" y1="250.0" x2="225.0" y2="250.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="424.6" y1="208.0" x2="523.4" y2="164.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="705.0" y1="130.0" x2="760.0" y2="130.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="424.6" y1="292.0" x2="523.4" y2="336.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="705.0" y1="370.0" x2="755.0" y2="370.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="850" y1="162" x2="850" y2="334" stroke="#222222" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <text x="840" y="258" text-anchor="end" font-size="14" fill="#111111">hides the shortcut</text>
+  <text x="480" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">How a shortcut learned from typical data produces a confident error</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Goodhart's law schematic</title>
+  <desc>A rising measured score and an intended goal that rises, peaks and falls as optimisation pressure increases. A shaded zone marks where the score keeps rising while the goal falls.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="45" font-size="20" font-weight="bold" text-anchor="middle" fill="#111111">Goodhart's law: a measure that becomes a target can stop tracking the goal</text>
+  <rect x="520.2" y="140" width="199.8" height="300" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="530.2" y="384" font-size="14" text-anchor="start" fill="#111111">proxy keeps rising</text>
+  <text x="530.2" y="404" font-size="14" text-anchor="start" fill="#111111">true value falls</text>
+  <line x1="120" y1="440" x2="720" y2="440" stroke="#222222" stroke-width="2"/>
+  <line x1="120" y1="140" x2="120" y2="440" stroke="#222222" stroke-width="2"/>
+  <polyline points="120.0,440.0 135.0,432.5 150.0,425.0 165.0,417.5 180.0,410.0 195.0,402.5 210.0,395.0 225.0,387.5 240.0,380.0 255.0,372.5 270.0,365.0 285.0,357.5 300.0,350.0 315.0,342.5 330.0,335.0 345.0,327.5 360.0,320.0 375.0,312.5 390.0,305.0 405.0,297.5 420.0,290.0 435.0,282.5 450.0,275.0 465.0,267.5 480.0,260.0 495.0,252.5 510.0,245.0 525.0,237.5 540.0,230.0 555.0,222.5 570.0,215.0 585.0,207.5 600.0,200.0 615.0,192.5 630.0,185.0 645.0,177.5 660.0,170.0 675.0,162.5 690.0,155.0 705.0,147.5 720.0,140.0" fill="none" stroke="#1F3B5C" stroke-width="3"/>
+  <polyline points="120.0,440.0 135.0,431.0 150.0,422.0 165.0,413.1 180.0,404.3 195.0,395.5 210.0,386.9 225.0,378.4 240.0,370.2 255.0,362.1 270.0,354.2 285.0,346.6 300.0,339.3 315.0,332.3 330.0,325.6 345.0,319.2 360.0,313.3 375.0,307.7 390.0,302.6 405.0,297.9 420.0,293.8 435.0,290.1 450.0,286.9 465.0,284.3 480.0,282.3 495.0,280.9 510.0,280.1 525.0,280.0 540.0,280.6 555.0,281.9 570.0,283.9 585.0,286.7 600.0,290.2 615.0,294.6 630.0,299.8 645.0,305.9 660.0,312.8 675.0,320.7 690.0,329.5 705.0,339.3 720.0,350.0" fill="none" stroke="#000000" stroke-width="2.5" stroke-dasharray="10 6"/>
+  <text x="735" y="140" font-size="15" font-weight="bold" text-anchor="start" fill="#111111">Measured score</text>
+  <text x="735" y="160" font-size="14" text-anchor="start" fill="#111111">(proxy)</text>
+  <text x="735" y="352" font-size="15" font-weight="bold" text-anchor="start" fill="#111111">Intended goal</text>
+  <text x="735" y="372" font-size="14" text-anchor="start" fill="#111111">(true value)</text>
+  <text x="420" y="478" font-size="15" text-anchor="middle" fill="#111111">Optimisation pressure: effort spent raising the measure</text>
+  <text transform="translate(78,290) rotate(-90)" font-size="15" text-anchor="middle" fill="#111111">Value</text>
+  <text x="480" y="510" font-size="13" text-anchor="middle" fill="#333333">Schematic; not plotted from data.</text>
+</svg>

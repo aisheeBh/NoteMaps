@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Checks before deploying a pricing or personalisation change</title>
+  <desc>A proposed change passes through four questions in a row: would customers accept it if they saw how it works, does it rely on sensitive data or proxies, could it align prices with competitors, and are guardrails and monitoring in place. Passing all four leads to deployment with monitoring by group. Failing any question leads to redesign or legal review.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <rect x="25" y="100" width="150" height="80" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="100" y="128" text-anchor="middle" font-size="16" fill="#111111">Proposed pricing</text>
+  <text x="100" y="150" text-anchor="middle" font-size="16" fill="#111111">or personalisation</text>
+  <text x="100" y="172" text-anchor="middle" font-size="16" fill="#111111">change</text>
+
+  <rect x="25" y="230" width="150" height="80" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="100" y="256" text-anchor="middle" font-size="16" fill="#111111">Would customers</text>
+  <text x="100" y="277" text-anchor="middle" font-size="16" fill="#111111">accept it if they</text>
+  <text x="100" y="298" text-anchor="middle" font-size="16" fill="#111111">saw how it works?</text>
+
+  <rect x="215" y="230" width="150" height="80" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="290" y="256" text-anchor="middle" font-size="16" fill="#111111">Does it rely on</text>
+  <text x="290" y="277" text-anchor="middle" font-size="16" fill="#111111">sensitive data</text>
+  <text x="290" y="298" text-anchor="middle" font-size="16" fill="#111111">or proxies?</text>
+
+  <rect x="405" y="230" width="150" height="80" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480" y="256" text-anchor="middle" font-size="16" fill="#111111">Could it align</text>
+  <text x="480" y="277" text-anchor="middle" font-size="16" fill="#111111">prices with</text>
+  <text x="480" y="298" text-anchor="middle" font-size="16" fill="#111111">competitors?</text>
+
+  <rect x="595" y="230" width="150" height="80" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="670" y="256" text-anchor="middle" font-size="16" fill="#111111">Guardrails and</text>
+  <text x="670" y="277" text-anchor="middle" font-size="16" fill="#111111">monitoring ready?</text>
+
+  <rect x="785" y="230" width="150" height="80" rx="4" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="860" y="256" text-anchor="middle" font-size="16" fill="#000000">Deploy and monitor</text>
+  <text x="860" y="277" text-anchor="middle" font-size="16" fill="#000000">outcomes by group</text>
+
+  <rect x="290" y="450" width="190" height="60" rx="4" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="385" y="477" text-anchor="middle" font-size="16" fill="#000000">Redesign or seek</text>
+  <text x="385" y="499" text-anchor="middle" font-size="16" fill="#000000">legal review</text>
+
+  <line x1="100" y1="180" x2="100" y2="228" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="175" y1="270" x2="213" y2="270" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="194" y="262" text-anchor="middle" font-size="14" fill="#111111">yes</text>
+  <line x1="365" y1="270" x2="403" y2="270" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="384" y="262" text-anchor="middle" font-size="14" fill="#111111">no</text>
+  <line x1="555" y1="270" x2="593" y2="270" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="574" y="262" text-anchor="middle" font-size="14" fill="#111111">no</text>
+  <line x1="745" y1="270" x2="783" y2="270" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="764" y="262" text-anchor="middle" font-size="14" fill="#111111">yes</text>
+
+  <line x1="100" y1="310" x2="100" y2="420" stroke="#222222" stroke-width="2"/>
+  <line x1="290" y1="310" x2="290" y2="420" stroke="#222222" stroke-width="2"/>
+  <line x1="480" y1="310" x2="480" y2="420" stroke="#222222" stroke-width="2"/>
+  <line x1="670" y1="310" x2="670" y2="420" stroke="#222222" stroke-width="2"/>
+  <line x1="100" y1="420" x2="670" y2="420" stroke="#222222" stroke-width="2"/>
+  <line x1="385" y1="420" x2="385" y2="448" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="108" y="368" text-anchor="start" font-size="14" fill="#111111">no</text>
+  <text x="298" y="368" text-anchor="start" font-size="14" fill="#111111">yes</text>
+  <text x="488" y="368" text-anchor="start" font-size="14" fill="#111111">yes</text>
+  <text x="678" y="368" text-anchor="start" font-size="14" fill="#111111">no</text>
+</svg>

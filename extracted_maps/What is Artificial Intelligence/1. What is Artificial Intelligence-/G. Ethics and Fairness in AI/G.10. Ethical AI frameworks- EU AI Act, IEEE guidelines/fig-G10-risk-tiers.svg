@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The four risk tiers of the EU AI Act</title>
+  <desc>Four tiers from top to bottom: unacceptable risk, which is prohibited; high risk, with strict requirements; limited risk, with transparency duties; and minimal risk, with no new obligations. Each tier has a short description of what it covers.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">The four risk tiers of the EU AI Act</text>
+  <rect x="40" y="90" width="260" height="76" rx="10" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="170.0" y="121.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Unacceptable risk</text>
+  <text x="170.0" y="142.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">prohibited</text>
+  <rect x="320" y="90" width="600" height="76" rx="10" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="620.0" y="122.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">Harmful manipulation, social scoring, untargeted face scraping,</text>
+  <text x="620.0" y="141.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">emotion recognition at work and in schools</text>
+  <rect x="40" y="190" width="260" height="76" rx="10" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="170.0" y="221.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">High risk</text>
+  <text x="170.0" y="242.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">strict requirements</text>
+  <rect x="320" y="190" width="600" height="76" rx="10" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="620.0" y="222.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">Employment, education, essential services including credit,</text>
+  <text x="620.0" y="241.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">law enforcement and justice: risk management, oversight</text>
+  <rect x="40" y="290" width="260" height="76" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="170.0" y="321.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Limited risk</text>
+  <text x="170.0" y="342.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">transparency duties</text>
+  <rect x="320" y="290" width="600" height="76" rx="10" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="620.0" y="322.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">Chatbots must disclose that they are AI;</text>
+  <text x="620.0" y="341.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">synthetic content must be identifiable</text>
+  <rect x="40" y="390" width="260" height="76" rx="10" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="170.0" y="421.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Minimal risk</text>
+  <text x="170.0" y="442.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">no new obligations</text>
+  <rect x="320" y="390" width="600" height="76" rx="10" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="620.0" y="422.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">Most AI, such as spam filters and game characters</text>
+  <text x="620.0" y="441.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">with voluntary codes encouraged</text>
+  <text x="480" y="508" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111" font-style="italic">Simplified summary; rules for general-purpose AI models are separate.</text>
+</svg>

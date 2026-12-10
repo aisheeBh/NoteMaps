@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Intellectual property questions across a generative AI training pipeline</title>
+  <desc>Five stages in a row, from acquiring works to generating outputs. Beneath each stage is the intellectual property question it raises, such as whether access was lawful, whether copying needs permission, and whether outputs reproduce protected material.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Intellectual property questions across the training pipeline</text>
+
+  <rect x="26" y="100" width="164" height="110" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="108" y="138" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">1. Acquire</text>
+  <text x="108" y="164" text-anchor="middle" font-size="15" fill="#111111">works and data</text>
+
+  <rect x="210" y="100" width="164" height="110" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="292" y="138" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">2. Copy and</text>
+  <text x="292" y="164" text-anchor="middle" font-size="15" fill="#111111">store for training</text>
+
+  <rect x="394" y="100" width="164" height="110" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="476" y="138" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">3. Train the</text>
+  <text x="476" y="164" text-anchor="middle" font-size="15" fill="#111111">model</text>
+
+  <rect x="578" y="100" width="164" height="110" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="660" y="138" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">4. Hold the</text>
+  <text x="660" y="164" text-anchor="middle" font-size="15" fill="#111111">trained model</text>
+
+  <rect x="762" y="100" width="172" height="110" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="848" y="138" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">5. Generate</text>
+  <text x="848" y="164" text-anchor="middle" font-size="15" fill="#111111">outputs</text>
+
+  <line x1="190" y1="155" x2="208" y2="155" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="374" y1="155" x2="392" y2="155" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="558" y1="155" x2="576" y2="155" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="742" y1="155" x2="760" y2="155" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="26" y="240" width="164" height="150" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="108" y="272" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Was access</text>
+  <text x="108" y="294" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">lawful?</text>
+  <text x="108" y="324" text-anchor="middle" font-size="14" fill="#111111">Licences, opt-outs</text>
+  <text x="108" y="344" text-anchor="middle" font-size="14" fill="#111111">and piracy tests</text>
+
+  <rect x="210" y="240" width="164" height="150" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="292" y="272" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Does copying</text>
+  <text x="292" y="294" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">need permission?</text>
+  <text x="292" y="324" text-anchor="middle" font-size="14" fill="#111111">Exceptions such as</text>
+  <text x="292" y="344" text-anchor="middle" font-size="14" fill="#111111">text and data mining</text>
+
+  <rect x="394" y="240" width="164" height="150" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="476" y="272" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Is training</text>
+  <text x="476" y="294" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">a fair use?</text>
+  <text x="476" y="324" text-anchor="middle" font-size="14" fill="#111111">Case by case in the</text>
+  <text x="476" y="344" text-anchor="middle" font-size="14" fill="#111111">United States</text>
+
+  <rect x="578" y="240" width="164" height="150" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="660" y="272" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Does the model</text>
+  <text x="660" y="294" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">hold copies?</text>
+  <text x="660" y="324" text-anchor="middle" font-size="14" fill="#111111">Central to the</text>
+  <text x="660" y="344" text-anchor="middle" font-size="14" fill="#111111">Getty ruling</text>
+
+  <rect x="762" y="240" width="172" height="150" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="848" y="272" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Does the output</text>
+  <text x="848" y="294" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">reproduce</text>
+  <text x="848" y="324" text-anchor="middle" font-size="14" fill="#111111">protected material</text>
+  <text x="848" y="344" text-anchor="middle" font-size="14" fill="#111111">or a mark?</text>
+
+  <text x="480" y="470" text-anchor="middle" font-size="15" fill="#111111">Schematic; the order of stages is simplified.</text>
+</svg>

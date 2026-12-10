@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Where AI acts in the early drug discovery pipeline</title>
+  <desc>Four pipeline stages from target identification to clinical testing in people. Under each stage is the role AI plays. AI speeds up the first three stages; clinical efficacy in people, the fourth stage, has changed least so far.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="50" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Where AI acts in the drug discovery pipeline</text>
+  <text x="480" y="82" text-anchor="middle" font-size="16" fill="#111111">AI speeds up the early stages more than the clinical stage</text>
+
+  <rect x="30" y="150" width="180" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="120" y="186" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Target</text>
+  <text x="120" y="210" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">identification</text>
+
+  <rect x="270" y="150" width="180" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="360" y="186" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Hit finding</text>
+  <text x="360" y="210" text-anchor="middle" font-size="15" fill="#111111">screening compounds</text>
+
+  <rect x="510" y="150" width="180" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="600" y="186" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Lead optimisation</text>
+  <text x="600" y="210" text-anchor="middle" font-size="15" fill="#111111">improving a candidate</text>
+
+  <rect x="750" y="150" width="180" height="90" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="840" y="186" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Clinical testing</text>
+  <text x="840" y="210" text-anchor="middle" font-size="15" fill="#111111">in people</text>
+
+  <line x1="212" y1="195" x2="266" y2="195" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="452" y1="195" x2="506" y2="195" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="692" y1="195" x2="746" y2="195" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <line x1="120" y1="242" x2="120" y2="296" stroke="#222222" stroke-width="2"/>
+  <line x1="360" y1="242" x2="360" y2="296" stroke="#222222" stroke-width="2"/>
+  <line x1="600" y1="242" x2="600" y2="296" stroke="#222222" stroke-width="2"/>
+  <line x1="840" y1="242" x2="840" y2="296" stroke="#222222" stroke-width="2"/>
+
+  <rect x="30" y="300" width="180" height="110" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="120" y="330" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">AI role</text>
+  <text x="120" y="354" text-anchor="middle" font-size="15" fill="#111111">pattern search across</text>
+  <text x="120" y="376" text-anchor="middle" font-size="15" fill="#111111">omics and literature</text>
+
+  <rect x="270" y="300" width="180" height="110" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="360" y="330" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">AI role</text>
+  <text x="360" y="354" text-anchor="middle" font-size="15" fill="#111111">virtual screening of</text>
+  <text x="360" y="376" text-anchor="middle" font-size="15" fill="#111111">very large libraries</text>
+
+  <rect x="510" y="300" width="180" height="110" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="600" y="330" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">AI role</text>
+  <text x="600" y="354" text-anchor="middle" font-size="15" fill="#111111">predicted properties</text>
+  <text x="600" y="376" text-anchor="middle" font-size="15" fill="#111111">guide molecule design</text>
+
+  <rect x="750" y="300" width="180" height="110" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="840" y="330" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">AI role</text>
+  <text x="840" y="354" text-anchor="middle" font-size="15" fill="#111111">efficacy in people</text>
+  <text x="840" y="376" text-anchor="middle" font-size="15" fill="#111111">least changed by AI</text>
+
+  <text x="480" y="470" text-anchor="middle" font-size="16" fill="#111111">Early stages are faster to search; clinical stages still decide success.</text>
+  <text x="480" y="505" text-anchor="middle" font-size="14" fill="#111111">Schematic of the pipeline; stages simplified and not drawn from a single dataset.</text>
+</svg>

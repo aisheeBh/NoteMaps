@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Three inputs combine to produce a trained model's capability</title>
+  <desc>Three boxes labelled compute, data and algorithms each feed into a central box for the capability of a trained model. Labels state what each input is and what limits it.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="48" text-anchor="middle" font-size="24" fill="#111111">Three inputs that drive AI progress</text>
+
+  <!-- Compute -->
+  <rect x="60" y="100" width="260" height="150" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="190" y="140" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Compute</text>
+  <text x="190" y="170" text-anchor="middle" font-size="15" fill="#111111">Arithmetic performed in training</text>
+  <text x="190" y="194" text-anchor="middle" font-size="15" fill="#111111">Limited by chips, power, money</text>
+  <text x="190" y="218" text-anchor="middle" font-size="15" fill="#111111">Growing about 5 times a year</text>
+
+  <!-- Data -->
+  <rect x="350" y="100" width="260" height="150" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="140" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Data</text>
+  <text x="480" y="170" text-anchor="middle" font-size="15" fill="#111111">Examples the model learns from</text>
+  <text x="480" y="194" text-anchor="middle" font-size="15" fill="#111111">Limited by quality and stock</text>
+  <text x="480" y="218" text-anchor="middle" font-size="15" fill="#111111">Licensing and synthetic use</text>
+
+  <!-- Algorithms -->
+  <rect x="640" y="100" width="260" height="150" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="770" y="140" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Algorithms</text>
+  <text x="770" y="170" text-anchor="middle" font-size="15" fill="#111111">Architectures and training methods</text>
+  <text x="770" y="194" text-anchor="middle" font-size="15" fill="#111111">Arrive in unpredictable jumps</text>
+  <text x="770" y="218" text-anchor="middle" font-size="15" fill="#111111">Need about 3 times less compute</text>
+
+  <!-- Arrows -->
+  <line x1="190" y1="252" x2="330" y2="338" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="480" y1="252" x2="480" y2="330" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="770" y1="252" x2="630" y2="338" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Core -->
+  <rect x="270" y="340" width="420" height="96" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="378" text-anchor="middle" font-size="22" font-weight="bold" fill="#FFFFFF">Capability of a trained model</text>
+  <text x="480" y="410" text-anchor="middle" font-size="15" fill="#FFFFFF">Inputs multiply, so a shortfall in one</text>
+  <text x="480" y="432" text-anchor="middle" font-size="15" fill="#FFFFFF">caps the gain from the others</text>
+
+  <text x="60" y="486" font-size="14" fill="#111111">Schematic. Growth rates are Epoch AI estimates for frontier language models and may differ by dataset.</text>
+  <text x="60" y="508" font-size="14" fill="#111111">Arrows show contribution; the relationship is multiplicative, not a simple sum.</text>
+</svg>

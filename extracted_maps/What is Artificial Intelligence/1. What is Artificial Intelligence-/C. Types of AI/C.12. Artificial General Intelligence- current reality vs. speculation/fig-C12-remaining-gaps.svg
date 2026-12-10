@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Capabilities widely regarded as missing or immature</title>
+  <desc>Current frontier systems are broad but uneven. Five capabilities are widely regarded as missing or immature: efficient learning of new skills, continual learning, consistent reliability, physical-world understanding and long-horizon planning. Each would need to mature for general intelligence as usually defined.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Capabilities widely regarded as missing or immature</text>
+  <rect x="350" y="110" width="260" height="70" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480.0" y="141.9" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">Current frontier systems</text>
+  <text x="480.0" y="160.3" text-anchor="middle" font-size="14" fill="#FFFFFF">broad but jagged</text>
+  <rect x="37" y="250" width="166" height="100" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="120.0" y="296.5" text-anchor="middle" font-size="14" fill="#111111">Efficient learning</text>
+  <text x="120.0" y="314.7" text-anchor="middle" font-size="14" fill="#111111">of new skills</text>
+  <rect x="217" y="250" width="166" height="100" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="300.0" y="296.5" text-anchor="middle" font-size="14" fill="#111111">Continual learning,</text>
+  <text x="300.0" y="314.7" text-anchor="middle" font-size="14" fill="#111111">long-term memory</text>
+  <rect x="397" y="250" width="166" height="100" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="480.0" y="287.4" text-anchor="middle" font-size="14" fill="#111111">Consistent</text>
+  <text x="480.0" y="305.6" text-anchor="middle" font-size="14" fill="#111111">reliability on</text>
+  <text x="480.0" y="323.8" text-anchor="middle" font-size="14" fill="#111111">every attempt</text>
+  <rect x="577" y="250" width="166" height="100" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="660.0" y="287.4" text-anchor="middle" font-size="14" fill="#111111">Physical-world</text>
+  <text x="660.0" y="305.6" text-anchor="middle" font-size="14" fill="#111111">understanding</text>
+  <text x="660.0" y="323.8" text-anchor="middle" font-size="14" fill="#111111">and action</text>
+  <rect x="757" y="250" width="166" height="100" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="840.0" y="296.5" text-anchor="middle" font-size="14" fill="#111111">Long-horizon planning</text>
+  <text x="840.0" y="314.7" text-anchor="middle" font-size="14" fill="#111111">over days and weeks</text>
+  <rect x="330" y="420" width="300" height="70" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="480.0" y="451.5" text-anchor="middle" font-size="14" fill="#111111">General intelligence</text>
+  <text x="480.0" y="469.7" text-anchor="middle" font-size="14" fill="#111111">as usually defined</text>
+  <path d="M 480.0 180.0 L 120.0 250.0" fill="none" stroke="#222222" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <path d="M 480.0 180.0 L 300.0 250.0" fill="none" stroke="#222222" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <path d="M 480.0 180.0 L 480.0 250.0" fill="none" stroke="#222222" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <path d="M 480.0 180.0 L 660.0 250.0" fill="none" stroke="#222222" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <path d="M 480.0 180.0 L 840.0 250.0" fill="none" stroke="#222222" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <path d="M 120.0 350.0 L 360.0 420.0" fill="none" stroke="#222222" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <path d="M 300.0 350.0 L 420.0 420.0" fill="none" stroke="#222222" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <path d="M 480.0 350.0 L 480.0 420.0" fill="none" stroke="#222222" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <path d="M 660.0 350.0 L 540.0 420.0" fill="none" stroke="#222222" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <path d="M 840.0 350.0 L 600.0 420.0" fill="none" stroke="#222222" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>How collaboration divides steps in a knowledge-work process</title>
+  <desc>Before: a person does every step in sequence, gathering sources, reading and summarising, analysing, drafting, then checking and deciding. After: the steps are divided. AI gathers and summarises sources, the person frames the question and analyses, AI drafts, and the person checks, edits and decides. Schematic process comparison.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="40" y="44" font-size="18" font-weight="bold" fill="#111111">Before: person does every step</text>
+  <rect x="40" y="60" width="160" height="70" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="120" y="100" text-anchor="middle" font-size="15" fill="#111111">Gather sources</text>
+  <rect x="220" y="60" width="160" height="70" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="300" y="100" text-anchor="middle" font-size="15" fill="#111111">Read and summarise</text>
+  <rect x="400" y="60" width="160" height="70" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480" y="100" text-anchor="middle" font-size="15" fill="#111111">Analyse</text>
+  <rect x="580" y="60" width="160" height="70" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="660" y="100" text-anchor="middle" font-size="15" fill="#111111">Draft</text>
+  <rect x="760" y="60" width="160" height="70" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="840" y="100" text-anchor="middle" font-size="15" fill="#111111">Check and decide</text>
+  <path d="M200 95 H220" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M380 95 H400" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M560 95 H580" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M740 95 H760" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M480 150 V190" fill="none" stroke="#222222" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="500" y="176" font-size="15" fill="#111111">steps divided</text>
+  <text x="20" y="226" font-size="18" font-weight="bold" fill="#111111">After: steps divided between AI and person</text>
+  <rect x="20" y="245" width="210" height="110" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="125" y="282" text-anchor="middle" font-size="15" fill="#111111">AI gathers and</text>
+  <text x="125" y="304" text-anchor="middle" font-size="15" fill="#111111">summarises sources</text>
+  <rect x="260" y="245" width="210" height="110" rx="4" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="365" y="282" text-anchor="middle" font-size="15" fill="#111111">Person frames the</text>
+  <text x="365" y="304" text-anchor="middle" font-size="15" fill="#111111">question and analyses</text>
+  <rect x="500" y="245" width="210" height="110" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="605" y="290" text-anchor="middle" font-size="15" fill="#111111">AI drafts</text>
+  <rect x="740" y="245" width="200" height="110" rx="4" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="840" y="282" text-anchor="middle" font-size="15" fill="#111111">Person checks,</text>
+  <text x="840" y="304" text-anchor="middle" font-size="15" fill="#111111">edits and decides</text>
+  <path d="M230 300 H260" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M470 300 H500" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M710 300 H740" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="20" y="400" width="920" height="60" rx="4" fill="#FFFFFF" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="480" y="436" text-anchor="middle" font-size="16" fill="#111111">Thin-bordered boxes: AI steps. Thick-bordered boxes: person steps.</text>
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#333333">Schematic process comparison for one knowledge-work task.</text>
+</svg>

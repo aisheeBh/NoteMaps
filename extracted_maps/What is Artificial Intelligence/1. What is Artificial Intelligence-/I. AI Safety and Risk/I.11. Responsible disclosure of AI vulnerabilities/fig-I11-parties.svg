@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Parties in an AI product and the layers where a flaw can be fixed</title>
+  <desc>Five parties stacked vertically: model developer, application builder, hosting provider, deployer and end users. A flaw box on the right links with dashed arrows to the three parties that can fix it: the model developer, the application builder and the hosting provider.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="46" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">Parties in an AI product, and where a flaw can be fixed</text>
+  <rect x="60" y="100" width="500" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="310" y="126" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Model developer</text>
+  <text x="310" y="148" text-anchor="middle" font-size="15" fill="#111111">Training, weights, default behaviour</text>
+  <rect x="60" y="180" width="500" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="310" y="206" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Application builder</text>
+  <text x="310" y="228" text-anchor="middle" font-size="15" fill="#111111">Instructions, tools, what the product allows</text>
+  <rect x="60" y="260" width="500" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="310" y="286" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Hosting provider</text>
+  <text x="310" y="308" text-anchor="middle" font-size="15" fill="#111111">Infrastructure, access controls, logging</text>
+  <rect x="60" y="340" width="500" height="60" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="310" y="366" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Deployer</text>
+  <text x="310" y="388" text-anchor="middle" font-size="15" fill="#111111">The organisation using it with its own data</text>
+  <rect x="60" y="420" width="500" height="60" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="310" y="446" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">End users</text>
+  <text x="310" y="468" text-anchor="middle" font-size="15" fill="#111111">People whose data or decisions are affected</text>
+  <rect x="680" y="200" width="230" height="120" rx="8" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="795" y="240" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">A flaw</text>
+  <text x="795" y="266" text-anchor="middle" font-size="15" fill="#111111">can sit in any layer</text>
+  <text x="795" y="288" text-anchor="middle" font-size="15" fill="#111111">and affect all above it</text>
+  <line x1="680" y1="235" x2="562" y2="130" stroke="#222222" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arrow)"/>
+  <line x1="680" y1="260" x2="562" y2="210" stroke="#222222" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arrow)"/>
+  <line x1="680" y1="285" x2="562" y2="290" stroke="#222222" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arrow)"/>
+  <text x="480" y="520" text-anchor="middle" font-size="14" fill="#111111">Schematic. The party that can fix a flaw may not be the one that first receives the report.</text>
+</svg>

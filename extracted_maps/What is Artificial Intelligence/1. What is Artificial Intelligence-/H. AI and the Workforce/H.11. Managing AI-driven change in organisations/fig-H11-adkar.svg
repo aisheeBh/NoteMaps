@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Using the ADKAR conditions to diagnose where a team is stuck</title>
+  <desc>Start with a team that is not using the AI tool. Question 1, awareness: do they understand why it is needed? If no, fix awareness by explaining purpose and stakes. If yes, question 2, desire: do they want to take part? If no, fix desire by addressing fears and incentives. If yes, question 3, knowledge: do they know how to use it? If no, fix knowledge with training on real tasks. If yes, question 4, ability: can they do it in daily work? If no, fix ability with time, support and practice. If yes, reinforce with recognition, measures and routines. Schematic decision sequence.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="40" y="60" width="200" height="44" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="140" y="87" text-anchor="middle" font-size="15" fill="#FFFFFF">Team is not using the tool</text>
+  <rect x="40" y="126" width="200" height="44" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="140" y="144" text-anchor="middle" font-size="14" fill="#111111">Q1 Awareness:</text>
+  <text x="140" y="162" text-anchor="middle" font-size="14" fill="#111111">understand why?</text>
+  <rect x="40" y="192" width="200" height="44" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="140" y="210" text-anchor="middle" font-size="14" fill="#111111">Q2 Desire:</text>
+  <text x="140" y="228" text-anchor="middle" font-size="14" fill="#111111">want to take part?</text>
+  <rect x="40" y="258" width="200" height="44" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="140" y="276" text-anchor="middle" font-size="14" fill="#111111">Q3 Knowledge:</text>
+  <text x="140" y="294" text-anchor="middle" font-size="14" fill="#111111">know how?</text>
+  <rect x="40" y="324" width="200" height="44" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="140" y="342" text-anchor="middle" font-size="14" fill="#111111">Q4 Ability:</text>
+  <text x="140" y="360" text-anchor="middle" font-size="14" fill="#111111">can do it daily?</text>
+  <rect x="40" y="390" width="300" height="44" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="190" y="417" text-anchor="middle" font-size="14" fill="#111111">Reinforce: recognition, measures, routines</text>
+  <rect x="300" y="126" width="400" height="44" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="500" y="153" text-anchor="middle" font-size="14" fill="#111111">Fix awareness: explain purpose and stakes</text>
+  <rect x="300" y="192" width="400" height="44" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="500" y="219" text-anchor="middle" font-size="14" fill="#111111">Fix desire: address fears and incentives</text>
+  <rect x="300" y="258" width="400" height="44" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="500" y="285" text-anchor="middle" font-size="14" fill="#111111">Fix knowledge: training on real tasks</text>
+  <rect x="300" y="324" width="400" height="44" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="500" y="351" text-anchor="middle" font-size="14" fill="#111111">Fix ability: time, support, practice</text>
+  <path d="M140 104 V126" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M240 148 H300" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="270" y="142" text-anchor="middle" font-size="14" fill="#111111">no</text>
+  <path d="M140 170 V192" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="152" y="186" font-size="14" fill="#111111">yes</text>
+  <path d="M240 214 H300" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="270" y="208" text-anchor="middle" font-size="14" fill="#111111">no</text>
+  <path d="M140 236 V258" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="152" y="252" font-size="14" fill="#111111">yes</text>
+  <path d="M240 280 H300" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="270" y="274" text-anchor="middle" font-size="14" fill="#111111">no</text>
+  <path d="M140 302 V324" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="152" y="318" font-size="14" fill="#111111">yes</text>
+  <path d="M240 346 H300" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="270" y="340" text-anchor="middle" font-size="14" fill="#111111">no</text>
+  <path d="M140 368 V390" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="152" y="384" font-size="14" fill="#111111">yes</text>
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#333333">Schematic. Each fix addresses the condition that failed; check the next condition after each fix.</text>
+</svg>

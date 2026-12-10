@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>From opaque to fully interpretable: a spectrum of model transparency</title>
+  <desc>Four boxes left to right: an opaque model with no account of its reasoning; an opaque model with approximate post-hoc explanations; an output explained by a counterfactual or similar examples; and an interpretable model whose rule is itself the explanation. A long arrow beneath runs from less to more access to the reasoning.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">From opaque to fully interpretable: a spectrum of model transparency</text>
+  <rect x="30" y="110" width="200" height="120" rx="10" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="130.0" y="154.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Opaque model</text>
+  <text x="130.0" y="175.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">many parameters,</text>
+  <text x="130.0" y="194.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">no account given</text>
+  <rect x="270" y="110" width="200" height="120" rx="10" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="370.0" y="154.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Opaque model with</text>
+  <text x="370.0" y="175.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">post-hoc explanation</text>
+  <text x="370.0" y="194.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">(approximate: SHAP, LIME)</text>
+  <rect x="510" y="110" width="200" height="120" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="610.0" y="154.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Counterfactual or</text>
+  <text x="610.0" y="175.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">similar past cases</text>
+  <text x="610.0" y="194.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">for this output</text>
+  <rect x="750" y="110" width="200" height="120" rx="10" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="850.0" y="154.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Interpretable model</text>
+  <text x="850.0" y="175.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">the rule is the</text>
+  <text x="850.0" y="194.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">explanation</text>
+  <line x1="30" y1="300" x2="930" y2="300" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="30" y="332" text-anchor="start" font-size="16" font-weight="bold" fill="#111111">Less access to the reasoning</text>
+  <text x="930" y="332" text-anchor="end" font-size="16" font-weight="bold" fill="#111111">Full access to the reasoning</text>
+  <text x="480" y="400" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111" font-style="italic">Simple structured data often shows little accuracy cost for interpretable models.</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>One insurance claims job broken into tasks with different automation potential</title>
+  <desc>An insurance claims handler job branches into three groups. Highly automatable tasks: extracting data from claim forms, checking policy cover against rules, drafting standard letters. Partly automatable tasks: flagging possible fraud, estimating repair costs from photos. Hard to automate tasks: negotiating disputed settlements, supporting distressed claimants, deciding unusual cases and exceptions. Illustrative job decomposition.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="330" y="30" width="300" height="70" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="62" text-anchor="middle" font-size="17" fill="#FFFFFF">Insurance claims handler</text>
+  <text x="480" y="86" text-anchor="middle" font-size="15" fill="#FFFFFF">one job, many tasks</text>
+  <path d="M480 100 V130 H160 V160" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M480 100 V160" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M480 100 V130 H800 V160" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="40" y="160" width="240" height="60" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="160" y="186" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Highly automatable tasks</text>
+  <text x="160" y="208" text-anchor="middle" font-size="14" fill="#111111">most of the work is rules and forms</text>
+  <rect x="360" y="160" width="240" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="186" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Partly automatable tasks</text>
+  <text x="480" y="208" text-anchor="middle" font-size="14" fill="#111111">software assists, people decide</text>
+  <rect x="680" y="160" width="240" height="60" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="800" y="186" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Hard to automate tasks</text>
+  <text x="800" y="208" text-anchor="middle" font-size="14" fill="#111111">judgement and people remain central</text>
+  <rect x="40" y="290" width="240" height="80" rx="4" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="160" y="322" text-anchor="middle" font-size="15" fill="#111111">Extract data</text>
+  <text x="160" y="344" text-anchor="middle" font-size="15" fill="#111111">from claim forms</text>
+  <rect x="40" y="390" width="240" height="80" rx="4" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="160" y="422" text-anchor="middle" font-size="15" fill="#111111">Check policy cover</text>
+  <text x="160" y="444" text-anchor="middle" font-size="15" fill="#111111">against rules</text>
+  <rect x="360" y="290" width="240" height="80" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="322" text-anchor="middle" font-size="15" fill="#111111">Flag possible fraud</text>
+  <rect x="360" y="390" width="240" height="80" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="422" text-anchor="middle" font-size="15" fill="#111111">Estimate repair costs</text>
+  <text x="480" y="444" text-anchor="middle" font-size="15" fill="#111111">from photos</text>
+  <rect x="680" y="290" width="240" height="80" rx="4" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="800" y="322" text-anchor="middle" font-size="15" fill="#111111">Negotiate disputed</text>
+  <text x="800" y="344" text-anchor="middle" font-size="15" fill="#111111">settlements</text>
+  <rect x="680" y="390" width="240" height="80" rx="4" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="800" y="422" text-anchor="middle" font-size="15" fill="#111111">Support distressed</text>
+  <text x="800" y="444" text-anchor="middle" font-size="15" fill="#111111">claimants; decide exceptions</text>
+  <path d="M160 220 V290" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M480 220 V290" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M800 220 V290" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="480" y="508" text-anchor="middle" font-size="14" fill="#333333">Illustrative decomposition of one job. Tasks and groupings are not measured data.</text>
+</svg>

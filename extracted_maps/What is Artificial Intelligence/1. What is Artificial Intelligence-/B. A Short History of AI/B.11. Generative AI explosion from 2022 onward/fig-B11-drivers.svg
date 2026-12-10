@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Why the generative AI explosion sustained itself</title>
+  <desc>A reinforcing loop: mass public use brings revenue and investor confidence, which brings investment in chips, data centres and talent, which brings bigger models, then new products that encourage more public use. Pressures act on investment and on public use.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Why the explosion sustained itself</text>
+  <rect x="60" y="110" width="180" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="150.0" y="155.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Mass public use</text>
+  <rect x="360" y="110" width="200" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="460.0" y="145.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Revenue and</text>
+  <text x="460.0" y="165.2" text-anchor="middle" font-size="15" fill="#111111">investor confidence</text>
+  <rect x="680" y="110" width="200" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="780.0" y="145.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Investment in chips,</text>
+  <text x="780.0" y="165.2" text-anchor="middle" font-size="15" fill="#111111">data centres, talent</text>
+  <rect x="680" y="380" width="200" height="80" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="780.0" y="415.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">Bigger and better</text>
+  <text x="780.0" y="435.2" text-anchor="middle" font-size="15" fill="#FFFFFF">models</text>
+  <rect x="360" y="400" width="200" height="70" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="460.0" y="430.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">New products:</text>
+  <text x="460.0" y="450.2" text-anchor="middle" font-size="15" fill="#111111">agents, video, coding</text>
+  <rect x="360" y="260" width="220" height="80" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="470.0" y="285.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Pressures: cost,</text>
+  <text x="470.0" y="305.2" text-anchor="middle" font-size="15" fill="#111111">energy, lawsuits,</text>
+  <text x="470.0" y="325.2" text-anchor="middle" font-size="15" fill="#111111">regulation, errors</text>
+  <path d="M240 150 L360 150" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M560 150 L680 150" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M800 190 L800 380" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M680 430 L560 430" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M360 435 L150 435 L150 190" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M580 300 L720 300 L720 190" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+  <path d="M360 290 L200 290 L200 190" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+</svg>

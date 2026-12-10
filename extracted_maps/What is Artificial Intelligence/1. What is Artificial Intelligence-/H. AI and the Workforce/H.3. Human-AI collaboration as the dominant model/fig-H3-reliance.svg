@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Calibrating reliance on AI: four quadrants of AI reliability and human reliance</title>
+  <desc>Two-by-two grid. Horizontal axis: AI reliability on the task, low to high. Vertical axis: human reliance on the AI output, low to high. Top right, high reliability with high reliance: appropriate reliance, for example approving routine invoice matches. Top left, low reliability with high reliance: over-reliance, for example accepting unchecked drafts. Bottom left, low reliability with low reliance: appropriate scepticism, for example checking legal citations. Bottom right, high reliability with low reliance: under-reliance, for example overruling an accurate risk score. Positions are illustrative.</desc>
+  <rect x="150" y="60" width="360" height="190" fill="#F6CACA" stroke="#8B0000" stroke-width="2"/>
+  <rect x="510" y="60" width="360" height="190" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <rect x="150" y="250" width="360" height="190" fill="#FFFFFF" stroke="#333333" stroke-width="2"/>
+  <rect x="510" y="250" width="360" height="190" fill="#FFE6A8" stroke="#7A5200" stroke-width="2"/>
+  <text x="165" y="86" font-size="16" font-weight="bold" fill="#111111">Over-reliance</text>
+  <text x="855" y="86" text-anchor="end" font-size="16" font-weight="bold" fill="#111111">Appropriate reliance</text>
+  <text x="165" y="276" font-size="16" font-weight="bold" fill="#111111">Appropriate scepticism</text>
+  <text x="855" y="276" text-anchor="end" font-size="16" font-weight="bold" fill="#111111">Under-reliance</text>
+  <circle cx="294" cy="134" r="7" fill="#000000"/>
+  <text x="308" y="139" font-size="15" fill="#111111">Accepting unchecked drafts</text>
+  <circle cx="762" cy="152" r="7" fill="#000000"/>
+  <text x="740" y="180" text-anchor="middle" font-size="15" fill="#111111">Approving routine invoice matches</text>
+  <circle cx="330" cy="368" r="7" fill="#000000"/>
+  <text x="344" y="373" font-size="15" fill="#111111">Checking legal citations</text>
+  <circle cx="726" cy="368" r="7" fill="#000000"/>
+  <text x="690" y="398" text-anchor="middle" font-size="15" fill="#111111">Overruling an accurate risk score</text>
+  <line x1="150" y1="440" x2="880" y2="440" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="515" y="472" text-anchor="middle" font-size="15" fill="#111111">AI reliability on the task: low to high</text>
+  <line x1="130" y1="440" x2="130" y2="60" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="104" y="250" text-anchor="middle" font-size="15" fill="#111111" transform="rotate(-90 104 250)">Human reliance on AI output: low to high</text>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="515" text-anchor="middle" font-size="14" fill="#333333">Schematic. Positions are illustrative, not measured.</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>From a research paper to a mass technology</title>
+  <desc>Four period columns in time order: 2017-2018 transformer, GPT-1 and BERT; 2019-2020 GPT-2, scaling laws and GPT-3; 2021-2022 Codex, InstructGPT and ChatGPT; 2023-2025 GPT-4, GPT-4o, reasoning models and GPT-5.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">From a research paper to a mass technology</text>
+  <rect x="36" y="100" width="210" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="141.0" y="136.3" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">2017–2018</text>
+  <rect x="36" y="180" width="210" height="230" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="141.0" y="264.2" text-anchor="middle" font-size="15" fill="#111111">Transformer architecture</text>
+  <text x="141.0" y="288.2" text-anchor="middle" font-size="15" fill="#111111">GPT-1 shows that</text>
+  <text x="141.0" y="312.2" text-anchor="middle" font-size="15" fill="#111111">pre-training works</text>
+  <text x="141.0" y="336.2" text-anchor="middle" font-size="15" fill="#111111">BERT from Google</text>
+  <rect x="262" y="100" width="210" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="367.0" y="136.3" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">2019–2020</text>
+  <rect x="262" y="180" width="210" height="230" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="367.0" y="252.2" text-anchor="middle" font-size="15" fill="#111111">GPT-2 and the staged</text>
+  <text x="367.0" y="276.2" text-anchor="middle" font-size="15" fill="#111111">release debate</text>
+  <text x="367.0" y="300.2" text-anchor="middle" font-size="15" fill="#111111">Scaling laws</text>
+  <text x="367.0" y="324.2" text-anchor="middle" font-size="15" fill="#111111">GPT-3 and in-context</text>
+  <text x="367.0" y="348.2" text-anchor="middle" font-size="15" fill="#111111">learning</text>
+  <rect x="488" y="100" width="210" height="60" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="593.0" y="136.3" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">2021–2022</text>
+  <rect x="488" y="180" width="210" height="230" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="593.0" y="264.2" text-anchor="middle" font-size="15" fill="#111111">Codex powers code</text>
+  <text x="593.0" y="288.2" text-anchor="middle" font-size="15" fill="#111111">assistants</text>
+  <text x="593.0" y="312.2" text-anchor="middle" font-size="15" fill="#111111">InstructGPT and RLHF</text>
+  <text x="593.0" y="336.2" text-anchor="middle" font-size="15" fill="#111111">ChatGPT launched</text>
+  <rect x="714" y="100" width="210" height="60" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="819.0" y="136.3" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">2023–2025</text>
+  <rect x="714" y="180" width="210" height="230" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="819.0" y="252.2" text-anchor="middle" font-size="15" fill="#111111">GPT-4 accepts images</text>
+  <text x="819.0" y="276.2" text-anchor="middle" font-size="15" fill="#111111">GPT-4o speaks and</text>
+  <text x="819.0" y="300.2" text-anchor="middle" font-size="15" fill="#111111">listens</text>
+  <text x="819.0" y="324.2" text-anchor="middle" font-size="15" fill="#111111">Reasoning models</text>
+  <text x="819.0" y="348.2" text-anchor="middle" font-size="15" fill="#111111">GPT-5</text>
+  <path d="M36 448 L924 448" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="480" y="480" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Time</text>
+</svg>

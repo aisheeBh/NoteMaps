@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Elements that must change together when AI is introduced</title>
+  <desc>An AI tool is introduced. Six elements must change together: tasks and processes redesigned; roles and structures adjusted; skills and training provided; incentives and measures aligned; culture and trust supported; governance and rules in place. All six feed into value realised, in productivity, quality and wellbeing. Schematic conceptual diagram.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="330" y="30" width="300" height="60" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="66" text-anchor="middle" font-size="17" fill="#FFFFFF">AI tool introduced</text>
+  <path d="M480 90 V130 M90 130 H870" fill="none" stroke="#222222" stroke-width="2.5"/>
+  <path d="M90 130 V170" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M236 130 V170" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M392 130 V170" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M548 130 V170" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M704 130 V170" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M870 130 V170" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="20" y="170" width="140" height="100" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="90" y="204" text-anchor="middle" font-size="14" fill="#111111">Tasks and processes</text>
+  <text x="90" y="226" text-anchor="middle" font-size="14" fill="#111111">redesigned</text>
+  <rect x="176" y="170" width="140" height="100" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="246" y="204" text-anchor="middle" font-size="14" fill="#111111">Roles and structures</text>
+  <text x="246" y="226" text-anchor="middle" font-size="14" fill="#111111">adjusted</text>
+  <rect x="332" y="170" width="140" height="100" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="402" y="204" text-anchor="middle" font-size="14" fill="#111111">Skills and training</text>
+  <text x="402" y="226" text-anchor="middle" font-size="14" fill="#111111">provided</text>
+  <rect x="488" y="170" width="140" height="100" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="558" y="204" text-anchor="middle" font-size="14" fill="#111111">Incentives and</text>
+  <text x="558" y="226" text-anchor="middle" font-size="14" fill="#111111">measures aligned</text>
+  <rect x="644" y="170" width="140" height="100" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="714" y="204" text-anchor="middle" font-size="14" fill="#111111">Culture and trust</text>
+  <text x="714" y="226" text-anchor="middle" font-size="14" fill="#111111">supported</text>
+  <rect x="800" y="170" width="140" height="100" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="870" y="204" text-anchor="middle" font-size="14" fill="#111111">Governance</text>
+  <text x="870" y="226" text-anchor="middle" font-size="14" fill="#111111">and rules in place</text>
+  <path d="M90 270 V300 M246 270 V300 M402 270 V300 M558 270 V300 M714 270 V300 M870 270 V300" fill="none" stroke="#222222" stroke-width="2"/>
+  <path d="M90 300 H870" fill="none" stroke="#222222" stroke-width="2"/>
+  <path d="M480 300 V340" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="300" y="340" width="360" height="70" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="480" y="368" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Value realised</text>
+  <text x="480" y="392" text-anchor="middle" font-size="15" fill="#111111">productivity, quality, wellbeing</text>
+  <text x="480" y="480" text-anchor="middle" font-size="14" fill="#333333">Schematic conceptual diagram. All six elements must change together.</text>
+</svg>

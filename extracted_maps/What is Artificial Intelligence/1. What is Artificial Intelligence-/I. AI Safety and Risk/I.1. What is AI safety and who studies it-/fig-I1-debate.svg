@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Two positions on how to weigh catastrophic risk</title>
+  <desc>Two columns set side by side. The left column, with a solid border, argues for treating catastrophic risk as a priority. The right column, with a dashed border, argues for prioritising measurable harms that already occur. Both columns sit above a shared-ground box, which states that present harms are real and that testing and governance matter. Schematic summary of arguments, not a survey.</desc>
+  <text x="480" y="38" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Two positions on catastrophic risk</text>
+
+  <rect x="60" y="92" width="360" height="44" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="240" y="119" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Treat catastrophic risk as a priority</text>
+  <rect x="540" y="92" width="360" height="44" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="720" y="119" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Prioritise measurable harms now</text>
+
+  <rect x="60" y="150" width="360" height="236" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="80" y="186" font-size="15" fill="#111111">• Severe outcomes may be irreversible</text>
+  <text x="80" y="224" font-size="15" fill="#111111">• Capabilities are advancing quickly</text>
+  <text x="80" y="262" font-size="15" fill="#111111">• Precaution is warranted under uncertainty</text>
+  <text x="80" y="300" font-size="15" fill="#111111">• Current safeguards are judged</text>
+  <text x="96" y="322" font-size="15" fill="#111111">insufficient by some reviewers</text>
+  <text x="80" y="360" font-size="15" fill="#111111">• Early warnings matter most</text>
+
+  <rect x="540" y="150" width="360" height="236" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5" stroke-dasharray="8 4"/>
+  <text x="560" y="186" font-size="15" fill="#111111">• Harms already affect people</text>
+  <text x="560" y="224" font-size="15" fill="#111111">• Extreme scenarios are hard to test</text>
+  <text x="560" y="262" font-size="15" fill="#111111">• Attention and budgets are finite</text>
+  <text x="560" y="300" font-size="15" fill="#111111">• Distant framing may distract from</text>
+  <text x="576" y="322" font-size="15" fill="#111111">measurable problems</text>
+  <text x="560" y="360" font-size="15" fill="#111111">• Framing may favour large developers</text>
+
+  <line x1="480" y1="150" x2="480" y2="386" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+
+  <rect x="150" y="418" width="660" height="60" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="480" y="443" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Shared ground: present harms are real,</text>
+  <text x="480" y="465" text-anchor="middle" font-size="15" fill="#111111">and testing and governance matter on both sides</text>
+
+  <text x="480" y="508" text-anchor="middle" font-size="13" fill="#333333">Schematic summary of arguments made in the debate; not a survey of researchers.</text>
+</svg>

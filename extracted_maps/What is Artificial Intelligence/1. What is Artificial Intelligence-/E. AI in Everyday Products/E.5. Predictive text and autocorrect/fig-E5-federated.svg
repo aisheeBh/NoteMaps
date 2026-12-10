@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Federated learning improves a keyboard model without collecting typed text</title>
+  <desc>A server sends the shared keyboard model to phones. Each phone trains the model on its owner's own typing. Only the encrypted model updates are sent back, combined and averaged on the server to give an improved shared model, and the cycle repeats. The typed text stays on each phone.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="46" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Learning from typing without collecting the text</text>
+
+  <rect x="380" y="100" width="200" height="66" rx="8" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="128" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Server</text>
+  <text x="480" y="150" text-anchor="middle" font-size="14" fill="#FFFFFF">shared keyboard model</text>
+
+  <rect x="90" y="250" width="200" height="66" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="190" y="278" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Phone A trains on</text>
+  <text x="190" y="300" text-anchor="middle" font-size="14" fill="#000000">its own typing</text>
+
+  <rect x="380" y="250" width="200" height="66" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="278" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Phone B trains on</text>
+  <text x="480" y="300" text-anchor="middle" font-size="14" fill="#000000">its own typing</text>
+
+  <rect x="670" y="250" width="200" height="66" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="770" y="278" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Phone C trains on</text>
+  <text x="770" y="300" text-anchor="middle" font-size="14" fill="#000000">its own typing</text>
+
+  <rect x="380" y="390" width="200" height="66" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="480" y="418" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Encrypted updates</text>
+  <text x="480" y="440" text-anchor="middle" font-size="14" fill="#000000">combined and averaged</text>
+
+  <rect x="650" y="390" width="250" height="50" rx="6" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="775" y="420" text-anchor="middle" font-size="14" fill="#222222">Typed text stays on each phone</text>
+
+  <line x1="430" y1="166" x2="190" y2="250" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="480" y1="166" x2="480" y2="250" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="530" y1="166" x2="770" y2="250" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="246" y="185" width="130" height="20" fill="#FFFFFF"/>
+  <text x="250" y="200" font-size="14" fill="#111111">current model sent</text>
+
+  <line x1="190" y1="316" x2="420" y2="390" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="480" y1="316" x2="480" y2="390" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="770" y1="316" x2="540" y2="390" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="556" y="354" width="126" height="19" fill="#FFFFFF"/>
+  <text x="560" y="368" font-size="14" fill="#111111">only model updates</text>
+
+  <path d="M380 423 H50 V133 H380" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="60" y="290" font-size="14" fill="#111111" transform="rotate(-90 60 290)">improved model returns</text>
+
+  <path d="M835 316 V390" fill="none" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+</svg>

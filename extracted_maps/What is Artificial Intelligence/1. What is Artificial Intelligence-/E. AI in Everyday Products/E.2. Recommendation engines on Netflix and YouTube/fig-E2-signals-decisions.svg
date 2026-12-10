@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>What a video recommendation engine learns from, and what it decides</title>
+  <desc>Four kinds of input are observed: explicit feedback such as thumbs and Not interested; implicit feedback such as plays, watch time and skips; context such as time, device and recent viewing; and item data such as genre, cast, language and length. These feed a set of recommendation models, which decide which titles to show, in which order and row, and with which artwork.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="46" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">What the engine observes, and what it decides</text>
+
+  <text x="170" y="96" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">What the engine observes</text>
+  <text x="790" y="136" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">What it decides</text>
+
+  <rect x="40" y="110" width="260" height="62" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="170" y="136" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Explicit feedback</text>
+  <text x="170" y="156" text-anchor="middle" font-size="14" fill="#000000">thumbs, Not interested</text>
+
+  <rect x="40" y="190" width="260" height="62" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="170" y="216" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Implicit feedback</text>
+  <text x="170" y="236" text-anchor="middle" font-size="14" fill="#000000">plays, watch time, skips</text>
+
+  <rect x="40" y="270" width="260" height="62" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="170" y="296" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Context</text>
+  <text x="170" y="316" text-anchor="middle" font-size="14" fill="#000000">time, device, recent viewing</text>
+
+  <rect x="40" y="350" width="260" height="62" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="170" y="376" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Item data</text>
+  <text x="170" y="396" text-anchor="middle" font-size="14" fill="#000000">genre, cast, language, length</text>
+
+  <rect x="380" y="225" width="200" height="80" rx="8" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="257" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Recommendation</text>
+  <text x="480" y="279" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">models</text>
+
+  <rect x="660" y="160" width="260" height="62" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="790" y="196" text-anchor="middle" font-size="16" fill="#000000">Which titles to show</text>
+
+  <rect x="660" y="250" width="260" height="62" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="790" y="286" text-anchor="middle" font-size="16" fill="#000000">In which order and row</text>
+
+  <rect x="660" y="340" width="260" height="62" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="790" y="376" text-anchor="middle" font-size="16" fill="#000000">With which artwork</text>
+
+  <line x1="300" y1="141" x2="380" y2="250" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="300" y1="221" x2="380" y2="255" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="300" y1="301" x2="380" y2="275" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="300" y1="381" x2="380" y2="290" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="580" y1="250" x2="660" y2="191" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="580" y1="265" x2="660" y2="281" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="580" y1="280" x2="660" y2="371" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <text x="480" y="470" text-anchor="middle" font-size="14" fill="#111111">Each input is a signal; the models combine them to predict interest in each title.</text>
+</svg>

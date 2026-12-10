@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Fraud moves to wherever defences are weakest</title>
+  <desc>A snake-shaped sequence of six boxes. Dashed red boxes name a fraud method and solid green boxes name the defence that answered it: counterfeit cards answered by chip and PIN, online fraud answered by one-time codes and scoring, and customer scams answered by payee checks and warnings. Arrows show that each defence displaces fraud to the next weakest point.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Fraud moves to wherever defences are weakest</text>
+
+  <rect x="60" y="100" width="260" height="80" rx="4" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="190" y="132" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Counterfeit cards</text>
+  <text x="190" y="158" text-anchor="middle" font-size="14" fill="#000000">copied from magnetic stripes</text>
+
+  <rect x="640" y="100" width="260" height="80" rx="4" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="770" y="132" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Chip and PIN</text>
+  <text x="770" y="158" text-anchor="middle" font-size="14" fill="#000000">chip cards are hard to copy</text>
+
+  <rect x="640" y="220" width="260" height="80" rx="4" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="770" y="252" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Online fraud grows</text>
+  <text x="770" y="278" text-anchor="middle" font-size="14" fill="#000000">card details used without the card</text>
+
+  <rect x="60" y="220" width="260" height="80" rx="4" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="190" y="252" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Stronger online checks</text>
+  <text x="190" y="278" text-anchor="middle" font-size="14" fill="#000000">one-time codes, app approval</text>
+
+  <rect x="60" y="340" width="260" height="80" rx="4" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="190" y="372" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Scams trick customers</text>
+  <text x="190" y="398" text-anchor="middle" font-size="14" fill="#000000">into paying the criminal</text>
+
+  <rect x="640" y="340" width="260" height="80" rx="4" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="770" y="372" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Payee checks and warnings</text>
+  <text x="770" y="398" text-anchor="middle" font-size="14" fill="#000000">behavioural signals</text>
+
+  <line x1="320" y1="140" x2="640" y2="140" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="480" y="130" text-anchor="middle" font-size="14" fill="#111111">defence follows</text>
+
+  <line x1="770" y1="180" x2="770" y2="220" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="782" y="204" text-anchor="start" font-size="14" fill="#111111">fraud shifts</text>
+
+  <line x1="640" y1="260" x2="320" y2="260" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="480" y="250" text-anchor="middle" font-size="14" fill="#111111">defence follows</text>
+
+  <line x1="190" y1="300" x2="190" y2="340" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="202" y="324" text-anchor="start" font-size="14" fill="#111111">fraud shifts</text>
+
+  <line x1="320" y1="380" x2="640" y2="380" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="480" y="370" text-anchor="middle" font-size="14" fill="#111111">defence follows</text>
+
+  <text x="480" y="470" text-anchor="middle" font-size="16" fill="#111111">Each defence works until criminals find the next weakest point.</text>
+  <text x="480" y="510" text-anchor="middle" font-size="14" fill="#333333">Simplified sequence, following the UK experience of the early 2000s.</text>
+</svg>

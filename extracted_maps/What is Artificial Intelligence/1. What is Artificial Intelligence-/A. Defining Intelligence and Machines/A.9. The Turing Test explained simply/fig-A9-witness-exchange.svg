@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>One round of the three-party Turing Test</title>
+  <desc>Messages pass down the page between the interrogator and two hidden witnesses. The interrogator asks both the same breakfast question, then the same arithmetic question. Witness 1 answers breakfast casually and then answers 391 after a pause. Witness 2 answers breakfast, then says it has no idea without a calculator. After five minutes the interrogator names the human.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">One round of the three-party test</text>
+
+  <rect x="70" y="60" width="200" height="44" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="170" y="87" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Interrogator</text>
+  <rect x="380" y="60" width="200" height="44" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="87" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Witness 1</text>
+  <rect x="690" y="60" width="200" height="44" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="790" y="87" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Witness 2</text>
+
+  <line x1="170" y1="104" x2="170" y2="440" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <line x1="480" y1="104" x2="480" y2="440" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <line x1="790" y1="104" x2="790" y2="440" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+
+  <line x1="170" y1="150" x2="474" y2="150" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="325" y="143" text-anchor="middle" font-size="14" fill="#111111">What did you have for breakfast?</text>
+
+  <line x1="170" y1="186" x2="784" y2="186" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="640" y="179" text-anchor="middle" font-size="14" fill="#111111">What did you have for breakfast?</text>
+
+  <line x1="486" y1="222" x2="176" y2="222" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="325" y="215" text-anchor="middle" font-size="14" fill="#111111">Just coffee, running late again</text>
+
+  <line x1="784" y1="258" x2="176" y2="258" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="640" y="251" text-anchor="middle" font-size="14" fill="#111111">Toast and marmalade, as usual</text>
+
+  <line x1="170" y1="294" x2="474" y2="294" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="325" y="287" text-anchor="middle" font-size="14" fill="#111111">What is 17 times 23?</text>
+
+  <line x1="486" y1="330" x2="176" y2="330" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="325" y="323" text-anchor="middle" font-size="14" fill="#111111">Ugh, give me a sec... 391?</text>
+
+  <line x1="170" y1="366" x2="784" y2="366" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="640" y="359" text-anchor="middle" font-size="14" fill="#111111">What is 17 times 23?</text>
+
+  <line x1="784" y1="402" x2="176" y2="402" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="640" y="395" text-anchor="middle" font-size="14" fill="#111111">No idea without a calculator</text>
+
+  <rect x="50" y="448" width="240" height="52" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="170" y="469" text-anchor="middle" font-size="14" fill="#000000">After five minutes the</text>
+  <text x="170" y="489" text-anchor="middle" font-size="14" fill="#000000">interrogator names the human</text>
+</svg>

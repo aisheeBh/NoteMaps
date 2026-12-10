@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>A two-stage inspection of cracked bottles</title>
+  <desc>Illustrative. 50,000 bottles, of which 100 are cracked, pass a stage 1 model with high recall. It flags 2,000 bottles: 96 cracked and 1,904 sound. It passes 47,996 sound bottles as true negatives and 4 cracked bottles as false negatives. Flagged bottles go to a stage 2 high-precision inspection camera. Bottles still suspect go to a human check, which rejects cracked bottles and returns sound ones to the line. Bottles cleared at stage 2 are returned to the line.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" font-size="22" font-weight="bold" fill="#111111" text-anchor="middle">Two-stage inspection: high recall first, then high precision</text>
+
+  <rect x="340" y="68" width="280" height="50" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="99" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">50,000 bottles, 100 cracked</text>
+  <line x1="480" y1="118" x2="480" y2="154" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="340" y="154" width="280" height="50" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="184" font-size="16" fill="#111111" text-anchor="middle">Stage 1: Model Y, high recall</text>
+
+  <line x1="170" y1="224" x2="790" y2="224" stroke="#222222" stroke-width="2"/>
+  <line x1="170" y1="224" x2="170" y2="252" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="790" y1="224" x2="790" y2="252" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="480" y1="204" x2="480" y2="252" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="230" y="216" font-size="16" fill="#111111" text-anchor="middle">not flagged</text>
+  <text x="700" y="216" font-size="16" fill="#111111" text-anchor="middle">not flagged</text>
+  <text x="492" y="242" font-size="16" fill="#111111">flagged</text>
+
+  <rect x="40" y="252" width="260" height="60" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="170" y="278" font-size="16" fill="#111111" text-anchor="middle">47,996 sound bottles</text>
+  <text x="170" y="300" font-size="16" fill="#111111" text-anchor="middle">passed: true negatives</text>
+  <rect x="350" y="252" width="260" height="60" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480" y="278" font-size="16" fill="#111111" text-anchor="middle">2,000 flagged:</text>
+  <text x="480" y="300" font-size="16" fill="#111111" text-anchor="middle">96 cracked, 1,904 sound</text>
+  <rect x="660" y="252" width="260" height="60" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="790" y="278" font-size="16" fill="#111111" text-anchor="middle">4 cracked passed:</text>
+  <text x="790" y="300" font-size="16" fill="#111111" text-anchor="middle">false negatives</text>
+
+  <line x1="480" y1="312" x2="480" y2="340" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="492" y="330" font-size="16" fill="#111111">all flags</text>
+
+  <rect x="30" y="340" width="240" height="52" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="150" y="362" font-size="16" fill="#111111" text-anchor="middle">Sound bottles returned</text>
+  <text x="150" y="384" font-size="16" fill="#111111" text-anchor="middle">to the line</text>
+  <rect x="350" y="340" width="260" height="52" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="362" font-size="16" fill="#111111" text-anchor="middle">Stage 2: high-precision</text>
+  <text x="480" y="384" font-size="16" fill="#111111" text-anchor="middle">inspection camera</text>
+  <line x1="350" y1="366" x2="270" y2="366" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="310" y="358" font-size="16" fill="#111111" text-anchor="middle">cleared</text>
+
+  <line x1="480" y1="392" x2="480" y2="440" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="492" y="420" font-size="16" fill="#111111">still suspect</text>
+
+  <rect x="350" y="440" width="260" height="52" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="462" font-size="16" fill="#111111" text-anchor="middle">Human check of</text>
+  <text x="480" y="484" font-size="16" fill="#111111" text-anchor="middle">remaining flags</text>
+  <polyline points="350,466 150,466 150,392" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="250" y="458" font-size="16" fill="#111111" text-anchor="middle">sound</text>
+
+  <line x1="610" y1="466" x2="680" y2="466" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="645" y="458" font-size="16" fill="#111111" text-anchor="middle">cracked</text>
+  <rect x="680" y="440" width="250" height="52" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="805" y="462" font-size="16" fill="#111111" text-anchor="middle">Cracked bottles</text>
+  <text x="805" y="484" font-size="16" fill="#111111" text-anchor="middle">rejected</text>
+
+  <text x="480" y="520" font-size="14" fill="#111111" text-anchor="middle">Illustrative figures for a hypothetical factory line.</text>
+</svg>

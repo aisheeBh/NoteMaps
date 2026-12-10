@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Rules, then statistics, then learned representations at scale</title>
+  <desc>A vertical timeline in four periods. 1943 to 1956: foundations in logic, computation and artificial neurons, and the naming of the field. 1956 to 1990: knowledge written by hand, with search, logic and rules, and two cycles of boom and disappointment. 1990 to 2012: learning from data, with probability and statistical learning, and quiet deployment in products. 2012 to 2026: deep learning at scale, with perception, games and language, and generative AI and global competition.</desc>
+
+  <!-- spine -->
+  <path d="M180 40 L180 466" fill="none" stroke="#1F3B5C" stroke-width="3"/>
+
+  <!-- 1943 to 1956 -->
+  <circle cx="180" cy="66" r="8" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="30" y="72" font-size="17" font-weight="bold" fill="#111111">1943 to 1956</text>
+  <rect x="200" y="40" width="720" height="90" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="215" y="66" font-size="16" font-weight="bold" fill="#000000">Foundations</text>
+  <text x="215" y="90" font-size="14" fill="#000000">Logic, computation, artificial neurons</text>
+  <text x="215" y="110" font-size="14" fill="#000000">The field is named</text>
+
+  <!-- 1956 to 1990 -->
+  <circle cx="180" cy="178" r="8" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="30" y="184" font-size="17" font-weight="bold" fill="#111111">1956 to 1990</text>
+  <rect x="200" y="152" width="720" height="90" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="215" y="178" font-size="16" font-weight="bold" fill="#000000">Knowledge written by hand</text>
+  <text x="215" y="202" font-size="14" fill="#000000">Search, logic and rules</text>
+  <text x="215" y="222" font-size="14" fill="#000000">Two cycles of boom and disappointment</text>
+
+  <!-- 1990 to 2012 -->
+  <circle cx="180" cy="290" r="8" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="30" y="296" font-size="17" font-weight="bold" fill="#111111">1990 to 2012</text>
+  <rect x="200" y="264" width="720" height="90" rx="4" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="215" y="290" font-size="16" font-weight="bold" fill="#000000">Learning from data</text>
+  <text x="215" y="314" font-size="14" fill="#000000">Probability and statistical learning</text>
+  <text x="215" y="334" font-size="14" fill="#000000">Quiet deployment in products</text>
+
+  <!-- 2012 to 2026 -->
+  <circle cx="180" cy="402" r="8" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="30" y="408" font-size="17" font-weight="bold" fill="#111111">2012 to 2026</text>
+  <rect x="200" y="376" width="720" height="90" rx="4" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="215" y="402" font-size="16" font-weight="bold" fill="#000000">Deep learning at scale</text>
+  <text x="215" y="426" font-size="14" fill="#000000">Perception, games, language</text>
+  <text x="215" y="446" font-size="14" fill="#000000">Generative AI and global competition</text>
+</svg>

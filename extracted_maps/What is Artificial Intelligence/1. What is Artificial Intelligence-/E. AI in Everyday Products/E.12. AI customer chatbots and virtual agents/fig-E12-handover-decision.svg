@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>When a virtual agent should hand over to a person</title>
+  <desc>Five checks in sequence: asks for a human, distress or vulnerability or safety risk, action beyond the agent's limits, answer not grounded in approved sources, and two failed attempts to understand. Any check that signals a problem hands over to a person with full context. If all five pass, the agent replies.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">When a virtual agent should hand over to a person</text>
+
+  <rect x="20" y="200" width="96" height="100" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="68" y="244" text-anchor="middle" font-size="16" fill="#111111">Customer</text>
+  <text x="68" y="266" text-anchor="middle" font-size="16" fill="#111111">message</text>
+
+  <rect x="150" y="200" width="118" height="100" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="209" y="236" text-anchor="middle" font-size="14" fill="#111111">Asks for</text>
+  <text x="209" y="256" text-anchor="middle" font-size="14" fill="#111111">a human?</text>
+
+  <rect x="292" y="200" width="118" height="100" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="351" y="228" text-anchor="middle" font-size="14" fill="#111111">Distress or</text>
+  <text x="351" y="248" text-anchor="middle" font-size="14" fill="#111111">vulnerability,</text>
+  <text x="351" y="268" text-anchor="middle" font-size="14" fill="#111111">safety risk?</text>
+
+  <rect x="434" y="200" width="118" height="100" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="493" y="228" text-anchor="middle" font-size="14" fill="#111111">Action beyond</text>
+  <text x="493" y="248" text-anchor="middle" font-size="14" fill="#111111">the agent's</text>
+  <text x="493" y="268" text-anchor="middle" font-size="14" fill="#111111">limits?</text>
+
+  <rect x="576" y="200" width="118" height="100" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="635" y="228" text-anchor="middle" font-size="14" fill="#111111">Answer grounded</text>
+  <text x="635" y="248" text-anchor="middle" font-size="14" fill="#111111">in approved</text>
+  <text x="635" y="268" text-anchor="middle" font-size="14" fill="#111111">sources?</text>
+
+  <rect x="718" y="200" width="118" height="100" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="777" y="228" text-anchor="middle" font-size="14" fill="#111111">Two failed</text>
+  <text x="777" y="248" text-anchor="middle" font-size="14" fill="#111111">attempts to</text>
+  <text x="777" y="268" text-anchor="middle" font-size="14" fill="#111111">understand?</text>
+
+  <rect x="860" y="200" width="84" height="100" rx="4" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="902" y="246" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Agent</text>
+  <text x="902" y="268" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">replies</text>
+
+  <rect x="150" y="370" width="686" height="70" rx="4" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="493" y="401" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Hand over to a person with full context</text>
+  <text x="493" y="424" text-anchor="middle" font-size="14" fill="#000000">so the customer does not have to repeat the problem</text>
+
+  <line x1="118" y1="250" x2="146" y2="250" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="268" y1="250" x2="288" y2="250" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="278" y="242" text-anchor="middle" font-size="14" fill="#111111">no</text>
+  <line x1="410" y1="250" x2="430" y2="250" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="420" y="242" text-anchor="middle" font-size="14" fill="#111111">no</text>
+  <line x1="552" y1="250" x2="572" y2="250" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="562" y="242" text-anchor="middle" font-size="14" fill="#111111">no</text>
+  <line x1="694" y1="250" x2="714" y2="250" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="704" y="242" text-anchor="middle" font-size="14" fill="#111111">no</text>
+  <line x1="836" y1="250" x2="856" y2="250" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="846" y="242" text-anchor="middle" font-size="14" fill="#111111">no</text>
+
+  <line x1="209" y1="300" x2="209" y2="368" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="217" y="340" text-anchor="start" font-size="14" fill="#111111">yes</text>
+  <line x1="351" y1="300" x2="351" y2="368" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="359" y="340" text-anchor="start" font-size="14" fill="#111111">yes</text>
+  <line x1="493" y1="300" x2="493" y2="368" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="501" y="340" text-anchor="start" font-size="14" fill="#111111">yes</text>
+  <line x1="635" y1="300" x2="635" y2="368" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="643" y="340" text-anchor="start" font-size="14" fill="#111111">yes</text>
+  <line x1="777" y1="300" x2="777" y2="368" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="785" y="340" text-anchor="start" font-size="14" fill="#111111">yes</text>
+
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#333333">Simplified. Each check that fails sends the conversation to a person.</text>
+</svg>

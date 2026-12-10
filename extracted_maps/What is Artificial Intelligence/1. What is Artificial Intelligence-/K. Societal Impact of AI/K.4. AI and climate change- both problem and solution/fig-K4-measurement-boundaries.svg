@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>One median text prompt measured with two boundaries</title>
+  <desc>Two nested boxes. The outer box is the full serving footprint, company-reported as 0.24 Wh energy, 0.26 mL water and 0.03 g CO2e. The inner box is the narrower measure counting only active accelerator chips, 0.10 Wh energy and 0.12 mL water. The narrower boundary gives smaller values, so the two cannot be compared directly.</desc>
+  <text x="480" y="45" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">One median text prompt, two boundaries</text>
+  <text x="480" y="70" text-anchor="middle" font-size="16" fill="#111111">Company-reported values for one AI service in 2025</text>
+  <rect x="60" y="90" width="840" height="370" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480" y="124" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Full serving footprint (company estimate)</text>
+  <text x="480" y="152" text-anchor="middle" font-size="16" fill="#111111">0.24 Wh energy  |  0.26 mL water  |  0.03 g CO2e</text>
+  <rect x="200" y="180" width="560" height="200" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="216" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Active accelerator chips only</text>
+  <text x="480" y="246" text-anchor="middle" font-size="16" fill="#111111">0.10 Wh energy  |  0.12 mL water</text>
+  <text x="480" y="276" text-anchor="middle" font-size="16" fill="#111111">Narrower measure: cooling and overheads not counted</text>
+  <text x="480" y="318" text-anchor="middle" font-size="15" fill="#111111">Same prompt, same service: the smaller figure is not a smaller footprint.</text>
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#111111">Schematic; boxes are not drawn to scale. Values have not been independently verified.</text>
+</svg>

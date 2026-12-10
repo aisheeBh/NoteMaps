@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Four forces through which a new technology changes labour demand</title>
+  <desc>A new technology such as AI splits into two effects. Substitution, where the machine does the task, leads to less labour needed. Complementarity, where the worker does the task better, leads to more valuable labour. Productivity and demand effects, from lower costs and higher incomes, lead to more demand for goods and services. New tasks and occupations lead to new work. All four converge on demand for labour and wages. Schematic conceptual diagram.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="40" y="215" width="200" height="100" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="140" y="255" text-anchor="middle" font-size="17" fill="#FFFFFF">A new technology</text>
+  <text x="140" y="280" text-anchor="middle" font-size="17" fill="#FFFFFF">such as AI</text>
+  <rect x="330" y="70" width="240" height="80" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="450" y="102" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Substitution:</text>
+  <text x="450" y="128" text-anchor="middle" font-size="16" fill="#111111">machine does the task</text>
+  <rect x="330" y="215" width="240" height="100" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="450" y="247" text-anchor="middle" font-size="16" fill="#111111">Productivity and demand</text>
+  <text x="450" y="270" text-anchor="middle" font-size="16" fill="#111111">effects: lower costs,</text>
+  <text x="450" y="293" text-anchor="middle" font-size="16" fill="#111111">higher incomes</text>
+  <rect x="330" y="380" width="240" height="80" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="450" y="412" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Complementarity:</text>
+  <text x="450" y="438" text-anchor="middle" font-size="16" fill="#111111">worker does it better</text>
+  <rect x="680" y="215" width="240" height="100" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="800" y="255" text-anchor="middle" font-size="17" fill="#111111">Demand for labour</text>
+  <text x="800" y="280" text-anchor="middle" font-size="17" fill="#111111">and wages</text>
+  <rect x="740" y="400" width="180" height="70" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="830" y="432" text-anchor="middle" font-size="16" fill="#111111">New tasks and</text>
+  <text x="830" y="455" text-anchor="middle" font-size="16" fill="#111111">occupations</text>
+  <path d="M240 240 L330 110" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M240 290 L330 420" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M570 110 H800 V215" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="690" y="98" text-anchor="middle" font-size="15" fill="#111111">less labour needed</text>
+  <path d="M570 420 H700 V315" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="640" y="445" text-anchor="middle" font-size="15" fill="#111111">more valuable labour</text>
+  <path d="M570 265 H680" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="625" y="254" text-anchor="middle" font-size="15" fill="#111111">more demand</text>
+  <path d="M830 400 V315" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="842" y="362" font-size="15" fill="#111111">new work</text>
+  <path d="M450 150 V215" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="462" y="188" font-size="15" fill="#111111">lower costs</text>
+  <path d="M450 380 V315" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="462" y="352" font-size="15" fill="#111111">higher output</text>
+  <text x="480" y="508" text-anchor="middle" font-size="14" fill="#333333">Schematic conceptual diagram. Solid arrows: main effects. Dashed arrows: indirect effects.</text>
+</svg>

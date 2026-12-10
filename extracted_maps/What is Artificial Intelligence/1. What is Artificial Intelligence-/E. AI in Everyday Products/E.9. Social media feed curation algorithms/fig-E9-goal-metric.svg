@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Choosing a goal before choosing a metric</title>
+  <desc>A real goal, such as residents being informed and customers served, leads to outcome measures, which lead to content that serves the outcome. Engagement is kept as a secondary signal. If engagement becomes the goal instead, the content drifts towards provocation.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Choosing a goal before choosing a metric</text>
+
+  <rect x="40" y="220" width="200" height="110" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="140" y="256" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Real goal</text>
+  <text x="140" y="280" text-anchor="middle" font-size="14" fill="#FFFFFF">residents informed,</text>
+  <text x="140" y="302" text-anchor="middle" font-size="14" fill="#FFFFFF">customers served</text>
+
+  <rect x="380" y="220" width="200" height="110" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="256" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Outcome measures</text>
+  <text x="480" y="280" text-anchor="middle" font-size="14" fill="#111111">sign-ups, awareness,</text>
+  <text x="480" y="302" text-anchor="middle" font-size="14" fill="#111111">applications</text>
+
+  <rect x="720" y="220" width="200" height="110" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="820" y="256" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Content that</text>
+  <text x="820" y="280" text-anchor="middle" font-size="16" fill="#111111">serves the outcome</text>
+
+  <line x1="242" y1="275" x2="378" y2="275" stroke="#222222" stroke-width="4" marker-end="url(#arrow)"/>
+  <line x1="582" y1="275" x2="718" y2="275" stroke="#222222" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <rect x="720" y="390" width="200" height="100" rx="4" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="820" y="424" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Engagement as a</text>
+  <text x="820" y="448" text-anchor="middle" font-size="16" fill="#000000">secondary signal only</text>
+
+  <line x1="820" y1="332" x2="820" y2="388" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="380" y="390" width="200" height="100" rx="4" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="480" y="424" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Engagement as</text>
+  <text x="480" y="448" text-anchor="middle" font-size="16" fill="#000000">the goal: drift to</text>
+  <text x="480" y="472" text-anchor="middle" font-size="16" fill="#000000">provocation</text>
+
+  <line x1="718" y1="440" x2="582" y2="440" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+
+  <text x="480" y="520" text-anchor="middle" font-size="14" fill="#333333">Simplified sequence of goal, measure and content choices.</text>
+</svg>

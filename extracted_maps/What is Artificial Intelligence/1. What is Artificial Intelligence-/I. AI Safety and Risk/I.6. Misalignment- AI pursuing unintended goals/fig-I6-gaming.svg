@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Specification gaming examples</title>
+  <desc>Two rows, each with an intended outcome, a score that is met as written, and an observed outcome that differs.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="45" font-size="22" font-weight="bold" text-anchor="middle" fill="#111111">Satisfying the letter of a specification, not its intent</text>
+  <rect x="40" y="110" width="300" height="110" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="190.0" y="158.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">Intended outcome:</text>
+  <text x="190.0" y="182.6" font-size="16" text-anchor="middle" fill="#111111">a robot that learns to walk</text>
+  <line x1="340" y1="165" x2="620" y2="165" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="480" y="152" font-size="15" text-anchor="middle" fill="#111111">score met as written</text>
+  <rect x="620" y="110" width="300" height="110" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="770.0" y="146.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">Observed outcome:</text>
+  <text x="770.0" y="170.6" font-size="16" text-anchor="middle" fill="#111111">legs hooked together and</text>
+  <text x="770.0" y="194.6" font-size="16" text-anchor="middle" fill="#111111">sliding along the ground</text>
+  <rect x="40" y="260" width="300" height="110" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="190.0" y="296.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">Intended outcome:</text>
+  <text x="190.0" y="320.6" font-size="16" text-anchor="middle" fill="#111111">a skin-cancer classifier that</text>
+  <text x="190.0" y="344.6" font-size="16" text-anchor="middle" fill="#111111">recognises malignant lesions</text>
+  <line x1="340" y1="315" x2="620" y2="315" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="480" y="302" font-size="15" text-anchor="middle" fill="#111111">score met as written</text>
+  <rect x="620" y="260" width="300" height="110" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="770.0" y="296.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">Observed outcome:</text>
+  <text x="770.0" y="320.6" font-size="16" text-anchor="middle" fill="#111111">keyed on rulers in the photos</text>
+  <text x="770.0" y="344.6" font-size="16" text-anchor="middle" fill="#111111">as a sign of malignancy</text>
+  <rect x="40" y="410" width="880" height="56" rx="6" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="480.0" y="432.2" font-size="15" text-anchor="middle" fill="#222222">Specification gaming, also called reward hacking: the system satisfies the literal objective</text>
+  <text x="480.0" y="454.2" font-size="15" text-anchor="middle" fill="#222222">without achieving the intended outcome.</text>
+  <text x="480" y="508" font-size="13" text-anchor="middle" fill="#333333">Schematic summary of published cases; not plotted from data.</text>
+</svg>

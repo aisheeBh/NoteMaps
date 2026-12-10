@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Generation and detection in a continuing contest</title>
+  <desc>A generator produces synthetic output, a detector scores it, and the score feeds back so that generators are tuned to pass detectors. Failure modes are listed. Schematic.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="50" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Generation and detection in a continuing contest</text>
+  <rect x="50" y="120" width="220" height="90" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="160.0" y="159.5" text-anchor="middle" font-size="17" font-weight="bold" fill="#FFFFFF">Generator</text>
+  <text x="160.0" y="180.5" text-anchor="middle" font-size="14" fill="#FFFFFF">learns from real examples</text>
+  <rect x="370" y="120" width="200" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="470.0" y="159.5" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Synthetic output</text>
+  <text x="470.0" y="180.5" text-anchor="middle" font-size="14" fill="#111111">image, audio or video</text>
+  <rect x="690" y="120" width="220" height="90" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="800.0" y="159.5" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Detector</text>
+  <text x="800.0" y="180.5" text-anchor="middle" font-size="14" fill="#111111">trained on labelled data</text>
+  <line x1="272" y1="165" x2="368" y2="165" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="572" y1="165" x2="688" y2="165" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="800" y1="212" x2="800" y2="268" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="690" y="270" width="220" height="70" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="800.0" y="298.5" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Score, not a verdict</text>
+  <text x="800.0" y="319.5" text-anchor="middle" font-size="14" fill="#111111">near threshold: uncertain</text>
+  <path d="M690 305 H160 V214" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="425" y="294" text-anchor="middle" font-size="14" fill="#111111">Feedback: generators are tuned to pass detectors</text>
+  <rect x="330" y="350" width="300" height="110" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="480.0" y="378.0" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Failure modes</text>
+  <text x="480.0" y="399.0" text-anchor="middle" font-size="14" fill="#111111">False positives on real media</text>
+  <text x="480.0" y="420.0" text-anchor="middle" font-size="14" fill="#111111">Re-encoding strips traces</text>
+  <text x="480.0" y="441.0" text-anchor="middle" font-size="14" fill="#111111">New generators evade old detectors</text>
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#111111">Schematic; not measured data.</text>
+</svg>

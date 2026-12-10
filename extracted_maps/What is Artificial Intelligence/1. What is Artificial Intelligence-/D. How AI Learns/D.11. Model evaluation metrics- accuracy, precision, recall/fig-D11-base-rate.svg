@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The same model applied to 10,000 people when 1% have the condition</title>
+  <desc>Flow from 10,000 people. Of these, 100 have the condition and 9,900 do not. With 90% recall, 90 are flagged as true positives and 10 are missed. With a 5% false alarm rate, 495 healthy people are flagged and 9,405 are cleared. Only 90 of the 585 people flagged really have the condition.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" font-size="22" font-weight="bold" fill="#111111" text-anchor="middle">Same model, 10,000 people, condition present in 1%</text>
+
+  <line x1="410" y1="120" x2="240" y2="170" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="550" y1="120" x2="720" y2="170" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="350" y="70" width="260" height="50" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="101" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">10,000 people</text>
+
+  <line x1="215" y1="220" x2="125" y2="290" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="150" y="262" font-size="15" fill="#111111" text-anchor="end">recall 90%</text>
+  <line x1="265" y1="220" x2="355" y2="290" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="335" y="262" font-size="15" fill="#111111">missed</text>
+  <line x1="680" y1="220" x2="605" y2="290" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="595" y="262" font-size="15" fill="#111111" text-anchor="end">5% false alarm rate</text>
+  <line x1="760" y1="220" x2="835" y2="290" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="818" y="262" font-size="15" fill="#111111">cleared</text>
+
+  <rect x="130" y="170" width="220" height="50" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="240" y="201" font-size="16" fill="#111111" text-anchor="middle">100 have the condition</text>
+  <rect x="610" y="170" width="220" height="50" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="720" y="201" font-size="16" fill="#111111" text-anchor="middle">9,900 do not</text>
+
+  <rect x="20" y="290" width="210" height="60" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="125" y="316" font-size="16" fill="#111111" text-anchor="middle">90 flagged:</text>
+  <text x="125" y="338" font-size="16" fill="#111111" text-anchor="middle">true positives</text>
+  <rect x="250" y="290" width="210" height="60" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="355" y="316" font-size="16" fill="#111111" text-anchor="middle">10 missed:</text>
+  <text x="355" y="338" font-size="16" fill="#111111" text-anchor="middle">false negatives</text>
+  <rect x="500" y="290" width="210" height="60" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="605" y="316" font-size="16" fill="#111111" text-anchor="middle">495 flagged:</text>
+  <text x="605" y="338" font-size="16" fill="#111111" text-anchor="middle">false positives</text>
+  <rect x="730" y="290" width="210" height="60" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="835" y="316" font-size="16" fill="#111111" text-anchor="middle">9,405 cleared:</text>
+  <text x="835" y="338" font-size="16" fill="#111111" text-anchor="middle">true negatives</text>
+
+  <line x1="125" y1="350" x2="300" y2="400" stroke="#333333" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <line x1="605" y1="350" x2="560" y2="400" stroke="#333333" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <rect x="260" y="400" width="440" height="52" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="480" y="422" font-size="16" fill="#111111" text-anchor="middle">585 flagged in total:</text>
+  <text x="480" y="443" font-size="16" fill="#111111" text-anchor="middle">only 90 really have it</text>
+
+  <text x="480" y="500" font-size="14" fill="#111111" text-anchor="middle">Illustrative: 90% recall and a 5% false alarm rate applied to 10,000 people.</text>
+</svg>

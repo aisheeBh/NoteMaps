@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Five dimensions of the OECD framework for classifying AI systems</title>
+  <desc>Five columns, one for each dimension of the OECD framework: people and planet, economic context, data and input, AI model, and task and output. Each column gives the main characteristics the dimension covers.</desc>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Five dimensions of the OECD classification framework</text>
+
+  <rect x="31" y="110" width="170" height="290" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="116" y="146" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">People and</text>
+  <text x="116" y="168" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">planet</text>
+  <text x="116" y="210" text-anchor="middle" font-size="15" fill="#111111">Users and affected</text>
+  <text x="116" y="232" text-anchor="middle" font-size="15" fill="#111111">stakeholders; opt-out</text>
+  <text x="116" y="254" text-anchor="middle" font-size="15" fill="#111111">and redress; rights</text>
+  <text x="116" y="276" text-anchor="middle" font-size="15" fill="#111111">and environment</text>
+
+  <rect x="213" y="110" width="170" height="290" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="298" y="146" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Economic</text>
+  <text x="298" y="168" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">context</text>
+  <text x="298" y="210" text-anchor="middle" font-size="15" fill="#111111">Sector and scale of</text>
+  <text x="298" y="232" text-anchor="middle" font-size="15" fill="#111111">deployment; market</text>
+  <text x="298" y="254" text-anchor="middle" font-size="15" fill="#111111">concentration; the</text>
+  <text x="298" y="276" text-anchor="middle" font-size="15" fill="#111111">economic stakes</text>
+
+  <rect x="395" y="110" width="170" height="290" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="146" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Data and</text>
+  <text x="480" y="168" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">input</text>
+  <text x="480" y="210" text-anchor="middle" font-size="15" fill="#111111">Type, source and</text>
+  <text x="480" y="232" text-anchor="middle" font-size="15" fill="#111111">quality of data;</text>
+  <text x="480" y="254" text-anchor="middle" font-size="15" fill="#111111">whether it is personal</text>
+  <text x="480" y="276" text-anchor="middle" font-size="15" fill="#111111">or sensitive</text>
+
+  <rect x="577" y="110" width="170" height="290" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="662" y="146" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">AI model</text>
+  <text x="662" y="210" text-anchor="middle" font-size="15" fill="#111111">Model type and how</text>
+  <text x="662" y="232" text-anchor="middle" font-size="15" fill="#111111">it was built; whether</text>
+  <text x="662" y="254" text-anchor="middle" font-size="15" fill="#111111">it learns after</text>
+  <text x="662" y="276" text-anchor="middle" font-size="15" fill="#111111">deployment</text>
+
+  <rect x="759" y="110" width="170" height="290" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="844" y="146" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Task and</text>
+  <text x="844" y="168" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">output</text>
+  <text x="844" y="210" text-anchor="middle" font-size="15" fill="#111111">What it does, such as</text>
+  <text x="844" y="232" text-anchor="middle" font-size="15" fill="#111111">classify, predict,</text>
+  <text x="844" y="254" text-anchor="middle" font-size="15" fill="#111111">generate or recommend;</text>
+  <text x="844" y="276" text-anchor="middle" font-size="15" fill="#111111">how outputs are used</text>
+
+  <rect x="31" y="425" width="898" height="60" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="480" y="461" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Dimensions are read together to judge a system in its deployment context</text>
+
+  <text x="480" y="520" text-anchor="middle" font-size="15" fill="#111111">Schematic summary of the framework's five dimensions.</text>
+</svg>

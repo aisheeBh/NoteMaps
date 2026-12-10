@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Pooled effect sizes for depressive symptoms in two chatbot meta-analyses</title>
+  <desc>Two bars show pooled effect sizes. The earlier review of about 15 trials has an effect of 0.64 with a wide 95 per cent range from 0.17 to 1.12. The later review of 39 trials has an effect of 0.31 with a 95 per cent range from 0.17 to 0.46.</desc>
+  <defs>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#BCD5EE"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#1F3B5C" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <text x="480" y="44" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Chatbots and depressive symptoms: pooled effect sizes</text>
+  <text x="480" y="72" text-anchor="middle" font-size="16" fill="#111111">Larger values mean a bigger reduction in symptoms compared with control</text>
+
+  <!-- y axis -->
+  <line x1="200" y1="110" x2="200" y2="450" stroke="#333333" stroke-width="1.5"/>
+  <line x1="200" y1="450" x2="800" y2="450" stroke="#333333" stroke-width="1.5"/>
+  <line x1="194" y1="450" x2="200" y2="450" stroke="#333333" stroke-width="1.5"/>
+  <line x1="194" y1="375" x2="200" y2="375" stroke="#333333" stroke-width="1.5"/>
+  <line x1="194" y1="300" x2="200" y2="300" stroke="#333333" stroke-width="1.5"/>
+  <line x1="194" y1="225" x2="200" y2="225" stroke="#333333" stroke-width="1.5"/>
+  <line x1="194" y1="150" x2="200" y2="150" stroke="#333333" stroke-width="1.5"/>
+  <text x="182" y="455" text-anchor="end" font-size="14" fill="#111111">0</text>
+  <text x="182" y="380" text-anchor="end" font-size="14" fill="#111111">0.25</text>
+  <text x="182" y="305" text-anchor="end" font-size="14" fill="#111111">0.5</text>
+  <text x="182" y="230" text-anchor="end" font-size="14" fill="#111111">0.75</text>
+  <text x="182" y="155" text-anchor="end" font-size="14" fill="#111111">1.0</text>
+
+  <!-- bar 1: earlier review, effect 0.64, CI 0.17 to 1.12 -->
+  <rect x="265" y="258" width="150" height="192" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <line x1="340" y1="114" x2="340" y2="399" stroke="#111111" stroke-width="2"/>
+  <line x1="326" y1="114" x2="354" y2="114" stroke="#111111" stroke-width="2"/>
+  <line x1="326" y1="399" x2="354" y2="399" stroke="#111111" stroke-width="2"/>
+  <text x="430" y="264" font-size="16" font-weight="bold" fill="#111111">0.64</text>
+
+  <!-- bar 2: later review, effect 0.31, CI 0.17 to 0.46 -->
+  <rect x="545" y="357" width="150" height="93" fill="url(#hatch)" stroke="#1F3B5C" stroke-width="2"/>
+  <line x1="620" y1="312" x2="620" y2="399" stroke="#111111" stroke-width="2"/>
+  <line x1="606" y1="312" x2="634" y2="312" stroke="#111111" stroke-width="2"/>
+  <line x1="606" y1="399" x2="634" y2="399" stroke="#111111" stroke-width="2"/>
+  <text x="710" y="362" font-size="16" font-weight="bold" fill="#111111">0.31</text>
+
+  <!-- category labels -->
+  <text x="340" y="474" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Earlier review</text>
+  <text x="340" y="494" text-anchor="middle" font-size="14" fill="#111111">about 15 trials</text>
+  <text x="620" y="474" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Later review</text>
+  <text x="620" y="494" text-anchor="middle" font-size="14" fill="#111111">39 trials</text>
+
+  <text x="880" y="150" text-anchor="end" font-size="14" fill="#111111">Whiskers: 95%</text>
+  <text x="880" y="168" text-anchor="end" font-size="14" fill="#111111">confidence range</text>
+  <text x="880" y="250" text-anchor="end" font-size="14" fill="#111111">0.2 is a small effect,</text>
+  <text x="880" y="268" text-anchor="end" font-size="14" fill="#111111">0.5 moderate (rough guide)</text>
+  <text x="480" y="528" text-anchor="middle" font-size="14" fill="#111111">Values as reported by each review; the later estimate has the narrower range.</text>
+</svg>

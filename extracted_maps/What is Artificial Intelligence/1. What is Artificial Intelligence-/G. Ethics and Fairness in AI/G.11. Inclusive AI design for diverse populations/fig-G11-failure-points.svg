@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The stages at which inclusion can fail, and the safeguard for each</title>
+  <desc>Six stages in a column on the left, each linked to a safeguard on the right: including affected people in problem definition; representative, consented and paid data collection; results reported by group and combination; multiple modes and assistive-technology testing; a human fallback at deployment; and tracking of who leaves and why.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="36" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">The stages at which inclusion can fail, and the safeguard for each</text>
+  <text x="220" y="74" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Where inclusion fails</text>
+  <text x="700" y="74" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Safeguard</text>
+  <rect x="40" y="90" width="360" height="56" rx="10" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="220.0" y="121.8" text-anchor="middle" font-size="18" font-weight="bold" fill="#222222">Problem definition</text>
+  <line x1="400" y1="118" x2="500" y2="118" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="500" y="90" width="420" height="56" rx="10" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="710.0" y="122.8" text-anchor="middle" font-size="16" font-weight="normal" fill="#111111">Include affected people from the start</text>
+  <rect x="40" y="158" width="360" height="56" rx="10" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="220.0" y="189.8" text-anchor="middle" font-size="18" font-weight="bold" fill="#222222">Data collection</text>
+  <line x1="400" y1="186" x2="500" y2="186" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="500" y="158" width="420" height="56" rx="10" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="710.0" y="190.8" text-anchor="middle" font-size="16" font-weight="normal" fill="#111111">Representative, consented and paid collection</text>
+  <rect x="40" y="226" width="360" height="56" rx="10" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="220.0" y="257.8" text-anchor="middle" font-size="18" font-weight="bold" fill="#222222">Model testing</text>
+  <line x1="400" y1="254" x2="500" y2="254" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="500" y="226" width="420" height="56" rx="10" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="710.0" y="258.8" text-anchor="middle" font-size="16" font-weight="normal" fill="#111111">Results reported by group and combination</text>
+  <rect x="40" y="294" width="360" height="56" rx="10" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="220.0" y="325.8" text-anchor="middle" font-size="18" font-weight="bold" fill="#222222">Interface design</text>
+  <line x1="400" y1="322" x2="500" y2="322" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="500" y="294" width="420" height="56" rx="10" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="710.0" y="326.8" text-anchor="middle" font-size="16" font-weight="normal" fill="#111111">Multiple modes; assistive-technology testing</text>
+  <rect x="40" y="362" width="360" height="56" rx="10" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="220.0" y="393.8" text-anchor="middle" font-size="18" font-weight="bold" fill="#222222">Deployment</text>
+  <line x1="400" y1="390" x2="500" y2="390" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="500" y="362" width="420" height="56" rx="10" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="710.0" y="394.8" text-anchor="middle" font-size="16" font-weight="normal" fill="#111111">Human fallback and accessible feedback</text>
+  <rect x="40" y="430" width="360" height="56" rx="10" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="220.0" y="461.8" text-anchor="middle" font-size="18" font-weight="bold" fill="#222222">Monitoring</text>
+  <line x1="400" y1="458" x2="500" y2="458" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="500" y="430" width="420" height="56" rx="10" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="710.0" y="462.8" text-anchor="middle" font-size="16" font-weight="normal" fill="#111111">Track who leaves and why</text>
+</svg>

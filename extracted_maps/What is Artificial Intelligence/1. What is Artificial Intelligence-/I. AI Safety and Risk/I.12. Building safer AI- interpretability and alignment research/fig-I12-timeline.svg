@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Milestones in alignment and interpretability research, 2020 to 2025</title>
+  <desc>Seven milestones alternating above and below a horizontal line: circuits research (2020), RLHF and Constitutional AI (2022), the superalignment pledge (July 2023), Towards Monosemanticity (October 2023), Scaling Monosemanticity and the end of the superalignment team (May 2024), the biology of a large language model report (March 2025), and open release of attribution-graph tools (May 2025).</desc>
+  <text x="480" y="46" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">Milestones in alignment and interpretability research</text>
+  <line x1="60" y1="290" x2="900" y2="290" stroke="#222222" stroke-width="3"/>
+  <circle cx="110" cy="290" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="230" cy="290" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="350" cy="290" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="470" cy="290" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="590" cy="290" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="710" cy="290" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <circle cx="830" cy="290" r="9" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <line x1="110" y1="240" x2="110" y2="280" stroke="#222222" stroke-width="1.5"/>
+  <text x="110" y="166" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">2020</text>
+  <text x="110" y="188" text-anchor="middle" font-size="15" fill="#111111">Circuits research</text>
+  <text x="110" y="208" text-anchor="middle" font-size="15" fill="#111111">treats networks as</text>
+  <text x="110" y="228" text-anchor="middle" font-size="15" fill="#111111">linked features</text>
+  <line x1="230" y1="300" x2="230" y2="340" stroke="#222222" stroke-width="1.5"/>
+  <text x="230" y="362" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">2022</text>
+  <text x="230" y="384" text-anchor="middle" font-size="15" fill="#111111">RLHF and Constitutional</text>
+  <text x="230" y="404" text-anchor="middle" font-size="15" fill="#111111">AI reported</text>
+  <line x1="350" y1="240" x2="350" y2="280" stroke="#222222" stroke-width="1.5"/>
+  <text x="350" y="166" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">July 2023</text>
+  <text x="350" y="188" text-anchor="middle" font-size="15" fill="#111111">Superalignment pledge:</text>
+  <text x="350" y="208" text-anchor="middle" font-size="15" fill="#111111">20% of compute, 4 years</text>
+  <line x1="470" y1="300" x2="470" y2="340" stroke="#222222" stroke-width="1.5"/>
+  <text x="470" y="362" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">October 2023</text>
+  <text x="470" y="384" text-anchor="middle" font-size="15" fill="#111111">Towards Monosemanticity:</text>
+  <text x="470" y="404" text-anchor="middle" font-size="15" fill="#111111">sparse features</text>
+  <line x1="590" y1="240" x2="590" y2="280" stroke="#222222" stroke-width="1.5"/>
+  <text x="590" y="166" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">May 2024</text>
+  <text x="590" y="188" text-anchor="middle" font-size="15" fill="#111111">Scaling Monosemanticity;</text>
+  <text x="590" y="208" text-anchor="middle" font-size="15" fill="#111111">superalignment team ends</text>
+  <line x1="710" y1="300" x2="710" y2="340" stroke="#222222" stroke-width="1.5"/>
+  <text x="710" y="362" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">March 2025</text>
+  <text x="710" y="384" text-anchor="middle" font-size="15" fill="#111111">Biology of a large</text>
+  <text x="710" y="404" text-anchor="middle" font-size="15" fill="#111111">language model report</text>
+  <line x1="830" y1="240" x2="830" y2="280" stroke="#222222" stroke-width="1.5"/>
+  <text x="830" y="166" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">May 2025</text>
+  <text x="830" y="188" text-anchor="middle" font-size="15" fill="#111111">Attribution-graph tools</text>
+  <text x="830" y="208" text-anchor="middle" font-size="15" fill="#111111">released openly</text>
+  <text x="480" y="480" text-anchor="middle" font-size="14" fill="#111111">Milestones are spaced evenly and are not drawn to scale. Dates are of publication or announcement.</text>
+</svg>

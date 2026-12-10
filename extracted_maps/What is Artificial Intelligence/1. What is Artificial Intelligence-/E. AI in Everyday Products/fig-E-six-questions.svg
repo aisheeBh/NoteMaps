@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Six questions for judging any everyday AI product</title>
+  <desc>Six questions in order: purpose, for what and for whom; objective, what is optimised; data, what is collected, inferred and shared; errors, which, how costly and to whom; control, whether the user can adjust, undo or reach a human; and accountability, who answers and under which rules. They lead to an informed judgement about whether to use, adjust, limit or avoid the product.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="46" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Six questions for judging an everyday AI product</text>
+
+  <rect x="20" y="120" width="220" height="70" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="130" y="148" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">1. Purpose:</text>
+  <text x="130" y="170" text-anchor="middle" font-size="14" fill="#000000">for what, for whom?</text>
+
+  <rect x="260" y="120" width="220" height="70" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="370" y="148" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">2. Objective:</text>
+  <text x="370" y="170" text-anchor="middle" font-size="14" fill="#000000">what is optimised?</text>
+
+  <rect x="500" y="120" width="220" height="70" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="610" y="148" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">3. Data:</text>
+  <text x="610" y="170" text-anchor="middle" font-size="14" fill="#000000">collected, inferred, shared?</text>
+
+  <rect x="740" y="120" width="200" height="70" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="840" y="148" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">4. Errors:</text>
+  <text x="840" y="170" text-anchor="middle" font-size="14" fill="#000000">which, how costly, to whom?</text>
+
+  <rect x="740" y="290" width="200" height="70" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="840" y="318" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">5. Control:</text>
+  <text x="840" y="340" text-anchor="middle" font-size="14" fill="#000000">adjust, undo, reach a human?</text>
+
+  <rect x="500" y="290" width="220" height="70" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="610" y="318" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">6. Accountability:</text>
+  <text x="610" y="340" text-anchor="middle" font-size="14" fill="#000000">who answers, which rules?</text>
+
+  <rect x="260" y="290" width="220" height="70" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="370" y="318" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Informed judgement:</text>
+  <text x="370" y="340" text-anchor="middle" font-size="14" fill="#000000">use, adjust, limit or avoid</text>
+
+  <line x1="240" y1="155" x2="260" y2="155" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="480" y1="155" x2="500" y2="155" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="720" y1="155" x2="740" y2="155" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="840" y1="190" x2="840" y2="290" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="740" y1="325" x2="720" y2="325" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="500" y1="325" x2="480" y2="325" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <text x="480" y="440" text-anchor="middle" font-size="14" fill="#111111">Judge each question before relying on the product for an important decision.</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Common paths by which test information leaks into training</title>
+  <desc>The test data reaches the training process through four dashed paths: the same records in both sets, preparation computed on all data, and repeated checking and adjusting. A fourth leak, features recorded after the outcome, flows directly into training. All of them lead to an inflated test score.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" font-size="22" font-weight="bold" fill="#111111" text-anchor="middle">How test information leaks into training</text>
+
+  <!-- Test data: key -->
+  <rect x="40" y="225" width="190" height="70" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="135" y="266" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Test data</text>
+
+  <!-- Training process: core -->
+  <rect x="660" y="225" width="240" height="70" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="780" y="266" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Training process</text>
+
+  <!-- Leak paths: caution -->
+  <rect x="330" y="110" width="240" height="60" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="450" y="135" font-size="15" fill="#111111" text-anchor="middle">Same records or</text>
+  <text x="450" y="154" font-size="15" fill="#111111" text-anchor="middle">individuals in both</text>
+
+  <rect x="330" y="195" width="240" height="60" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="450" y="220" font-size="15" fill="#111111" text-anchor="middle">Scaling or filling gaps</text>
+  <text x="450" y="239" font-size="15" fill="#111111" text-anchor="middle">computed on all data</text>
+
+  <rect x="330" y="280" width="240" height="60" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="450" y="305" font-size="15" fill="#111111" text-anchor="middle">Repeated checking</text>
+  <text x="450" y="324" font-size="15" fill="#111111" text-anchor="middle">and adjusting</text>
+
+  <rect x="330" y="380" width="240" height="60" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="450" y="405" font-size="15" fill="#111111" text-anchor="middle">Features recorded</text>
+  <text x="450" y="424" font-size="15" fill="#111111" text-anchor="middle">after the outcome</text>
+
+  <!-- Inflated score: caution -->
+  <rect x="660" y="380" width="240" height="60" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="780" y="416" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Inflated test score</text>
+
+  <!-- Dashed influence paths -->
+  <line x1="230" y1="260" x2="328" y2="140" stroke="#333333" stroke-width="2" stroke-dasharray="10 6" marker-end="url(#arrow)"/>
+  <line x1="230" y1="260" x2="328" y2="225" stroke="#333333" stroke-width="2" stroke-dasharray="10 6" marker-end="url(#arrow)"/>
+  <line x1="230" y1="260" x2="328" y2="310" stroke="#333333" stroke-width="2" stroke-dasharray="10 6" marker-end="url(#arrow)"/>
+  <line x1="572" y1="140" x2="658" y2="250" stroke="#333333" stroke-width="2" stroke-dasharray="10 6" marker-end="url(#arrow)"/>
+  <line x1="572" y1="225" x2="658" y2="255" stroke="#333333" stroke-width="2" stroke-dasharray="10 6" marker-end="url(#arrow)"/>
+  <line x1="572" y1="310" x2="658" y2="270" stroke="#333333" stroke-width="2" stroke-dasharray="10 6" marker-end="url(#arrow)"/>
+  <line x1="572" y1="410" x2="680" y2="296" stroke="#333333" stroke-width="2" stroke-dasharray="10 6" marker-end="url(#arrow)"/>
+
+  <!-- Main path to outcome: thick solid -->
+  <line x1="780" y1="296" x2="780" y2="378" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="792" y="342" font-size="15" fill="#111111">reported as</text>
+
+  <text x="135" y="326" font-size="15" fill="#111111" text-anchor="middle">test information</text>
+</svg>

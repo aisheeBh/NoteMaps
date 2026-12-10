@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Rough estimates of existential catastrophe by source, on a logarithmic scale</title>
+  <desc>Four horizontal bars on a logarithmic percentage scale: unaligned artificial general intelligence about 10 per cent (1 in 10), engineered pandemics about 3.3 per cent (1 in 30), nuclear war 0.1 per cent (1 in 1,000), and natural pandemics 0.01 per cent (1 in 10,000), all over the next century, as estimated by Toby Ord.</desc>
+  <text x="480" y="46" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">Rough estimates of existential catastrophe by source</text>
+  <text x="40" y="128" font-size="16" font-weight="bold" fill="#111111">Source of risk (1 in N, next century)</text>
+  <text x="40" y="180" font-size="16" fill="#111111">Unaligned AI (1 in 10)</text>
+  <rect x="300" y="152" width="560" height="40" fill="#F6CACA" stroke="#8B0000" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="40" y="260" font-size="16" fill="#111111">Engineered pandemics (1 in 30)</text>
+  <rect x="300" y="232" width="493" height="40" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="40" y="340" font-size="16" fill="#111111">Nuclear war (1 in 1,000)</text>
+  <rect x="300" y="312" width="280" height="40" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="40" y="420" font-size="16" fill="#111111">Natural pandemics (1 in 10,000)</text>
+  <rect x="300" y="392" width="140" height="40" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <line x1="300" y1="446" x2="860" y2="446" stroke="#222222" stroke-width="2"/>
+  <line x1="300" y1="446" x2="300" y2="454" stroke="#222222" stroke-width="2"/>
+  <text x="300" y="474" text-anchor="middle" font-size="15" fill="#111111">0.001%</text>
+  <line x1="440" y1="446" x2="440" y2="454" stroke="#222222" stroke-width="2"/>
+  <text x="440" y="474" text-anchor="middle" font-size="15" fill="#111111">0.01%</text>
+  <line x1="580" y1="446" x2="580" y2="454" stroke="#222222" stroke-width="2"/>
+  <text x="580" y="474" text-anchor="middle" font-size="15" fill="#111111">0.1%</text>
+  <line x1="720" y1="446" x2="720" y2="454" stroke="#222222" stroke-width="2"/>
+  <text x="720" y="474" text-anchor="middle" font-size="15" fill="#111111">1%</text>
+  <line x1="860" y1="446" x2="860" y2="454" stroke="#222222" stroke-width="2"/>
+  <text x="860" y="474" text-anchor="middle" font-size="15" fill="#111111">10%</text>
+  <text x="580" y="502" text-anchor="middle" font-size="16" fill="#111111">Chance of existential catastrophe (logarithmic scale)</text>
+  <text x="480" y="528" text-anchor="middle" font-size="14" fill="#111111">Ord's rough, subjective estimates; not measured. Each step on the axis is ten times the one before.</text>
+</svg>

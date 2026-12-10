@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Forces shaping where AI goes next</title>
+  <desc>Two drivers, investment and falling cost with national competition and scientific discovery, feed into AI in 2026. Constraints on energy, chips, data quality, reliability, trust, regulation and lawsuits act against it. The result is uneven outcomes across countries, firms and people.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Forces shaping where AI goes next</text>
+  <rect x="40" y="100" width="260" height="90" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="170.0" y="130.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Drivers: investment,</text>
+  <text x="170.0" y="150.2" text-anchor="middle" font-size="15" fill="#111111">falling cost per task,</text>
+  <text x="170.0" y="170.2" text-anchor="middle" font-size="15" fill="#111111">wide adoption</text>
+  <rect x="660" y="100" width="260" height="90" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="790.0" y="130.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Drivers: national</text>
+  <text x="790.0" y="150.2" text-anchor="middle" font-size="15" fill="#111111">competition, scientific</text>
+  <text x="790.0" y="170.2" text-anchor="middle" font-size="15" fill="#111111">discovery</text>
+  <rect x="350" y="240" width="260" height="80" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480.0" y="285.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">AI in 2026</text>
+  <rect x="40" y="370" width="260" height="90" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="170.0" y="410.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Constraints: energy,</text>
+  <text x="170.0" y="430.2" text-anchor="middle" font-size="15" fill="#111111">chips, data quality</text>
+  <rect x="660" y="370" width="260" height="90" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="790.0" y="400.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Constraints: reliability,</text>
+  <text x="790.0" y="420.2" text-anchor="middle" font-size="15" fill="#111111">trust, regulation,</text>
+  <text x="790.0" y="440.2" text-anchor="middle" font-size="15" fill="#111111">lawsuits</text>
+  <path d="M300 150 L350 265" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M660 150 L610 265" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M300 415 L350 300" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+  <path d="M660 415 L610 300" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+  <rect x="350" y="420" width="260" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480.0" y="455.2" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Uneven outcomes across</text>
+  <text x="480.0" y="475.2" text-anchor="middle" font-size="15" fill="#111111">countries, firms and people</text>
+  <path d="M480 320 L480 420" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Where a typed prompt can travel after it is sent</title>
+  <desc>A prompt containing personal data is typed by a user, passes through an application or browser extension to the provider's servers, and reaches the model, which produces the answer. From the provider's servers, stored logs and backups may be kept, reviewed by humans in samples, or used in later training. Third-party plug-ins and integrations may receive data from the application.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Where a typed prompt can travel after it is sent</text>
+
+  <rect x="30" y="100" width="170" height="70" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="115" y="129" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">Prompt typed by user</text>
+  <text x="115" y="150" text-anchor="middle" font-size="14" fill="#FFFFFF">with personal data</text>
+
+  <rect x="250" y="100" width="170" height="70" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="335" y="129" text-anchor="middle" font-size="15" fill="#111111">Application or</text>
+  <text x="335" y="150" text-anchor="middle" font-size="15" fill="#111111">browser extension</text>
+
+  <rect x="470" y="100" width="170" height="70" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="555" y="140" text-anchor="middle" font-size="15" fill="#111111">Provider's servers</text>
+
+  <rect x="690" y="100" width="170" height="70" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="775" y="129" text-anchor="middle" font-size="15" fill="#111111">Model produces</text>
+  <text x="775" y="150" text-anchor="middle" font-size="15" fill="#111111">the answer</text>
+
+  <rect x="250" y="290" width="170" height="70" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="335" y="319" text-anchor="middle" font-size="15" fill="#111111">Third-party plug-ins</text>
+  <text x="335" y="340" text-anchor="middle" font-size="15" fill="#111111">and integrations</text>
+
+  <rect x="470" y="290" width="170" height="70" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="555" y="319" text-anchor="middle" font-size="15" fill="#111111">Stored logs and</text>
+  <text x="555" y="340" text-anchor="middle" font-size="15" fill="#111111">backups</text>
+
+  <rect x="690" y="290" width="170" height="70" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="775" y="319" text-anchor="middle" font-size="15" fill="#111111">Possible use in</text>
+  <text x="775" y="340" text-anchor="middle" font-size="15" fill="#111111">later training</text>
+
+  <rect x="470" y="410" width="170" height="60" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="555" y="438" text-anchor="middle" font-size="15" fill="#111111">Human review of</text>
+  <text x="555" y="458" text-anchor="middle" font-size="15" fill="#111111">samples</text>
+
+  <g stroke="#222222" fill="none" marker-end="url(#arrow)">
+    <path d="M200 135 H250" stroke-width="3"/>
+    <path d="M420 135 H470" stroke-width="3"/>
+    <path d="M640 135 H690" stroke-width="3"/>
+    <path d="M335 170 V290" stroke-width="2" stroke-dasharray="8 4"/>
+    <path d="M555 170 V290" stroke-width="2" stroke-dasharray="8 4"/>
+    <path d="M640 325 H690" stroke-width="2" stroke-dasharray="8 4"/>
+    <path d="M555 360 V410" stroke-width="2" stroke-dasharray="8 4"/>
+  </g>
+  <text x="565" y="236" font-size="14" fill="#111111">may be kept</text>
+  <text x="480" y="510" text-anchor="middle" font-size="14" fill="#333333">Schematic; retention and review depend on the service and the contract.</text>
+</svg>

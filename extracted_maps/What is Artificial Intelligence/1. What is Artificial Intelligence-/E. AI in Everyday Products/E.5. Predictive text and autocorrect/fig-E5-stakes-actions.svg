@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Matching the level of automatic action to the cost of a wrong word</title>
+  <desc>A question at the top asks how costly a wrong word is. Low-cost writing such as casual messages keeps autocorrect and suggestions on. Medium-cost writing such as client e-mails and reports keeps autocorrect on but asks the writer to reread names and numbers. High-cost writing such as drug names, doses, contracts and figures switches autocorrect off, uses validated lists and adds a read-back step.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="46" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Matching automatic action to the cost of an error</text>
+
+  <rect x="340" y="100" width="280" height="70" rx="10" fill="#FFFFFF" stroke="#333333" stroke-width="2"/>
+  <text x="480" y="130" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">How costly is a</text>
+  <text x="480" y="152" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">wrong word here?</text>
+
+  <rect x="40" y="240" width="250" height="70" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="165" y="270" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Low: casual messages</text>
+  <text x="165" y="292" text-anchor="middle" font-size="14" fill="#000000">for friends and family</text>
+
+  <rect x="355" y="240" width="250" height="70" rx="8" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="480" y="270" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Medium: client e-mails</text>
+  <text x="480" y="292" text-anchor="middle" font-size="14" fill="#000000">and reports</text>
+
+  <rect x="670" y="240" width="250" height="70" rx="8" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="795" y="270" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">High: drug names, doses,</text>
+  <text x="795" y="292" text-anchor="middle" font-size="14" fill="#000000">contracts and figures</text>
+
+  <rect x="40" y="370" width="250" height="80" rx="8" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="165" y="400" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Autocorrect on;</text>
+  <text x="165" y="422" text-anchor="middle" font-size="14" fill="#000000">suggestions on</text>
+
+  <rect x="355" y="370" width="250" height="80" rx="8" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="480" y="400" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Autocorrect on;</text>
+  <text x="480" y="422" text-anchor="middle" font-size="14" fill="#000000">reread names and numbers</text>
+
+  <rect x="670" y="370" width="250" height="80" rx="8" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="795" y="400" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Autocorrect off;</text>
+  <text x="795" y="422" text-anchor="middle" font-size="14" fill="#FFFFFF">validated lists; read back</text>
+
+  <path d="M480 170 V205 H165 V240" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="480" y1="170" x2="480" y2="240" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M480 170 V205 H795 V240" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <line x1="165" y1="310" x2="165" y2="370" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="480" y1="310" x2="480" y2="370" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="795" y1="310" x2="795" y2="370" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#111111">The higher the cost of a wrong word, the less the keyboard should act on its own.</text>
+</svg>

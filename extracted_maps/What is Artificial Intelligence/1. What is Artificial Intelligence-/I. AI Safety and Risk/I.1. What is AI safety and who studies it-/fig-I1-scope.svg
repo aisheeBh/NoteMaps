@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Harms that AI safety covers, by pathway and time horizon</title>
+  <desc>A three-by-two grid. Columns are pathways of harm: failure, misuse and structural effects. Rows are time horizons: near-term systems in use today, and long-term more capable future systems. Each of the six cells gives one example. Near-term cells have solid borders; long-term cells have dashed borders. Schematic grouping for orientation only.</desc>
+  <text x="480" y="38" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Harms that AI safety covers</text>
+  <text x="480" y="64" text-anchor="middle" font-size="15" fill="#111111">Pathways of harm (columns) across time horizons (rows)</text>
+
+  <rect x="200" y="80" width="230" height="44" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="315" y="107" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Failure</text>
+  <rect x="445" y="80" width="230" height="44" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="560" y="107" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Misuse</text>
+  <rect x="690" y="80" width="230" height="44" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="805" y="107" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Structural effects</text>
+
+  <rect x="40" y="140" width="140" height="150" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="110" y="205" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Near-term</text>
+  <text x="110" y="227" text-anchor="middle" font-size="14" fill="#111111">systems in</text>
+  <text x="110" y="247" text-anchor="middle" font-size="14" fill="#111111">use today</text>
+  <rect x="40" y="305" width="140" height="150" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="110" y="370" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Long-term</text>
+  <text x="110" y="392" text-anchor="middle" font-size="14" fill="#111111">more capable</text>
+  <text x="110" y="412" text-anchor="middle" font-size="14" fill="#111111">future systems</text>
+
+  <rect x="200" y="140" width="230" height="150" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="315" y="215" text-anchor="middle" font-size="14" fill="#111111">A deployed tool gives wrong</text>
+  <text x="315" y="237" text-anchor="middle" font-size="14" fill="#111111">advice that users trust</text>
+  <rect x="445" y="140" width="230" height="150" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="560" y="215" text-anchor="middle" font-size="14" fill="#111111">Fraud messages written</text>
+  <text x="560" y="237" text-anchor="middle" font-size="14" fill="#111111">at scale and tailored</text>
+  <rect x="690" y="140" width="230" height="150" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="805" y="215" text-anchor="middle" font-size="14" fill="#111111">Biased decisions repeated</text>
+  <text x="805" y="237" text-anchor="middle" font-size="14" fill="#111111">across many applicants</text>
+
+  <rect x="200" y="305" width="230" height="150" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="315" y="380" text-anchor="middle" font-size="14" fill="#111111">A capable system pursues a</text>
+  <text x="315" y="402" text-anchor="middle" font-size="14" fill="#111111">goal in ways not intended</text>
+  <rect x="445" y="305" width="230" height="150" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="560" y="380" text-anchor="middle" font-size="14" fill="#111111">Help to a malicious actor</text>
+  <text x="560" y="402" text-anchor="middle" font-size="14" fill="#111111">seeking mass harm</text>
+  <rect x="690" y="305" width="230" height="150" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="805" y="380" text-anchor="middle" font-size="14" fill="#111111">Dependence on systems that</text>
+  <text x="805" y="402" text-anchor="middle" font-size="14" fill="#111111">are hard to oversee or undo</text>
+
+  <text x="480" y="500" text-anchor="middle" font-size="13" fill="#333333">Schematic grouping for orientation only; not a measured classification of incidents.</text>
+</svg>

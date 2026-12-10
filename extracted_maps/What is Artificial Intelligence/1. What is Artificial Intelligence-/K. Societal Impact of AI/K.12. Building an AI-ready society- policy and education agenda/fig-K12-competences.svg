@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Four competences of AI literacy</title>
+  <desc>Four boxes in a progression from Understand to Govern, with the summary that understanding and use are commonly taught while evaluation and governance are harder to teach. Schematic; the sequence is a design choice, not a measured order.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="50" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">Four competences of AI literacy</text>
+  <text x="480" y="80" text-anchor="middle" font-size="16" fill="#111111">Frameworks differ in labels; these four recur across them</text>
+
+  <rect x="40" y="150" width="190" height="200" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="135" y="195" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">Understand</text>
+  <text x="135" y="230" text-anchor="middle" font-size="15" fill="#111111">how AI learns</text>
+  <text x="135" y="252" text-anchor="middle" font-size="15" fill="#111111">and why it errs</text>
+  <text x="135" y="304" text-anchor="middle" font-size="15" fill="#111111">most often taught</text>
+
+  <rect x="260" y="150" width="190" height="200" rx="8" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="355" y="195" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">Use</text>
+  <text x="355" y="230" text-anchor="middle" font-size="15" fill="#111111">tools safely and</text>
+  <text x="355" y="252" text-anchor="middle" font-size="15" fill="#111111">check their output</text>
+  <text x="355" y="304" text-anchor="middle" font-size="15" fill="#111111">often taught</text>
+
+  <rect x="480" y="150" width="190" height="200" rx="8" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="575" y="195" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">Evaluate</text>
+  <text x="575" y="230" text-anchor="middle" font-size="15" fill="#111111">judge whether a claim</text>
+  <text x="575" y="252" text-anchor="middle" font-size="15" fill="#111111">or output is trustworthy</text>
+  <text x="575" y="304" text-anchor="middle" font-size="15" fill="#111111">harder to teach</text>
+
+  <rect x="700" y="150" width="220" height="200" rx="8" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="810" y="195" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">Govern</text>
+  <text x="810" y="230" text-anchor="middle" font-size="15" fill="#111111">decide who is</text>
+  <text x="810" y="252" text-anchor="middle" font-size="15" fill="#111111">accountable and who</text>
+  <text x="810" y="274" text-anchor="middle" font-size="15" fill="#111111">can challenge it</text>
+  <text x="810" y="304" text-anchor="middle" font-size="15" fill="#111111">hardest to teach</text>
+
+  <line x1="230" y1="250" x2="258" y2="250" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="450" y1="250" x2="478" y2="250" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="670" y1="250" x2="698" y2="250" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="120" y="400" width="720" height="60" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="2"/>
+  <text x="480" y="428" text-anchor="middle" font-size="16" fill="#111111">Evaluation and governance are the competences most often missing</text>
+  <text x="480" y="450" text-anchor="middle" font-size="16" fill="#111111">where AI goes wrong in practice.</text>
+
+  <text x="480" y="505" text-anchor="middle" font-size="14" fill="#111111">Schematic; the order shows a progression, not a measured sequence.</text>
+</svg>

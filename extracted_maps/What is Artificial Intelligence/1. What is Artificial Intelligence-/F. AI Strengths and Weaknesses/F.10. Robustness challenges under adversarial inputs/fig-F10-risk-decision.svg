@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>From a demonstrated vulnerability to a realistic risk</title>
+  <desc>A demonstrated vulnerability is tested by four questions in turn: attacker knowledge needed, whether the attack works in real conditions, whether the gain exceeds the cost and risk, and whether other layers catch it. If other layers do not catch it, the risk is realistic and defences should be prioritised. If they do, the practical risk is low and should be monitored. A vulnerability needing little attacker knowledge leads directly to a realistic risk.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <rect x="40" y="40" width="420" height="56" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="250" y="74" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">A demonstrated vulnerability</text>
+
+  <rect x="40" y="122" width="420" height="56" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="250" y="156" text-anchor="middle" font-size="15" fill="#111111">Attacker knowledge needed: full, partial or none?</text>
+
+  <rect x="40" y="204" width="420" height="56" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="250" y="230" text-anchor="middle" font-size="15" fill="#111111">Does the attack work in real</text>
+  <text x="250" y="248" text-anchor="middle" font-size="15" fill="#111111">conditions, not just a lab?</text>
+
+  <rect x="40" y="286" width="420" height="56" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="250" y="319" text-anchor="middle" font-size="15" fill="#111111">Gain to attacker exceeds cost and risk?</text>
+
+  <rect x="40" y="368" width="420" height="56" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="250" y="394" text-anchor="middle" font-size="15" fill="#111111">Other layers catch it: sensors,</text>
+  <text x="250" y="412" text-anchor="middle" font-size="15" fill="#111111">checks or human attention?</text>
+
+  <rect x="40" y="448" width="420" height="52" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="250" y="480" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Low practical risk: monitor</text>
+
+  <rect x="560" y="368" width="360" height="56" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="740" y="401" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Realistic risk: prioritise defences</text>
+
+  <line x1="250" y1="96" x2="250" y2="122" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="250" y1="178" x2="250" y2="204" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="250" y1="260" x2="250" y2="286" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="250" y1="342" x2="250" y2="368" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="250" y1="424" x2="250" y2="448" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="264" y="440" font-size="14" fill="#111111">yes</text>
+  <line x1="460" y1="396" x2="560" y2="396" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="482" y="388" font-size="14" fill="#111111">no</text>
+
+  <path d="M460 150 H740 V368" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+  <text x="490" y="140" font-size="14" fill="#111111">little attacker knowledge needed</text>
+</svg>

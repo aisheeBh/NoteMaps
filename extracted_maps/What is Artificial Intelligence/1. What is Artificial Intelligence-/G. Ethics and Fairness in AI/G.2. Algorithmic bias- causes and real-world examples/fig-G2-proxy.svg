@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>How a model can discriminate without seeing a protected characteristic</title>
+  <desc>A protected characteristic is removed from the inputs, but four apparently neutral features (postcode, first name, career gaps, clubs and societies) still carry information about it. They feed a model whose outcome still differs by group.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Removing the attribute does not remove the information</text>
+  <rect x="30" y="230" width="220" height="80" rx="10" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="140.0" y="263.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#222222">Protected characteristic</text>
+  <text x="140.0" y="284.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">removed from inputs</text>
+  <line x1="250" y1="270" x2="330" y2="137" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <rect x="330" y="110" width="210" height="54" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="435.0" y="130.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Postcode</text>
+  <text x="435.0" y="151.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">tracks ethnicity, income</text>
+  <line x1="540" y1="137" x2="600" y2="270" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="250" y1="270" x2="330" y2="217" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <rect x="330" y="190" width="210" height="54" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="435.0" y="210.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">First name</text>
+  <text x="435.0" y="231.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">tracks ethnicity and sex</text>
+  <line x1="540" y1="217" x2="600" y2="270" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="250" y1="270" x2="330" y2="297" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <rect x="330" y="270" width="210" height="54" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="435.0" y="290.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Career gaps</text>
+  <text x="435.0" y="311.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">tracks sex and disability</text>
+  <line x1="540" y1="297" x2="600" y2="270" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="250" y1="270" x2="330" y2="377" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <rect x="330" y="350" width="210" height="54" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="435.0" y="370.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Clubs and societies</text>
+  <text x="435.0" y="391.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">e.g. women's sports teams</text>
+  <line x1="540" y1="377" x2="600" y2="270" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="600" y="230" width="140" height="80" rx="10" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="670.0" y="273.8" text-anchor="middle" font-size="18" font-weight="bold" fill="#FFFFFF">Model</text>
+  <line x1="740" y1="270" x2="780" y2="270" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="780" y="230" width="150" height="80" rx="10" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="855.0" y="255.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Outcome still</text>
+  <text x="855.0" y="274.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">differs by</text>
+  <text x="855.0" y="293.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">group</text>
+  <text x="480" y="470" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111" font-style="italic">Dashed arrows show correlation: each feature carries part of the protected information.</text>
+</svg>

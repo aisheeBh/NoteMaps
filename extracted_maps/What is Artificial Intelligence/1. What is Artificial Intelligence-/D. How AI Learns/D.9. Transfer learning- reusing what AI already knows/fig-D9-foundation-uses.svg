@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>One foundation model adapted for many uses</title>
+  <desc>Very broad data trains one foundation model once, at great cost. That model is then used in five ways: fine-tuned for a customer-service assistant, fine-tuned as a contract clause classifier, adapted with a small add-on as a medical note summariser, prompted as a code helper, and used to produce embeddings for search and retrieval.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="36" font-size="22" font-weight="bold" fill="#111111" text-anchor="middle">One foundation model adapted for many uses</text>
+
+  <!-- broad data -->
+  <rect x="30" y="240" width="170" height="80" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="115" y="273" font-size="15" font-weight="bold" fill="#222222" text-anchor="middle">Very broad data:</text>
+  <text x="115" y="295" font-size="14" fill="#222222" text-anchor="middle">text, images, code</text>
+  <line x1="200" y1="280" x2="246" y2="280" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- foundation model -->
+  <rect x="250" y="230" width="170" height="100" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="335" y="268" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Foundation model:</text>
+  <text x="335" y="288" font-size="14" fill="#FFFFFF" text-anchor="middle">pre-trained once,</text>
+  <text x="335" y="308" font-size="14" fill="#FFFFFF" text-anchor="middle">at great cost</text>
+
+  <!-- branching -->
+  <line x1="420" y1="280" x2="500" y2="280" stroke="#222222" stroke-width="2"/>
+  <line x1="500" y1="90" x2="500" y2="470" stroke="#222222" stroke-width="2"/>
+
+  <line x1="500" y1="90" x2="676" y2="90" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="512" y="84" font-size="14" fill="#111111">fine-tuned</text>
+  <line x1="500" y1="185" x2="676" y2="185" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="512" y="179" font-size="14" fill="#111111">fine-tuned</text>
+  <line x1="500" y1="280" x2="676" y2="280" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="512" y="256" font-size="14" fill="#111111">adapted with</text>
+  <text x="512" y="272" font-size="14" fill="#111111">a small add-on</text>
+  <line x1="500" y1="375" x2="676" y2="375" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="512" y="369" font-size="14" fill="#111111">prompted</text>
+  <line x1="500" y1="470" x2="676" y2="470" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="512" y="464" font-size="14" fill="#111111">used for embeddings</text>
+
+  <!-- uses -->
+  <rect x="680" y="60" width="250" height="60" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="805" y="87" font-size="15" font-weight="bold" fill="#111111" text-anchor="middle">Customer-service</text>
+  <text x="805" y="105" font-size="14" fill="#111111" text-anchor="middle">assistant</text>
+
+  <rect x="680" y="155" width="250" height="60" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="805" y="182" font-size="15" font-weight="bold" fill="#111111" text-anchor="middle">Contract clause</text>
+  <text x="805" y="200" font-size="14" fill="#111111" text-anchor="middle">classifier</text>
+
+  <rect x="680" y="250" width="250" height="60" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="805" y="277" font-size="15" font-weight="bold" fill="#111111" text-anchor="middle">Medical note</text>
+  <text x="805" y="295" font-size="14" fill="#111111" text-anchor="middle">summariser</text>
+
+  <rect x="680" y="345" width="250" height="60" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="805" y="375" font-size="15" font-weight="bold" fill="#111111" text-anchor="middle">Code helper</text>
+
+  <rect x="680" y="440" width="250" height="60" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="805" y="467" font-size="15" font-weight="bold" fill="#111111" text-anchor="middle">Search and</text>
+  <text x="805" y="485" font-size="14" fill="#111111" text-anchor="middle">retrieval</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The five conditions of valid consent</title>
+  <desc>Five boxes in a row, each a condition of valid consent: freely given, specific, informed, unambiguous and withdrawable, with a short explanation of each. A banner beneath says silence, pre-ticked boxes and bundled terms do not count.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">The five conditions of valid consent</text>
+  <rect x="32" y="90" width="160" height="220" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="112.0" y="174.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Freely given</text>
+  <text x="112.0" y="195.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">A real choice,</text>
+  <text x="112.0" y="214.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">with no penalty</text>
+  <text x="112.0" y="233.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">for refusing</text>
+  <rect x="216" y="90" width="160" height="220" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="296.0" y="174.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Specific</text>
+  <text x="296.0" y="195.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Given for particular,</text>
+  <text x="296.0" y="214.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">stated purposes;</text>
+  <text x="296.0" y="233.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">separate for each</text>
+  <rect x="400" y="90" width="160" height="220" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480.0" y="174.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Informed</text>
+  <text x="480.0" y="195.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">The person knows who,</text>
+  <text x="480.0" y="214.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">what and that they</text>
+  <text x="480.0" y="233.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">can withdraw</text>
+  <rect x="584" y="90" width="160" height="220" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="664.0" y="174.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Unambiguous</text>
+  <text x="664.0" y="195.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">A clear act, such as</text>
+  <text x="664.0" y="214.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">ticking an unticked</text>
+  <text x="664.0" y="233.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">box</text>
+  <rect x="768" y="90" width="160" height="220" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="848.0" y="174.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Withdrawable</text>
+  <text x="848.0" y="195.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">As easy to withdraw</text>
+  <text x="848.0" y="214.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">as to give; stops</text>
+  <text x="848.0" y="233.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">further processing</text>
+  <rect x="32" y="370" width="896" height="60" rx="10" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="480.0" y="404.8" text-anchor="middle" font-size="16" font-weight="normal" fill="#222222">Silence, pre-ticked boxes, bundled terms and scrolling do not count as consent.</text>
+</svg>

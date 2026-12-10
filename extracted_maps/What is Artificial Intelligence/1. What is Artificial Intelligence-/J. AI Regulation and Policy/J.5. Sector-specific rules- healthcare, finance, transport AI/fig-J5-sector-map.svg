@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Horizontal AI rules and sector regulators</title>
+  <desc>A wide band of horizontal AI rules sits above three sector columns for healthcare, finance and transport. Dashed arrows from the band show horizontal rules influencing each sector, and each column lists its main regulator and gate.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Horizontal AI rules and sector regulators</text>
+
+  <rect x="40" y="85" width="880" height="80" rx="6" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="480" y="122" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Horizontal rules across all sectors</text>
+  <text x="480" y="150" text-anchor="middle" font-size="16" fill="#111111">General AI law, data protection, non-discrimination</text>
+
+  <line x1="200" y1="167" x2="200" y2="232" stroke="#333333" stroke-width="2" stroke-dasharray="10 6" marker-end="url(#arrow)"/>
+  <line x1="480" y1="167" x2="480" y2="232" stroke="#333333" stroke-width="2" stroke-dasharray="10 6" marker-end="url(#arrow)"/>
+  <line x1="760" y1="167" x2="760" y2="232" stroke="#333333" stroke-width="2" stroke-dasharray="10 6" marker-end="url(#arrow)"/>
+
+  <rect x="40" y="236" width="270" height="235" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="175" y="272" text-anchor="middle" font-size="19" font-weight="bold" fill="#111111">Healthcare</text>
+  <text x="175" y="306" text-anchor="middle" font-size="16" fill="#111111">Medicines and device</text>
+  <text x="175" y="328" text-anchor="middle" font-size="16" fill="#111111">regulators</text>
+  <text x="175" y="362" text-anchor="middle" font-size="16" fill="#111111">Gate: clearance or</text>
+  <text x="175" y="384" text-anchor="middle" font-size="16" fill="#111111">approval with clinical</text>
+  <text x="175" y="406" text-anchor="middle" font-size="16" fill="#111111">evidence</text>
+  <text x="175" y="440" text-anchor="middle" font-size="16" fill="#111111">Change: predetermined</text>
+  <text x="175" y="462" text-anchor="middle" font-size="16" fill="#111111">change control plans</text>
+
+  <rect x="345" y="236" width="270" height="235" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="272" text-anchor="middle" font-size="19" font-weight="bold" fill="#111111">Finance</text>
+  <text x="480" y="306" text-anchor="middle" font-size="16" fill="#111111">Banking, insurance and</text>
+  <text x="480" y="328" text-anchor="middle" font-size="16" fill="#111111">consumer regulators</text>
+  <text x="480" y="362" text-anchor="middle" font-size="16" fill="#111111">Gate: model governance</text>
+  <text x="480" y="384" text-anchor="middle" font-size="16" fill="#111111">and consumer disclosure</text>
+  <text x="480" y="418" text-anchor="middle" font-size="16" fill="#111111">Change: ongoing model</text>
+  <text x="480" y="440" text-anchor="middle" font-size="16" fill="#111111">monitoring and</text>
+  <text x="480" y="462" text-anchor="middle" font-size="16" fill="#111111">revalidation</text>
+
+  <rect x="650" y="236" width="270" height="235" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="785" y="272" text-anchor="middle" font-size="19" font-weight="bold" fill="#111111">Transport</text>
+  <text x="785" y="306" text-anchor="middle" font-size="16" fill="#111111">Vehicle and transport</text>
+  <text x="785" y="328" text-anchor="middle" font-size="16" fill="#111111">authorities</text>
+  <text x="785" y="362" text-anchor="middle" font-size="16" fill="#111111">Gate: authorisation and</text>
+  <text x="785" y="384" text-anchor="middle" font-size="16" fill="#111111">type approval</text>
+  <text x="785" y="418" text-anchor="middle" font-size="16" fill="#111111">Change: operating conditions</text>
+  <text x="785" y="440" text-anchor="middle" font-size="16" fill="#111111">set in the authorisation</text>
+
+  <text x="480" y="508" text-anchor="middle" font-size="15" fill="#111111">Schematic; sectors shown are illustrative examples, not a complete list.</text>
+</svg>

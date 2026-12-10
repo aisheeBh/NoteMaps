@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Diagnosing a fitting problem and choosing a remedy</title>
+  <desc>Decision flow. Start by comparing training and held-back performance. Ask whether training performance is good enough. If no, the model is underfitting: use a more flexible model, better features or longer training. If yes, ask whether there is a large gap to held-back performance. If yes, the model is overfitting: use more or varied data, regularisation, simpler models, earlier stopping or an ensemble. If no, the model is a good fit and should be tested on new sites.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <text x="480" y="50" font-size="22" font-weight="bold" fill="#111111" text-anchor="middle">Diagnosing a fitting problem</text>
+
+  <!-- start -->
+  <rect x="20" y="240" width="170" height="90" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="105" y="280" font-size="14" fill="#FFFFFF" text-anchor="middle">Compare training and</text>
+  <text x="105" y="300" font-size="14" fill="#FFFFFF" text-anchor="middle">held-back performance</text>
+
+  <line x1="190" y1="285" x2="220" y2="285" stroke="#000000" stroke-width="4" marker-end="url(#arr)"/>
+
+  <!-- decision 1: training performance good enough? -->
+  <path d="M325 220 L435 285 L325 350 L215 285 Z" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="325" y="280" font-size="14" fill="#000000" text-anchor="middle">Training performance</text>
+  <text x="325" y="300" font-size="14" fill="#000000" text-anchor="middle">good enough?</text>
+
+  <!-- no branch: underfitting -->
+  <line x1="325" y1="220" x2="325" y2="172" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="337" y="202" font-size="14" fill="#111111">no</text>
+
+  <rect x="245" y="110" width="160" height="62" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="325" y="147" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Underfitting</text>
+
+  <line x1="405" y1="141" x2="480" y2="141" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+
+  <rect x="480" y="100" width="290" height="82" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="625" y="131" font-size="15" fill="#000000" text-anchor="middle">More flexible model,</text>
+  <text x="625" y="151" font-size="15" fill="#000000" text-anchor="middle">better features,</text>
+  <text x="625" y="171" font-size="15" fill="#000000" text-anchor="middle">train longer</text>
+
+  <!-- yes branch: decision 2 -->
+  <line x1="435" y1="285" x2="470" y2="285" stroke="#000000" stroke-width="4" marker-end="url(#arr)"/>
+  <text x="452" y="273" font-size="14" fill="#111111" text-anchor="middle">yes</text>
+
+  <path d="M580 220 L690 285 L580 350 L470 285 Z" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="580" y="280" font-size="14" fill="#000000" text-anchor="middle">Large gap to</text>
+  <text x="580" y="300" font-size="14" fill="#000000" text-anchor="middle">held-back performance?</text>
+
+  <!-- no branch: good fit -->
+  <line x1="690" y1="285" x2="730" y2="285" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="710" y="273" font-size="14" fill="#111111" text-anchor="middle">no</text>
+
+  <rect x="730" y="245" width="200" height="80" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="830" y="280" font-size="16" fill="#000000" text-anchor="middle">Good fit:</text>
+  <text x="830" y="302" font-size="16" fill="#000000" text-anchor="middle">test on new sites</text>
+
+  <!-- yes branch: overfitting -->
+  <line x1="580" y1="350" x2="580" y2="398" stroke="#000000" stroke-width="4" marker-end="url(#arr)"/>
+  <text x="592" y="378" font-size="14" fill="#111111">yes</text>
+
+  <rect x="500" y="400" width="160" height="50" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="580" y="431" font-size="16" font-weight="bold" fill="#111111" text-anchor="middle">Overfitting</text>
+
+  <line x1="660" y1="425" x2="710" y2="425" stroke="#222222" stroke-width="2" marker-end="url(#arr)"/>
+
+  <rect x="710" y="385" width="220" height="90" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="820" y="415" font-size="15" fill="#000000" text-anchor="middle">More or varied data,</text>
+  <text x="820" y="435" font-size="15" fill="#000000" text-anchor="middle">regularise, simplify,</text>
+  <text x="820" y="455" font-size="15" fill="#000000" text-anchor="middle">stop earlier, ensemble</text>
+</svg>

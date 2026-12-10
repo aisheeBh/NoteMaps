@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Lifecycle of provider obligations for a high-risk AI system</title>
+  <desc>Ten numbered stages in two rows of five, read left to right, then down to the second row. Stages run from risk management and data governance through documentation, oversight, conformity assessment and registration, to post-market monitoring.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Provider obligations across a high-risk system's lifecycle</text>
+
+  <rect x="41" y="100" width="150" height="110" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="116" y="132" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">1. Risk</text>
+  <text x="116" y="156" text-anchor="middle" font-size="15" fill="#111111">management</text>
+  <text x="116" y="180" text-anchor="middle" font-size="14" fill="#111111">across lifecycle</text>
+
+  <rect x="223" y="100" width="150" height="110" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="298" y="132" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">2. Data and</text>
+  <text x="298" y="156" text-anchor="middle" font-size="15" fill="#111111">data governance</text>
+  <text x="298" y="180" text-anchor="middle" font-size="14" fill="#111111">representative sets</text>
+
+  <rect x="405" y="100" width="150" height="110" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="132" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">3. Technical</text>
+  <text x="480" y="156" text-anchor="middle" font-size="15" fill="#111111">documentation</text>
+  <text x="480" y="180" text-anchor="middle" font-size="14" fill="#111111">for authorities</text>
+
+  <rect x="587" y="100" width="150" height="110" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="662" y="132" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">4. Record-</text>
+  <text x="662" y="156" text-anchor="middle" font-size="15" fill="#111111">keeping</text>
+  <text x="662" y="180" text-anchor="middle" font-size="14" fill="#111111">automatic logs</text>
+
+  <rect x="769" y="100" width="150" height="110" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="844" y="132" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">5. Transparency</text>
+  <text x="844" y="156" text-anchor="middle" font-size="15" fill="#111111">to deployers</text>
+  <text x="844" y="180" text-anchor="middle" font-size="14" fill="#111111">user instructions</text>
+
+  <path d="M844 210 L844 250 L116 250 L116 288" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="41" y="290" width="150" height="110" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="116" y="322" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">6. Human</text>
+  <text x="116" y="346" text-anchor="middle" font-size="15" fill="#111111">oversight</text>
+  <text x="116" y="370" text-anchor="middle" font-size="14" fill="#111111">stop or override</text>
+
+  <rect x="223" y="290" width="150" height="110" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="298" y="322" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">7. Accuracy,</text>
+  <text x="298" y="346" text-anchor="middle" font-size="15" fill="#111111">robustness, security</text>
+  <text x="298" y="370" text-anchor="middle" font-size="14" fill="#111111">tested and stated</text>
+
+  <rect x="405" y="290" width="150" height="110" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="480" y="322" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">8. Conformity</text>
+  <text x="480" y="346" text-anchor="middle" font-size="15" fill="#111111">assessment</text>
+  <text x="480" y="370" text-anchor="middle" font-size="14" fill="#111111">before market entry</text>
+
+  <rect x="587" y="290" width="150" height="110" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="662" y="322" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">9. EU database</text>
+  <text x="662" y="346" text-anchor="middle" font-size="15" fill="#111111">registration</text>
+  <text x="662" y="370" text-anchor="middle" font-size="14" fill="#111111">before use</text>
+
+  <rect x="769" y="290" width="150" height="110" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="844" y="322" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">10. Post-market</text>
+  <text x="844" y="346" text-anchor="middle" font-size="15" fill="#111111">monitoring</text>
+  <text x="844" y="370" text-anchor="middle" font-size="14" fill="#111111">incident reports</text>
+
+  <line x1="191" y1="345" x2="221" y2="345" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="373" y1="345" x2="403" y2="345" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="555" y1="345" x2="585" y2="345" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="737" y1="345" x2="767" y2="345" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="191" y1="155" x2="221" y2="155" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="373" y1="155" x2="403" y2="155" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="555" y1="155" x2="585" y2="155" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="737" y1="155" x2="767" y2="155" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <text x="480" y="460" text-anchor="middle" font-size="15" fill="#111111">Schematic sequence of main duties; the Act sets the full requirements.</text>
+  <text x="480" y="490" text-anchor="middle" font-size="15" fill="#111111">Stages 1 to 7 are design and documentation duties; stages 8 and 9 are gates before use.</text>
+</svg>

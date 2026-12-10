@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Choosing which metric to emphasise</title>
+  <desc>A decision flow for a yes/no prediction task. If the positive outcome is not rare, accuracy may suffice but the confusion matrix should be reported. If it is rare, ask which error costs more. Where misses cost more, emphasise recall and set a precision floor. Where false alarms cost more, emphasise precision and set a recall floor. Where both matter and costs are known, price both errors and choose the threshold by total cost.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <rect x="340" y="50" width="280" height="46" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="79" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">A yes/no prediction task</text>
+  <line x1="480" y1="96" x2="480" y2="120" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <polygon points="480,120 640,180 480,240 320,180" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="176" font-size="16" fill="#111111" text-anchor="middle">Is the positive</text>
+  <text x="480" y="198" font-size="16" fill="#111111" text-anchor="middle">outcome rare?</text>
+
+  <line x1="480" y1="240" x2="480" y2="290" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="492" y="272" font-size="16" fill="#111111">yes</text>
+  <line x1="320" y1="180" x2="260" y2="180" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="290" y="170" font-size="16" fill="#111111" text-anchor="middle">no</text>
+
+  <rect x="20" y="130" width="240" height="100" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="140" y="162" font-size="16" fill="#111111" text-anchor="middle">Accuracy may suffice,</text>
+  <text x="140" y="184" font-size="16" fill="#111111" text-anchor="middle">but report the</text>
+  <text x="140" y="206" font-size="16" fill="#111111" text-anchor="middle">confusion matrix</text>
+
+  <polygon points="480,290 640,350 480,410 320,350" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="346" font-size="16" fill="#111111" text-anchor="middle">Which error</text>
+  <text x="480" y="368" font-size="16" fill="#111111" text-anchor="middle">costs more?</text>
+
+  <polyline points="320,350 155,350 155,440" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="237" y="340" font-size="16" fill="#111111" text-anchor="middle">misses</text>
+  <polyline points="640,350 790,350 790,440" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="715" y="340" font-size="16" fill="#111111" text-anchor="middle">false alarms</text>
+  <line x1="480" y1="410" x2="480" y2="440" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="492" y="430" font-size="16" fill="#111111">both matter, costs known</text>
+
+  <rect x="30" y="440" width="250" height="72" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="155" y="468" font-size="16" fill="#111111" text-anchor="middle">Emphasise recall;</text>
+  <text x="155" y="490" font-size="16" fill="#111111" text-anchor="middle">set a precision floor</text>
+  <rect x="330" y="440" width="300" height="72" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="480" y="468" font-size="16" fill="#111111" text-anchor="middle">Price both errors;</text>
+  <text x="480" y="490" font-size="16" fill="#111111" text-anchor="middle">choose threshold by total cost</text>
+  <rect x="660" y="440" width="260" height="72" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="790" y="468" font-size="16" fill="#111111" text-anchor="middle">Emphasise precision;</text>
+  <text x="790" y="490" font-size="16" fill="#111111" text-anchor="middle">set a recall floor</text>
+</svg>

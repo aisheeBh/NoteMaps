@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Choosing the level of explainability for the stakes</title>
+  <desc>A decision flow. First question: does the decision affect a person's rights, health, money or liberty? If no, low stakes, where performance testing and spot checks may suffice. If yes, is there structured data where a readable model performs nearly as well? If yes, use an interpretable model with an exact explanation. If no, use a complex model with tested post-hoc explanations, human review and logging. Both high-stakes routes end in documentation, an appeal route and an audit trail.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="38" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Choosing the level of explainability for the stakes</text>
+
+  <!-- question 1: stakes -->
+  <polygon points="300,80 480,140 300,200 120,140" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <g text-anchor="middle" font-size="14" fill="#111111">
+    <text x="300" y="134">Does the decision affect</text>
+    <text x="300" y="152">a person's rights, health,</text>
+    <text x="300" y="170">money or liberty?</text>
+  </g>
+
+  <!-- low stakes -->
+  <rect x="600" y="100" width="300" height="80" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <g text-anchor="middle" font-size="14" fill="#111111">
+    <text x="750" y="134" font-weight="bold">Low stakes:</text>
+    <text x="750" y="152">performance testing and</text>
+    <text x="750" y="170">spot checks may suffice</text>
+  </g>
+
+  <!-- question 2: structured data -->
+  <polygon points="300,240 480,300 300,360 120,300" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <g text-anchor="middle" font-size="14" fill="#111111">
+    <text x="300" y="294">Structured data where a</text>
+    <text x="300" y="312">readable model performs</text>
+    <text x="300" y="330">nearly as well?</text>
+  </g>
+
+  <!-- interpretable -->
+  <rect x="600" y="260" width="300" height="80" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <g text-anchor="middle" font-size="14" fill="#111111">
+    <text x="750" y="294" font-weight="bold">Use an interpretable model;</text>
+    <text x="750" y="312">explanation is exact</text>
+  </g>
+
+  <!-- complex model -->
+  <rect x="120" y="420" width="360" height="70" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <g text-anchor="middle" font-size="14" fill="#111111">
+    <text x="300" y="445">Use a complex model with</text>
+    <text x="300" y="463">tested post-hoc explanations,</text>
+    <text x="300" y="481">human review and logging</text>
+  </g>
+
+  <!-- always -->
+  <rect x="600" y="420" width="300" height="70" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <g text-anchor="middle" font-size="14" fill="#FFFFFF">
+    <text x="750" y="445" font-weight="bold">Always:</text>
+    <text x="750" y="463">documentation, appeal route,</text>
+    <text x="750" y="481">audit trail</text>
+  </g>
+
+  <!-- connectors -->
+  <g stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)">
+    <line x1="482" y1="140" x2="598" y2="140"/>
+    <line x1="300" y1="202" x2="300" y2="238"/>
+    <line x1="482" y1="300" x2="598" y2="300"/>
+    <line x1="300" y1="362" x2="300" y2="418"/>
+    <line x1="750" y1="342" x2="750" y2="418"/>
+    <line x1="482" y1="455" x2="598" y2="455"/>
+  </g>
+  <g font-size="14" font-weight="bold" fill="#111111">
+    <text x="540" y="132" text-anchor="middle">no</text>
+    <text x="314" y="224">yes</text>
+    <text x="540" y="292" text-anchor="middle">yes</text>
+    <text x="314" y="396">no</text>
+  </g>
+
+  <text x="480" y="522" text-anchor="middle" font-size="14" fill="#111111">Simplified decision aid; not a legal test.</text>
+</svg>

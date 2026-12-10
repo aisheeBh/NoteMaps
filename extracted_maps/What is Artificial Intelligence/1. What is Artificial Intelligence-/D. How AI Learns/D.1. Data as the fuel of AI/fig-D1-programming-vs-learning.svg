@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Traditional programming compared with machine learning</title>
+  <desc>In traditional programming, rules written by a person and new data go into a program that produces answers. In machine learning, past data and known answers go into a learning procedure that produces the rules, called the model.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+
+  <!-- lane 1 -->
+  <text x="40" y="100" font-size="22" font-weight="bold" fill="#111111">Traditional programming</text>
+
+  <rect x="40" y="110" width="200" height="55" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="140" y="133" font-size="14" text-anchor="middle" fill="#111111">Rules written</text>
+  <text x="140" y="153" font-size="14" text-anchor="middle" fill="#111111">by a person</text>
+
+  <rect x="40" y="185" width="200" height="55" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="140" y="217" font-size="14" text-anchor="middle" fill="#111111">New data</text>
+
+  <rect x="300" y="135" width="200" height="80" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="400" y="180" font-size="14" text-anchor="middle" fill="#111111">Program</text>
+
+  <rect x="600" y="135" width="200" height="80" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="700" y="180" font-size="14" text-anchor="middle" fill="#111111">Answers</text>
+
+  <line x1="240" y1="137" x2="298" y2="165" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="240" y1="212" x2="298" y2="185" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="500" y1="175" x2="598" y2="175" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <line x1="40" y1="265" x2="920" y2="265" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+
+  <!-- lane 2 -->
+  <text x="40" y="300" font-size="22" font-weight="bold" fill="#111111">Machine learning</text>
+
+  <rect x="40" y="320" width="200" height="55" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="140" y="353" font-size="14" text-anchor="middle" fill="#111111">Past data</text>
+
+  <rect x="40" y="395" width="200" height="55" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="140" y="418" font-size="14" text-anchor="middle" fill="#111111">Known answers</text>
+  <text x="140" y="438" font-size="14" text-anchor="middle" fill="#111111">for that data</text>
+
+  <rect x="300" y="340" width="200" height="80" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="400" y="375" font-size="14" text-anchor="middle" fill="#111111">Learning</text>
+  <text x="400" y="395" font-size="14" text-anchor="middle" fill="#111111">procedure</text>
+
+  <rect x="600" y="340" width="200" height="80" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="700" y="375" font-size="14" text-anchor="middle" fill="#FFFFFF">Learned rules:</text>
+  <text x="700" y="395" font-size="14" text-anchor="middle" fill="#FFFFFF">the model</text>
+
+  <line x1="240" y1="347" x2="298" y2="365" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="240" y1="422" x2="298" y2="395" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="500" y1="380" x2="598" y2="380" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <text x="40" y="505" font-size="14" fill="#111111">In machine learning the rules are an output, not an input.</text>
+</svg>

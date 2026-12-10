@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>From business decision to deployed supervised model</title>
+  <desc>A sequence of steps: state the business decision, define the label precisely, check the inputs available at prediction time, gather labelled history, then train a model and set a simple baseline. If the model beats the baseline on held-back cases, it is deployed with a threshold and monitoring; if not, the label, inputs or data are rethought and the definition is revisited.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="50" font-size="22" font-weight="bold" fill="#111111" text-anchor="middle">From business decision to deployed model</text>
+
+  <!-- row 1 -->
+  <rect x="40" y="96" width="190" height="60" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="135" y="122" font-size="15" fill="#FFFFFF" text-anchor="middle">Business decision</text>
+  <text x="135" y="144" font-size="15" fill="#FFFFFF" text-anchor="middle">to support</text>
+
+  <rect x="270" y="96" width="190" height="60" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="365" y="122" font-size="15" fill="#111111" text-anchor="middle">Precise label</text>
+  <text x="365" y="144" font-size="15" fill="#111111" text-anchor="middle">definition</text>
+
+  <rect x="500" y="96" width="190" height="60" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="595" y="122" font-size="15" fill="#111111" text-anchor="middle">Inputs available</text>
+  <text x="595" y="144" font-size="15" fill="#111111" text-anchor="middle">at prediction time</text>
+
+  <rect x="730" y="96" width="190" height="60" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="825" y="130" font-size="15" fill="#111111" text-anchor="middle">Labelled history</text>
+
+  <!-- row 2 -->
+  <rect x="500" y="216" width="190" height="60" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="595" y="250" font-size="15" fill="#111111" text-anchor="middle">Simple baseline</text>
+
+  <rect x="730" y="216" width="190" height="60" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="825" y="250" font-size="15" fill="#111111" text-anchor="middle">Trained model</text>
+
+  <!-- row 3 -->
+  <rect x="480" y="336" width="240" height="60" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="600" y="362" font-size="15" fill="#111111" text-anchor="middle">Beats the baseline</text>
+  <text x="600" y="384" font-size="15" fill="#111111" text-anchor="middle">on held-back cases?</text>
+
+  <rect x="200" y="336" width="220" height="60" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="310" y="362" font-size="15" fill="#111111" text-anchor="middle">Rethink: label,</text>
+  <text x="310" y="384" font-size="15" fill="#111111" text-anchor="middle">inputs or data</text>
+
+  <!-- row 4 -->
+  <rect x="470" y="436" width="260" height="60" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="600" y="462" font-size="15" fill="#111111" text-anchor="middle">Deploy with a threshold</text>
+  <text x="600" y="484" font-size="15" fill="#111111" text-anchor="middle">and monitoring</text>
+
+  <!-- connectors -->
+  <path d="M230 126 L268 126" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M460 126 L498 126" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M690 126 L728 126" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M825 156 L825 214" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M745 156 L745 186 L595 186 L595 214" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M595 276 L595 334" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M825 276 L825 366 L722 366" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M480 366 L422 366" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="451" y="358" font-size="14" fill="#111111" text-anchor="middle">no</text>
+  <path d="M600 396 L600 434" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="614" y="420" font-size="14" fill="#111111">yes</text>
+  <path d="M310 336 L310 158" fill="none" stroke="#333333" stroke-width="2" stroke-dasharray="10 6" marker-end="url(#arrow)"/>
+  <text x="322" y="250" font-size="14" fill="#111111">revisit the label</text>
+</svg>

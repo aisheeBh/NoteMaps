@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The AI stack: layers that can be concentrated</title>
+  <desc>Five stacked layers of AI production from chips at the bottom to distribution at the top, with talent as a separate column. The chip and cloud layers are marked as having few suppliers.</desc>
+  <defs>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#FFE6A8"/><circle cx="5" cy="5" r="1.6" fill="#7A5200"/>
+    </pattern>
+  </defs>
+  <text x="480" y="46" text-anchor="middle" font-size="24" font-weight="bold" fill="#111111">The AI stack: layers that can be concentrated</text>
+  <rect x="60" y="100" width="640" height="62" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="84" y="127" font-size="18" font-weight="bold" fill="#111111">Distribution</text>
+  <text x="84" y="149" font-size="15" fill="#111111">Phones, operating systems, search, productivity software, app stores</text>
+  <rect x="60" y="172" width="640" height="62" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="84" y="199" font-size="18" font-weight="bold" fill="#111111">Models</text>
+  <text x="84" y="221" font-size="15" fill="#111111">Trained systems; only a few firms can afford the largest</text>
+  <rect x="60" y="244" width="640" height="62" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="84" y="271" font-size="18" font-weight="bold" fill="#111111">Data</text>
+  <text x="84" y="293" font-size="15" fill="#111111">Text, images, code and usage records, mostly held by large platforms</text>
+  <rect x="60" y="316" width="640" height="62" rx="6" fill="url(#dots)" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <rect x="72" y="323" width="616" height="48" rx="4" fill="#FFFFFF"/>
+  <text x="84" y="343" font-size="18" font-weight="bold" fill="#111111">Compute capacity</text>
+  <text x="84" y="365" font-size="15" fill="#111111">Data centres and cloud platforms; few providers at scale</text>
+  <rect x="60" y="388" width="640" height="62" rx="6" fill="url(#dots)" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <rect x="72" y="395" width="616" height="48" rx="4" fill="#FFFFFF"/>
+  <text x="84" y="415" font-size="18" font-weight="bold" fill="#111111">Chips (accelerators)</text>
+  <text x="84" y="437" font-size="15" fill="#111111">Specialised processors; few designers and specialist fabricators</text>
+  <rect x="740" y="100" width="170" height="350" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="825" y="136" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Talent</text>
+  <text x="825" y="166" text-anchor="middle" font-size="15" fill="#111111">People who design</text>
+  <text x="825" y="186" text-anchor="middle" font-size="15" fill="#111111">and train frontier</text>
+  <text x="825" y="206" text-anchor="middle" font-size="15" fill="#111111">systems, clustered</text>
+  <text x="825" y="226" text-anchor="middle" font-size="15" fill="#111111">in a few firms</text>
+  <text x="825" y="246" text-anchor="middle" font-size="15" fill="#111111">and places</text>
+  <line x1="745" y1="268" x2="905" y2="268" stroke="#333333" stroke-width="1"/>
+  <text x="825" y="298" text-anchor="middle" font-size="15" fill="#111111">Cuts across</text>
+  <text x="825" y="318" text-anchor="middle" font-size="15" fill="#111111">every layer</text>
+  <text x="480" y="484" text-anchor="middle" font-size="14" fill="#111111">Dotted layers: the OECD (2025) reports few suppliers at these levels. Schematic; layers are simplified.</text>
+  <text x="480" y="508" text-anchor="middle" font-size="14" fill="#111111">Control of one layer can shape the terms on which the layers above and beside it are used.</text>
+</svg>

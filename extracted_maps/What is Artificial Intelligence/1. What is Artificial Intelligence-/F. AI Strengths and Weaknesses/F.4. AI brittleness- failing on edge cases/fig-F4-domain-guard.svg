@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Keeping a system within its operating domain and handing over when it leaves it</title>
+  <desc>A new input must pass input checks and lie within the operating domain and familiar territory before the model acts. Otherwise the case is handed to a person or a safe fallback. Model-acted and handed-over cases are logged for testing and retraining.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="30.0" y="238.0" width="100" height="64" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="80" y="274.9" text-anchor="middle" font-size="14" fill="#FFFFFF">New input</text>
+  <polygon points="250,220.0 335.0,270 250,320.0 165.0,270" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="250" y="265.9" text-anchor="middle" font-size="14" fill="#000000">Passes input</text>
+  <text x="250" y="283.9" text-anchor="middle" font-size="14" fill="#000000">checks?</text>
+  <polygon points="480,215.0 595.0,270 480,325.0 365.0,270" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="265.9" text-anchor="middle" font-size="14" fill="#000000">Within operating</text>
+  <text x="480" y="283.9" text-anchor="middle" font-size="14" fill="#000000">domain and familiar?</text>
+  <rect x="715.0" y="238.0" width="170" height="64" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="800" y="274.9" text-anchor="middle" font-size="14" fill="#000000">Model acts</text>
+  <rect x="380.0" y="398.0" width="200" height="64" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="480" y="425.9" text-anchor="middle" font-size="14" fill="#000000">Hand over to a person</text>
+  <text x="480" y="443.9" text-anchor="middle" font-size="14" fill="#000000">or safe fallback</text>
+  <rect x="715.0" y="394.0" width="170" height="72" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="800" y="425.9" text-anchor="middle" font-size="14" fill="#000000">Log the case for</text>
+  <text x="800" y="443.9" text-anchor="middle" font-size="14" fill="#000000">testing and retraining</text>
+  <line x1="135.0" y1="270.0" x2="160.0" y2="270.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="340.0" y1="270.0" x2="360.0" y2="270.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="600.0" y1="270.0" x2="710.0" y2="270.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <text x="655" y="262" text-anchor="middle" font-size="14" fill="#111111">yes</text>
+  <text x="352" y="255" text-anchor="middle" font-size="14" fill="#111111">yes</text>
+  <line x1="250" y1="320" x2="250" y2="430" stroke="#222222" stroke-width="3.5"/>
+  <line x1="250" y1="430" x2="380" y2="430" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <text x="262" y="404" text-anchor="start" font-size="14" fill="#111111">no</text>
+  <line x1="480" y1="325" x2="480" y2="398" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <text x="492" y="366" text-anchor="start" font-size="14" fill="#111111">no</text>
+  <line x1="585.0" y1="430.0" x2="710.0" y2="430.0" stroke="#222222" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <line x1="800.0" y1="307.0" x2="800.0" y2="389.0" stroke="#222222" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <text x="480" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">Keeping a system within its operating domain and handing over when it leaves it</text>
+</svg>

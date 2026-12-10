@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Phased approach to AI-driven change</title>
+  <desc>Eight phases. Row one, left to right: clarify purpose, map impact, engage people early, pilot with volunteers on real work. Row two, right to left: train, support and set rules; scale in waves with redesign; measure, learn and adjust; embed in roles, goals and daily routines. A feedback arrow from measuring and learning returns to mapping impact. Schematic process.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="20" y="110" width="200" height="80" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="120" y="140" text-anchor="middle" font-size="14" fill="#FFFFFF">1. Clarify purpose:</text>
+  <text x="120" y="162" text-anchor="middle" font-size="14" fill="#FFFFFF">problem, goals, principles</text>
+  <rect x="260" y="110" width="200" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="360" y="140" text-anchor="middle" font-size="14" fill="#111111">2. Map impact:</text>
+  <text x="360" y="162" text-anchor="middle" font-size="14" fill="#111111">tasks, roles, people</text>
+  <rect x="500" y="110" width="200" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="600" y="140" text-anchor="middle" font-size="14" fill="#111111">3. Engage people early:</text>
+  <text x="600" y="162" text-anchor="middle" font-size="14" fill="#111111">listen, co-design</text>
+  <rect x="740" y="110" width="200" height="80" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="840" y="140" text-anchor="middle" font-size="14" fill="#111111">4. Pilot with volunteers</text>
+  <text x="840" y="162" text-anchor="middle" font-size="14" fill="#111111">on real work</text>
+  <rect x="740" y="300" width="200" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="840" y="330" text-anchor="middle" font-size="14" fill="#111111">5. Train, support</text>
+  <text x="840" y="352" text-anchor="middle" font-size="14" fill="#111111">and set rules</text>
+  <rect x="500" y="300" width="200" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="600" y="330" text-anchor="middle" font-size="14" fill="#111111">6. Scale in waves</text>
+  <text x="600" y="352" text-anchor="middle" font-size="14" fill="#111111">with redesign</text>
+  <rect x="260" y="300" width="200" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="360" y="330" text-anchor="middle" font-size="14" fill="#111111">7. Measure, learn</text>
+  <text x="360" y="352" text-anchor="middle" font-size="14" fill="#111111">and adjust</text>
+  <rect x="20" y="300" width="200" height="80" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="120" y="330" text-anchor="middle" font-size="14" fill="#111111">8. Embed in roles, goals</text>
+  <text x="120" y="352" text-anchor="middle" font-size="14" fill="#111111">and daily routines</text>
+  <path d="M220 150 H260" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M460 150 H500" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M700 150 H740" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M840 190 V300" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M740 340 H700" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M500 340 H460" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M260 340 H220" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M360 300 V190" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="372" y="250" font-size="14" fill="#111111">feedback</text>
+  <text x="480" y="470" text-anchor="middle" font-size="15" fill="#111111">Phases 1 to 4 set direction and test it; phases 5 to 8 scale and sustain it.</text>
+  <text x="480" y="508" text-anchor="middle" font-size="14" fill="#333333">Schematic process. Solid arrows: sequence. Dashed arrow: feedback from measurement.</text>
+</svg>

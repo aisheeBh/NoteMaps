@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Five parties in a card authorisation</title>
+  <desc>Five boxes in a row show the cardholder, the merchant, the acquirer, the card network and the issuing bank. Numbered arrows run from left to right as the authorisation request travels forward. Dashed badges above the merchant, the card network and the issuing bank mark where fraud is scored. A dashed return line runs from the issuing bank back to the cardholder, carrying the approve, decline or challenge response.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">A card payment passes five parties in a second or two</text>
+
+  <rect x="225" y="100" width="140" height="30" rx="4" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="295" y="120" text-anchor="middle" font-size="14" fill="#000000">Order check</text>
+  <line x1="295" y1="130" x2="295" y2="150" stroke="#222222" stroke-width="1.5"/>
+
+  <rect x="605" y="100" width="140" height="30" rx="4" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="675" y="120" text-anchor="middle" font-size="14" fill="#000000">Network score</text>
+  <line x1="675" y1="130" x2="675" y2="150" stroke="#222222" stroke-width="1.5"/>
+
+  <rect x="795" y="100" width="140" height="30" rx="4" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="865" y="120" text-anchor="middle" font-size="14" fill="#000000">Bank model score</text>
+  <line x1="865" y1="130" x2="865" y2="150" stroke="#222222" stroke-width="1.5"/>
+
+  <rect x="30" y="150" width="150" height="70" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="105" y="192" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Cardholder</text>
+
+  <rect x="220" y="150" width="150" height="70" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="295" y="192" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Merchant</text>
+
+  <rect x="410" y="150" width="150" height="70" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="485" y="192" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Acquirer</text>
+
+  <rect x="600" y="150" width="150" height="70" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="675" y="192" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Card network</text>
+
+  <rect x="790" y="150" width="150" height="70" rx="4" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="865" y="192" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Issuing bank</text>
+
+  <text x="105" y="245" text-anchor="middle" font-size="14" fill="#111111">Pays with a card</text>
+  <text x="105" y="265" text-anchor="middle" font-size="14" fill="#111111">or card details</text>
+
+  <text x="295" y="245" text-anchor="middle" font-size="14" fill="#111111">Sends the</text>
+  <text x="295" y="265" text-anchor="middle" font-size="14" fill="#111111">authorisation</text>
+
+  <text x="485" y="245" text-anchor="middle" font-size="14" fill="#111111">Merchant's bank or</text>
+  <text x="485" y="265" text-anchor="middle" font-size="14" fill="#111111">payment provider</text>
+
+  <text x="675" y="245" text-anchor="middle" font-size="14" fill="#111111">Routes the request;</text>
+  <text x="675" y="265" text-anchor="middle" font-size="14" fill="#111111">sees patterns across</text>
+  <text x="675" y="285" text-anchor="middle" font-size="14" fill="#111111">many banks</text>
+
+  <text x="865" y="245" text-anchor="middle" font-size="14" fill="#111111">Scores with the</text>
+  <text x="865" y="265" text-anchor="middle" font-size="14" fill="#111111">customer's history</text>
+  <text x="865" y="285" text-anchor="middle" font-size="14" fill="#111111">and decides</text>
+
+  <line x1="182" y1="185" x2="218" y2="185" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="372" y1="185" x2="408" y2="185" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="562" y1="185" x2="598" y2="185" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="752" y1="185" x2="788" y2="185" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="200" y="171" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">1</text>
+  <text x="390" y="171" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">2</text>
+  <text x="580" y="171" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">3</text>
+  <text x="770" y="171" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">4</text>
+
+  <polyline points="865,300 865,330 105,330 105,300" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="485" y="356" text-anchor="middle" font-size="16" fill="#111111">Approve, decline or challenge returns along the same route</text>
+
+  <text x="480" y="412" text-anchor="middle" font-size="16" fill="#111111">Steps 1 to 4: the authorisation request travels forward, one party at a time.</text>
+
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#333333">Simplified. Routing and scoring differ between card networks, acquirers and banks.</text>
+</svg>

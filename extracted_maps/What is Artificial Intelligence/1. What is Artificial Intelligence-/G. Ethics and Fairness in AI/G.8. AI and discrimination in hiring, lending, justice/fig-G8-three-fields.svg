@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The same causes, three fields</title>
+  <desc>A grid with five causes as rows, historical targets, proxies, unequal data quality, feedback loops and weak recourse, and three fields as columns: hiring, lending and criminal justice. Each cell gives an example of the cause in that field.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">The same causes, three fields</text>
+  <rect x="270" y="70" width="210" height="42" rx="10" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="375.0" y="94.8" text-anchor="middle" font-size="18" font-weight="bold" fill="#FFFFFF">Hiring</text>
+  <rect x="490" y="70" width="210" height="42" rx="10" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="595.0" y="94.8" text-anchor="middle" font-size="18" font-weight="bold" fill="#FFFFFF">Lending</text>
+  <rect x="710" y="70" width="210" height="42" rx="10" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="815.0" y="94.8" text-anchor="middle" font-size="18" font-weight="bold" fill="#FFFFFF">Criminal justice</text>
+  <rect x="30" y="122" width="220" height="58" rx="10" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="140.0" y="154.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#222222">Historical targets</text>
+  <rect x="270" y="122" width="210" height="58" rx="10" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="375.0" y="145.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">past hires and</text>
+  <text x="375.0" y="164.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">promotions</text>
+  <rect x="490" y="122" width="210" height="58" rx="10" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="595.0" y="145.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">past loan</text>
+  <text x="595.0" y="164.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">repayment</text>
+  <rect x="710" y="122" width="210" height="58" rx="10" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="815.0" y="155.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">past arrests</text>
+  <rect x="30" y="188" width="220" height="58" rx="10" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="140.0" y="210.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#222222">Proxies for protected</text>
+  <text x="140.0" y="231.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">traits</text>
+  <rect x="270" y="188" width="210" height="58" rx="10" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="375.0" y="211.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">postcode, school,</text>
+  <text x="375.0" y="230.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">employment gaps</text>
+  <rect x="490" y="188" width="210" height="58" rx="10" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="595.0" y="211.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">location, shopping</text>
+  <text x="595.0" y="230.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">patterns</text>
+  <rect x="710" y="188" width="210" height="58" rx="10" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="815.0" y="221.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">postcode, associates</text>
+  <rect x="30" y="254" width="220" height="58" rx="10" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="140.0" y="276.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#222222">Unequal data</text>
+  <text x="140.0" y="297.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">quality</text>
+  <rect x="270" y="254" width="210" height="58" rx="10" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="375.0" y="277.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">video and voice</text>
+  <text x="375.0" y="296.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">scoring</text>
+  <rect x="490" y="254" width="210" height="58" rx="10" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="595.0" y="287.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">thin credit files</text>
+  <rect x="710" y="254" width="210" height="58" rx="10" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="815.0" y="277.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">uneven policing</text>
+  <text x="815.0" y="296.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">and recording</text>
+  <rect x="30" y="320" width="220" height="58" rx="10" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="140.0" y="352.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#222222">Feedback loops</text>
+  <rect x="270" y="320" width="210" height="58" rx="10" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="375.0" y="343.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">new hires become</text>
+  <text x="375.0" y="362.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">the next training data</text>
+  <rect x="490" y="320" width="210" height="58" rx="10" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="595.0" y="343.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">rejected people give</text>
+  <text x="595.0" y="362.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">no repayment data</text>
+  <rect x="710" y="320" width="210" height="58" rx="10" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="815.0" y="343.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">patrols create</text>
+  <text x="815.0" y="362.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">more records</text>
+  <rect x="30" y="386" width="220" height="58" rx="10" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="140.0" y="418.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#222222">Weak recourse</text>
+  <rect x="270" y="386" width="210" height="58" rx="10" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="375.0" y="409.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">candidates often</text>
+  <text x="375.0" y="428.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">do not know</text>
+  <rect x="490" y="386" width="210" height="58" rx="10" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="595.0" y="409.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">reasons often</text>
+  <text x="595.0" y="428.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">not given</text>
+  <rect x="710" y="386" width="210" height="58" rx="10" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="815.0" y="409.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">defendants cannot</text>
+  <text x="815.0" y="428.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">see the basis</text>
+  <text x="480" y="508" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111" font-style="italic">The same five causes appear in each field.</text>
+</svg>

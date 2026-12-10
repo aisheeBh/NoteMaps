@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Two routes from the same chatbot request</title>
+  <desc>A student asks for help with a practice problem. Route A gives direct answers from a general chatbot; route B gives hints and questions from a tutor with guardrails. Both raise practice scores. On the later unaided exam, route A falls behind the control group and route B is roughly level with it. Reported pattern from one controlled study.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+    <pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#F6CACA"/><path d="M0 5H10" stroke="#8B0000" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Two routes from the same request</text>
+
+  <!-- start -->
+  <rect x="290" y="58" width="380" height="64" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="85" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Student asks for help</text>
+  <text x="480" y="108" text-anchor="middle" font-size="15" fill="#FFFFFF">with a practice problem</text>
+
+  <!-- branch connectors -->
+  <path d="M400 122 L280 186" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M560 122 L680 186" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- route A -->
+  <rect x="120" y="188" width="320" height="82" rx="6" fill="url(#lines)" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <rect x="130" y="196" width="300" height="66" fill="#FFFFFF" opacity="0.85"/>
+  <text x="280" y="222" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Route A: direct answers</text>
+  <text x="280" y="246" text-anchor="middle" font-size="15" fill="#111111">from a general chatbot</text>
+
+  <!-- route B -->
+  <rect x="520" y="188" width="320" height="82" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="680" y="222" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Route B: hints and questions</text>
+  <text x="680" y="246" text-anchor="middle" font-size="15" fill="#111111">from a tutor with guardrails</text>
+
+  <!-- vertical connectors -->
+  <path d="M280 270 L280 318" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M680 270 L680 318" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- practice outcome -->
+  <rect x="120" y="320" width="320" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="280" y="346" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Practice scores rise</text>
+  <text x="280" y="368" text-anchor="middle" font-size="15" fill="#111111">during the session</text>
+  <rect x="520" y="320" width="320" height="60" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="680" y="346" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Practice scores rise</text>
+  <text x="680" y="368" text-anchor="middle" font-size="15" fill="#111111">during the session</text>
+
+  <!-- to exam -->
+  <path d="M280 382 L280 418" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M680 382 L680 418" fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- exam outcome -->
+  <rect x="120" y="420" width="320" height="64" rx="6" fill="url(#lines)" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <rect x="130" y="428" width="300" height="48" fill="#FFFFFF" opacity="0.85"/>
+  <text x="280" y="448" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Unaided exam: falls</text>
+  <text x="280" y="470" text-anchor="middle" font-size="15" fill="#111111">behind the control group</text>
+  <rect x="520" y="420" width="320" height="64" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="680" y="448" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Unaided exam: no harm</text>
+  <text x="680" y="470" text-anchor="middle" font-size="15" fill="#111111">roughly level with control</text>
+
+  <text x="480" y="516" text-anchor="middle" font-size="14" fill="#111111">Reported pattern from one controlled study of high school mathematics.</text>
+</svg>

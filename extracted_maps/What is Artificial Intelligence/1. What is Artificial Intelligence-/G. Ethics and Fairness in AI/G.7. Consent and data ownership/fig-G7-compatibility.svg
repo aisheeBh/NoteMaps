@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Testing whether a proposed reuse of data is compatible with its original purpose</title>
+  <desc>Original purpose, personal training plans, leads to a proposed purpose, an insurers health-risk model. Four factors (weak link between purposes, context and expectations, sensitive nature of data, and possible consequences) all point to incompatibility, which needs new explicit consent. The outcome is an opt-in invitation with no penalty for refusal.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="36" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">Testing whether a proposed reuse of data is compatible with its purpose</text>
+  <rect x="40" y="80" width="260" height="60" rx="10" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="170.0" y="103.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Original purpose:</text>
+  <text x="170.0" y="124.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">personal training plans</text>
+  <rect x="380" y="80" width="260" height="60" rx="10" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="510.0" y="103.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Proposed purpose:</text>
+  <text x="510.0" y="124.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">insurer's health-risk model</text>
+  <line x1="300" y1="110" x2="380" y2="110" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="40" y="200" width="205" height="80" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="142.5" y="233.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Link between purposes:</text>
+  <text x="142.5" y="254.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">weak</text>
+  <rect x="265" y="200" width="205" height="80" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="367.5" y="233.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Context and expectations:</text>
+  <text x="367.5" y="254.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">users expected coaching</text>
+  <rect x="490" y="200" width="205" height="80" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="592.5" y="224.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Nature of data:</text>
+  <text x="592.5" y="245.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">health data, special</text>
+  <text x="592.5" y="264.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">category</text>
+  <rect x="715" y="200" width="205" height="80" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="817.5" y="224.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Consequences:</text>
+  <text x="817.5" y="245.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">higher premiums</text>
+  <text x="817.5" y="264.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">possible</text>
+  <line x1="510" y1="140" x2="142" y2="200" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="510" y1="140" x2="367" y2="200" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="510" y1="140" x2="592" y2="200" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="510" y1="140" x2="817" y2="200" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="260" y="320" width="440" height="60" rx="10" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="480.0" y="344.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Incompatible: needs</text>
+  <text x="480.0" y="363.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">new explicit consent</text>
+  <line x1="142" y1="280" x2="300" y2="320" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="367" y1="280" x2="420" y2="320" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="592" y1="280" x2="540" y2="320" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="817" y1="280" x2="660" y2="320" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="260" y="415" width="440" height="60" rx="10" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="480.0" y="439.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Opt-in invitation,</text>
+  <text x="480.0" y="458.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">no penalty for refusal</text>
+  <line x1="480" y1="380" x2="480" y2="415" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The core ideas of ethical AI and how they support one another</title>
+  <desc>Human dignity, rights and well-being sit at the top. Six ideas lie beneath: fairness, transparency and explanation, accountability and redress, privacy, consent and data rights, inclusion, and liberties. A caption states how they support one another.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="36" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">The core ideas of ethical AI and how they support one another</text>
+  <rect x="330" y="66" width="300" height="62" rx="10" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480.0" y="91.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">Human dignity, rights</text>
+  <text x="480.0" y="110.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">and well-being</text>
+  <rect x="20" y="190" width="140" height="110" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="90.0" y="229.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Fairness</text>
+  <text x="90.0" y="250.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">no unjustified</text>
+  <text x="90.0" y="269.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">discrimination</text>
+  <line x1="480" y1="128" x2="90" y2="190" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="176" y="190" width="140" height="110" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="246.0" y="238.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Transparency</text>
+  <text x="246.0" y="259.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">and explanation</text>
+  <line x1="480" y1="128" x2="246" y2="190" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="332" y="190" width="140" height="110" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="402.0" y="238.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Accountability</text>
+  <text x="402.0" y="259.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">and redress</text>
+  <line x1="480" y1="128" x2="402" y2="190" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="488" y="190" width="140" height="110" rx="10" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="558.0" y="238.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Privacy, consent</text>
+  <text x="558.0" y="259.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">and data rights</text>
+  <line x1="480" y1="128" x2="558" y2="190" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="644" y="190" width="140" height="110" rx="10" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="714.0" y="229.2" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Inclusion</text>
+  <text x="714.0" y="250.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">design with</text>
+  <text x="714.0" y="269.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">affected people</text>
+  <line x1="480" y1="128" x2="714" y2="190" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="800" y="190" width="140" height="110" rx="10" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="870.0" y="219.7" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Liberties</text>
+  <text x="870.0" y="240.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">limits on</text>
+  <text x="870.0" y="259.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">surveillance</text>
+  <text x="870.0" y="278.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">and power</text>
+  <line x1="480" y1="128" x2="870" y2="190" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="20" y="340" width="920" height="70" rx="10" fill="#E6E6E6" stroke="#666666" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="480.0" y="369.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">Transparency enables accountability; accountability enforces fairness;</text>
+  <text x="480.0" y="388.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#222222">inclusion improves fairness; privacy protects liberties.</text>
+  <text x="480" y="460" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111" font-style="italic">These ideas are connected: each one depends on the others to work in practice.</text>
+</svg>

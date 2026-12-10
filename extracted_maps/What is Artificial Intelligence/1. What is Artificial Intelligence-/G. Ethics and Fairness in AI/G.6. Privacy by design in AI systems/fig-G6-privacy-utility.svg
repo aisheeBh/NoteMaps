@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The privacy-accuracy trade-off controlled by epsilon</title>
+  <desc>A rising curve of accuracy against the privacy-loss budget epsilon on a log scale. Small epsilon gives strong privacy and low accuracy; large epsilon gives weak privacy and high accuracy. Three example points are marked.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">The privacy-accuracy trade-off controlled by epsilon</text>
+  <path d="M120 90 V440 H900" fill="none" stroke="#222222" stroke-width="2"/>
+  <path d="M150.0 303.4 L173.3 301.5 L196.7 299.4 L220.0 297.0 L243.3 294.1 L266.7 290.9 L290.0 287.2 L313.3 283.1 L336.7 278.4 L360.0 273.0 L383.3 267.1 L406.7 260.5 L430.0 253.2 L453.3 245.2 L476.7 236.6 L500.0 227.4 L523.3 217.7 L546.7 207.7 L570.0 197.6 L593.3 187.5 L616.7 177.8 L640.0 168.7 L663.3 160.5 L686.7 153.5 L710.0 147.7 L733.3 143.2 L756.7 139.9 L780.0 137.7 L803.3 136.3 L826.7 135.6 L850.0 135.2" fill="none" stroke="#1F3B5C" stroke-width="4"/>
+  <circle cx="150.0" cy="303.4" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="2.5"/>
+  <text x="162.0" y="291.3912573056912" text-anchor="start" font-size="14" font-weight="bold" fill="#111111">ε = 0.1</text>
+  <circle cx="500.0" cy="227.4" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="2.5"/>
+  <text x="512.0" y="215.4150814258666" text-anchor="start" font-size="14" font-weight="bold" fill="#111111">ε = 1</text>
+  <circle cx="850.0" cy="135.2" r="7" fill="#FFFFFF" stroke="#000000" stroke-width="2.5"/>
+  <text x="862.0" y="123.22907408424118" text-anchor="start" font-size="14" font-weight="bold" fill="#111111">ε = 10</text>
+  <text x="0" y="0" transform="translate(70 265) rotate(-90)" text-anchor="middle" font-size="14" fill="#111111">Accuracy of the published result</text>
+  <text x="510" y="470" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Privacy-loss budget ε (log scale): stronger privacy on the left, weaker on the right</text>
+  <text x="480" y="515" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111" font-style="italic">Schematic curve; not plotted from a dataset.</text>
+</svg>

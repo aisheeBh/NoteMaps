@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Predetermined change control plan for an AI-enabled device</title>
+  <desc>A flow from initial authorisation to a predetermined change control plan, then a decision on whether a change is within the plan. A yes answer leads to implementing the change without a new submission; a no answer leads to a new submission for review.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">A predetermined change control plan in practice</text>
+
+  <rect x="30" y="200" width="190" height="110" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="125" y="240" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Initial authorisation</text>
+  <text x="125" y="266" text-anchor="middle" font-size="15" fill="#111111">AI-enabled device</text>
+  <text x="125" y="288" text-anchor="middle" font-size="15" fill="#111111">cleared or approved</text>
+
+  <rect x="255" y="170" width="250" height="170" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="380" y="202" text-anchor="middle" font-size="17" font-weight="bold" fill="#111111">Change control plan</text>
+  <text x="380" y="232" text-anchor="middle" font-size="15" fill="#111111">Types of modification</text>
+  <text x="380" y="256" text-anchor="middle" font-size="15" fill="#111111">expected in advance</text>
+  <text x="380" y="286" text-anchor="middle" font-size="15" fill="#111111">Development and</text>
+  <text x="380" y="308" text-anchor="middle" font-size="15" fill="#111111">validation methods</text>
+  <text x="380" y="330" text-anchor="middle" font-size="15" fill="#111111">Impact assessment</text>
+
+  <rect x="540" y="200" width="150" height="110" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="615" y="240" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Change within</text>
+  <text x="615" y="266" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">the plan?</text>
+
+  <rect x="730" y="110" width="200" height="100" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="830" y="150" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Implement change</text>
+  <text x="830" y="176" text-anchor="middle" font-size="15" fill="#111111">no new submission</text>
+  <text x="830" y="196" text-anchor="middle" font-size="15" fill="#111111">for that change</text>
+
+  <rect x="730" y="320" width="200" height="100" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="830" y="360" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">New submission</text>
+  <text x="830" y="386" text-anchor="middle" font-size="15" fill="#111111">for regulatory review</text>
+
+  <line x1="220" y1="255" x2="253" y2="255" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="505" y1="255" x2="538" y2="255" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="690" y1="232" x2="728" y2="170" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="690" y1="278" x2="728" y2="350" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="676" y="182" text-anchor="middle" font-size="15" fill="#111111">Yes</text>
+  <text x="676" y="344" text-anchor="middle" font-size="15" fill="#111111">No</text>
+
+  <text x="480" y="470" text-anchor="middle" font-size="15" fill="#111111">Schematic; the plan's content is set by the regulator's guidance.</text>
+</svg>

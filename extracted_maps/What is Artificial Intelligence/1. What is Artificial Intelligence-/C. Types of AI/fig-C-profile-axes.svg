@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Profiling a system across axes turns a vague label into specific questions</title>
+  <desc>A vague label, an AI sepsis tool, branches by solid arrows into four axis findings: narrow with one task (ask where it was tested), a tree ensemble plus rules (ask whether alerts are explainable), a predictive adviser (ask who acts on alerts) and a high-risk context (ask what regulation applies). All four lead to one specific evaluation plan covering local validation, alert volume and monitoring. A dashed arrow from the vague label leads to a caution box: without a profile, the system is judged by brand and impressiveness.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- vague label -->
+  <rect x="40" y="200" width="220" height="110" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="150" y="240" text-anchor="middle" font-size="18" font-weight="bold" fill="#FFFFFF">Vague label:</text>
+  <text x="150" y="268" text-anchor="middle" font-size="18" fill="#FFFFFF">an AI sepsis tool</text>
+
+  <!-- solid arrows to the four axis findings -->
+  <path d="M260 255 L320 85" fill="none" stroke="#000000" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M260 255 L320 205" fill="none" stroke="#000000" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M260 255 L320 325" fill="none" stroke="#000000" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M260 255 L320 445" fill="none" stroke="#000000" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- four axis findings -->
+  <rect x="320" y="50" width="280" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="460" y="80" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Narrow, one task</text>
+  <text x="460" y="102" text-anchor="middle" font-size="14" fill="#000000">ask: tested where?</text>
+
+  <rect x="320" y="170" width="280" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="460" y="200" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Tree ensemble plus rules</text>
+  <text x="460" y="222" text-anchor="middle" font-size="14" fill="#000000">ask: explainable alerts?</text>
+
+  <rect x="320" y="290" width="280" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="460" y="320" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Predictive adviser</text>
+  <text x="460" y="342" text-anchor="middle" font-size="14" fill="#000000">ask: who acts on alerts?</text>
+
+  <rect x="320" y="410" width="280" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="460" y="440" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">High-risk context</text>
+  <text x="460" y="462" text-anchor="middle" font-size="14" fill="#000000">ask: what regulation?</text>
+
+  <!-- converging arrows to the evaluation plan -->
+  <path d="M600 85 L660 220" fill="none" stroke="#000000" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M600 205 L660 240" fill="none" stroke="#000000" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M600 325 L660 270" fill="none" stroke="#000000" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M600 445 L660 290" fill="none" stroke="#000000" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- specific evaluation plan (good) -->
+  <rect x="660" y="195" width="250" height="120" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="785" y="228" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Specific evaluation plan</text>
+  <text x="785" y="252" text-anchor="middle" font-size="14" fill="#000000">local validation,</text>
+  <text x="785" y="272" text-anchor="middle" font-size="14" fill="#000000">alert volume,</text>
+  <text x="785" y="292" text-anchor="middle" font-size="14" fill="#000000">monitoring</text>
+
+  <!-- caution: no profile -->
+  <path d="M150 310 L150 400" fill="none" stroke="#333333" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="160" y="360" font-size="14" fill="#111111">without a profile</text>
+  <rect x="40" y="400" width="220" height="80" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="150" y="428" text-anchor="middle" font-size="14" fill="#000000">Judged by brand</text>
+  <text x="150" y="450" text-anchor="middle" font-size="14" fill="#000000">and impressiveness</text>
+</svg>

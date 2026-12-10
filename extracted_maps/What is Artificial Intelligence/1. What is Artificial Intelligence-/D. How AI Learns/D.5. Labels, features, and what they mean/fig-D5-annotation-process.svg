@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<title>A typical annotation process for producing reliable labels</title>
+<desc>Written guidelines are piloted and measured for agreement; unclear guidelines are revised and the pilot repeated. Several annotators then label each item. If they agree, the combined label is kept; if not, an expert adjudicates. The result is a labelled dataset with agreement recorded, or, where disagreement persists, a flag that the task may be ambiguous.</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+<path d="M0 0L10 5L0 10z" fill="#222222"/>
+</marker>
+</defs>
+<text x="480" y="60" text-anchor="middle" font-size="22" fill="#111111">Producing reliable labels</text>
+
+<rect x="30" y="110" width="150" height="80" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+<text x="105" y="132" text-anchor="middle" font-size="14" fill="#FFFFFF">Written guidelines</text>
+<text x="105" y="152" text-anchor="middle" font-size="14" fill="#FFFFFF">with hard-case</text>
+<text x="105" y="172" text-anchor="middle" font-size="14" fill="#FFFFFF">examples</text>
+
+<rect x="210" y="110" width="150" height="80" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="285" y="148" text-anchor="middle" font-size="14" fill="#111111">Pilot round:</text>
+<text x="285" y="168" text-anchor="middle" font-size="14" fill="#111111">measure agreement</text>
+
+<rect x="390" y="110" width="150" height="80" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="465" y="148" text-anchor="middle" font-size="14" fill="#111111">Several annotators</text>
+<text x="465" y="168" text-anchor="middle" font-size="14" fill="#111111">label each item</text>
+
+<rect x="570" y="110" width="150" height="80" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+<text x="645" y="148" text-anchor="middle" font-size="14" fill="#111111">Annotators</text>
+<text x="645" y="168" text-anchor="middle" font-size="14" fill="#111111">agree?</text>
+
+<rect x="750" y="110" width="150" height="80" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="825" y="155" text-anchor="middle" font-size="14" fill="#111111">Combined label</text>
+
+<rect x="210" y="260" width="150" height="70" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="285" y="290" text-anchor="middle" font-size="14" fill="#111111">Revise unclear</text>
+<text x="285" y="310" text-anchor="middle" font-size="14" fill="#111111">guidelines</text>
+
+<rect x="570" y="260" width="150" height="70" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+<text x="645" y="290" text-anchor="middle" font-size="14" fill="#111111">Expert</text>
+<text x="645" y="310" text-anchor="middle" font-size="14" fill="#111111">adjudication</text>
+
+<rect x="750" y="260" width="150" height="70" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+<text x="825" y="280" text-anchor="middle" font-size="14" fill="#111111">Final labelled</text>
+<text x="825" y="300" text-anchor="middle" font-size="14" fill="#111111">dataset with</text>
+<text x="825" y="320" text-anchor="middle" font-size="14" fill="#111111">agreement recorded</text>
+
+<rect x="560" y="410" width="170" height="70" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+<text x="645" y="430" text-anchor="middle" font-size="14" fill="#111111">Persistent</text>
+<text x="645" y="450" text-anchor="middle" font-size="14" fill="#111111">disagreement:</text>
+<text x="645" y="470" text-anchor="middle" font-size="14" fill="#111111">task may be ambiguous</text>
+
+<line x1="180" y1="150" x2="208" y2="150" stroke="#111111" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="360" y1="150" x2="388" y2="150" stroke="#111111" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="540" y1="150" x2="568" y2="150" stroke="#111111" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="720" y1="150" x2="748" y2="150" stroke="#111111" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="734" y="140" text-anchor="middle" font-size="14" fill="#111111">yes</text>
+
+<line x1="645" y1="190" x2="645" y2="258" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="653" y="228" font-size="14" fill="#111111">no</text>
+
+<line x1="825" y1="190" x2="825" y2="258" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="720" y1="295" x2="748" y2="295" stroke="#222222" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<line x1="285" y1="190" x2="285" y2="258" stroke="#222222" stroke-width="1.5" stroke-dasharray="10 6" marker-end="url(#arrow)"/>
+<text x="293" y="228" font-size="14" fill="#111111">low agreement</text>
+
+<path d="M210 295 H105 V192" fill="none" stroke="#222222" stroke-width="1.5" stroke-dasharray="10 6" marker-end="url(#arrow)"/>
+<text x="112" y="250" font-size="14" fill="#111111">revise guidelines</text>
+
+<line x1="645" y1="330" x2="645" y2="408" stroke="#222222" stroke-width="1.5" stroke-dasharray="10 6" marker-end="url(#arrow)"/>
+<text x="653" y="372" font-size="14" fill="#111111">if agreement stays low</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>A decision tree for a loan decision (illustrative)</title>
+  <desc>An illustrative decision tree learned from historical loan cases. The first question asks about missed payments in the last year. None leads to a question about repayment as a share of income: yes gives low risk and approve; no gives medium risk and referral to an officer. One missed payment leads to a question about years with the current employer: three or more gives medium risk and referral; under three gives high risk and decline. Two or more missed payments give high risk and decline.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- first question -->
+  <rect x="330" y="50" width="240" height="64" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="450" y="77" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">Missed payments</text>
+  <text x="450" y="97" text-anchor="middle" font-size="15" fill="#FFFFFF">in last year?</text>
+
+  <!-- second questions -->
+  <rect x="30" y="170" width="220" height="64" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="140" y="197" text-anchor="middle" font-size="15" fill="#000000">Repayment under</text>
+  <text x="140" y="217" text-anchor="middle" font-size="15" fill="#000000">a third of income?</text>
+
+  <rect x="480" y="170" width="220" height="64" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="590" y="197" text-anchor="middle" font-size="15" fill="#000000">Years with current</text>
+  <text x="590" y="217" text-anchor="middle" font-size="15" fill="#000000">employer?</text>
+
+  <!-- outcomes -->
+  <rect x="30" y="300" width="170" height="64" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="115" y="327" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">Low risk:</text>
+  <text x="115" y="347" text-anchor="middle" font-size="15" fill="#000000">approve</text>
+
+  <rect x="230" y="300" width="170" height="64" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="315" y="327" text-anchor="middle" font-size="15" fill="#000000">Medium risk:</text>
+  <text x="315" y="347" text-anchor="middle" font-size="15" fill="#000000">refer to officer</text>
+
+  <rect x="480" y="300" width="220" height="64" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="590" y="327" text-anchor="middle" font-size="15" fill="#000000">Medium risk:</text>
+  <text x="590" y="347" text-anchor="middle" font-size="15" fill="#000000">refer to officer</text>
+
+  <rect x="800" y="170" width="130" height="64" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="865" y="197" text-anchor="middle" font-size="15" font-weight="bold" fill="#000000">High risk:</text>
+  <text x="865" y="217" text-anchor="middle" font-size="15" fill="#000000">decline</text>
+
+  <!-- branches -->
+  <path d="M330 82 L140 170" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="230" y="118" font-size="14" fill="#111111">none</text>
+  <path d="M450 114 L590 170" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="500" y="146" font-size="14" fill="#111111">one</text>
+  <path d="M570 82 L865 82 L865 170" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="720" y="74" text-anchor="middle" font-size="14" fill="#111111">two or more</text>
+
+  <path d="M115 234 L115 300" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="95" y="272" text-anchor="end" font-size="14" fill="#111111">yes</text>
+  <path d="M200 234 L315 300" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="270" y="262" font-size="14" fill="#111111">no</text>
+
+  <path d="M590 234 L590 300" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="600" y="272" font-size="14" fill="#111111">three or more</text>
+  <path d="M700 202 L800 202" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="750" y="194" text-anchor="middle" font-size="14" fill="#111111">under three</text>
+
+  <text x="480" y="500" text-anchor="middle" font-size="14" fill="#111111">Illustrative thresholds and categories, not a real credit model.</text>
+</svg>

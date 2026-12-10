@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>The levels of linguistic analysis</title>
+  <desc>Six levels of linguistic analysis in sequence from phonology to discourse, with world knowledge feeding the higher levels.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">The levels of linguistic analysis</text>
+  <rect x="27" y="150" width="126" height="120" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="90.0" y="206.9" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Phonology</text>
+  <text x="90.0" y="225.3" text-anchor="middle" font-size="14" fill="#111111">sounds</text>
+  <rect x="183" y="150" width="126" height="120" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="246.0" y="206.9" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Morphology</text>
+  <text x="246.0" y="225.3" text-anchor="middle" font-size="14" fill="#111111">word parts</text>
+  <rect x="339" y="150" width="126" height="120" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="402.0" y="197.8" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Syntax</text>
+  <text x="402.0" y="216.2" text-anchor="middle" font-size="14" fill="#111111">sentence</text>
+  <text x="402.0" y="234.4" text-anchor="middle" font-size="14" fill="#111111">structure</text>
+  <rect x="495" y="150" width="126" height="120" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="558.0" y="197.8" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">Semantics</text>
+  <text x="558.0" y="216.2" text-anchor="middle" font-size="14" fill="#111111">literal</text>
+  <text x="558.0" y="234.4" text-anchor="middle" font-size="14" fill="#111111">meaning</text>
+  <rect x="651" y="150" width="126" height="120" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="714.0" y="197.8" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">Pragmatics</text>
+  <text x="714.0" y="216.2" text-anchor="middle" font-size="14" fill="#FFFFFF">meaning in</text>
+  <text x="714.0" y="234.4" text-anchor="middle" font-size="14" fill="#FFFFFF">context</text>
+  <rect x="807" y="150" width="126" height="120" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="870.0" y="197.8" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">Discourse</text>
+  <text x="870.0" y="216.2" text-anchor="middle" font-size="14" fill="#FFFFFF">connected text</text>
+  <text x="870.0" y="234.4" text-anchor="middle" font-size="14" fill="#FFFFFF">and conversation</text>
+  <path d="M 153.0 210.0 L 183.0 210.0" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M 309.0 210.0 L 339.0 210.0" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M 465.0 210.0 L 495.0 210.0" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M 621.0 210.0 L 651.0 210.0" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M 777.0 210.0 L 807.0 210.0" fill="none" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="330" y="370" width="500" height="70" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="580.0" y="401.9" text-anchor="middle" font-size="15" font-weight="bold" fill="#111111">World knowledge</text>
+  <text x="580.0" y="420.3" text-anchor="middle" font-size="14" fill="#111111">needed at the higher levels</text>
+  <path d="M 520.0 370.0 L 558.0 270.0" fill="none" stroke="#222222" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <path d="M 700.0 370.0 L 714.0 270.0" fill="none" stroke="#222222" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <path d="M 800.0 370.0 L 870.0 270.0" fill="none" stroke="#222222" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Key developments in machine learning, 1982 to 2001</title>
+  <desc>A vertical timeline in four periods. 1982 to 1986: Hopfield networks, PAC learning theory, CART decision trees, and the back-propagation paper. 1987 to 1990: NETtalk and UCI datasets, Bayesian networks, Q-learning, and convolutional networks reading digits. 1991 to 1996: the vanishing gradient analysed, support vector machines, and TD-Gammon with AdaBoost. 1997 to 2001: LSTM networks, MNIST and LeNet-5, Bayesian spam filtering, and random forests.</desc>
+
+  <!-- spine -->
+  <path d="M180 40 L180 480" fill="none" stroke="#1F3B5C" stroke-width="3"/>
+
+  <!-- 1982 to 1986 -->
+  <circle cx="180" cy="60" r="8" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="30" y="66" font-size="17" font-weight="bold" fill="#111111">1982 to 1986</text>
+  <rect x="200" y="40" width="720" height="100" rx="4" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="215" y="62" font-size="14" fill="#000000">Hopfield networks</text>
+  <text x="215" y="82" font-size="14" fill="#000000">PAC learning theory</text>
+  <text x="215" y="102" font-size="14" fill="#000000">CART decision trees</text>
+  <text x="215" y="122" font-size="14" fill="#000000">Back-propagation paper and PDP volumes</text>
+
+  <!-- 1987 to 1990 -->
+  <circle cx="180" cy="180" r="8" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="30" y="186" font-size="17" font-weight="bold" fill="#111111">1987 to 1990</text>
+  <rect x="200" y="160" width="720" height="100" rx="4" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="215" y="182" font-size="14" fill="#000000">NETtalk and UCI datasets</text>
+  <text x="215" y="202" font-size="14" fill="#000000">Bayesian networks book</text>
+  <text x="215" y="222" font-size="14" fill="#000000">Q-learning</text>
+  <text x="215" y="242" font-size="14" fill="#000000">Convolutional networks read digits</text>
+
+  <!-- 1991 to 1996 -->
+  <circle cx="180" cy="300" r="8" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="30" y="306" font-size="17" font-weight="bold" fill="#111111">1991 to 1996</text>
+  <rect x="200" y="280" width="720" height="80" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="215" y="302" font-size="14" fill="#000000">Vanishing gradient analysed</text>
+  <text x="215" y="322" font-size="14" fill="#000000">Support vector machines</text>
+  <text x="215" y="342" font-size="14" fill="#000000">TD-Gammon and AdaBoost</text>
+
+  <!-- 1997 to 2001 -->
+  <circle cx="180" cy="410" r="8" fill="#1F3B5C" stroke="#000000" stroke-width="2"/>
+  <text x="30" y="416" font-size="17" font-weight="bold" fill="#111111">1997 to 2001</text>
+  <rect x="200" y="380" width="720" height="100" rx="4" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="215" y="402" font-size="14" fill="#000000">LSTM networks</text>
+  <text x="215" y="422" font-size="14" fill="#000000">MNIST and LeNet-5</text>
+  <text x="215" y="442" font-size="14" fill="#000000">Bayesian spam filtering</text>
+  <text x="215" y="462" font-size="14" fill="#000000">Random forests</text>
+</svg>

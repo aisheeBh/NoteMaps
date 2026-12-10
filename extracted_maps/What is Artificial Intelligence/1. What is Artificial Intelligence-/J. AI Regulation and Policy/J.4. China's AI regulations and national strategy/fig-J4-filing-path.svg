@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <title>Filing and assessment pathway for a generative AI service</title>
+  <desc>Five numbered steps in a row from determining coverage to launching and monitoring. A dashed return arrow runs from monitoring back to the filing step, showing that the filing is updated when the service changes.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="480" y="50" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">Filing and assessment pathway for a generative AI service</text>
+
+  <rect x="30" y="130" width="164" height="150" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="112" y="162" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">1. Determine</text>
+  <text x="112" y="186" text-anchor="middle" font-size="15" fill="#111111">coverage</text>
+  <text x="112" y="212" text-anchor="middle" font-size="14" fill="#111111">public-opinion or</text>
+  <text x="112" y="232" text-anchor="middle" font-size="14" fill="#111111">mobilisation test</text>
+
+  <rect x="214" y="130" width="164" height="150" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="296" y="162" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">2. Prepare</text>
+  <text x="296" y="186" text-anchor="middle" font-size="15" fill="#111111">documentation</text>
+  <text x="296" y="212" text-anchor="middle" font-size="14" fill="#111111">model, data sources,</text>
+  <text x="296" y="232" text-anchor="middle" font-size="14" fill="#111111">safety measures</text>
+
+  <rect x="398" y="130" width="164" height="150" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="480" y="162" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">3. Security</text>
+  <text x="480" y="186" text-anchor="middle" font-size="15" fill="#111111">assessment</text>
+  <text x="480" y="212" text-anchor="middle" font-size="14" fill="#111111">content and safety</text>
+  <text x="480" y="232" text-anchor="middle" font-size="14" fill="#111111">tests, documented</text>
+
+  <rect x="582" y="130" width="164" height="150" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="664" y="162" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">4. File the</text>
+  <text x="664" y="186" text-anchor="middle" font-size="15" fill="#111111">algorithm</text>
+  <text x="664" y="212" text-anchor="middle" font-size="14" fill="#111111">submitted to the</text>
+  <text x="664" y="232" text-anchor="middle" font-size="14" fill="#111111">regulator (CAC)</text>
+
+  <rect x="766" y="130" width="164" height="150" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="848" y="162" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">5. Launch and</text>
+  <text x="848" y="186" text-anchor="middle" font-size="15" fill="#111111">monitor</text>
+  <text x="848" y="212" text-anchor="middle" font-size="14" fill="#111111">stay within the</text>
+  <text x="848" y="232" text-anchor="middle" font-size="14" fill="#111111">filed description</text>
+
+  <line x1="194" y1="205" x2="212" y2="205" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="378" y1="205" x2="396" y2="205" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="562" y1="205" x2="580" y2="205" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="746" y1="205" x2="764" y2="205" stroke="#222222" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <path d="M848 282 L848 330 L664 330 L664 282" fill="none" stroke="#333333" stroke-width="2" stroke-dasharray="10 6" marker-end="url(#arrow)"/>
+  <text x="756" y="352" text-anchor="middle" font-size="15" fill="#111111">Filing updated when the service changes materially</text>
+
+  <text x="480" y="470" text-anchor="middle" font-size="15" fill="#111111">Schematic sequence for a covered service; step 1 decides whether steps 3 and 4 apply.</text>
+</svg>

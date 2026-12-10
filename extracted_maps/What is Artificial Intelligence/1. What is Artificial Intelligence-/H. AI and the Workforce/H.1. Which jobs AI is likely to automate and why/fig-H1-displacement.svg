@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Displacement, productivity and reinstatement effects on employment</title>
+  <desc>Automation of a task has three effects. Displacement: fewer workers needed for that task, which reduces employment. Productivity: lower costs, higher output and incomes, which raises employment. Reinstatement: new tasks where people have the edge, which raises employment over time. All three feed into the net effect on jobs and wages. Schematic conceptual diagram.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="370" y="60" width="220" height="70" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="480" y="91" text-anchor="middle" font-size="17" fill="#FFFFFF">Automation</text>
+  <text x="480" y="115" text-anchor="middle" font-size="17" fill="#FFFFFF">of a task</text>
+  <rect x="40" y="240" width="260" height="90" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="170" y="272" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Displacement</text>
+  <text x="170" y="296" text-anchor="middle" font-size="15" fill="#111111">fewer workers needed</text>
+  <text x="170" y="316" text-anchor="middle" font-size="15" fill="#111111">for that task</text>
+  <rect x="350" y="240" width="260" height="90" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="480" y="272" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Productivity</text>
+  <text x="480" y="296" text-anchor="middle" font-size="15" fill="#111111">lower costs, higher output</text>
+  <text x="480" y="316" text-anchor="middle" font-size="15" fill="#111111">and incomes</text>
+  <rect x="660" y="240" width="260" height="90" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="790" y="272" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Reinstatement</text>
+  <text x="790" y="296" text-anchor="middle" font-size="15" fill="#111111">new tasks where people</text>
+  <text x="790" y="316" text-anchor="middle" font-size="15" fill="#111111">have the edge</text>
+  <path d="M480 130 V240" fill="none" stroke="#222222" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M370 95 H170 V240" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M590 95 H790 V240" fill="none" stroke="#222222" stroke-width="2" stroke-dasharray="8 4" marker-end="url(#arrow)"/>
+  <text x="700" y="88" text-anchor="middle" font-size="15" fill="#111111">over time</text>
+  <path d="M170 330 V440 H330" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="250" y="425" text-anchor="middle" font-size="15" fill="#111111">reduces</text>
+  <path d="M480 330 V400" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="492" y="370" font-size="15" fill="#111111">raises</text>
+  <path d="M790 330 V440 H630" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="710" y="425" text-anchor="middle" font-size="15" fill="#111111">raises</text>
+  <rect x="330" y="400" width="300" height="70" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="480" y="432" text-anchor="middle" font-size="16" font-weight="bold" fill="#111111">Net effect on jobs</text>
+  <text x="480" y="456" text-anchor="middle" font-size="15" fill="#111111">and wages</text>
+  <text x="480" y="512" text-anchor="middle" font-size="14" fill="#333333">Schematic conceptual diagram. Dashed arrow: effect builds over time.</text>
+</svg>

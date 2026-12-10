@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Parts of a classic expert system</title>
+  <desc>Human experts are interviewed by a knowledge engineer, who encodes their knowledge into the knowledge base. The inference engine applies the knowledge base to the working memory of case facts. The inference engine feeds an explanation facility, which passes its answers to the user interface, used by the user.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+
+  <!-- top row: knowledge acquisition -->
+  <rect x="30" y="110" width="190" height="80" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="125" y="142" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Human experts</text>
+  <text x="125" y="164" text-anchor="middle" font-size="14" fill="#000000">hold the knowledge</text>
+
+  <rect x="270" y="110" width="190" height="80" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="365" y="142" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Knowledge engineer</text>
+  <text x="365" y="164" text-anchor="middle" font-size="14" fill="#000000">interviews and encodes</text>
+
+  <rect x="510" y="110" width="190" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="605" y="142" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Knowledge base</text>
+  <text x="605" y="164" text-anchor="middle" font-size="14" fill="#000000">facts and if-then rules</text>
+
+  <!-- middle row: reasoning -->
+  <rect x="270" y="270" width="190" height="80" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="365" y="302" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Working memory</text>
+  <text x="365" y="324" text-anchor="middle" font-size="14" fill="#000000">facts about this case</text>
+
+  <rect x="510" y="270" width="190" height="80" rx="6" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="605" y="302" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">Inference engine</text>
+  <text x="605" y="324" text-anchor="middle" font-size="14" fill="#FFFFFF">applies rules</text>
+
+  <rect x="750" y="270" width="190" height="80" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="845" y="302" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">Explanation facility</text>
+  <text x="845" y="324" text-anchor="middle" font-size="14" fill="#000000">why and how</text>
+
+  <!-- bottom row: interaction -->
+  <rect x="510" y="410" width="190" height="80" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="605" y="442" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">User</text>
+  <text x="605" y="464" text-anchor="middle" font-size="14" fill="#000000">asks and answers</text>
+
+  <rect x="750" y="410" width="190" height="80" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="845" y="442" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">User interface</text>
+  <text x="845" y="464" text-anchor="middle" font-size="14" fill="#000000">questions and advice</text>
+
+  <!-- connectors -->
+  <path d="M220 150 L270 150" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M460 150 L510 150" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M605 190 L605 270" fill="none" stroke="#000000" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M460 310 L510 310" fill="none" stroke="#222222" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <path d="M700 310 L750 310" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M845 350 L845 410" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M700 450 L750 450" fill="none" stroke="#222222" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+</svg>

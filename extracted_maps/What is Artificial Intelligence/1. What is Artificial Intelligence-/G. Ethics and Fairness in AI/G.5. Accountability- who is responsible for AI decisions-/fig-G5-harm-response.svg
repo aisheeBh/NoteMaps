@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>How an accountable organisation responds when an AI system causes harm</title>
+  <desc>A chain of five steps: harm reported, contain, investigate, remedy and learn. Investigation also leads to disclosure. A dashed warning sign shows the failure mode of blaming the operator or the computer.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <text x="480" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#111111">How an accountable organisation responds when an AI system causes harm</text>
+  <rect x="23" y="110" width="165" height="100" rx="10" fill="#1F3B5C" stroke="#000000" stroke-width="3"/>
+  <text x="105.5" y="145.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">Harm reported:</text>
+  <text x="105.5" y="164.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">complaint, audit</text>
+  <text x="105.5" y="183.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#FFFFFF">or monitoring</text>
+  <rect x="210" y="110" width="165" height="100" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="292.5" y="145.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Contain: pause or</text>
+  <text x="292.5" y="164.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">restrict the system</text>
+  <text x="292.5" y="183.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">if needed</text>
+  <rect x="397" y="110" width="165" height="100" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="479.5" y="145.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Investigate: rebuild</text>
+  <text x="479.5" y="164.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">from logs, find</text>
+  <text x="479.5" y="183.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">root causes</text>
+  <rect x="584" y="110" width="165" height="100" rx="10" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="666.5" y="145.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Remedy: correct</text>
+  <text x="666.5" y="164.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">decisions, apologise,</text>
+  <text x="666.5" y="183.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">compensate</text>
+  <rect x="771" y="110" width="165" height="100" rx="10" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="853.5" y="145.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Learn: change data,</text>
+  <text x="853.5" y="164.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">design, process;</text>
+  <text x="853.5" y="183.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">share lessons</text>
+  <line x1="188" y1="160" x2="210" y2="160" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="375" y1="160" x2="397" y2="160" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="562" y1="160" x2="584" y2="160" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="749" y1="160" x2="771" y2="160" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="397" y="270" width="165" height="60" rx="10" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="479.5" y="294.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Disclose: inform affected</text>
+  <text x="479.5" y="313.7" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">people and regulators</text>
+  <line x1="479" y1="210" x2="479" y2="270" stroke="#222222" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="584" y="270" width="165" height="70" rx="10" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="666.5" y="290.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">Warning sign:</text>
+  <text x="666.5" y="309.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">blaming the operator</text>
+  <text x="666.5" y="328.2" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111">or the computer</text>
+  <line x1="547" y1="210" x2="598" y2="270" stroke="#222222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="480" y="400" text-anchor="middle" font-size="14" font-weight="normal" fill="#111111" font-style="italic">Investigation reconstructs the decision from logs; without logs, no one can answer for it.</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <title>Where common-sense plausibility checks were missing from automated ordering</title>
+  <desc>Speech is converted to text and turned into order items. Nothing checks whether the order is plausible for one car, so an absurd order reaches the kitchen. A plausibility check with confirmation or a handover to staff would catch it.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="25.0" y="98.0" width="150" height="64" rx="6" fill="#FFFFFF" stroke="#333333" stroke-width="1.5"/>
+  <text x="100" y="125.9" text-anchor="middle" font-size="14" fill="#000000">Customer speaks</text>
+  <text x="100" y="143.9" text-anchor="middle" font-size="14" fill="#000000">in a noisy car</text>
+  <rect x="195.0" y="98.0" width="150" height="64" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="270" y="125.9" text-anchor="middle" font-size="14" fill="#000000">Speech converted</text>
+  <text x="270" y="143.9" text-anchor="middle" font-size="14" fill="#000000">to text</text>
+  <rect x="365.0" y="98.0" width="150" height="64" rx="6" fill="#BCD5EE" stroke="#1F3B5C" stroke-width="2"/>
+  <text x="440" y="125.9" text-anchor="middle" font-size="14" fill="#000000">Text turned into</text>
+  <text x="440" y="143.9" text-anchor="middle" font-size="14" fill="#000000">order items</text>
+  <rect x="535.0" y="88.0" width="150" height="84" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="610" y="116.9" text-anchor="middle" font-size="14" fill="#000000">Missing: is this</text>
+  <text x="610" y="134.9" text-anchor="middle" font-size="14" fill="#000000">order plausible</text>
+  <text x="610" y="152.9" text-anchor="middle" font-size="14" fill="#000000">for one car?</text>
+  <rect x="705.0" y="98.0" width="150" height="64" rx="6" fill="#F6CACA" stroke="#8B0000" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <text x="780" y="125.9" text-anchor="middle" font-size="14" fill="#000000">Absurd order sent</text>
+  <text x="780" y="143.9" text-anchor="middle" font-size="14" fill="#000000">to the kitchen</text>
+  <rect x="325.0" y="288.0" width="230" height="84" rx="6" fill="#FFE6A8" stroke="#7A5200" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="440" y="316.9" text-anchor="middle" font-size="14" fill="#000000">Plausibility check:</text>
+  <text x="440" y="334.9" text-anchor="middle" font-size="14" fill="#000000">quantity limits, confirm,</text>
+  <text x="440" y="352.9" text-anchor="middle" font-size="14" fill="#000000">hand over to staff</text>
+  <rect x="635.0" y="298.0" width="170" height="64" rx="6" fill="#D3ECD3" stroke="#1E5E24" stroke-width="3"/>
+  <text x="720" y="325.9" text-anchor="middle" font-size="14" fill="#000000">Sensible order</text>
+  <text x="720" y="343.9" text-anchor="middle" font-size="14" fill="#000000">or human takes over</text>
+  <line x1="180.0" y1="130.0" x2="190.0" y2="130.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="350.0" y1="130.0" x2="360.0" y2="130.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="520.0" y1="130.0" x2="530.0" y2="130.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="690.0" y1="130.0" x2="700.0" y2="130.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="440.0" y1="167.0" x2="440.0" y2="283.0" stroke="#222222" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <text x="452" y="232" text-anchor="start" font-size="14" fill="#111111">with a check</text>
+  <line x1="560.0" y1="330.0" x2="630.0" y2="330.0" stroke="#222222" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <text x="480" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#111111">Where common-sense plausibility checks were missing from automated ordering</text>
+</svg>
